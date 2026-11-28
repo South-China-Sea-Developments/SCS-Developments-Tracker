@@ -1443,3 +1443,19 @@ def test_pages_share_their_large_data_in_cached_files(dist):
         assert (dist / f).exists(), f
     for page, most in (("index.html", 80_000), ("map.html", 80_000), ("trends.html", 60_000), ("between-claimants/china-vietnam.html", 50_000)):
         assert (dist / page).stat().st_size < most, (page, (dist / page).stat().st_size)
+
+
+def test_shared_pages_show_a_preview(dist):
+    """Link previews (2026-11-28): every page names its title, description and an absolute picture; a pair's
+    page shows its pair's card, which exists."""
+    from web.build import SITE_URL
+    for page in ("index.html", "cases/CN201201.html", "between-claimants.html", "methodology.html"):
+        html = (dist / page).read_text(encoding="utf-8")
+        assert f'<meta property="og:image" content="{SITE_URL}assets/og/site.png">' in html, page
+        title = re.search(r'<meta property="og:title" content="([^"]*)">', html).group(1)
+        assert title and "South China Sea Developments Tracker" not in title or page == "index.html", (page, title)
+        assert re.search(r'<meta property="og:description" content="[^"]{20,}">', html), page
+    html = (dist / "between-claimants/china-vietnam.html").read_text(encoding="utf-8")
+    assert f'content="{SITE_URL}assets/og/pair-china-vietnam.png"' in html
+    for p in (dist / "between-claimants").glob("*.html"):
+        assert (dist / "assets/og" / f"pair-{p.stem}.png").exists(), p.stem

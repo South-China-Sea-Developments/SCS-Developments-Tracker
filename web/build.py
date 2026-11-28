@@ -988,6 +988,7 @@ def build(data_dir: Path, out_dir: Path, build_date: str | None = None, repo: Pa
     ctx["n_episodes"] = len(eps)
     ctx["show_episodes"] = episodes
     ctx["prose"] = prose_names(names)
+    ctx["site_url"] = SITE_URL   # link previews need absolute addresses
     # claimants with no published move yet: their records are still being reviewed (the pair pages say so)
     ctx["unrecorded"] = [c["code"] for c in claimants if not any(m["claimant"] == c["code"] for m in published)]
     pages = {"index.html": "home.html", "map.html": "tracker.html", "trends.html": "trends.html",

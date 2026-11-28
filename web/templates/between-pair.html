@@ -1,5 +1,7 @@
 {% extends "base.html" %}
 {% block title %}{{ pair.title }} · Between claimants · South China Sea Developments Tracker{% endblock %}
+{% block share_image %}pair-{{ pair.slug }}.png{% endblock %}
+{% block share_alt %}A map of the South China Sea with {{ pair.title }} joined by a line{% endblock %}
 {% block description %}How {{ pair.title }} have directed their assertive moves at each other in the South China Sea since 1970: how often, where, how coercively and for how long.{% endblock %}
 {% block body_class %}is-between is-pair{% endblock %}
 {% block head_data %}<link rel="stylesheet" href="{{ root }}assets/vendor/maplibre/maplibre-gl.css">
