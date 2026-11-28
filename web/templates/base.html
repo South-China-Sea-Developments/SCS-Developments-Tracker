@@ -8,7 +8,7 @@
 <link rel="stylesheet" href="{{ root }}assets/style.css">
 <link rel="alternate" type="application/atom+xml" title="SCS Developments Tracker: new developments" href="{{ root }}feed.xml">
 <script>/* embedded on another page (ticket 39): the map alone */ if (/[?&]embed=1(&|$)/.test(location.search)) document.documentElement.className += " embed";</script>
-{% block head_data %}<script id="agg" type="application/json">{{ agg_json|safe }}</script>{% endblock %}
+{% block head_data %}{{ shared_data("agg", agg_json, root) }}{% endblock %}
 </head>
 <body class="{% block body_class %}{% endblock %}">
 <a class="skip" href="#main">Skip to content</a>

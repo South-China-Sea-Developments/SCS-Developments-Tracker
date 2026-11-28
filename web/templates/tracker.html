@@ -2,8 +2,8 @@
 {% block title %}Events — South China Sea Developments Tracker{% endblock %}
 {% block body_class %}is-tracker{% endblock %}
 {% block head_data %}<link rel="stylesheet" href="{{ root }}assets/vendor/maplibre/maplibre-gl.css">
-<script id="mapdata" type="application/json">{{ map_json|safe }}</script>
-<script id="mapstyle" type="application/json">{{ map_style_json|safe }}</script>{% endblock %}
+{{ shared_data("mapdata", map_json, root) }}
+{{ shared_data("mapstyle", map_style_json, root) }}{% endblock %}
 {% block app %}
 {# The tracker (ticket 17), in the manner of CFR's Global Conflict Tracker: a sidebar with the title,
    the count of events in view, a search box, the filters (the claimant dots double as the legend),

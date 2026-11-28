@@ -35,8 +35,7 @@
   }
   function makeMap(bounds, maxZoom) {
     if (typeof maplibregl === "undefined" || !$("map")) return null;
-    var styleEl = $("mapstyle");
-    var STYLE = styleEl ? JSON.parse(styleEl.textContent) : { version: 8, sources: {}, layers: [] };
+    var STYLE = (window.SCS_DATA && window.SCS_DATA.mapstyle) || { version: 8, sources: {}, layers: [] };
     var m;
     try {
       m = new maplibregl.Map({ container: "map", style: STYLE, bounds: bounds, fitBoundsOptions: { padding: 60, maxZoom: maxZoom },

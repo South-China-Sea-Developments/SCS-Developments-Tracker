@@ -3,8 +3,9 @@
 {% block description %}How {{ pair.title }} have directed their assertive moves at each other in the South China Sea since 1970: how often, where, how coercively and for how long.{% endblock %}
 {% block body_class %}is-between is-pair{% endblock %}
 {% block head_data %}<link rel="stylesheet" href="{{ root }}assets/vendor/maplibre/maplibre-gl.css">
+{{ shared_data("bcshared", bc_shared, root) }}
 <script id="bcdata" type="application/json">{{ bc_json|safe }}</script>
-<script id="mapstyle" type="application/json">{{ map_style_json|safe }}</script>{% endblock %}
+{{ shared_data("mapstyle", map_style_json, root) }}{% endblock %}
 {% block app %}
 {# One pair of claimants (ticket 44): the ten sub-regions shaded by the pair's score in the five years, the
    pair's figures in the side panel, and the tabs below the map. between.js finds everything by id. #}

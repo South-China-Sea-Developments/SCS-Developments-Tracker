@@ -3,9 +3,14 @@
    map; the data is inline (data/events.json has the same content for reuse). */
 (function () {
   "use strict";
-  var src = document.getElementById("mapdata");
-  if (!src || typeof maplibregl === "undefined") return;
-  var DATA = JSON.parse(src.textContent);
+  // the page's data: a shared script file (window.SCS_DATA, lighter pages 2026-11-28), or inline JSON
+  function scsData(id) {
+    if (window.SCS_DATA && window.SCS_DATA[id] !== undefined) return window.SCS_DATA[id];
+    var el = document.getElementById(id);
+    return el ? JSON.parse(el.textContent) : null;
+  }
+  var DATA = scsData("mapdata");
+  if (!DATA || typeof maplibregl === "undefined") return;
   var EVENTS = DATA.events;
   var NAMES = DATA.names;
   var TYPE_LABELS = DATA.type_labels;
@@ -41,8 +46,7 @@
   // MapLibre over OpenFreeMap vector tiles with an English-first label style (vendored, inlined by
   // the build). Tiles, fonts and sprites are the only network requests; without them the sub-regions
   // and events still draw on the page plane.
-  var styleEl = document.getElementById("mapstyle");
-  var STYLE = styleEl ? JSON.parse(styleEl.textContent) : { version: 8, sources: {}, layers: [] };
+  var STYLE = scsData("mapstyle") || { version: 8, sources: {}, layers: [] };
   var bounds = geoBounds(DATA.subregions);
   var map = new maplibregl.Map({
     container: "map", style: STYLE, bounds: bounds, fitBoundsOptions: { padding: 12 },

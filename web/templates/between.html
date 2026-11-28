@@ -3,8 +3,9 @@
 {% block description %}How each South China Sea claimant has directed its assertive moves at the others since 1970: how often, where, how coercively and for how long.{% endblock %}
 {% block body_class %}is-between{% endblock %}
 {% block head_data %}<link rel="stylesheet" href="{{ root }}assets/vendor/maplibre/maplibre-gl.css">
+{{ shared_data("bcshared", bc_shared, root) }}
 <script id="bcdata" type="application/json">{{ bc_json|safe }}</script>
-<script id="mapstyle" type="application/json">{{ map_style_json|safe }}</script>{% endblock %}
+{{ shared_data("mapstyle", map_style_json, root) }}{% endblock %}
 {% block app %}
 {# Between claimants (ticket 44): a line joins each pair of claimants, its width and shade the pair's score
    for the five years (the homepage's measure); choosing a claimant turns the lines into its arrows; a

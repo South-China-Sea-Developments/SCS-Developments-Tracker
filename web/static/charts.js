@@ -4,9 +4,14 @@
 (function () {
   "use strict";
 
-  var aggEl = document.getElementById("agg");
-  if (!aggEl) return;
-  var AGG = JSON.parse(aggEl.textContent);
+  // the page's data: a shared script file (window.SCS_DATA, lighter pages 2026-11-28), or inline JSON
+  function scsData(id) {
+    if (window.SCS_DATA && window.SCS_DATA[id] !== undefined) return window.SCS_DATA[id];
+    var el = document.getElementById(id);
+    return el ? JSON.parse(el.textContent) : null;
+  }
+  var AGG = scsData("agg");
+  if (!AGG) return;
   var YEARS = AGG.years;
   var CLAIMANTS = AGG.claimants;
   var NAMES = AGG.claimant_names || {};
