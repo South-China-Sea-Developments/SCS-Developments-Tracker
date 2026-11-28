@@ -197,7 +197,8 @@ def test_public_face(browser, dist):
     assert _luma(page.evaluate("getComputedStyle(document.querySelector('.side h1')).color")) < 60
     label = page.locator("#map-claimant-filter .check").first
     assert _luma(page.evaluate("(l) => getComputedStyle(l.querySelector('.check-label')).color", label.element_handle())) < 80
-    assert "dark-en" not in page.content() and "positron" in page.content().lower(), "the light basemap"
+    style = json.dumps(page.evaluate("window.SCS_DATA.mapstyle"))   # the shared style file the page loaded
+    assert "dark-en" not in style and "positron" in style.lower(), "the light basemap"
     page.focus("#search")
     assert page.evaluate("getComputedStyle(document.getElementById('search')).outlineStyle") == "solid", "keyboard focus is visible inside the tracker"
     page.close()
