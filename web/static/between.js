@@ -8,9 +8,20 @@
    (mode "pair") shades the ten sub-regions and fills the tabs below the map. */
 (function () {
   "use strict";
+  // the page's data: a shared script file (window.SCS_DATA, lighter pages 2026-11-28), or inline JSON
+  function scsData(id) {
+    if (window.SCS_DATA && window.SCS_DATA[id] !== undefined) return window.SCS_DATA[id];
+    var el = document.getElementById(id);
+    return el ? JSON.parse(el.textContent) : null;
+  }
   var src = document.getElementById("bcdata");
   if (!src || !document.getElementById("bc-map")) return;
-  var D = JSON.parse(src.textContent);
+  // the shared part (every move, the sub-regions, the names) and the page's own (its mode, its pair)
+  var D = Object.assign({}, scsData("bcshared") || {}, JSON.parse(src.textContent));
+  if (D.mode === "pair") {
+    var pa = D.pair.a, pb = D.pair.b;
+    D.moves = (D.moves || []).filter(function (m) { return (m.c === pa && (m.to.indexOf(pb) >= 0 || m.a)) || (m.c === pb && (m.to.indexOf(pa) >= 0 || m.a)); });
+  }
   // a pair's page can be read either way round: "-rev" puts the second claimant first (the swap button)
   var REV = D.mode === "pair" && /-rev(?:-|$)/.test(location.hash);
   if (REV) { var t0 = D.pair.a; D.pair.a = D.pair.b; D.pair.b = t0; }
@@ -110,8 +121,7 @@
   })();
 
   // ---- the map -----------------------------------------------------------------------------------------
-  var styleEl = $("mapstyle");
-  var STYLE = styleEl ? JSON.parse(styleEl.textContent) : { version: 8, sources: {}, layers: [] };
+  var STYLE = scsData("mapstyle") || { version: 8, sources: {}, layers: [] };
   function bounds() {
     var w = Infinity, s = Infinity, e = -Infinity, n = -Infinity;
     function walk(c) { if (typeof c[0] === "number") { w = Math.min(w, c[0]); e = Math.max(e, c[0]); s = Math.min(s, c[1]); n = Math.max(n, c[1]); } else c.forEach(walk); }

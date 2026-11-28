@@ -52,3 +52,12 @@ Doubtful, the place is a reference point, not where the act happened:
 The matcher places a move at any feature its text names, so "north of X" places it at X. A rule that
 skips names after "north of", "off", "km from" and the like would drop these five; it would also move
 some existing placements, so it is left for the maintainer to decide (and measured first if he wants it).
+
+## Follow-up, the same day
+
+Merged as proposed (#185). The five doubtful placements were then removed by a rule in
+`pipeline/gazetteer.py`: a feature named only as a landmark ("north of X", "54 nautical miles off X",
+"200 km from X") places nothing, unless the distance given is 30 nautical miles or less. Measured on all
+605 moves, it unplaced CN202104, ID199501, ID202101 and VN201601, and also CN201405 (HYSY-981, "southwest
+of Triton Island", which gives no distance); no other placement moved. CN201405 can be given the rig's
+position as an explicit point if the maintainer wants it on the map.

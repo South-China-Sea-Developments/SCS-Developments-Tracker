@@ -9,9 +9,14 @@
    link to the view (#y2015-c-cn-at-p-t-cf-l-ed-s6-f-scarborough-shoal). */
 (function () {
   "use strict";
-  var src = document.getElementById("mapdata");
-  if (!src || typeof maplibregl === "undefined" || !document.getElementById("amap")) return;
-  var DATA = JSON.parse(src.textContent);
+  // the page's data: a shared script file (window.SCS_DATA, lighter pages 2026-11-28), or inline JSON
+  function scsData(id) {
+    if (window.SCS_DATA && window.SCS_DATA[id] !== undefined) return window.SCS_DATA[id];
+    var el = document.getElementById(id);
+    return el ? JSON.parse(el.textContent) : null;
+  }
+  var DATA = scsData("mapdata");
+  if (!DATA || typeof maplibregl === "undefined" || !document.getElementById("amap")) return;
   var A = DATA.assert;
   if (!A) return;
   var NAMES = DATA.names, SR_NAMES = DATA.subregion_names, TYPE_LABELS = DATA.type_labels, FEATS = A.features || {};
@@ -47,8 +52,7 @@
   function sizeStage() { if (top) document.documentElement.style.setProperty("--top-h", top.offsetHeight + "px"); }
   sizeStage();
 
-  var styleEl = $("mapstyle");
-  var STYLE = styleEl ? JSON.parse(styleEl.textContent) : { version: 8, sources: {}, layers: [] };
+  var STYLE = scsData("mapstyle") || { version: 8, sources: {}, layers: [] };
   function geoBounds(features) {
     var w = Infinity, s = Infinity, e = -Infinity, n = -Infinity;
     function walk(c) {

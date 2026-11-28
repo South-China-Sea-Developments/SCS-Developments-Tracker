@@ -10,6 +10,7 @@ from __future__ import annotations
 import argparse
 import csv
 import datetime as dt
+import hashlib
 import json
 import os
 import re
@@ -18,6 +19,8 @@ import subprocess
 from pathlib import Path
 
 from jinja2 import Environment, FileSystemLoader, select_autoescape
+from markupsafe import Markup
+from markupsafe import escape as html_escape
 
 from pipeline import agreement, gazetteer, release, schema
 from pipeline.load_mats import SEED_RUN
@@ -948,6 +951,22 @@ def build(data_dir: Path, out_dir: Path, build_date: str | None = None, repo: Pa
 
     rel = release_context(repo, data_dir, out_dir, meta["build_date"])
     env = Environment(loader=FileSystemLoader(HERE / "templates"), autoescape=select_autoescape(["html"]))
+    # lighter pages (2026-11-28): a page's large data (the map's moves and events, the charts' counts, the base
+    # map's style, Between claimants' moves) is written once as a script file named by its content, which every
+    # page that needs it loads and the browser keeps; the page itself carries only what is its own. A script
+    # file, not JSON fetched, so the pages still work opened from disk.
+    (out_dir / "assets" / "data").mkdir(parents=True, exist_ok=True)
+    shared_written: dict[str, str] = {}
+
+    def shared_data(key: str, text: str, root: str = "") -> Markup:
+        h = hashlib.sha256(text.encode("utf-8")).hexdigest()[:10]
+        name = f"{key}.{h}.js"
+        if name not in shared_written:
+            (out_dir / "assets" / "data" / name).write_text(
+                f"(window.SCS_DATA = window.SCS_DATA || {{}})[{json.dumps(key)}] = {text};\n", encoding="utf-8")
+            shared_written[name] = key
+        return Markup(f'<script src="{html_escape(root)}assets/data/{name}"></script>')
+    env.globals["shared_data"] = shared_data
     ctx = {
         "release": rel,
         "citation": citation(rel["version"], rel["tag"], rel["date"], meta["build_date"]),
@@ -969,6 +988,7 @@ def build(data_dir: Path, out_dir: Path, build_date: str | None = None, repo: Pa
     ctx["n_episodes"] = len(eps)
     ctx["show_episodes"] = episodes
     ctx["prose"] = prose_names(names)
+    ctx["site_url"] = SITE_URL   # link previews need absolute addresses
     # claimants with no published move yet: their records are still being reviewed (the pair pages say so)
     ctx["unrecorded"] = [c["code"] for c in claimants if not any(m["claimant"] == c["code"] for m in published)]
     pages = {"index.html": "home.html", "map.html": "tracker.html", "trends.html": "trends.html",
@@ -1021,15 +1041,15 @@ def build(data_dir: Path, out_dir: Path, build_date: str | None = None, repo: Pa
              "mats_last_year": schema.MATS_YEARS[-1], "type_labels": TYPE_LABELS}
     def bjson(d: dict) -> str:
         return json.dumps(d, separators=(",", ":"), ensure_ascii=False).replace("</", "<\\/")
+    bc_shared = bjson({**bbase, "moves": bmoves})   # one file for the page of all pairs and every pair's page
     (out_dir / "between-claimants.html").write_text(env.get_template("between.html").render(
-        page="between", root="", bc_json=bjson({**bbase, "mode": "all", "moves": bmoves}), bc_pairs=bpairs, **ctx), encoding="utf-8")
+        page="between", root="", bc_shared=bc_shared, bc_json=bjson({"mode": "all"}), bc_pairs=bpairs, **ctx), encoding="utf-8")
     (out_dir / "between-claimants").mkdir(exist_ok=True)
     pair_tmpl = env.get_template("between-pair.html")
     for bp in bpairs:
         a, b = bp["a"], bp["b"]
-        own = [m for m in bmoves if (m["c"] == a and (b in m["to"] or m["a"])) or (m["c"] == b and (a in m["to"] or m["a"]))]
         (out_dir / "between-claimants" / f"{bp['slug']}.html").write_text(pair_tmpl.render(
-            page="between", root="../", pair=bp, bc_pairs=bpairs, pair_eps=[x for x in eps if {x['a'], x['b']} == {a, b}] if episodes else [], bc_json=bjson({**bbase, "mode": "pair", "pair": bp, "moves": own}), **ctx), encoding="utf-8")
+            page="between", root="../", pair=bp, bc_pairs=bpairs, pair_eps=[x for x in eps if {x['a'], x['b']} == {a, b}] if episodes else [], bc_shared=bc_shared, bc_json=bjson({"mode": "pair", "pair": bp}), **ctx), encoding="utf-8")
     if episodes:
         # Episodes (ticket 45): the list beside the events, and one page per confirmed episode
         ejbase = {"names": names, "prose": prose_names(names), "subregions": mapd["subregions"], "type_labels": TYPE_LABELS}

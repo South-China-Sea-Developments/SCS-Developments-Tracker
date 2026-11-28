@@ -215,3 +215,17 @@ def test_english_place():
     assert gz.english_place("near Woody Island (Yongxing Dao), Paracels") == "near Woody Island, Paracels"
     assert gz.english_place("Second Thomas Shoal") == "Second Thomas Shoal"
 
+
+
+def test_a_landmark_places_nothing_unless_it_is_near():
+    """2026-11-28: "north of X" or "54 nautical miles off X" says where something was measured from; a short
+    distance (30 nautical miles or less) still counts as at the feature; "near" and a bare "off" are untouched."""
+    from pipeline.gazetteer import named_features
+    names = lambda t: [f["name_en"] for f in named_features(t)]
+    assert names("Tuna block, north of Natuna Besar") == []
+    assert names("detected 54 nautical miles off Capones Island") == []
+    assert names("1,200 km away from Scarborough Shoal") == []
+    assert names("About 6 nm NNW of Bombay Shoal, 54 nm off Palawan") == ["Bombay Shoal"]
+    assert names("about 800 yards west of Thitu Island") == ["Thitu Island"]
+    assert names("CCG ships off Second Thomas Shoal") == ["Second Thomas Shoal"]
+    assert names("Chinese vessels near Scarborough Shoal") == ["Scarborough Shoal"]

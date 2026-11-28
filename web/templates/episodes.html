@@ -3,7 +3,7 @@
 {% block body_class %}is-tracker{% endblock %}
 {% block head_data %}<link rel="stylesheet" href="{{ root }}assets/vendor/maplibre/maplibre-gl.css">
 <script id="epdata" type="application/json">{{ ep_json|safe }}</script>
-<script id="mapstyle" type="application/json">{{ map_style_json|safe }}</script>{% endblock %}
+{{ shared_data("mapstyle", map_style_json, root) }}{% endblock %}
 {% block app %}
 {# Episodes (ticket 45), the second view of the Events page: the confirmed episodes in a list beside a map
    with one numbered ring per episode. episodes.js finds its parts by id. #}

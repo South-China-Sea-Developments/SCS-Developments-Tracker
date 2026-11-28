@@ -248,6 +248,35 @@ def _index_once(gazetteer: Path, extra: Path):
     return _index(gazetteer, extra), load(gazetteer, extra)
 
 
+# A name used as a landmark ("north of Natuna Besar", "140 nautical miles north of Natuna Besar", "200 km from
+# Bintulu") says where something was measured from, not where it was (2026-11-28): such a mention places
+# nothing, unless the distance given is short (30 nautical miles or less: "6 nm NNW of Bombay Shoal" is at the
+# shoal, near enough for the map). "Near" and a bare "off" are left alone: "ships off Second Thomas Shoal"
+# were at the shoal.
+_DIR = r"(?:north|south|east|west|north-?east|north-?west|south-?east|south-?west|nne|nnw|ene|ese|sse|ssw|wnw|wsw|[nsew]{1,3})"
+_UNIT_KM = {"km": 1.0, "kilometre": 1.0, "kilometer": 1.0, "nm": 1.852, "nmi": 1.852, "nautical mile": 1.852, "mile": 1.609,
+            "yard": 0.0009144, "metre": 0.001, "meter": 0.001, "m": 0.001}
+_UNITS = r"km|kilomet(?:re|er)s?|nmi|nm|nautical\s+miles?|miles?|yards?|met(?:re|er)s?|m"
+_DIST = r"(\d[\d,.]*)\s*(" + _UNITS + r")\b"                 # a distance, its number and unit captured
+_ANY_DIST = r"\d[\d,.]*\s*(?:" + _UNITS + r")\b"
+LANDMARK = re.compile(r"(?:(?:" + _ANY_DIST + r"(?:\s+[a-z-]+){0,2}?\s+)?\b" + _DIR + r"(?:ward)?\s+of"   # (6 nm) north of
+                      r"|" + _ANY_DIST + r"(?:\s+[a-z-]+){0,2}?\s+(?:from|off)"                               # 54 nm off, 200 km from
+                      r"|\b(?:away|distance)\s+from)\s+(?:the\s+)?$")
+NEAR_KM = 30 * 1.852
+
+
+def _landmark(folded: str, pos: int) -> bool:
+    m = LANDMARK.search(folded[max(0, pos - 70):pos])
+    if not m:
+        return False
+    d = re.search(_DIST, m.group(0))
+    if d:
+        unit = re.sub(r"s$", "", re.sub(r"\s+", " ", d.group(2)))
+        km = float(d.group(1).replace(",", "").rstrip(".")) * _UNIT_KM.get(unit, 1.0)
+        return km > NEAR_KM
+    return True
+
+
 def named_features(text: str, gazetteer: Path = GAZETTEER, extra: Path = GAZETTEER_EXTRA) -> list[dict]:
     """Every feature `text` names that is a point, in order of first mention (ticket 27: a move's reefs,
     shoals and islands on the map). An island group is an area, not a point, and is left out; a name
@@ -271,6 +300,8 @@ def named_features(text: str, gazetteer: Path = GAZETTEER, extra: Path = GAZETTE
             if any(a <= pos < b or a < pos + len(name) <= b for a, b in taken):
                 continue
             taken.append((pos, pos + len(name)))
+            if _landmark(folded, pos):
+                continue
             if len(fids) == 1 and feats[fids[0]]["kind"] != "island group" and feats[fids[0]]["lat"]:
                 found.append((pos, fids[0]))
     out, seen = [], set()

@@ -42,8 +42,14 @@ def test_aggregates_match_validator(dist):
     for key in ("years", "types", "domains", "issues", "subregions", "claimants", "n_moves", "n_pending", "by_claimant"):
         assert built[key] == independent[key], key
     # the inline copy the page uses is the same data
-    inline = re.search(r'<script id="agg" type="application/json">(.*?)</script>', (dist / "trends.html").read_text(encoding="utf-8"), re.S)
-    assert json.loads(inline.group(1))["by_claimant"] == independent["by_claimant"]
+    assert _shared(dist / "trends.html", "agg")["by_claimant"] == independent["by_claimant"]
+
+
+def _shared(page: Path, key: str):
+    """The data a page loads from its shared script file (lighter pages, 2026-11-28)."""
+    src = re.search(r'<script src="([^"]*assets/data/' + re.escape(key) + r'\.[0-9a-f]{10}\.js)"></script>', page.read_text(encoding="utf-8")).group(1)
+    text = (page.parent / src).read_text(encoding="utf-8")
+    return json.loads(text[text.index("] = ") + 4:].rstrip().rstrip(";"))
 
 
 def test_known_counts_appear_in_aggregates(dist):
@@ -191,7 +197,8 @@ def test_public_face(browser, dist):
     assert _luma(page.evaluate("getComputedStyle(document.querySelector('.side h1')).color")) < 60
     label = page.locator("#map-claimant-filter .check").first
     assert _luma(page.evaluate("(l) => getComputedStyle(l.querySelector('.check-label')).color", label.element_handle())) < 80
-    assert "dark-en" not in page.content() and "positron" in page.content().lower(), "the light basemap"
+    style = json.dumps(page.evaluate("window.SCS_DATA.mapstyle"))   # the shared style file the page loaded
+    assert "dark-en" not in style and "positron" in style.lower(), "the light basemap"
     page.focus("#search")
     assert page.evaluate("getComputedStyle(document.getElementById('search')).outlineStyle") == "solid", "keyboard focus is visible inside the tracker"
     page.close()
@@ -607,7 +614,7 @@ def test_map_points_stack_open_and_follow_precision(browser, dist_placed):
     assert page.locator(".sr-label[tabindex]").count() == 0, "labels are not tab stops"
     assert page.locator(".sr-label").count() == 10
     # the basemap style asks for English names in the Latin alphabet
-    style = json.loads(re.search(r'<script id="mapstyle" type="application/json">(.*?)</script>', (dist_placed / "map.html").read_text(encoding="utf-8"), re.S).group(1))
+    style = _shared(dist_placed / "map.html", "mapstyle")
     for layer in style["layers"]:
         tf = layer.get("layout", {}).get("text-field")
         if tf and "name" in json.dumps(tf):
@@ -698,8 +705,7 @@ def test_new_claimants_render_everywhere_without_special_casing(tmp_path):
     events = json.loads((out / "data/events.json").read_text(encoding="utf-8"))
     assert {e["c"] for e in events["events"]} >= {"MY", "ID", "TW"}
     # the overview's chart data carries the new claimants' columns and the extended year axis
-    agg_html = (out / "trends.html").read_text(encoding="utf-8")
-    inline = json.loads(re.search(r'<script id="agg"[^>]*>(.*?)</script>', agg_html, re.S).group(1).replace("<\\/", "</"))
+    inline = _shared(out / "trends.html", "agg")
     assert inline["by_claimant"]["MY"]["years"]["2021"]["coercive"] == 1 and inline["years"][-1] == 2021
 
 
@@ -1035,7 +1041,13 @@ LETTER = {"CN": "C", "VN": "V", "PH": "P", "MY": "M", "BN": "B", "ID": "I", "TW"
 
 
 def _bcdata(path):
-    return json.loads(re.search(r'<script id="bcdata" type="application/json">(.*?)</script>', path.read_text(encoding="utf-8"), re.S).group(1))
+    """A Between claimants page's data as its script assembles it: the shared file, then the page's own, and
+    on a pair's page the two claimants' moves only."""
+    d = {**_shared(path, "bcshared"), **json.loads(re.search(r'<script id="bcdata" type="application/json">(.*?)</script>', path.read_text(encoding="utf-8"), re.S).group(1))}
+    if d["mode"] == "pair":
+        a, b = d["pair"]["a"], d["pair"]["b"]
+        d["moves"] = [m for m in d["moves"] if (m["c"] == a and (b in m["to"] or m["a"])) or (m["c"] == b and (a in m["to"] or m["a"]))]
+    return d
 
 
 def test_between_claimants_pages_build(dist):
@@ -1418,3 +1430,33 @@ def test_by_place_and_whats_new_are_one_click_from_cases_and_the_map(browser, di
     assert page.locator("#amap-detail .amap-places-link a[href='features.html']").count() == 1
     assert problems == []
     page.close()
+
+
+def test_pages_share_their_large_data_in_cached_files(dist):
+    """Lighter pages (2026-11-28): the map's data, the charts' counts, the base map's style and Between
+    claimants' moves are one file each, named by content and loaded by every page that needs them."""
+    def srcs(page):
+        return set(re.findall(r'<script src="(?:\.\./)?(assets/data/[a-z]+\.[0-9a-f]{10}\.js)"></script>', (dist / page).read_text(encoding="utf-8")))
+    assert srcs("index.html") == srcs("map.html") and len(srcs("index.html")) == 2
+    assert srcs("between-claimants.html") == srcs("between-claimants/china-vietnam.html") == srcs("between-claimants/brunei-taiwan.html")
+    assert srcs("trends.html") == srcs("features.html")
+    for f in srcs("index.html") | srcs("between-claimants.html") | srcs("trends.html"):
+        assert (dist / f).exists(), f
+    for page, most in (("index.html", 80_000), ("map.html", 80_000), ("trends.html", 60_000), ("between-claimants/china-vietnam.html", 50_000)):
+        assert (dist / page).stat().st_size < most, (page, (dist / page).stat().st_size)
+
+
+def test_shared_pages_show_a_preview(dist):
+    """Link previews (2026-11-28): every page names its title, description and an absolute picture; a pair's
+    page shows its pair's card, which exists."""
+    from web.build import SITE_URL
+    for page in ("index.html", "cases/CN201201.html", "between-claimants.html", "methodology.html"):
+        html = (dist / page).read_text(encoding="utf-8")
+        assert f'<meta property="og:image" content="{SITE_URL}assets/og/site.png">' in html, page
+        title = re.search(r'<meta property="og:title" content="([^"]*)">', html).group(1)
+        assert title and "South China Sea Developments Tracker" not in title or page == "index.html", (page, title)
+        assert re.search(r'<meta property="og:description" content="[^"]{20,}">', html), page
+    html = (dist / "between-claimants/china-vietnam.html").read_text(encoding="utf-8")
+    assert f'content="{SITE_URL}assets/og/pair-china-vietnam.png"' in html
+    for p in (dist / "between-claimants").glob("*.html"):
+        assert (dist / "assets/og" / f"pair-{p.stem}.png").exists(), p.stem
