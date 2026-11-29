@@ -31,11 +31,6 @@
     <span class="masthead-id"><img class="masthead-logo" src="{{ root }}assets/img/aspi-logo.png" alt="" width="330" height="113"><span class="masthead-name">South China Sea<br>Research Initiative</span></span>
     <span class="masthead-photo" aria-hidden="true"><img class="masthead-img" src="{{ root }}assets/img/masthead.svg" alt="" width="1200" height="100"></span>
   </a>
-  {# one search box for the whole site (2026-11-28): claimants, pairs, places, pages and moves; the
-     index loads the first time it opens (site.js). "/" opens it from anywhere. #}
-  <button type="button" class="search-open" id="search-open" aria-expanded="false" aria-controls="site-search" aria-keyshortcuts="/">
-    <svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><circle cx="6.8" cy="6.8" r="4.8" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M10.4 10.4 14.5 14.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
-    <span class="search-open-label">Search</span></button>
   <div class="navband">
     <div class="wrap navband-row">
       <a class="brand" href="{{ root }}index.html"><span class="brand-name">South China Sea Developments Tracker</span></a>
@@ -47,6 +42,11 @@
         <a href="{{ root }}cases.html"{% if page in ('cases.html', 'case', 'features.html', 'feature', 'whats-new.html') %} aria-current="page"{% endif %}>Cases</a>
         <a href="{{ root }}methodology.html"{% if page == 'methodology.html' %} aria-current="page"{% endif %}>Methodology</a>
         <a href="{{ root }}downloads.html"{% if page == 'downloads.html' %} aria-current="page"{% endif %}>Downloads</a>
+        {# one search box for the whole site (2026-11-28; in the menu, not on the banner, since 2026-11-29):
+           a magnifier after the links, first in the strip on phones; "/" opens it from anywhere. The
+           index of claimants, pairs, places, pages and moves loads the first time it opens (site.js). #}
+        <button type="button" class="search-open" id="search-open" aria-label="Search" title="Search (/)" aria-expanded="false" aria-controls="site-search" aria-keyshortcuts="/">
+          <svg viewBox="0 0 16 16" width="15" height="15" aria-hidden="true"><circle cx="6.8" cy="6.8" r="4.8" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M10.4 10.4 14.5 14.5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg></button>
       </nav>
     </div>
   </div>

@@ -1519,6 +1519,7 @@ def test_site_search(browser, dist_full):
     must match, accents and case aside; a place comes before the moves that name it; arrows and Enter
     open a result; the last row searches the moves' list; Escape closes it. axe finds nothing in it open."""
     page, problems = _open(browser, dist_full, "trends.html")
+    assert page.locator(".nav #search-open").count() == 1   # in the menu, off the banner (2026-11-29)
     assert page.locator("#site-search").is_hidden()
     assert page.evaluate("!(window.SCS_DATA && window.SCS_DATA.search)")   # not loaded until used
     page.keyboard.press("/")
