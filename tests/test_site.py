@@ -1479,7 +1479,7 @@ def test_accessibility(browser, dist_full, viewport):
         page, _ = _open(browser, dist_full, name, viewport=viewport)
         page.wait_for_timeout(900)
         page.add_script_tag(content=axe)
-        for v in page.evaluate("async () => (await axe.run(document, {resultTypes: ['violations']})).violations"
+        for v in page.evaluate("async () => (await axe.run(document, {resultTypes: ['violations'], preload: false})).violations"
                                ".map(v => [v.id, v.impact, v.nodes.slice(0, 2).map(n => n.target.join(' '))])"):
             found.setdefault(name, []).append(v)
         page.close()
@@ -1512,3 +1512,46 @@ def test_printing_a_pair_case_and_place(browser, dist_full):
             assert page.locator("#bc-p-moves").is_hidden()
         assert problems == [], (name, problems)
         page.close()
+
+
+def test_site_search(browser, dist_full):
+    """2026-11-28: one search box on every page. "/" opens it; the index loads only then; every word
+    must match, accents and case aside; a place comes before the moves that name it; arrows and Enter
+    open a result; the last row searches the moves' list; Escape closes it. axe finds nothing in it open."""
+    page, problems = _open(browser, dist_full, "trends.html")
+    assert page.locator("#site-search").is_hidden()
+    assert page.evaluate("!(window.SCS_DATA && window.SCS_DATA.search)")   # not loaded until used
+    page.keyboard.press("/")
+    q = page.locator("#search-q")
+    assert q.is_visible() and page.evaluate("document.activeElement.id") == "search-q"
+    q.type("SCARBOROUGH")
+    page.wait_for_function("document.querySelectorAll('#search-results li').length > 1")
+    first = page.locator("#search-results li").first
+    assert "Scarborough Shoal" in first.inner_text() and "place" in first.inner_text().lower()
+    last = page.locator("#search-results li").last
+    assert last.get_attribute("data-href").endswith("cases.html?q=SCARBOROUGH")
+    q.fill("")
+    q.type("co may")   # Second Thomas Shoal's Vietnamese name, Cỏ Mây, typed without its accents
+    page.wait_for_function("document.querySelectorAll('#search-results li').length > 1")
+    assert "Second Thomas Shoal" in page.locator("#search-results li").first.inner_text()
+    q.fill("")
+    q.type("philippines china")
+    page.wait_for_function("document.querySelectorAll('#search-results li').length > 1")
+    assert page.locator("#search-results li").first.inner_text().count("Philippines") >= 1
+    page.add_script_tag(content=AXE.read_text(encoding="utf-8"))
+    found = page.evaluate("async () => (await axe.run('#site-search', {resultTypes: ['violations'], preload: false})).violations.map(v => v.id)")
+    assert found == [], found
+    page.keyboard.press("ArrowDown")
+    assert q.get_attribute("aria-activedescendant") == "search-r0"
+    with page.expect_navigation():
+        page.keyboard.press("Enter")
+    assert page.url.split("#")[0].endswith("between-claimants/china-philippines.html"), page.url
+    page.goto((dist_full / "cases" / "CN201201.html").resolve().as_uri())
+    page.locator("#search-open").click()
+    page.locator("#search-q").type("zzzz")
+    page.wait_for_function("document.getElementById('search-status').textContent.length > 0")
+    assert "Nothing matches" in page.locator("#search-status").inner_text()
+    page.keyboard.press("Escape"); page.keyboard.press("Escape")
+    assert page.locator("#site-search").is_hidden() and page.evaluate("document.activeElement.id") == "search-open"
+    assert problems == [], problems
+    page.close()
