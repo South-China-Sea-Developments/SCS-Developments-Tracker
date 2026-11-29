@@ -87,15 +87,27 @@ ANSWERS = {"http://x/gone": {"kind": "dead", "code": 404, "why": "HTTP 404"},
 def test_the_report_names_the_moves_and_offers_an_archived_copy():
     text = linkcheck.report(SOURCES, ANSWERS, {"http://x/gone": "https://web.archive.org/web/2026/http://x/gone"}, "2026-12-03")
     assert text.startswith(linkcheck.MARK) and "checked 2026-12-03" in text
-    assert "3 distinct links in 4 sources: 1 open, **1 no longer open**, 1 could not be checked" in text
+    assert "3 distinct links in 4 sources of accepted events: 1 open, **1 no longer open**, 1 could not be checked" in text
     dead_row = next(l for l in text.splitlines() if "<http://x/gone>" in l)
     assert "PH202601-E01-S01, PH202601-E02-S01" in dead_row and f"({linkcheck.SITE_URL}cases/PH202601.html)" in dead_row
     assert "[Wayback](https://web.archive.org/web/2026/http://x/gone)" in dead_row
     blocked = text.split("<details>")[1]
     assert "<http://y/blocked>" in blocked and "Blocked / page" in blocked   # a pipe would break the table
     assert "http://z/ok" not in text
+    # the project's own events have ids of their own: the move comes from events.csv
+    own = [dict(SOURCES[0], source_id="ev-1a2b3c-S01", event_id="ev-1a2b3c")]
+    row = next(l for l in linkcheck.report(own, {"http://x/gone": ANSWERS["http://x/gone"]}, {}, "d", {"ev-1a2b3c": "MY202402"}).splitlines() if "<http://x/gone>" in l)
+    assert f"[MY202402]({linkcheck.SITE_URL}cases/MY202402.html)" in row and "cases/ev-1a2b3c" not in row
     clean = linkcheck.report(SOURCES[3:], {"http://z/ok": ANSWERS["http://z/ok"]}, {}, "2026-12-03")
     assert "Every link that answered still opens." in clean and "<details>" not in clean
+
+
+def test_only_the_sources_of_accepted_events_are_checked(tmp_path):
+    (tmp_path / "events.csv").write_text("event_id,move_id,status\nPH202601-E01,PH202601,accepted\nev-9f,,rejected\nev-8e,,candidate\n", encoding="utf-8")
+    events = linkcheck.read_events(tmp_path / "events.csv")
+    rows = [{"event_id": e, "url": "http://x/" + e} for e in ("PH202601-E01", "ev-9f", "ev-8e", "nowhere")]
+    assert [r["event_id"] for r in linkcheck.published(rows, events)] == ["PH202601-E01"]
+    assert linkcheck.published(rows, {}) == rows
 
 
 def test_one_issue_is_kept_and_closed_when_all_links_open():

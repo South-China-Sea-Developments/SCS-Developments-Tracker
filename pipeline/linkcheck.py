@@ -1,6 +1,7 @@
 """The monthly source link check (2026-11-28): does every source's link still open?
 
-Reads data/sources.csv, asks each distinct link once (HEAD, then a GET of the first byte where HEAD is
+Reads data/sources.csv, keeps the sources of accepted events (what the site shows; a rejected or
+still-undecided candidate's sources are not checked), asks each distinct link once (HEAD, then a GET of the first byte where HEAD is
 refused), and sorts the answers into three:
 
   ok       the page answers (2xx or 3xx after redirects)
@@ -127,7 +128,23 @@ def read_sources(path: Path) -> list[dict]:
         return [r for r in csv.DictReader(f) if r.get("url", "").strip()]
 
 
-def report(sources: list[dict], answers: dict[str, dict], archives: dict[str, str], day: str) -> str:
+def read_events(events: Path) -> dict[str, dict]:
+    """event_id -> its row of data/events.csv (the project's event ids do not contain the move's)."""
+    if not events.exists():
+        return {}
+    with events.open(encoding="utf-8", newline="") as f:
+        return {r["event_id"]: r for r in csv.DictReader(f)}
+
+
+def published(sources: list[dict], events: dict[str, dict]) -> list[dict]:
+    """The sources the site shows: those of accepted events. Without an events table, all of them."""
+    if not events:
+        return sources
+    return [s for s in sources if events.get(s.get("event_id", ""), {}).get("status") == "accepted"]
+
+
+def report(sources: list[dict], answers: dict[str, dict], archives: dict[str, str], day: str,
+           move_of: dict[str, str] | None = None) -> str:
     by_url: dict[str, list[dict]] = defaultdict(list)
     for s in sources:
         by_url[s["url"].strip()].append(s)
@@ -135,12 +152,12 @@ def report(sources: list[dict], answers: dict[str, dict], archives: dict[str, st
     unsure = sorted((u for u, a in answers.items() if a["kind"] == "unsure"), key=lambda u: by_url[u][0]["source_id"])
     n_ok = sum(1 for a in answers.values() if a["kind"] == "ok")
     lines = [MARK, f"# Source links, checked {day}", "",
-             f"{len(answers)} distinct links in {sum(len(by_url[u]) for u in answers)} sources: {n_ok} open, "
+             f"{len(answers)} distinct links in {sum(len(by_url[u]) for u in answers)} sources of accepted events: {n_ok} open, "
              f"**{len(dead)} no longer open**, {len(unsure)} could not be checked (the site refuses robots, errs or is slow).", ""]
 
     def row(u: str) -> str:
         ss = by_url[u]
-        moves = sorted({s["event_id"].split("-E")[0] for s in ss if s.get("event_id")})
+        moves = sorted({(move_of or {}).get(s["event_id"]) or s["event_id"].split("-E")[0] for s in ss if s.get("event_id")})
         cases = ", ".join(f"[{m}]({SITE_URL}cases/{m}.html)" for m in moves[:4]) + (" …" if len(moves) > 4 else "")
         has = next((s["archive_url"] for s in ss if s.get("archive_url")), "")
         copy = f"[has one]({has})" if has else (f"[Wayback]({archives[u]})" if archives.get(u) else "none found")
@@ -202,7 +219,8 @@ def main(argv: list[str] | None = None) -> int:
     ap.add_argument("--no-archive", action="store_true", help="do not ask the Wayback Machine")
     ap.add_argument("--workers", type=int, default=16)
     a = ap.parse_args(argv)
-    sources = read_sources(a.sources)
+    events = read_events(a.sources.parent / "events.csv")
+    sources = published(read_sources(a.sources), events)
     urls = list(dict.fromkeys(s["url"].strip() for s in sources))
     if a.limit:
         urls = urls[: a.limit]
@@ -211,7 +229,7 @@ def main(argv: list[str] | None = None) -> int:
     dead = [u for u, r in answers.items() if r["kind"] == "dead"]
     have = {s["url"].strip() for s in sources if s.get("archive_url")}
     archives = {} if a.no_archive else {u: wayback(u) for u in dead if u not in have}
-    text = report(sources, answers, archives, dt.date.today().isoformat())
+    text = report(sources, answers, archives, dt.date.today().isoformat(), {e: r["move_id"] for e, r in events.items() if r.get("move_id")})
     a.out.write_text(text, encoding="utf-8")
     if a.json:
         a.json.write_text(json.dumps({"answers": answers, "archives": archives}, indent=1, ensure_ascii=False), encoding="utf-8")

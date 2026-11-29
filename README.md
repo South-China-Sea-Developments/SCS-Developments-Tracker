@@ -63,7 +63,7 @@ python -m pipeline.release latest  # the newest release tag; `assets --out DIR` 
 | `CONTEXT.md` | Project glossary. Definitions only. |
 | `.claude/skills/harvest-extract/` | The skill that answers a run's extraction prompts (used by the weekly run on the subscription route and in sessions). |
 | `web/` | The public site: build script, templates, stylesheet, chart and map scripts, vendored font, MapLibre and basemap style. Output in `web/dist/` (not committed). |
-| `pipeline/linkcheck.py`, `.github/workflows/linkcheck.yml` | The monthly source link check: on the 3rd of each month every source link is asked whether it still opens; one issue labelled `link-check` lists those that no longer do, with a Wayback Machine copy where one exists, and closes itself in a month with none. |
+| `pipeline/linkcheck.py`, `.github/workflows/linkcheck.yml` | The monthly source link check: on the 3rd of each month every link the site shows (the sources of accepted events) is asked whether it still opens; one issue labelled `link-check` lists those that no longer do, with a Wayback Machine copy where one exists, and closes itself in a month with none. |
 | `tests/vendor/axe-core/` | Deque's axe-core (MPL-2.0), vendored for the site's accessibility test; never shipped with the site. |
 
 ## Extraction without an API key
