@@ -121,7 +121,7 @@ a:focus-visible, button:focus-visible, input:focus-visible + .swatch, input:focu
   mask-image: linear-gradient(90deg, #000 calc(100% - 40px), transparent); -webkit-mask-image: linear-gradient(90deg, #000 calc(100% - 40px), transparent); }
 .nav::-webkit-scrollbar { display: none; }
 .nav a { color: var(--band-muted); text-decoration: none; padding: 6px 0 8px; border-bottom: 2px solid transparent; flex: none; font-size: 0.6875rem; letter-spacing: 0.1em; }
-.nav a:last-child { margin-right: 40px; }
+.nav a:last-of-type { margin-right: 40px; }
 .nav a[aria-current="page"] { color: var(--band-ink); border-bottom-color: var(--band-ink); }
 .nav a:hover { color: var(--band-ink); }
 .nav a:focus-visible { outline-color: var(--focus-dark); outline-offset: -3px; }   /* inside the scroll box, so the ring is never clipped */
@@ -129,7 +129,7 @@ a:focus-visible, button:focus-visible, input:focus-visible + .swatch, input:focu
   .brand { padding: 0; }
   .nav { margin: 0; padding: 0; width: auto; mask-image: none; -webkit-mask-image: none; gap: 14px; }   /* seven links beside the name at 1024px (ticket 44) */
   .nav a { padding: 12px 0 10px; }
-  .nav a:last-child { margin-right: 0; }
+  .nav a:last-of-type { margin-right: 0; }
 }
 
 /* ---- type scale ---------------------------------------------------------------------------- */
@@ -1027,11 +1027,11 @@ html.printing .tracker .map-stage { width: 640px; height: 440px; }
 }
 
 /* ---- the site-wide search (2026-11-28): a button in the menu band, a panel under it ---- */
-.search-open { position: absolute; z-index: 2; right: var(--gutter); top: calc(clamp(64px, 6.2vw, 92px) / 2); transform: translateY(-50%);
-  display: inline-flex; align-items: center; gap: 6px; padding: 6px 12px; border: 1px solid rgba(255, 255, 255, 0.28); border-radius: 999px;
-  background: rgba(13, 24, 45, 0.6); color: var(--band-ink); font: inherit; font-size: 0.75rem; letter-spacing: 0.08em; text-transform: uppercase; cursor: pointer; }
-.search-open:hover, .search-open[aria-expanded="true"] { background: rgba(13, 24, 45, 0.85); border-color: rgba(255, 255, 255, 0.5); }
-.search-open:focus-visible { outline: 2px solid var(--focus-dark); outline-offset: 2px; }
+.search-open { flex: none; display: inline-flex; align-items: center; padding: 6px 2px 8px; border: 0; border-bottom: 2px solid transparent; background: none; color: var(--band-muted); cursor: pointer; order: -1; }   /* first in the strip on phones */
+.search-open:hover, .search-open[aria-expanded="true"] { color: var(--band-ink); }
+.search-open[aria-expanded="true"] { border-bottom-color: var(--band-ink); }
+.search-open:focus-visible { outline: 2px solid var(--focus-dark); outline-offset: -3px; }
+@media (min-width: 1000px) { .search-open { order: 0; padding: 11px 2px 9px; margin-left: 4px; } }   /* after Downloads */
 .site-head { position: relative; }
 .site-search { position: absolute; left: 0; right: 0; top: 100%; z-index: 40; background: var(--surface); color: var(--ink); border-bottom: 1px solid var(--rule); box-shadow: 0 8px 24px rgba(var(--shadow), 0.18); padding: 12px 0 10px; }
 .site-search input { width: 100%; font: inherit; font-size: 1rem; padding: 9px 12px; border: 1px solid var(--baseline); border-radius: var(--radius); background: var(--surface); color: var(--ink); }
@@ -1047,9 +1047,11 @@ html.printing .tracker .map-stage { width: 640px; height: 440px; }
 .search-status:empty { display: none; }
 @media print { .search-open, .site-search { display: none !important; } }
 @media (max-width: 560px) {
-  .search-open { padding: 7px 9px; }
-  .search-open-label { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
-  .brand-name { font-size: 0.75rem; }
   .search-results .search-row { grid-template-columns: minmax(0, 1fr); }
   .search-kind { grid-row: auto; padding: 0; font-size: 0.625rem; }
+}
+@media (min-width: 1000px) and (max-width: 1199px) {   /* the name, seven links and the magnifier on one row at 1024px */
+  .navband-row { column-gap: 20px; }
+  .nav { gap: 11px; }
+  .search-open { margin-left: 0; }
 }
