@@ -1,6 +1,7 @@
 name: linkcheck
 
-# The monthly source link check (2026-11-28). Asks every link in data/sources.csv whether it still opens
+# The monthly source link check (2026-11-28). Asks every link the site shows (the sources of accepted
+# events in data/sources.csv) whether it still opens
 # (pipeline/linkcheck.py) and keeps one issue labelled `link-check`: its body is the latest list of links
 # that no longer open, with an archived copy where the Wayback Machine has one; a month with none closes
 # it. Links the site refuses to robots, or that err or are slow, are listed as "could not be checked",
