@@ -50,8 +50,10 @@
   var bounds = geoBounds(DATA.subregions);
   var map = new maplibregl.Map({
     container: "map", style: STYLE, bounds: bounds, fitBoundsOptions: { padding: 12 },
-    minZoom: 3.5, maxZoom: 11, cooperativeGestures: true, attributionControl: false, dragRotate: false, pitchWithRotate: false
+    minZoom: 3.5, maxZoom: 11, cooperativeGestures: true, attributionControl: false, dragRotate: false, pitchWithRotate: false,
+    canvasContextAttributes: { preserveDrawingBuffer: true }   // so the map prints (site.js, scsPrintMap)
   });
+  if (window.scsPrintMap) window.scsPrintMap(map, function () { map.fitBounds(bounds, { padding: 12, animate: false }); });
   map.touchZoomRotate.disableRotation();
   map.addControl(new maplibregl.NavigationControl({ showCompass: false }), "top-left");
   map.addControl(new maplibregl.AttributionControl({ compact: false }));   // the style carries OpenFreeMap, OpenMapTiles and OSM

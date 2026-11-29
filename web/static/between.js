@@ -136,7 +136,8 @@
   }
   var map = typeof maplibregl === "undefined" ? null : new maplibregl.Map({
     container: "bc-map", style: STYLE, bounds: SEA, fitBoundsOptions: { padding: framing() },
-    minZoom: 3, maxZoom: 9, cooperativeGestures: true, attributionControl: false, dragRotate: false, pitchWithRotate: false
+    minZoom: 3, maxZoom: 9, cooperativeGestures: true, attributionControl: false, dragRotate: false, pitchWithRotate: false,
+    canvasContextAttributes: { preserveDrawingBuffer: true }   // so the map prints (site.js, scsPrintMap)
   });
   if (map) {
     map.touchZoomRotate.disableRotation();
@@ -147,6 +148,7 @@
       if (!/tile|sprite|glyph|font|fetch|network|load|status|json|response/i.test(msg)) console.warn("between: " + msg);
     });
     window.addEventListener("resize", function () { map.resize(); map.fitBounds(SEA, { padding: framing(), animate: false }); });
+    if (window.scsPrintMap) window.scsPrintMap(map, function () { map.fitBounds(SEA, { padding: 16, animate: false }); });
   }
   var ready = false, markers = [];
   function clearMarkers() { markers.forEach(function (m) { m.remove(); }); markers = []; }
@@ -623,6 +625,16 @@
     if (ab) ab.textContent = NAMES[PAIR.a] + " → " + NAMES[PAIR.b];
     if (ba) ba.textContent = NAMES[PAIR.b] + " → " + NAMES[PAIR.a];
     setTab(state.tab);
+    // on paper (2026-11-28): every view of the pair, one after another, each under its tab's name
+    window.addEventListener("beforeprint", function () {
+      var keep = state.tab;
+      ["time", "long", "where", "moves", "about"].forEach(function (k) {
+        var p = $("bc-p-" + k), t = $("bc-t-" + k); if (!p || !t) return;
+        state.tab = k; renderTab(); p.hidden = false; p.setAttribute("data-print-title", t.textContent);
+      });
+      state.tab = keep;
+    });
+    window.addEventListener("afterprint", function () { setTab(state.tab); });
   }
   paintPick();
   render();

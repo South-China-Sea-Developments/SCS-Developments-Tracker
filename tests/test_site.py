@@ -1484,3 +1484,31 @@ def test_accessibility(browser, dist_full, viewport):
             found.setdefault(name, []).append(v)
         page.close()
     assert not found, found
+
+
+def test_printing_a_pair_case_and_place(browser, dist_full):
+    """2026-11-28: pair, case and place pages carry a Print button and print as briefings: no menus or
+    controls, the page's provenance at the foot, and on a pair page every view one after another, each
+    under its tab's name, with the map redrawn at the paper's width and still holding its picture."""
+    for name in ("cases/CN201201.html", "features/scarborough-shoal.html", "between-claimants/china-philippines.html"):
+        page, problems = _open(browser, dist_full, name)
+        assert page.locator("[data-print]").count() == 1, name
+        page.evaluate("window.dispatchEvent(new Event('beforeprint'))")
+        page.emulate_media(media="print")
+        assert not page.locator(".navband").is_visible() and not page.locator("[data-print]").is_visible(), name
+        foot = page.locator("#print-from")
+        assert foot.is_visible() and re.search(r"dataset version .+; printed \d{4}-\d\d-\d\d", foot.inner_text()), name
+        if name.startswith("between"):
+            assert page.locator("h1").is_visible()
+            for k in ("time", "long", "where", "moves", "about"):
+                panel = page.locator(f"#bc-p-{k}")
+                assert panel.is_visible() and panel.get_attribute("data-print-title"), k
+            assert page.evaluate("document.documentElement.classList.contains('printing')")
+            box = page.locator("#bc-map canvas").bounding_box()
+            assert box and round(box["width"]) == 640 - 2, box   # the paper's map, inside its 1 px frame
+            page.emulate_media(media="screen")
+            page.evaluate("window.dispatchEvent(new Event('afterprint'))")
+            assert not page.evaluate("document.documentElement.classList.contains('printing')")
+            assert page.locator("#bc-p-moves").is_hidden()
+        assert problems == [], (name, problems)
+        page.close()

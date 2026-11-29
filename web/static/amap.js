@@ -75,11 +75,13 @@
   var lineInputs = LINES.map(function (k) { return $("amap-line-" + k); }).filter(Boolean);
   var map = new maplibregl.Map({
     container: "amap", style: STYLE, bounds: SEA, fitBoundsOptions: { padding: padding() },
-    minZoom: 3.5, maxZoom: 10, cooperativeGestures: true, attributionControl: false, dragRotate: false, pitchWithRotate: false
+    minZoom: 3.5, maxZoom: 10, cooperativeGestures: true, attributionControl: false, dragRotate: false, pitchWithRotate: false,
+    canvasContextAttributes: { preserveDrawingBuffer: true }   // so the map prints (site.js, scsPrintMap)
   });
   map.touchZoomRotate.disableRotation();
   map.addControl(new maplibregl.NavigationControl({ showCompass: false }), "top-right");
   map.addControl(new maplibregl.AttributionControl({ compact: true }), "bottom-right");
+  if (window.scsPrintMap) window.scsPrintMap(map, function () { if (state.sel === null) map.fitBounds(SEA, { padding: 16, animate: false }); });
   window.addEventListener("resize", function () { sizeStage(); map.resize(); if (state.sel === null) { applied = 0; map.fitBounds(SEA, { padding: padding(), animate: false }); } });
   map.on("error", function (e) {
     var msg = e && e.error ? String(e.error.message || e.error) : "";

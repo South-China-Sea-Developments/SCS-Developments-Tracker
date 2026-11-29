@@ -47,6 +47,18 @@
     }
   }
 
+  // ---- printing (2026-11-28): the Print buttons, and the page's address and the day on paper ----
+  Array.prototype.forEach.call(document.querySelectorAll("[data-print]"), function (b) {
+    b.addEventListener("click", function () { window.print(); });
+  });
+  var from = document.getElementById("print-from"), fromText = from ? from.textContent : "";
+  window.addEventListener("beforeprint", function () {
+    if (!from) return;
+    var web = /^https?:$/.test(location.protocol) ? " " + location.href : "";
+    var d = new Date(), day = d.getFullYear() + "-" + ("0" + (d.getMonth() + 1)).slice(-2) + "-" + ("0" + d.getDate()).slice(-2);   // the reader's own day
+    from.textContent = fromText.replace(/\.$/, "") + "; printed " + day + (web ? " from" + web : "") + ".";
+  });
+
   // ---- home page: the latest moves open under the pointer (they also open on click, tap or Enter) ----
   var latest = document.getElementById("amap-latest");
   if (latest && window.matchMedia && window.matchMedia("(hover: hover)").matches) {
@@ -58,3 +70,29 @@
     latest.querySelector("summary").addEventListener("click", function (ev) { if (ev.detail > 0) { ev.preventDefault(); latest.open = true; } });
   }
 })();
+
+/* A map on paper (2026-11-28): before printing, the page is laid out at the paper's width (html.printing,
+   the same sizes as the print styles) and the map is redrawn there at once, framed by refit, so what
+   prints is the whole picture rather than a stretched or cropped screen; afterwards it goes back. The
+   maps are made with preserveDrawingBuffer so the printed canvas keeps its picture. */
+window.scsPrintMap = function (map, refit) {
+  if (!map) return;
+  var html = document.documentElement, camera = null;
+  function before() {
+    if (camera) return;
+    camera = { center: map.getCenter(), zoom: map.getZoom() };
+    html.classList.add("printing");
+    map.resize();
+    if (refit) refit();
+    if (map.redraw) map.redraw();
+  }
+  function after() {
+    if (!camera) return;
+    html.classList.remove("printing");
+    map.resize();
+    map.jumpTo(camera);
+    camera = null;
+  }
+  window.addEventListener("beforeprint", before);
+  window.addEventListener("afterprint", after);
+};
