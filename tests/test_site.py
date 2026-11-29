@@ -1543,10 +1543,12 @@ def test_site_search(browser, dist_full):
     assert found == [], found
     page.keyboard.press("ArrowDown")
     assert q.get_attribute("aria-activedescendant") == "search-r0"
+    assert problems == [], problems
     with page.expect_navigation():
         page.keyboard.press("Enter")
     assert page.url.split("#")[0].endswith("between-claimants/china-philippines.html"), page.url
     page.goto((dist_full / "cases" / "CN201201.html").resolve().as_uri())
+    problems.clear()   # leaving the pair page cuts its map's tile requests short: not a problem of the search
     page.locator("#search-open").click()
     page.locator("#search-q").type("zzzz")
     page.wait_for_function("document.getElementById('search-status').textContent.length > 0")
