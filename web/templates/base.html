@@ -31,6 +31,11 @@
     <span class="masthead-id"><img class="masthead-logo" src="{{ root }}assets/img/aspi-logo.png" alt="" width="330" height="113"><span class="masthead-name">South China Sea<br>Research Initiative</span></span>
     <span class="masthead-photo" aria-hidden="true"><img class="masthead-img" src="{{ root }}assets/img/masthead.svg" alt="" width="1200" height="100"></span>
   </a>
+  {# one search box for the whole site (2026-11-28): claimants, pairs, places, pages and moves; the
+     index loads the first time it opens (site.js). "/" opens it from anywhere. #}
+  <button type="button" class="search-open" id="search-open" aria-expanded="false" aria-controls="site-search" aria-keyshortcuts="/">
+    <svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><circle cx="6.8" cy="6.8" r="4.8" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M10.4 10.4 14.5 14.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+    <span class="search-open-label">Search</span></button>
   <div class="navband">
     <div class="wrap navband-row">
       <a class="brand" href="{{ root }}index.html"><span class="brand-name">South China Sea Developments Tracker</span></a>
@@ -45,12 +50,23 @@
       </nav>
     </div>
   </div>
+  <div class="site-search" id="site-search" role="search" hidden data-index="{{ root }}{{ search_src }}" data-root="{{ root }}">
+    <div class="wrap">
+      <label class="sr-only" for="search-q">Search the tracker</label>
+      <input type="search" id="search-q" role="combobox" aria-expanded="false" aria-controls="search-results" aria-autocomplete="list"
+             placeholder="Search claimants, pairs, places and moves, e.g. Scarborough, drilling, Vietnam" autocomplete="off" spellcheck="false">
+      <ul class="search-results" id="search-results" role="listbox" aria-label="Results"></ul>
+      <p class="search-status" id="search-status" aria-live="polite"></p>
+    </div>
+  </div>
 </header>
 {% block app %}
 <main id="main" class="wrap">
 {% block content %}{% endblock %}
 </main>
 {% endblock %}
+{# on paper (2026-11-28): where the page came from; site.js adds the address and the day it was printed #}
+<p class="print-only print-from" id="print-from">South China Sea Developments Tracker, dataset version {{ meta.dataset_version }}.</p>
 <footer class="colophon">
   <div class="wrap colophon-grid">
     <div class="colophon-about">

@@ -75,11 +75,13 @@
   var lineInputs = LINES.map(function (k) { return $("amap-line-" + k); }).filter(Boolean);
   var map = new maplibregl.Map({
     container: "amap", style: STYLE, bounds: SEA, fitBoundsOptions: { padding: padding() },
-    minZoom: 3.5, maxZoom: 10, cooperativeGestures: true, attributionControl: false, dragRotate: false, pitchWithRotate: false
+    minZoom: 3.5, maxZoom: 10, cooperativeGestures: true, attributionControl: false, dragRotate: false, pitchWithRotate: false,
+    canvasContextAttributes: { preserveDrawingBuffer: true }   // so the map prints (site.js, scsPrintMap)
   });
   map.touchZoomRotate.disableRotation();
   map.addControl(new maplibregl.NavigationControl({ showCompass: false }), "top-right");
   map.addControl(new maplibregl.AttributionControl({ compact: true }), "bottom-right");
+  if (window.scsPrintMap) window.scsPrintMap(map, function () { if (state.sel === null) map.fitBounds(SEA, { padding: 16, animate: false }); });
   window.addEventListener("resize", function () { sizeStage(); map.resize(); if (state.sel === null) { applied = 0; map.fitBounds(SEA, { padding: padding(), animate: false }); } });
   map.on("error", function (e) {
     var msg = e && e.error ? String(e.error.message || e.error) : "";
@@ -457,7 +459,7 @@
     if (state.feat) {
       var F = FEATS[state.feat];
       var fm = all.filter(function (m) { return (m.f || []).indexOf(state.feat) >= 0; }).sort(byWeight);
-      el("h3", "amap-detail-head", F.n + ", " + wl, detail);
+      el("h2", "amap-detail-head", F.n + ", " + wl, detail);
       if (F.sr) el("p", "amap-where", "In sub-region " + F.sr + " " + SR_NAMES[F.sr] +
         (F.h ? "; held by " + F.h.map(function (c) { return NAMES[c] || c; }).join(" and ") : ""), detail);
       if (F.p) { var fl = el("p", "amap-feature-link", undefined, detail), a = el("a", "", "All moves at " + F.n + " since " + FIRST, fl); a.href = "features/" + F.p + ".html"; }
@@ -470,7 +472,7 @@
     if (state.sel !== null) {
       var n = state.sel, ch = change(n);
       var ms = all.filter(function (m) { return m.sr.indexOf(n) >= 0; }).sort(byWeight);
-      el("h3", "amap-detail-head", n + " " + SR_NAMES[n] + ", " + wl, detail);
+      el("h2", "amap-detail-head", n + " " + SR_NAMES[n] + ", " + wl, detail);
       if (!ms.length) el("p", "amap-empty", none("moves in this sub-region"), detail);
       else {
         summary(ms, ", score " + fmt(s[n - 1]));
@@ -485,7 +487,7 @@
       placesLink();
       return;
     }
-    el("h3", "amap-detail-head", "Across the sea, " + wl, detail);
+    el("h2", "amap-detail-head", "Across the sea, " + wl, detail);
     if (!all.length) { el("p", "amap-empty", none("moves"), detail); return; }
     summary(all);
     el("p", "amap-hint", state.mode === "cumulative"
@@ -607,9 +609,10 @@
     claimantsBox.textContent = "";
     Object.keys(NAMES).forEach(function (c) {
       var vals = (cum ? M.cum : M.win)[c][state.end] || [], total = vals.reduce(function (a, v) { return a + v; }, 0);
-      var b = button("amap-decade amap-claimant-map" + (state.who === c ? " on" : ""), "",
-        NAMES[c] + ", " + windowLabel(state.end) + (total ? ": score " + fmt(total) : ": no moves") + (state.who === c ? " (shown on the map; click for all claimants)" : " (show on the map)"),
+      // the visible name and score lead the button's name; the rest is read out only (accessibility, 2026-11-28)
+      var b = button("amap-decade amap-claimant-map" + (state.who === c ? " on" : ""), "", "",
         function () { state.who = state.who === c ? "ALL" : c; claimSel.value = state.who; render(); });
+      b.title = NAMES[c] + ", " + windowLabel(state.end) + (total ? ": score " + fmt(total) : ": no moves");
       b.setAttribute("data-code", c);
       var svg = svgEl("svg", { viewBox: "0 0 100 " + PROJ.h.toFixed(1), "aria-hidden": "true" }, b);
       PATHS.forEach(function (d0, i) {
@@ -618,6 +621,7 @@
       });
       el("span", "amap-decade-label", NAMES[c], b);
       el("span", "amap-claimant-total", fmt(total || 0), b);
+      el("span", "sr-only", ", score in " + windowLabel(state.end) + (state.who === c ? "; shown on the map, choose for all claimants" : "; show on the map"), b);
       claimantsBox.appendChild(b);
     });
   }

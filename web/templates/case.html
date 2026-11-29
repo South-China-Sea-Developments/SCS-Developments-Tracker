@@ -4,7 +4,7 @@
 {% block head_data %}{% endblock %}
 {% block content %}
 <article class="case">
-  <p class="crumbs"><a href="{{ root }}cases.html">Cases</a> / {{ move.id }}</p>
+  <p class="crumbs"><a href="{{ root }}cases.html">Cases</a> / {{ move.id }} <button type="button" class="print-btn" data-print>Print or save as PDF</button></p>
   <header class="case-head">
     <h1><span class="case-claimant" data-code="{{ move.claimant }}">{{ names[move.claimant] }}</span>, {{ move.year }}</h1>
     <p class="case-types">{% for t, label in move.type_pairs %}<span class="type-pill" data-type="{{ t }}">{{ label }}</span>{% endfor %}

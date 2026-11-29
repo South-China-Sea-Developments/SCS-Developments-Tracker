@@ -1460,3 +1460,100 @@ def test_shared_pages_show_a_preview(dist):
     assert f'content="{SITE_URL}assets/og/pair-china-vietnam.png"' in html
     for p in (dist / "between-claimants").glob("*.html"):
         assert (dist / "assets/og" / f"pair-{p.stem}.png").exists(), p.stem
+
+
+AXE = Path(__file__).parent / "vendor/axe-core/axe.min.js"
+A11Y_PAGES = ["index.html", "map.html", "trends.html", "cases.html", "features.html", "whats-new.html", "methodology.html",
+              "downloads.html", "between-claimants.html", "between-claimants/china-philippines.html",
+              "cases/CN201201.html", "features/scarborough-shoal.html"]
+
+
+@pytest.mark.parametrize("viewport", [(1280, 900), (390, 800)], ids=["desktop", "phone"])
+def test_accessibility(browser, dist_full, viewport):
+    """The 2026-11-28 audit: axe-core (WCAG 2.x A and AA rules plus best practice) finds nothing on a
+    page of every kind, at desktop and phone widths. Built from the full data so the coverage tables,
+    claimant buttons and pair maps are all drawn."""
+    axe = AXE.read_text(encoding="utf-8")
+    found = {}
+    for name in A11Y_PAGES:
+        page, _ = _open(browser, dist_full, name, viewport=viewport)
+        page.wait_for_timeout(900)
+        page.add_script_tag(content=axe)
+        for v in page.evaluate("async () => (await axe.run(document, {resultTypes: ['violations'], preload: false})).violations"
+                               ".map(v => [v.id, v.impact, v.nodes.slice(0, 2).map(n => n.target.join(' '))])"):
+            found.setdefault(name, []).append(v)
+        page.close()
+    assert not found, found
+
+
+def test_printing_a_pair_case_and_place(browser, dist_full):
+    """2026-11-28: pair, case and place pages carry a Print button and print as briefings: no menus or
+    controls, the page's provenance at the foot, and on a pair page every view one after another, each
+    under its tab's name, with the map redrawn at the paper's width and still holding its picture."""
+    for name in ("cases/CN201201.html", "features/scarborough-shoal.html", "between-claimants/china-philippines.html"):
+        page, problems = _open(browser, dist_full, name)
+        assert page.locator("[data-print]").count() == 1, name
+        page.evaluate("window.dispatchEvent(new Event('beforeprint'))")
+        page.emulate_media(media="print")
+        assert not page.locator(".navband").is_visible() and not page.locator("[data-print]").is_visible(), name
+        foot = page.locator("#print-from")
+        assert foot.is_visible() and re.search(r"dataset version .+; printed \d{4}-\d\d-\d\d", foot.inner_text()), name
+        if name.startswith("between"):
+            assert page.locator("h1").is_visible()
+            for k in ("time", "long", "where", "moves", "about"):
+                panel = page.locator(f"#bc-p-{k}")
+                assert panel.is_visible() and panel.get_attribute("data-print-title"), k
+            assert page.evaluate("document.documentElement.classList.contains('printing')")
+            box = page.locator("#bc-map canvas").bounding_box()
+            assert box and round(box["width"]) == 640 - 2, box   # the paper's map, inside its 1 px frame
+            page.emulate_media(media="screen")
+            page.evaluate("window.dispatchEvent(new Event('afterprint'))")
+            assert not page.evaluate("document.documentElement.classList.contains('printing')")
+            assert page.locator("#bc-p-moves").is_hidden()
+        assert problems == [], (name, problems)
+        page.close()
+
+
+def test_site_search(browser, dist_full):
+    """2026-11-28: one search box on every page. "/" opens it; the index loads only then; every word
+    must match, accents and case aside; a place comes before the moves that name it; arrows and Enter
+    open a result; the last row searches the moves' list; Escape closes it. axe finds nothing in it open."""
+    page, problems = _open(browser, dist_full, "trends.html")
+    assert page.locator("#site-search").is_hidden()
+    assert page.evaluate("!(window.SCS_DATA && window.SCS_DATA.search)")   # not loaded until used
+    page.keyboard.press("/")
+    q = page.locator("#search-q")
+    assert q.is_visible() and page.evaluate("document.activeElement.id") == "search-q"
+    q.type("SCARBOROUGH")
+    page.wait_for_function("document.querySelectorAll('#search-results li').length > 1")
+    first = page.locator("#search-results li").first
+    assert "Scarborough Shoal" in first.inner_text() and "place" in first.inner_text().lower()
+    last = page.locator("#search-results li").last
+    assert last.get_attribute("data-href").endswith("cases.html?q=SCARBOROUGH")
+    q.fill("")
+    q.type("co may")   # Second Thomas Shoal's Vietnamese name, Cỏ Mây, typed without its accents
+    page.wait_for_function("document.querySelectorAll('#search-results li').length > 1")
+    assert "Second Thomas Shoal" in page.locator("#search-results li").first.inner_text()
+    q.fill("")
+    q.type("philippines china")
+    page.wait_for_function("document.querySelectorAll('#search-results li').length > 1")
+    assert page.locator("#search-results li").first.inner_text().count("Philippines") >= 1
+    page.add_script_tag(content=AXE.read_text(encoding="utf-8"))
+    found = page.evaluate("async () => (await axe.run('#site-search', {resultTypes: ['violations'], preload: false})).violations.map(v => v.id)")
+    assert found == [], found
+    page.keyboard.press("ArrowDown")
+    assert q.get_attribute("aria-activedescendant") == "search-r0"
+    assert problems == [], problems
+    with page.expect_navigation():
+        page.keyboard.press("Enter")
+    assert page.url.split("#")[0].endswith("between-claimants/china-philippines.html"), page.url
+    page.goto((dist_full / "cases" / "CN201201.html").resolve().as_uri())
+    problems.clear()   # leaving the pair page cuts its map's tile requests short: not a problem of the search
+    page.locator("#search-open").click()
+    page.locator("#search-q").type("zzzz")
+    page.wait_for_function("document.getElementById('search-status').textContent.length > 0")
+    assert "Nothing matches" in page.locator("#search-status").inner_text()
+    page.keyboard.press("Escape"); page.keyboard.press("Escape")
+    assert page.locator("#site-search").is_hidden() and page.evaluate("document.activeElement.id") == "search-open"
+    assert problems == [], problems
+    page.close()

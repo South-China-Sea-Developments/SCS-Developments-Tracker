@@ -140,6 +140,42 @@ def move_view(m: dict, events_by_move: dict, sources_by_event: dict) -> dict:
     }
 
 
+def search_index(views: list[dict], fpages: list[dict], bpairs: list[dict], names: dict, last_year: int) -> list[list]:
+    """The site-wide search (2026-11-28): one row per claimant, pair, place, page and published move, as
+    [kind, title, line under it, address from the site's root, more words to match]. site.js loads it the
+    first time the search box opens and matches every word of the query against the row's words."""
+    out: list[list] = []
+    for c in schema.DISPLAY_ORDER:
+        out.append(["c", names[c], "Its moves on the map", f"index.html#y{last_year}-{c.lower()}", c])
+    for bp in bpairs:
+        out.append(["p", bp["title"], "Between claimants", f"between-claimants/{bp['slug']}.html", ""])
+    for fp in fpages:
+        n = len(fp["moves"])
+        where = f" in sub-region {fp['subregion']} {schema.SUBREGION_NAMES[fp['subregion'] - 1]}" if fp["subregion"] else ""
+        out.append(["f", fp["name"], f"{fp['kind'].capitalize()}{where} · {n} move{'' if n == 1 else 's'}", f"features/{fp['slug']}.html",
+                    " ".join([v for _, v in fp["names"]] + list(fp["also"]))])
+    for title, line, url, words in SEARCH_PAGES:
+        out.append(["g", title, line, url, words])
+    for v in sorted(views, key=lambda v: (-v["year"], v["id"])):
+        out.append(["m", f"{names[v['claimant']]}, {v['year']}", f"{v['id']} · {', '.join(v['type_labels'])} · {gist(v['description'], 90)}",
+                    f"cases/{v['id']}.html", " ".join([re.sub(r"\s+", " ", v["description"])] + [f["name"] for f in v["features"]])])
+    return out
+
+
+SEARCH_PAGES = [
+    ("Tracker", "The map of assertive moves, by sub-region and five years", "index.html", "home map score sub-regions"),
+    ("Events", "Every dated event on the map", "map.html", "events points dates locations"),
+    ("Between claimants", "Who directs moves at whom", "between-claimants.html", "pairs dyads directed"),
+    ("Trends", "Moves by year, type, domain and issue", "trends.html", "charts years types domains issues"),
+    ("Cases", "Every move, with filters", "cases.html", "moves list browse"),
+    ("Places", "Reefs, shoals and islands, by sub-region", "features.html", "features reefs shoals islands"),
+    ("New developments", "Moves added or corrected, newest first", "whats-new.html", "new latest updates feed"),
+    ("Methodology", "How moves are found, coded and scored", "methodology.html", "method coding rules mats chubb"),
+    ("How complete the record is", "Coverage by claimant and decade", "methodology.html#coverage", "coverage completeness gaps sources"),
+    ("Downloads", "The data as files, and how to cite it", "downloads.html", "data csv download cite citation licence"),
+]
+
+
 def gist(text: str, limit: int = 110) -> str:
     """A move's description cut to its first sentence, then to a word boundary within the limit."""
     first = re.split(r"(?<=[.;])\s", text.strip(), maxsplit=1)[0].rstrip(".;")
@@ -958,15 +994,23 @@ def build(data_dir: Path, out_dir: Path, build_date: str | None = None, repo: Pa
     (out_dir / "assets" / "data").mkdir(parents=True, exist_ok=True)
     shared_written: dict[str, str] = {}
 
-    def shared_data(key: str, text: str, root: str = "") -> Markup:
+    def shared_path(key: str, text: str) -> str:
         h = hashlib.sha256(text.encode("utf-8")).hexdigest()[:10]
         name = f"{key}.{h}.js"
         if name not in shared_written:
             (out_dir / "assets" / "data" / name).write_text(
                 f"(window.SCS_DATA = window.SCS_DATA || {{}})[{json.dumps(key)}] = {text};\n", encoding="utf-8")
             shared_written[name] = key
-        return Markup(f'<script src="{html_escape(root)}assets/data/{name}"></script>')
+        return f"assets/data/{name}"
+
+    def shared_data(key: str, text: str, root: str = "") -> Markup:
+        return Markup(f'<script src="{html_escape(root)}{shared_path(key, text)}"></script>')
     env.globals["shared_data"] = shared_data
+    # Between claimants' pairs, needed by the search index before any page is written
+    bmoves = between_moves(published)
+    bpairs = between_pairs(bmoves, events_by_move, sources_by_event, names)
+    search_src = shared_path("search", json.dumps(search_index(views, fpages, bpairs, names, meta["last_year"]),
+                                                  separators=(",", ":"), ensure_ascii=False).replace("</", "<\\/"))
     ctx = {
         "release": rel,
         "citation": citation(rel["version"], rel["tag"], rel["date"], meta["build_date"]),
@@ -989,6 +1033,7 @@ def build(data_dir: Path, out_dir: Path, build_date: str | None = None, repo: Pa
     ctx["show_episodes"] = episodes
     ctx["prose"] = prose_names(names)
     ctx["site_url"] = SITE_URL   # link previews need absolute addresses
+    ctx["search_src"] = search_src   # the site-wide search's index, loaded on first use
     # claimants with no published move yet: their records are still being reviewed (the pair pages say so)
     ctx["unrecorded"] = [c["code"] for c in claimants if not any(m["claimant"] == c["code"] for m in published)]
     pages = {"index.html": "home.html", "map.html": "tracker.html", "trends.html": "trends.html",
@@ -1021,8 +1066,6 @@ def build(data_dir: Path, out_dir: Path, build_date: str | None = None, repo: Pa
     (out_dir / "feed.xml").write_text(atom_feed(news, names), encoding="utf-8")
     (out_dir / "features.html").write_text(env.get_template("features.html").render(page="features.html", root="", groups=sorted(by_sr.items()), n_features=len(fpages), **ctx), encoding="utf-8")
     # Between claimants (ticket 44): the page of all pairs, and one page per pair carrying only its own moves
-    bmoves = between_moves(published)
-    bpairs = between_pairs(bmoves, events_by_move, sources_by_event, names)
     # follow a claimant or a pair (wave 1): a feed of what's new for each claimant and each pair
     (out_dir / "feeds").mkdir(exist_ok=True)
     targets_of = {m["move_id"]: {d[1] if len(d) == 2 else d for d in m.get("dyads", "").split()} for m in published}

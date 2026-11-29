@@ -4,7 +4,7 @@
 {% block head_data %}{% endblock %}
 {% block content %}
 <article class="case feature-page">
-  <p class="crumbs"><a href="{{ root }}features.html">Places</a> / {{ feature.name }}</p>
+  <p class="crumbs"><a href="{{ root }}features.html">Places</a> / {{ feature.name }} <button type="button" class="print-btn" data-print>Print or save as PDF</button></p>
   <header class="case-head">
     <h1>{{ feature.name }}</h1>
     <p class="feature-sub">{{ feature.kind|capitalize }}{% if feature.subregion %} in sub-region {{ feature.subregion }} {{ subregion_names[feature.subregion] }}{% endif %}
