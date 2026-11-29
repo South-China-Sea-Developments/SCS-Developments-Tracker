@@ -1460,3 +1460,27 @@ def test_shared_pages_show_a_preview(dist):
     assert f'content="{SITE_URL}assets/og/pair-china-vietnam.png"' in html
     for p in (dist / "between-claimants").glob("*.html"):
         assert (dist / "assets/og" / f"pair-{p.stem}.png").exists(), p.stem
+
+
+AXE = Path(__file__).parent / "vendor/axe-core/axe.min.js"
+A11Y_PAGES = ["index.html", "map.html", "trends.html", "cases.html", "features.html", "whats-new.html", "methodology.html",
+              "downloads.html", "between-claimants.html", "between-claimants/china-philippines.html",
+              "cases/CN201201.html", "features/scarborough-shoal.html"]
+
+
+@pytest.mark.parametrize("viewport", [(1280, 900), (390, 800)], ids=["desktop", "phone"])
+def test_accessibility(browser, dist_full, viewport):
+    """The 2026-11-28 audit: axe-core (WCAG 2.x A and AA rules plus best practice) finds nothing on a
+    page of every kind, at desktop and phone widths. Built from the full data so the coverage tables,
+    claimant buttons and pair maps are all drawn."""
+    axe = AXE.read_text(encoding="utf-8")
+    found = {}
+    for name in A11Y_PAGES:
+        page, _ = _open(browser, dist_full, name, viewport=viewport)
+        page.wait_for_timeout(900)
+        page.add_script_tag(content=axe)
+        for v in page.evaluate("async () => (await axe.run(document, {resultTypes: ['violations']})).violations"
+                               ".map(v => [v.id, v.impact, v.nodes.slice(0, 2).map(n => n.target.join(' '))])"):
+            found.setdefault(name, []).append(v)
+        page.close()
+    assert not found, found

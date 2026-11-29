@@ -619,7 +619,8 @@ pre.cite { white-space: pre-wrap; background: var(--surface-2); border: 1px soli
 .amap-tick { position: absolute; top: 0; width: 1px; height: 7px; background: var(--muted); transform: translateX(-0.5px); }
 .amap-tick.source { width: 2px; height: 9px; background: var(--accent); }
 /* the decade maps stay quiet: small, pale, no frame until hovered or current */
-.amap-decades { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 4px; max-width: 250px; opacity: 0.8; }
+.amap-decades { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 4px; max-width: 250px; }
+.amap-decades .amap-decade:not(.on) svg { opacity: 0.8; }   /* quiet maps, labels still readable (accessibility, 2026-11-28) */
 .amap-decades:hover { opacity: 1; }
 .amap-decade { display: grid; gap: 1px; justify-items: center; padding: 2px 1px 3px; border: 0; border-bottom: 2px solid transparent; background: none; cursor: pointer; }
 .amap-decade svg { width: 100%; max-width: 34px; height: auto; display: block; }
@@ -960,6 +961,8 @@ html.embed .bc-stage { grid-template-columns: 1fr; height: 100vh; max-height: no
 .cov-table .num { text-align: right; }
 .cov-cell { background: color-mix(in srgb, #3987e5 calc(var(--f) * 32%), transparent); }
 .cov-cell b { display: block; font-size: 1rem; }
+.cov-cell .cov-sub { color: #46535d; }   /* readable on the darkest tint */
+.cov-scroll:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 .cov-sub { display: block; color: var(--muted); font-size: 0.75rem; white-space: nowrap; }
 .cov-empty { color: var(--muted); }
 .per-claimant-head { flex-wrap: wrap; gap: var(--s2); }

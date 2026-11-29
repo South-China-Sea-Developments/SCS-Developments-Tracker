@@ -153,6 +153,8 @@
   function marker(lnglat, node, anchor, offset) {
     if (!map) return;
     markers.push(new maplibregl.Marker({ element: node, anchor: anchor || "center", offset: offset || [0, 0] }).setLngLat(lnglat).addTo(map));
+    node.removeAttribute("aria-label");   // MapLibre names every marker "Map marker"; the node's own text names it
+    node.removeAttribute("role");
   }
   function curve(p, q, bend) {   // a gentle arc from p to q, as points
     var dx = q[0] - p[0], dy = q[1] - p[1], L = Math.sqrt(dx * dx + dy * dy) || 1;
@@ -513,7 +515,7 @@
   }
   var SPARK = ENDS.map(sparkScore), SPARK_MAX = Math.max.apply(null, SPARK.concat([1]));
   ENDS.forEach(function (e, i) {
-    var b = el("button"); b.type = "button"; b.style.height = Math.max(2, Math.round(38 * SPARK[i] / SPARK_MAX)) + "px";
+    var b = el("button"); b.type = "button"; b.tabIndex = -1;   // the slider is the keyboard's way; these are for the mouse b.style.height = Math.max(2, Math.round(38 * SPARK[i] / SPARK_MAX)) + "px";
     b.setAttribute("aria-label", "Five years to " + e + ": score " + fmt(SPARK[i])); b.title = (e - SPAN + 1) + "–" + e;
     b.addEventListener("click", function () { setEnd(e); });
     spark.appendChild(b);

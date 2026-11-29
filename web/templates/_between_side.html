@@ -1,5 +1,6 @@
 {# the side panel both Between claimants pages share (ticket 44): what is shown, and the five years #}
       <div class="bc-head">
+        <h1 class="sr-only">{% if pair %}{{ pair.title }}: between claimants{% else %}Between claimants{% endif %}</h1>
         <p class="kicker bc-kicker">Between claimants</p>
         <div class="bc-pick">
           <label><span class="sr-only">First claimant</span>

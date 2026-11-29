@@ -6,7 +6,7 @@
 <section class="cov-block">
   <h3>Moves, by claimant and decade</h3>
   <p class="cov-note">Each cell: the moves published, with Chubb's and the project's share, and how many name a reef, shoal or island (the rest count on their sub-regions only). Darker cells hold more moves.</p>
-  <div class="cov-scroll">
+  <div class="cov-scroll" tabindex="0" role="region" aria-label="Moves by claimant and decade, scrolls sideways">
   <table class="cov-table">
     <thead><tr><th scope="col">Claimant</th>{% for d in cov.decades %}<th scope="col" class="num">{{ d }}s</th>{% endfor %}</tr></thead>
     <tbody>
@@ -36,7 +36,7 @@
 <section class="cov-block">
   <h3>Events with a date and a position</h3>
   <p class="cov-note">The events page and the feature pages show the events dated to the day or month and placed at a point. Before 2010 few are, so the maps of events thin out in the earlier decades while the moves do not.</p>
-  <div class="cov-scroll"><table class="cov-table">
+  <div class="cov-scroll" tabindex="0" role="region" aria-label="Events with a date and a position, scrolls sideways"><table class="cov-table">
     <thead><tr><th scope="col">Decade</th>{% for d in cov.decades %}<th scope="col" class="num">{{ d }}s</th>{% endfor %}</tr></thead>
     <tbody><tr><th scope="row">Events, all</th>{% for d in cov.decades %}<td class="num">{{ cov.events[d].all }}</td>{% endfor %}</tr>
     <tr><th scope="row">Dated and placed</th>{% for d in cov.decades %}<td class="num">{{ cov.events[d].dated_placed }}</td>{% endfor %}</tr></tbody>
