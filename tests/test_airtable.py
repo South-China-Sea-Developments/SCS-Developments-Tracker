@@ -679,9 +679,12 @@ def test_held_back_keeps_only_merges_whose_lead_is_still_undecided():
     assert {h["event_id"]: h["lead_state"] for h in held} == {"ev-c": "not found", "ev-e": "candidate"}
 
 
-def test_a_sitting_folds_in_a_review_branch_and_applies_on_one_branch(tmp_path, monkeypatch):
+@pytest.mark.parametrize("shallow", [False, True], ids=["full-clone", "shallow-clone"])
+def test_a_sitting_folds_in_a_review_branch_and_applies_on_one_branch(tmp_path, monkeypatch, shallow):
     """The sitting command against a real git origin: the run's review branch is merged into a branch cut
-    from origin/main, its decided rows are applied and committed, a merge whose lead is undecided waits."""
+    from origin/main, its decided rows are applied and committed, a merge whose lead is undecided waits.
+    Also from a shallow clone with main moved on since the branch was cut (the sitting of 2026-11-30
+    refused a run as "unrelated histories" for that reason)."""
     import os, sys
     env = dict(os.environ, GIT_CONFIG_GLOBAL="/dev/null", GIT_CONFIG_NOSYSTEM="1",
                GIT_AUTHOR_NAME="t", GIT_AUTHOR_EMAIL="t@example.com", GIT_COMMITTER_NAME="t", GIT_COMMITTER_EMAIL="t@example.com")
@@ -704,8 +707,10 @@ def test_a_sitting_folds_in_a_review_branch_and_applies_on_one_branch(tmp_path, 
     recs = airtable.records_for_run(branch_data, "fixture")
     assert len(recs) >= 3
     g(origin, "checkout", "-q", "main")
+    if shallow:
+        g(origin, "commit", "-q", "--allow-empty", "-m", "main moves on after the review branch was cut")
     work = tmp_path / "work"
-    subprocess.run(["git", "clone", "-q", str(origin), str(work)], check=True, env=env)
+    subprocess.run(["git", "clone", "-q", *(["--depth", "1", origin.as_uri()] if shallow else [str(origin)]), str(work)], check=True, env=env)
     a, b, c = recs[0], recs[1], recs[2]
     exported = [{"id": "recAAAAAAAAAAAAA1", "fields": {**a, "decision": "reject", "note": "not a move"}},
                 {"id": "recAAAAAAAAAAAAA2", "fields": {**b, "decision": "reject", "note": "routine"}},

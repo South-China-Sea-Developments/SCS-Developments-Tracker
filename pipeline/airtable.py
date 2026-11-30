@@ -732,6 +732,10 @@ def sitting(exports: dict[str, list[dict]], date: str, root: Path | None = None,
         with open(attrs, "a") as f:
             f.write("data/*.csv merge=union\n")
     git("fetch", "-q", "origin", cwd=root)
+    # A shallow clone (as a scheduled session or actions/checkout makes) hides the commit a review branch was
+    # cut from, and git then refuses the merge as "unrelated histories" (the sitting of 2026-11-30): deepen it.
+    if git("rev-parse", "--is-shallow-repository", cwd=root) == "true":
+        git("fetch", "-q", "--unshallow", "origin", cwd=root)
     git("checkout", "-q", "-B", branch, "origin/main", cwd=root)
     report = {"branch": branch, "applied": {}, "folded": [], "refused": {}, "held_back": {}, "clear": {}}
     import csv as _csv, io as _io
@@ -739,6 +743,8 @@ def sitting(exports: dict[str, list[dict]], date: str, root: Path | None = None,
     cfg_ids = load_config().get("field_ids") or {}
     for run in sorted(exports):
         ref = f"origin/harvest/{run}"
+        # by name: a single-branch clone's plain fetch brings main only
+        git("fetch", "-q", "origin", f"+refs/heads/harvest/{run}:refs/remotes/{ref}", cwd=root, check=False)
         wanted = {(normalise_record(r, cfg_ids).get("event_id") or "").strip() for r in exports[run]} - {""}
         if wanted <= on_main:
             continue                                      # the run's candidates are on main already
