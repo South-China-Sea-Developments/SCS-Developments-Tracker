@@ -1,32 +1,62 @@
 {
  "decisions": [
   {
-   "event_id": "ev-9457f3aa93",
+   "event_id": "ev-1446920cd4",
    "action": "reject",
-   "note": "Routine statement"
+   "note": "Not towards the SCS specifically"
   },
   {
-   "event_id": "ev-9c2f8e1dc5",
+   "event_id": "ev-275fa6b876",
    "action": "reject",
-   "note": "Routine statement"
+   "note": "Not SCS specific"
   },
   {
-   "event_id": "ev-b088992f0c",
+   "event_id": "ev-27e117a4c8",
+   "action": "reject",
+   "note": "A domestic-facing event"
+  },
+  {
+   "event_id": "ev-2f7bb1478d",
+   "action": "reject",
+   "note": "Not targeted at the SCS specifically"
+  },
+  {
+   "event_id": "ev-33840b139c",
+   "action": "reject",
+   "note": "Not SCS specific"
+  },
+  {
+   "event_id": "ev-3e3b067db3",
+   "action": "reject",
+   "note": "continuation of ev-2558ab896f"
+  },
+  {
+   "event_id": "ev-6e44f21108",
+   "action": "reject",
+   "note": "continuation of ev-00d31aba18"
+  },
+  {
+   "event_id": "ev-80458587b0",
+   "action": "reject",
+   "note": "continuation of ev-2558ab896f"
+  },
+  {
+   "event_id": "ev-83b3419890",
    "action": "new_move",
    "note": "",
    "new_move": {
     "type": "demonstrative",
-    "intensification_criterion": "scope",
+    "intensification_criterion": "novelty",
     "year": "",
     "ongoing_through": "",
     "dyads": [
-     "MC"
+     "IC"
     ],
     "domains": [
-     "physical"
+     "domestic"
     ],
     "issues": [
-     "energy"
+     "administrative"
     ],
     "subregions": [
      "10"
@@ -35,33 +65,49 @@
    }
   },
   {
-   "event_id": "ev-d32010b527",
+   "event_id": "ev-88efd50369",
    "action": "reject",
-   "note": "Routine statement"
+   "note": "Unclear that it is a specifically assertive move, and continue long last-lasting practices"
   },
   {
-   "event_id": "ev-eac0b5d654",
-   "action": "new_move",
-   "note": "Expansion of the exploitation (see: https://www.worldoil.com/news/2024/8/21/petronas-achieves-first-gas-production-from-kasawari-field-offshore-malaysia/)",
-   "new_move": {
-    "type": "demonstrative",
-    "intensification_criterion": "scope",
-    "year": "",
-    "ongoing_through": "",
-    "dyads": [
-     "MC"
-    ],
-    "domains": [
-     "physical"
-    ],
-    "issues": [
-     "energy"
-    ],
-    "subregions": [
-     "10"
-    ],
-    "description": ""
-   }
+   "event_id": "ev-89d99da096",
+   "action": "reject",
+   "note": "continuation of ev-6a6c38585b"
+  },
+  {
+   "event_id": "ev-8ed1b28f4a",
+   "action": "reject",
+   "note": "continuation of ev-89a7c2dcf9"
+  },
+  {
+   "event_id": "ev-900b09e464",
+   "action": "reject",
+   "note": "continuation of ev-102ca54fa3"
+  },
+  {
+   "event_id": "ev-9ae34ee2ae",
+   "action": "reject",
+   "note": "continuation of ev-561125aa98"
+  },
+  {
+   "event_id": "ev-af76032718",
+   "action": "reject",
+   "note": "continuation of ev-f3324a9adb"
+  },
+  {
+   "event_id": "ev-b96e98c70b",
+   "action": "reject",
+   "note": "continuation of ev-dd4f9413bc"
+  },
+  {
+   "event_id": "ev-dd4f9413bc",
+   "action": "reject",
+   "note": "continuation of ev-172c2ceb83"
+  },
+  {
+   "event_id": "ev-e346d69a81",
+   "action": "reject",
+   "note": "continuation of ev-dd4f9413bc"
   }
  ],
  "reviewer": "Angelo"

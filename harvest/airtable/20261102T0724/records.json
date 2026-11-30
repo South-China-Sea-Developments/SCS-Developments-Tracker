@@ -1,6 +1,6 @@
 {
  "run_id": "20261102T0724",
- "exported_on": "2026-11-27",
+ "exported_on": "2026-11-30",
  "records": [
   {
    "airtable_id": "recZdEOH2QGzoL2PO",
@@ -342,6 +342,55 @@
    "claimant": "VN",
    "new_domains": [
     "diplomatic"
+   ]
+  },
+  {
+   "airtable_id": "reczPhEgO1zHeFwuQ",
+   "archived_on": "2026-11-30",
+   "suggestion_reasoning": "Unilateral resource development in a disputed area despite Chinese objection is demonstrative; however the document is a headline only, with no body text, named block or date beyond the 2026-07-22 publication date, so the coder must verify the details. [confidence: low]",
+   "date_end": "2026-07-31",
+   "new_dyads": "IC",
+   "excerpt": "Indonesia restarts South China Sea gas project Beijing opposed",
+   "fldDaG8ZsjVVmdNQt": "2026-11-24T02:28:55.000Z",
+   "flags": [
+    "Date approximate",
+    "Low confidence"
+   ],
+   "run": [
+    "20261102T0724"
+   ],
+   "reviewer": "Angelo",
+   "sources": "Indonesia restarts South China Sea gas project Beijing opposed - South China Morning Post — News search: Indonesia Natuna 2026-07-22\nhttps://news.google.com/rss/articles/CBMiugFBVV95cUxNWGozd1pKMVFIYWNoMDM4QlRlbWEzbVVYN3V5eTZxLXhlV1F3STdic2JLWTZkLVprOHBWbVZIcDEzVVlvY3NjYWIyelF1aE5RbE5GRndLbjhhVUZ5Z1BNSXoxbXhDbWdWWUdrSEJQUFBxbU1tOVZlRzlJbjlNOWFuN0t2STk4cm1QZU1OWXRFRHh3blA5ZzRCTy03blNyQk93VXpWNWh1Mm9IY2ZmMHpPMkFIdXFpbVpqSGfSAboBQVVfeXFMT2h4MGJYUDdyOGU4SkNFOUJ0UkF5SHZ3SlBfclBPaW11MnNiVWRyUWhDMUgzRThHNkFLU2lhbW82eEs1U0dPZkYyNWgzd2FNbEh0aF9EU3FQWUxmc1dlN1VGbUdWbjBWT3JXRDJiUzNqNWozUGp6d0NJR3hfeFc5SzNKNFlacmU1TGJhNzA3NjZQc1JnWExOdW02RmtzQmxyNm5GNHh5RDNkNzRidEVjZUhBTjU1S1A0Q0Jn?oc=5&hl=en-US&gl=US&ceid=US:en",
+   "pull_request": 31,
+   "new_issues": [
+    "energy"
+   ],
+   "suggested_type": "demonstrative",
+   "location_precision": "unknown",
+   "fldWsFH4vyPE1xjxg": "2026-11-27T21:18:37.000Z",
+   "new_type": "demonstrative",
+   "event_id": "ev-a2bab04f8c",
+   "run_id": "20261102T0724",
+   "note": "continuation of ev-fc5872ffac",
+   "suggested_dyads": [
+    "IC"
+   ],
+   "summary": "Indonesia restarted a gas project in the South China Sea that Beijing had opposed, according to a South China Morning Post headline.",
+   "dataset_status": "In review",
+   "date_precision": "month",
+   "date_start": "2026-07-01",
+   "presort": "continuation of ev-fc5872ffac (a candidate, provisional) — Same act/practice already in run ID-2021-2026 as ev-fc5872ffac (resumption of Tuna gas field development in June 2026); the SCMP headline appears to report that same restart. [claude-code/opus]",
+   "decision": "reject",
+   "fldxtFtzSLOFoALEB": "✓",
+   "suggested_issues": [
+    "energy"
+   ],
+   "suggested_domains": [
+    "physical"
+   ],
+   "claimant": "ID",
+   "new_domains": [
+    "physical"
    ]
   },
   {
