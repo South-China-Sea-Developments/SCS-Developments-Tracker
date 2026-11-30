@@ -1,7 +1,280 @@
 {
  "run_id": "GAPS-20261124",
- "exported_on": "2026-11-27",
+ "exported_on": "2026-11-30",
  "records": [
+  {
+   "airtable_id": "recwNEMgMsdynq3AA",
+   "archived_on": "2026-11-30",
+   "actors": "Government of Indonesia; Ministry of Marine Affairs and Fisheries",
+   "suggestion_reasoning": "Administrative fisheries regime applying to zones that include WPP 711 (Natuna), per the register; the page itself speaks only of WPPNRI, so the Natuna link is unverified here (register line 838). [confidence: low]",
+   "date_end": "2023-03-06",
+   "new_dyads": "IA",
+   "excerpt": "Maka pada tanggal 6 Maret 2023 telah diundangkan",
+   "fldDaG8ZsjVVmdNQt": "2026-11-24T20:34:40.000Z",
+   "flags": [
+    "Low confidence"
+   ],
+   "location_name": "Indonesian fisheries management areas (WPPNRI, national)",
+   "run": [
+    "GAPS-20261124"
+   ],
+   "reviewer": "Angelo",
+   "sources": "PP 11/2023 Penangkapan Ikan Terukur — JDIH Kemenko Marves 2023-03-09\nhttps://jdih.kemenkoinfra.go.id/pp-112023-penangkapan-ikan-terukur",
+   "pull_request": 144,
+   "new_issues": [
+    "fisheries",
+    "administrative"
+   ],
+   "suggested_type": "demonstrative",
+   "location_precision": "feature",
+   "fldWsFH4vyPE1xjxg": "2026-11-27T21:10:40.000Z",
+   "new_type": "demonstrative",
+   "event_id": "ev-1446920cd4",
+   "run_id": "GAPS-20261124",
+   "note": "Not towards the SCS specifically",
+   "suggested_dyads": [
+    "IA"
+   ],
+   "summary": "Government Regulation (PP) No. 11 of 2023 on quota-based measured fishing (Penangkapan Ikan Terukur) across Indonesia's fisheries management areas was promulgated on 6 March 2023.",
+   "dataset_status": "In review",
+   "date_precision": "day",
+   "date_start": "2023-03-06",
+   "presort": "unclear — Not an assertive act of the claimant — likely reject: a national quota-fishing regulation for all fisheries management areas, like the 2004 fisheries law you rejected (ev-88efd50369). [claude-code/opus]",
+   "decision": "reject",
+   "fldxtFtzSLOFoALEB": "✓",
+   "suggested_issues": [
+    "fisheries",
+    "administrative"
+   ],
+   "suggested_domains": [
+    "domestic"
+   ],
+   "claimant": "ID",
+   "new_domains": [
+    "domestic"
+   ]
+  },
+  {
+   "airtable_id": "recPuwJicSsXCwgi4",
+   "archived_on": "2026-11-30",
+   "actors": "Government of Indonesia",
+   "suggestion_reasoning": "Maritime-jurisdiction legislation creating the enforcement basis later applied in the North Natuna Sea; national, not SCS-specific (register line 785). The Bakamla link is from the register, not the LEAP abstract. [confidence: medium]",
+   "date_end": "2014-10-17",
+   "new_dyads": "IA",
+   "excerpt": "This Law enters into force on 17 October 2014.\n\nUndang-Undang Republik Indonesia Nomor 32 Tahun 2014 tentang Kelautan",
+   "fldDaG8ZsjVVmdNQt": "2026-11-24T20:30:17.000Z",
+   "location_name": "Indonesian waters and jurisdiction (national)",
+   "run": [
+    "GAPS-20261124"
+   ],
+   "machine_note": "Sub-regions suggested: 10 Far South (Indonesian EEZ 75%); 9 Nam Con Son (Indonesian EEZ 25%).",
+   "reviewer": "Angelo",
+   "sources": "Law of the Republic of Indonesia No. 32 of 2014 on Marine Affairs — UNEP LEAP (FAOLEX)\nhttps://leap.unep.org/en/countries/id/national-legislation/law-republic-indonesia-no-32-2014-marine-affairs\nUndang-Undang Republik Indonesia Nomor 32 Tahun 2014 tentang Kelautan — JDIH Kemenko Infrastruktur\nhttps://jdih.kemenkoinfra.go.id/en/undang-undang-republik-indonesia-no-32-tahun-2014",
+   "pull_request": 144,
+   "new_issues": [
+    "administrative",
+    "military"
+   ],
+   "suggested_type": "declarative",
+   "location_precision": "feature",
+   "fldWsFH4vyPE1xjxg": "2026-11-27T20:11:11.000Z",
+   "new_type": "declarative",
+   "event_id": "ev-275fa6b876",
+   "run_id": "GAPS-20261124",
+   "new_subregions": [
+    "10 Far South",
+    "9 Nam Con Son"
+   ],
+   "note": "Not SCS specific",
+   "suggested_dyads": [
+    "IA"
+   ],
+   "summary": "Indonesia enacted Law No. 32 of 2014 on Marine Affairs (Kelautan), established and promulgated on 17 October 2014, covering defence, security, law enforcement and safety at sea; it is the legal basis for the Maritime Security Agency (Bakamla).",
+   "dataset_status": "In review",
+   "date_precision": "day",
+   "date_start": "2014-10-17",
+   "presort": "unclear — Not an assertive act of the claimant — likely reject: a national marine-affairs law for all Indonesian waters, like the fisheries law ev-88efd50369 that you rejected; if counted, merge it with the founding of Bakamla (ev-e1c4590f45, ID-2010-2015). [claude-code/opus]",
+   "decision": "reject",
+   "fldxtFtzSLOFoALEB": "✓",
+   "suggested_issues": [
+    "administrative",
+    "military"
+   ],
+   "suggested_domains": [
+    "domestic"
+   ],
+   "claimant": "ID",
+   "new_domains": [
+    "domestic"
+   ]
+  },
+  {
+   "airtable_id": "recAFOgy930XEzA3O",
+   "archived_on": "2026-11-30",
+   "actors": "Indonesian National Police; Gen. Sutarman",
+   "suggestion_reasoning": "Official visit to the border regency stressing its security, low weight; the article (6 Dec 2014) does not give the day of the visit (the register cites ANTARA for 4 Dec) and does not mention the SCS (register line 792). [confidence: low]",
+   "date_end": "2014-12-06",
+   "new_dyads": "IU",
+   "excerpt": "Natuna must be given a maximal security because it has many isles and rich natural resources.",
+   "fldDaG8ZsjVVmdNQt": "2026-11-24T20:30:17.000Z",
+   "flags": [
+    "Excerpt not found",
+    "Date approximate",
+    "Low confidence"
+   ],
+   "location_name": "Natuna, Riau Islands",
+   "run": [
+    "GAPS-20261124"
+   ],
+   "machine_note": "Excerpt not found verbatim in the captured text.",
+   "reviewer": "Angelo",
+   "sources": "National police chief inspects Natuna Islands — Republika 2014-12-06\nhttps://en.republika.co.id/berita/ng5x0c/national-police-chief-inspects-natuna-islands",
+   "pull_request": 144,
+   "new_issues": [
+    "administrative"
+   ],
+   "suggested_type": "demonstrative",
+   "location_precision": "subregion",
+   "subregion": "10 Far South",
+   "fldWsFH4vyPE1xjxg": "2026-11-27T20:12:48.000Z",
+   "new_type": "demonstrative",
+   "event_id": "ev-27e117a4c8",
+   "run_id": "GAPS-20261124",
+   "new_subregions": [
+    "10 Far South"
+   ],
+   "note": "A domestic-facing event",
+   "suggested_dyads": [
+    "IU"
+   ],
+   "summary": "National Police Chief General Sutarman visited Natuna in early December 2014 to inspect police personnel, equipment and facilities and coordinate maritime security and law enforcement, saying Natuna must be given maximal security because of its many islands and rich natural resources.",
+   "dataset_status": "In review",
+   "date_precision": "month",
+   "date_start": "2014-12-01",
+   "presort": "unclear — Not an assertive act of the claimant — likely reject: the police chief's inspection visit to Natuna, with a call for maximal security, changes no practice; the 2013 record has no comparable visit to continue. [claude-code/opus]",
+   "decision": "reject",
+   "fldxtFtzSLOFoALEB": "✓",
+   "suggested_issues": [
+    "administrative"
+   ],
+   "suggested_domains": [
+    "domestic",
+    "physical"
+   ],
+   "claimant": "ID",
+   "new_domains": [
+    "domestic",
+    "physical"
+   ]
+  },
+  {
+   "airtable_id": "rectmNY2Y02zjpCF7",
+   "archived_on": "2026-11-30",
+   "actors": "President Joko Widodo",
+   "suggestion_reasoning": "Maritime law-enforcement regulation (basis for Bakamla-led joint patrols) framed as safeguarding sovereignty; national, not Natuna-specific (register line 831). The excerpt is the regulation's title as it appears on the page next to the date clause. [confidence: medium]",
+   "date_end": "2022-03-11",
+   "new_dyads": "IA",
+   "excerpt": "Penyelenggaraan Keamanan, Keselamatan dan Penegakan Hukum di Wilayah Perairan Indonesia dan Wilayah Yurisdiksi Indonesia",
+   "fldDaG8ZsjVVmdNQt": "2026-11-24T20:32:26.000Z",
+   "location_name": "Indonesian waters and jurisdiction (national)",
+   "run": [
+    "GAPS-20261124"
+   ],
+   "machine_note": "Sub-regions suggested: 10 Far South (Indonesian EEZ 75%); 9 Nam Con Son (Indonesian EEZ 25%).",
+   "reviewer": "Angelo",
+   "sources": "Presiden Jokowi Tetapkan PP No.13 Tahun 2022 Guna Menjaga Kedaulatan Negara — JDIH Kemenko Marves 2022-03-15\nhttps://jdih.kemenkoinfra.go.id/id/presiden-jokowi-tetapkan-pp-no13-tahun-2022-guna-menjaga-kedaulatan-negara",
+   "pull_request": 144,
+   "new_issues": [
+    "administrative",
+    "military"
+   ],
+   "suggested_type": "declarative",
+   "location_precision": "feature",
+   "fldWsFH4vyPE1xjxg": "2026-11-27T21:08:29.000Z",
+   "new_type": "declarative",
+   "event_id": "ev-2f7bb1478d",
+   "run_id": "GAPS-20261124",
+   "new_subregions": [
+    "10 Far South",
+    "9 Nam Con Son"
+   ],
+   "note": "Not targeted at the SCS specifically",
+   "suggested_dyads": [
+    "IA"
+   ],
+   "summary": "President Joko Widodo established Government Regulation (PP) No. 13 of 2022 on the conduct of security, safety and law enforcement in Indonesian waters and jurisdiction on 11 March 2022, presented as protecting state sovereignty.",
+   "dataset_status": "In review",
+   "date_precision": "day",
+   "date_start": "2022-03-11",
+   "presort": "unclear — Not an assertive act of the claimant — likely reject: a national regulation on maritime security and law enforcement for all Indonesian waters, like the 2004 and 2005 acts you rejected (ev-88efd50369, ev-33840b139c). [claude-code/opus]",
+   "decision": "reject",
+   "fldxtFtzSLOFoALEB": "✓",
+   "suggested_issues": [
+    "administrative",
+    "military"
+   ],
+   "suggested_domains": [
+    "domestic"
+   ],
+   "claimant": "ID",
+   "new_domains": [
+    "domestic"
+   ]
+  },
+  {
+   "airtable_id": "recV1Muqc0kiktFm8",
+   "archived_on": "2026-11-30",
+   "actors": "President Susilo Bambang Yudhoyono; Bakorkamla",
+   "suggestion_reasoning": "Re-establishment of the inter-agency maritime security coordinator that later directed joint patrols in Natuna waters; national institutional act, not SCS-specific, so low weight (register line 719). The 2003 revival stays undated. [confidence: medium]",
+   "date_end": "2005-12-29",
+   "new_dyads": "IA",
+   "excerpt": "Penetapan 29 Desember 2005",
+   "fldDaG8ZsjVVmdNQt": "2026-11-24T20:30:17.000Z",
+   "location_name": "Indonesian waters (national)",
+   "run": [
+    "GAPS-20261124"
+   ],
+   "machine_note": "Sub-regions suggested: 10 Far South (Indonesian EEZ 75%); 9 Nam Con Son (Indonesian EEZ 25%).",
+   "reviewer": "Angelo",
+   "sources": "Peraturan Presiden Nomor 81 Tahun 2005 tentang Badan Koordinasi Keamanan Laut — pasal.id\nhttps://pasal.id/peraturan/perpres/perpres-no-81-tahun-2005",
+   "pull_request": 144,
+   "new_issues": [
+    "administrative",
+    "military"
+   ],
+   "suggested_type": "demonstrative",
+   "location_precision": "feature",
+   "fldWsFH4vyPE1xjxg": "2026-11-27T19:26:07.000Z",
+   "new_type": "demonstrative",
+   "event_id": "ev-33840b139c",
+   "run_id": "GAPS-20261124",
+   "new_subregions": [
+    "10 Far South",
+    "9 Nam Con Son"
+   ],
+   "note": "Not SCS specific",
+   "suggested_dyads": [
+    "IA"
+   ],
+   "summary": "President Susilo Bambang Yudhoyono issued Presidential Regulation (Perpres) No. 81 of 2005 on the Maritime Security Coordinating Board (Bakorkamla), established in Jakarta on 29 December 2005; it remained in force until 9 December 2014.",
+   "dataset_status": "In review",
+   "date_precision": "day",
+   "date_start": "2005-12-29",
+   "presort": "unclear — Not an assertive act of the claimant — likely reject: setting up the national maritime security coordinating board (Bakorkamla) is an institutional arrangement for all Indonesian waters. [claude-code/opus]",
+   "decision": "reject",
+   "fldxtFtzSLOFoALEB": "✓",
+   "suggested_issues": [
+    "administrative",
+    "military"
+   ],
+   "suggested_domains": [
+    "domestic"
+   ],
+   "claimant": "ID",
+   "new_domains": [
+    "domestic"
+   ]
+  },
   {
    "airtable_id": "recORv1nWRQ7FhYZp",
    "archived_on": "2026-11-25",
@@ -114,6 +387,57 @@
    ]
   },
   {
+   "airtable_id": "rec3st9Ymob0rnWO5",
+   "archived_on": "2026-11-30",
+   "actors": "Ministry of Marine Affairs and Fisheries (KKP); KP Hiu Macan 005",
+   "suggestion_reasoning": "Fisheries-enforcement seizure of a foreign boat in Anambas waters at the SCS edge; Thailand is not a claimant, so its weight is a coder's call (register line 793). [confidence: medium]",
+   "date_end": "2015-03-07",
+   "new_dyads": "IU",
+   "excerpt": "menangkap satu kapal asing asal Thailand bernama KM Sudita",
+   "fldDaG8ZsjVVmdNQt": "2026-11-24T20:30:17.000Z",
+   "location_name": "territorial waters of Laut Anambas, Kepulauan Riau",
+   "run": [
+    "GAPS-20261124"
+   ],
+   "reviewer": "Angelo",
+   "sources": "Wooww… KKP Telah Tangkap 31 Kapal Penangkap Ikan Ilegal Selama 2015 — Mongabay Indonesia 2015-03-17\nhttps://mongabay.co.id/2015/03/17/wooww-kkp-telah-tangkap-31-kapal-penangkap-ikan-ilegal-selama-2015/amp/",
+   "pull_request": 144,
+   "new_issues": [
+    "fisheries"
+   ],
+   "suggested_type": "coercive",
+   "location_precision": "feature",
+   "subregion": "10 Far South",
+   "fldWsFH4vyPE1xjxg": "2026-11-27T20:14:53.000Z",
+   "new_type": "coercive",
+   "event_id": "ev-3e3b067db3",
+   "run_id": "GAPS-20261124",
+   "new_subregions": [
+    "10 Far South"
+   ],
+   "note": "continuation of ev-2558ab896f",
+   "suggested_dyads": [
+    "IU"
+   ],
+   "summary": "The fisheries patrol vessel KP Hiu Macan 005 seized the Thai fishing boat KM Sudita (109 GT, 13 Thai crew) in the territorial waters of the Anambas Sea on 7 March 2015.",
+   "dataset_status": "In review",
+   "date_precision": "day",
+   "date_start": "2015-03-07",
+   "presort": "continuation of ev-2558ab896f (a candidate, provisional) — Seizing a Thai boat in the Anambas territorial sea continues the 2014 fisheries-patrol seizures around Natuna and Anambas (ev-2558ab896f, ID-2010-2015) — continuation (provisional on 2014). [claude-code/opus]",
+   "decision": "reject",
+   "fldxtFtzSLOFoALEB": "✓",
+   "suggested_issues": [
+    "fisheries"
+   ],
+   "suggested_domains": [
+    "physical"
+   ],
+   "claimant": "ID",
+   "new_domains": [
+    "physical"
+   ]
+  },
+  {
    "airtable_id": "recsAtYsirYBwexHJ",
    "archived_on": "2026-11-25",
    "actors": "Vietnam Fisheries Surveillance (Kiem Ngu 263, 264, 268)",
@@ -165,6 +489,389 @@
    "claimant": "VN",
    "new_domains": [
     "physical"
+   ]
+  },
+  {
+   "airtable_id": "recieClI5gxq8H5Lr",
+   "archived_on": "2026-11-30",
+   "actors": "Indonesian Navy; Main Naval Base XII/Pontianak; First Adm. Heru Santoso",
+   "suggestion_reasoning": "Naval patrol presence explicitly framed around South China Sea conflict; routine ALKI I patrol, so low weight (register line 806). [confidence: medium]",
+   "date_end": "2015-12-09",
+   "new_dyads": "IU",
+   "excerpt": "In addition, the patrols are also as anticipation of conflict in South China Sea and Natuna,",
+   "fldDaG8ZsjVVmdNQt": "2026-11-24T20:32:26.000Z",
+   "location_name": "South China Sea and Natuna Islands",
+   "run": [
+    "GAPS-20261124"
+   ],
+   "machine_note": "Source's wording for the place: “South China Sea and Natuna (ALKI I)”.",
+   "reviewer": "Angelo",
+   "sources": "14 KRI patrol in South China Sea and Natuna to anticipate conflict — Republika 2015-12-10\nhttps://en.republika.co.id/berita/nz4uso317/14-kri-patrol-in-south-china-sea-and-natuna-to-ancticipate-conflict",
+   "pull_request": 144,
+   "new_issues": [
+    "military"
+   ],
+   "suggested_type": "demonstrative",
+   "location_precision": "subregion",
+   "subregion": "10 Far South",
+   "fldWsFH4vyPE1xjxg": "2026-11-27T20:23:45.000Z",
+   "new_type": "demonstrative",
+   "event_id": "ev-6e44f21108",
+   "run_id": "GAPS-20261124",
+   "new_subregions": [
+    "10 Far South"
+   ],
+   "note": "continuation of ev-00d31aba18",
+   "suggested_dyads": [
+    "IU"
+   ],
+   "summary": "The commander of Main Naval Base XII/Pontianak, First Admiral Heru Santoso, said on 9 December 2015 that 14 Navy warships were patrolling the area, the patrols also serving as anticipation of conflict in the South China Sea and Natuna.",
+   "dataset_status": "In review",
+   "date_precision": "day",
+   "date_start": "2015-12-09",
+   "presort": "continuation of ev-00d31aba18 (a candidate, provisional) — Fourteen warships patrolling the Natuna area continues the 2014 naval patrols and seizures there (ev-00d31aba18, ID-2010-2015; the Navy's own seven-warship deployment of November 2015 is pre-sorted the same way) — continuation (provisional on 2014). [claude-code/opus]",
+   "decision": "reject",
+   "fldxtFtzSLOFoALEB": "✓",
+   "suggested_issues": [
+    "military"
+   ],
+   "suggested_domains": [
+    "physical",
+    "domestic"
+   ],
+   "claimant": "ID",
+   "new_domains": [
+    "physical",
+    "domestic"
+   ]
+  },
+  {
+   "airtable_id": "recYFXOj8HhpscWGl",
+   "archived_on": "2026-11-30",
+   "actors": "Ministry of Marine Affairs and Fisheries (KKP); KP Hiu Macan Tutul 002",
+   "possible_duplicate_of": "ev-3e3b067db3",
+   "suggestion_reasoning": "Seizure of Vietnamese boats in Natuna waters; distinct from the 14 March Serasan seizure already in the set (register line 793). [confidence: high]",
+   "date_end": "2015-03-10",
+   "new_dyads": "IV",
+   "excerpt": "Pada 10 Maret 2015, KP. Hiu Macan Tutul 002 menangkap dua KIA asal Vietnam, di perairan teritorial Laut Natuna",
+   "fldDaG8ZsjVVmdNQt": "2026-11-24T20:30:17.000Z",
+   "flags": [
+    "Possible duplicate"
+   ],
+   "location_name": "territorial waters of Laut Natuna, Kepulauan Riau",
+   "run": [
+    "GAPS-20261124"
+   ],
+   "machine_note": "Possible duplicate of ev-3e3b067db3.",
+   "reviewer": "Angelo",
+   "sources": "Wooww… KKP Telah Tangkap 31 Kapal Penangkap Ikan Ilegal Selama 2015 — Mongabay Indonesia 2015-03-17\nhttps://mongabay.co.id/2015/03/17/wooww-kkp-telah-tangkap-31-kapal-penangkap-ikan-ilegal-selama-2015/amp/",
+   "pull_request": 144,
+   "new_issues": [
+    "fisheries"
+   ],
+   "suggested_type": "coercive",
+   "location_precision": "subregion",
+   "subregion": "10 Far South",
+   "fldWsFH4vyPE1xjxg": "2026-11-27T20:15:08.000Z",
+   "new_type": "coercive",
+   "event_id": "ev-80458587b0",
+   "run_id": "GAPS-20261124",
+   "new_subregions": [
+    "10 Far South"
+   ],
+   "note": "continuation of ev-2558ab896f",
+   "suggested_dyads": [
+    "IV"
+   ],
+   "duplicate_of": "ev-3e3b067db3",
+   "summary": "The fisheries patrol vessel KP Hiu Macan Tutul 002 seized two Vietnamese fishing boats, KM Seroja and KM Serasi (110 GT each, 15 Vietnamese crew each), in the territorial waters of the Natuna Sea on 10 March 2015.",
+   "dataset_status": "In review",
+   "date_precision": "day",
+   "date_start": "2015-03-10",
+   "presort": "continuation of ev-2558ab896f (a candidate, provisional) — Seizing two Vietnamese boats in the Natuna territorial sea continues the 2014 fisheries-patrol seizures (ev-2558ab896f) — continuation (provisional on 2014). It is a separate incident, not a duplicate of ev-3e3b067db3. [claude-code/opus]",
+   "decision": "reject",
+   "fldxtFtzSLOFoALEB": "✓",
+   "suggested_issues": [
+    "fisheries"
+   ],
+   "suggested_domains": [
+    "physical"
+   ],
+   "claimant": "ID",
+   "new_domains": [
+    "physical"
+   ]
+  },
+  {
+   "airtable_id": "recJhkAvYrJ3f9BhL",
+   "archived_on": "2026-11-30",
+   "actors": "President Soeharto",
+   "suggestion_reasoning": "Administrative act developing Natuna in the year Indonesia was questioning China's claims and holding its largest Natuna exercise (September 1996); only source is a PDF on peraturan.go.id, so the excerpt may not be machine-checked (register line 676). [confidence: high]",
+   "date_end": "1996-09-16",
+   "new_dyads": "IC",
+   "excerpt": "Pulau Natuna ditetapkan sebagai kawasan pengembangan ekonomi terpadu\n\nKeputusan Presiden Nomor 71 Tahun 1996 tentang Pembangunan Pulau Natuna Sebagai Kawasan Pengembangan Ekonomi Terpadu",
+   "fldDaG8ZsjVVmdNQt": "2026-11-24T20:30:17.000Z",
+   "flags": [
+    "Excerpt not checked",
+    "Source unreachable"
+   ],
+   "location_name": "Pulau Natuna",
+   "run": [
+    "GAPS-20261124"
+   ],
+   "machine_note": "Source page could not be fetched (HTTP error); excerpt not checked.",
+   "reviewer": "Angelo",
+   "sources": "Keputusan Presiden Republik Indonesia Nomor 71 Tahun 1996 tentang Pembangunan Pulau Natuna sebagai Kawasan Pengembangan Ekonomi Terpadu — peraturan.go.id (Kementerian Hukum) 1996-09-16\nhttps://peraturan.go.id/files/kp71-1996.pdf\nKeputusan Presiden Nomor 71 Tahun 1996 tentang Pembangunan Pulau Natuna Sebagai Kawasan Pengembangan Ekonomi Terpadu — pasal.id\nhttps://pasal.id/peraturan/keppres/keppres-no-71-tahun-1996",
+   "pull_request": 144,
+   "new_issues": [
+    "administrative"
+   ],
+   "suggested_type": "demonstrative",
+   "location_precision": "subregion",
+   "subregion": "10 Far South",
+   "fldWsFH4vyPE1xjxg": "2026-11-27T18:58:05.000Z",
+   "new_type": "demonstrative",
+   "event_id": "ev-83b3419890",
+   "run_id": "GAPS-20261124",
+   "new_subregions": [
+    "10 Far South"
+   ],
+   "suggested_dyads": [
+    "IC"
+   ],
+   "summary": "President Soeharto issued Presidential Decree (Keppres) No. 71 of 1996, established in Jakarta on 16 September 1996, designating Natuna Island an integrated economic development zone (KAPET) and one of Indonesia's economic growth centres.",
+   "dataset_status": "In review",
+   "date_precision": "day",
+   "date_start": "1996-09-16",
+   "presort": "new move (novelty) — Keppres 71/1996 making Natuna an integrated economic development zone (KAPET) is a new method of developing the outer islands, with nothing like it in the 1995 record (air patrols ev-9af9a5f279, a diplomatic note ev-814e47453d). [claude-code/opus]",
+   "decision": "new_move",
+   "new_criterion": "novelty",
+   "fldxtFtzSLOFoALEB": "✓",
+   "suggested_issues": [
+    "administrative"
+   ],
+   "suggested_domains": [
+    "domestic"
+   ],
+   "claimant": "ID",
+   "new_domains": [
+    "domestic"
+   ]
+  },
+  {
+   "airtable_id": "recUHJX2qHmEXOsVr",
+   "archived_on": "2026-11-30",
+   "actors": "Government of Indonesia (DPR, President)",
+   "suggestion_reasoning": "National legislation regulating fishing in the EEZ (including Natuna waters) and the enforcement framework later used against foreign boats; national rather than SCS-specific, so its weight is a coder's call (register line 723). [confidence: medium]",
+   "date_end": "2004-10-06",
+   "new_dyads": "IA",
+   "excerpt": "The Law enters into force on 6 October 2004.",
+   "fldDaG8ZsjVVmdNQt": "2026-11-24T20:30:17.000Z",
+   "location_name": "Indonesian EEZ (national)",
+   "run": [
+    "GAPS-20261124"
+   ],
+   "machine_note": "Sub-regions suggested: 10 Far South (Indonesian EEZ 75%); 9 Nam Con Son (Indonesian EEZ 25%).",
+   "reviewer": "Angelo",
+   "sources": "Fisheries Law No. 31/2004 — UNEP LEAP (FAOLEX)\nhttps://leap.unep.org/en/countries/id/national-legislation/fisheries-law-no-312004",
+   "pull_request": 144,
+   "new_issues": [
+    "fisheries",
+    "administrative"
+   ],
+   "suggested_type": "declarative",
+   "location_precision": "feature",
+   "fldWsFH4vyPE1xjxg": "2026-11-27T19:20:30.000Z",
+   "new_type": "declarative",
+   "event_id": "ev-88efd50369",
+   "run_id": "GAPS-20261124",
+   "new_subregions": [
+    "10 Far South",
+    "9 Nam Con Son"
+   ],
+   "note": "Unclear that it is a specifically assertive move, and continue long last-lasting practices",
+   "suggested_dyads": [
+    "IA"
+   ],
+   "summary": "Indonesia's Fisheries Law No. 31 of 2004 entered into force on 6 October 2004, setting rules for the use of fish resources in Indonesian waters including the Indonesian EEZ.",
+   "dataset_status": "In review",
+   "date_precision": "day",
+   "date_start": "2004-10-06",
+   "presort": "unclear — Not an assertive act of the claimant — likely reject: a national fisheries law applying across all Indonesian waters, with nothing specific to the South China Sea dispute. [claude-code/opus]",
+   "decision": "reject",
+   "fldxtFtzSLOFoALEB": "✓",
+   "suggested_issues": [
+    "fisheries",
+    "administrative"
+   ],
+   "suggested_domains": [
+    "domestic"
+   ],
+   "claimant": "ID",
+   "new_domains": [
+    "domestic"
+   ]
+  },
+  {
+   "airtable_id": "recTf8JFW7Nrdl5FW",
+   "archived_on": "2026-11-30",
+   "actors": "Bakamla; Vice Adm. Irvansyah",
+   "suggestion_reasoning": "Statement of a standing daily coast-guard patrol in the North Natuna Sea after the October 2024 CCG expulsions; a general statement of practice rather than a single act (register line 848). [confidence: medium]",
+   "date_end": "2024-11-18",
+   "new_dyads": "IC",
+   "excerpt": "Bakamla ships are taking turns patrolling the North Natuna Sea every day, with one ship deployed daily for the task.",
+   "fldDaG8ZsjVVmdNQt": "2026-11-24T20:29:38.000Z",
+   "location_name": "North Natuna Sea",
+   "run": [
+    "GAPS-20261124"
+   ],
+   "reviewer": "Angelo",
+   "sources": "No Chinese ships currently in North Natuna Sea: Bakamla — ANTARA 2024-11-18\nhttps://en.antaranews.com/news/334881/homepage-v2.html",
+   "pull_request": 144,
+   "new_issues": [
+    "military",
+    "administrative"
+   ],
+   "suggested_type": "demonstrative",
+   "location_precision": "subregion",
+   "subregion": "10 Far South",
+   "fldWsFH4vyPE1xjxg": "2026-11-27T21:14:33.000Z",
+   "new_type": "demonstrative",
+   "event_id": "ev-89d99da096",
+   "run_id": "GAPS-20261124",
+   "new_subregions": [
+    "10 Far South"
+   ],
+   "note": "continuation of ev-6a6c38585b",
+   "suggested_dyads": [
+    "IC"
+   ],
+   "summary": "Bakamla head Vice Admiral Irvansyah said on 18 November 2024 that Bakamla ships take turns patrolling the North Natuna Sea every day, one ship deployed daily, and that no Chinese coast guard ships were currently active there.",
+   "dataset_status": "In review",
+   "date_precision": "day",
+   "date_start": "2024-11-18",
+   "presort": "continuation of ev-6a6c38585b (a candidate, provisional) — Bakamla patrolling the North Natuna Sea daily continues the 2023 monitoring of CCG ships there (ev-6a6c38585b, ID-2021-2026) — continuation (provisional on 2023). [claude-code/opus]",
+   "decision": "reject",
+   "fldxtFtzSLOFoALEB": "✓",
+   "suggested_issues": [
+    "military",
+    "administrative"
+   ],
+   "suggested_domains": [
+    "physical",
+    "domestic"
+   ],
+   "claimant": "ID",
+   "new_domains": [
+    "physical",
+    "domestic"
+   ]
+  },
+  {
+   "airtable_id": "reclMvPEpTd71fvJ9",
+   "archived_on": "2026-11-30",
+   "actors": "President Prabowo Subianto",
+   "suggestion_reasoning": "Presidential verbal assertion following criticism of the 9 November Prabowo-Xi joint statement; weak and close to the 11 November Foreign Ministry clarification already in the set (register line 846). [confidence: medium]",
+   "date_end": "2024-11-13",
+   "new_dyads": "IC",
+   "excerpt": "Indonesian President Prabowo Subianto said he would \"always safeguard our sovereignty\" when asked about the South China Sea.",
+   "fldDaG8ZsjVVmdNQt": "2026-11-24T20:29:38.000Z",
+   "flags": [
+    "Excerpt not found"
+   ],
+   "location_name": "Washington; South China Sea",
+   "run": [
+    "GAPS-20261124"
+   ],
+   "machine_note": "Excerpt not found verbatim in the captured text.",
+   "reviewer": "Angelo",
+   "sources": "Indonesian president says he will safeguard sovereignty in South China Sea — The Star (Reuters) 2024-11-14\nhttps://thestar.com.my/aseanplus/aseanplus-news/2024/11/14/indonesian-president-says-he-will-safeguard-sovereignty-in-south-china-sea",
+   "pull_request": 144,
+   "new_issues": [
+    "politics"
+   ],
+   "suggested_type": "declarative",
+   "location_precision": "feature",
+   "fldWsFH4vyPE1xjxg": "2026-11-27T21:14:23.000Z",
+   "new_type": "declarative",
+   "event_id": "ev-8ed1b28f4a",
+   "run_id": "GAPS-20261124",
+   "note": "continuation of ev-89a7c2dcf9",
+   "suggested_dyads": [
+    "IC"
+   ],
+   "summary": "Asked about the South China Sea while in Washington on 13 November 2024, President Prabowo Subianto said Indonesia would always safeguard its sovereignty.",
+   "dataset_status": "In review",
+   "date_precision": "day",
+   "date_start": "2024-11-13",
+   "presort": "continuation of ev-89a7c2dcf9 (a candidate, provisional) — Prabowo saying Indonesia will safeguard its sovereignty continues the line, taken since 2023, of rejecting China's line over the Natunas (ev-89a7c2dcf9, ID-2021-2026; the Foreign Ministry's 11 November statement ev-59bb4f8410 is pre-sorted the same way) — continuation (provisional on 2023). [claude-code/opus]",
+   "decision": "reject",
+   "fldxtFtzSLOFoALEB": "✓",
+   "suggested_issues": [
+    "politics"
+   ],
+   "suggested_domains": [
+    "diplomatic"
+   ],
+   "claimant": "ID",
+   "new_domains": [
+    "diplomatic"
+   ]
+  },
+  {
+   "airtable_id": "recNsCExDkeLSOJw6",
+   "archived_on": "2026-11-30",
+   "actors": "Kemenko Polkam (Deputy for Defence Coordination Maj. Gen. Purwito Hadi Wardhono); Natuna and Anambas regency governments",
+   "suggestion_reasoning": "An official restatement rejecting China's 'traditional fishing ground' and historical-rights claim in a meeting convened on the North Natuna Sea, prompted by CCG presence in the EEZ; reported by regional press, not a ministry release. [confidence: medium]",
+   "date_end": "2026-10-08",
+   "new_dyads": "IC",
+   "excerpt": "Indonesia juga menolak klaim traditional fishing ground\n\nChina Coast Guard di wilayah ZEE Indonesia",
+   "fldDaG8ZsjVVmdNQt": "2026-11-24T20:33:31.000Z",
+   "location_name": "North Natuna Sea",
+   "run": [
+    "GAPS-20261124"
+   ],
+   "machine_note": "Source's wording for the place: “North Natuna Sea (Laut Natuna Utara)”.",
+   "reviewer": "Angelo",
+   "sources": "Bupati Anambas Ikuti Rakor Laut Natuna Utara, Pemerintah Perkuat Koordinasi Jaga Kedaulatan — Warta Kepri 2026-10-11\nhttps://wartakepri.co.id/2026/10/11/bupati-anambas-ikuti-rakor-laut-natuna-utara-pemerintah-perkuat-koordinasi-jaga-kedaulatan/\nBupati Aneng Ikuti Rakor Situasi Laut Natuna Utara, Kedaulatan dan Keamanan Maritim Jadi Perhatian — Suluh Kepri 2026-10-12\nhttps://suluhkepri.com/bupati-aneng-ikuti-rakor-situasi-laut-natuna-utara-kedaulatan-dan-keamanan-maritim-jadi-perhatian/",
+   "pull_request": 144,
+   "new_issues": [
+    "administrative",
+    "fisheries",
+    "military"
+   ],
+   "suggested_type": "declarative",
+   "location_precision": "subregion",
+   "subregion": "10 Far South",
+   "fldWsFH4vyPE1xjxg": "2026-11-27T21:20:54.000Z",
+   "new_type": "declarative",
+   "event_id": "ev-900b09e464",
+   "run_id": "GAPS-20261124",
+   "new_subregions": [
+    "10 Far South"
+   ],
+   "note": "continuation of ev-102ca54fa3",
+   "suggested_dyads": [
+    "IC"
+   ],
+   "summary": "At a government coordination meeting on the North Natuna Sea situation on 8 October 2026, led by Maj. Gen. Purwito Hadi Wardhono of the Coordinating Ministry for Political and Security Affairs, officials flagged foreign warships operating with China Coast Guard ships in Indonesia's EEZ and stated that Indonesia rejects traditional-fishing-ground and historical claims by foreign parties.",
+   "dataset_status": "In review",
+   "date_precision": "day",
+   "date_start": "2026-10-08",
+   "presort": "continuation of ev-102ca54fa3 (a candidate, provisional) — The coordination meeting's rejection of traditional-fishing-ground and historical claims restates the 2025 rejection of China's claims over the North Natuna Sea (ev-102ca54fa3, ID-2021-2026) — continuation (provisional on 2025). [claude-code/opus]",
+   "decision": "reject",
+   "fldxtFtzSLOFoALEB": "✓",
+   "suggested_issues": [
+    "administrative",
+    "fisheries",
+    "military"
+   ],
+   "suggested_domains": [
+    "domestic"
+   ],
+   "claimant": "ID",
+   "new_domains": [
+    "domestic"
    ]
   },
   {
@@ -224,6 +931,62 @@
    "new_domains": [
     "diplomatic",
     "domestic"
+   ]
+  },
+  {
+   "airtable_id": "recd5XZW0fmSCjK66",
+   "archived_on": "2026-11-30",
+   "actors": "KRI Pattimura 371; Western Fleet Command (Koarmabar)",
+   "suggestion_reasoning": "Naval seizure of a Vietnamese fishing boat in Natuna waters; dated Natuna seizure for the c. April 2015 item on register line 793 (may or may not be the same capture as ANTARA 491814). [confidence: medium]",
+   "date_end": "2015-04-22",
+   "new_dyads": "IV",
+   "excerpt": "some 30 nautical miles off Tanjung Datu Melintang",
+   "fldDaG8ZsjVVmdNQt": "2026-11-24T20:30:17.000Z",
+   "flags": [
+    "Excerpt not checked",
+    "Source unreachable"
+   ],
+   "location_name": "Natuna Sea, some 30 nautical miles off Tanjung Datu Melintang",
+   "run": [
+    "GAPS-20261124"
+   ],
+   "machine_note": "Source page could not be fetched (HTTP 403); excerpt not checked.",
+   "reviewer": "Angelo",
+   "sources": "KRI Pattimura Intercepts Illegal Ship in Natuna Waters — Tempo 2015-04-24\nhttps://en.tempo.co/amp/660483/kri-pattimura-intercepts-illegal-ship-in-natuna-waters",
+   "pull_request": 144,
+   "new_issues": [
+    "fisheries"
+   ],
+   "suggested_type": "coercive",
+   "location_precision": "subregion",
+   "subregion": "10 Far South",
+   "fldWsFH4vyPE1xjxg": "2026-11-27T20:19:05.000Z",
+   "new_type": "coercive",
+   "event_id": "ev-9ae34ee2ae",
+   "run_id": "GAPS-20261124",
+   "new_subregions": [
+    "10 Far South"
+   ],
+   "note": "continuation of ev-561125aa98",
+   "suggested_dyads": [
+    "IV"
+   ],
+   "summary": "The warship KRI Pattimura 371 of the Navy's Western Fleet Command intercepted the Vietnam-flagged fishing boat KM BTH 99153 and its six crew about 30 nautical miles off Tanjung Datu Melintang, near the Indonesia-Malaysia border, in the Natuna Sea, on Wednesday 22 April 2015.",
+   "dataset_status": "In review",
+   "date_precision": "day",
+   "date_start": "2015-04-22",
+   "presort": "continuation of ev-561125aa98 (a candidate, provisional) — KRI Pattimura intercepting a Vietnamese boat in the Natuna Sea continues the 2014 naval seizures of Vietnamese boats (KRI Imam Bonjol, ev-561125aa98, ID-2010-2015) — continuation (provisional on 2014). [claude-code/opus]",
+   "decision": "reject",
+   "fldxtFtzSLOFoALEB": "✓",
+   "suggested_issues": [
+    "fisheries"
+   ],
+   "suggested_domains": [
+    "physical"
+   ],
+   "claimant": "ID",
+   "new_domains": [
+    "physical"
    ]
   },
   {
@@ -338,6 +1101,53 @@
    ]
   },
   {
+   "airtable_id": "recKtmuq3ermyqJqQ",
+   "archived_on": "2026-11-30",
+   "actors": "Indonesian Navy (Posmat Satkamla TNI AL Tanjungberakit; Pos AL Teluk Merbau)",
+   "suggestion_reasoning": "Naval detention of Vietnamese crews harvesting marine resources at the southern edge of the SCS off Bintan; reads as resource enforcement rather than immigration, but location is marginal to the SCS (register line 778). [confidence: medium]",
+   "date_end": "2013-02-08",
+   "new_dyads": "IV",
+   "excerpt": "Anggota TNI AL mengamankan dua kapal ikan yang mencurigakan di Perairan Tanjungberakit, Bintan, Jumat (8/2).",
+   "fldDaG8ZsjVVmdNQt": "2026-11-24T20:30:17.000Z",
+   "location_name": "Perairan Tanjungberakit, Bintan (01 12 31 LU, 104 32 48 LT)",
+   "run": [
+    "GAPS-20261124"
+   ],
+   "reviewer": "Angelo",
+   "sources": "Diduga Angkut Akar Bahar, 17 ABK Vietnam Diamankan — JPNN 2013-02-09\nhttps://www.jpnn.com/news/diduga-angkut-akar-bahar-17-abk-vietnam-diamankan",
+   "pull_request": 144,
+   "new_issues": [
+    "fisheries"
+   ],
+   "suggested_type": "coercive",
+   "location_precision": "feature",
+   "fldWsFH4vyPE1xjxg": "2026-11-27T19:52:53.000Z",
+   "new_type": "coercive",
+   "event_id": "ev-af76032718",
+   "run_id": "GAPS-20261124",
+   "note": "continuation of ev-f3324a9adb ",
+   "suggested_dyads": [
+    "IV"
+   ],
+   "summary": "Navy personnel of the Satkamla observation post at Tanjungberakit detained two suspicious fishing boats with 17 Vietnamese crew in the waters off Tanjungberakit, Bintan, on Friday 8 February 2013, suspecting them of diving for black coral (akar bahar).",
+   "dataset_status": "In review",
+   "date_precision": "day",
+   "date_start": "2013-02-08",
+   "presort": "continuation of ev-f3324a9adb (a candidate, provisional) — The Navy detaining two Vietnamese boats off Tanjungberakit, Bintan, continues the 2012 seizures of Vietnamese boats in the same waters (ev-f3324a9adb, ID-2010-2015) — continuation (provisional on 2012). [claude-code/opus]",
+   "decision": "reject",
+   "fldxtFtzSLOFoALEB": "✓",
+   "suggested_issues": [
+    "fisheries"
+   ],
+   "suggested_domains": [
+    "physical"
+   ],
+   "claimant": "ID",
+   "new_domains": [
+    "physical"
+   ]
+  },
+  {
    "airtable_id": "recU5TwdPAqcwdqyy",
    "archived_on": "2026-11-27",
    "actors": "SapuraOMV Upstream; Petronas; Shell",
@@ -385,6 +1195,61 @@
     "physical"
    ],
    "claimant": "MY",
+   "new_domains": [
+    "physical"
+   ]
+  },
+  {
+   "airtable_id": "reco85EwUIFytnF3R",
+   "archived_on": "2026-11-30",
+   "actors": "TNI AL; Koarmada I; KRI Sultan Iskandar Muda-367; CN-235 maritime patrol aircraft",
+   "suggestion_reasoning": "A naval deployment explicitly in response to Chinese warships in the EEZ asserts Indonesian jurisdiction by presence (shadowing, no expulsion). Single minor outlet, commander unnamed and no incident day given, so low confidence. [confidence: low]",
+   "date_end": "2026-08-31",
+   "new_dyads": "IC",
+   "excerpt": "KRI Sultan Iskandar Muda-367 dan pesawat patroli CN-235 telah diterjunkan",
+   "fldDaG8ZsjVVmdNQt": "2026-11-24T20:32:18.000Z",
+   "flags": [
+    "Date approximate",
+    "Low confidence"
+   ],
+   "location_name": "North Natuna Sea, Indonesian EEZ",
+   "run": [
+    "GAPS-20261124"
+   ],
+   "reviewer": "Angelo",
+   "sources": "TNI AL Pantau Ketat Tiga Kapal Perang China di Laut Natuna — Radar Faktual 2026-08-07\nhttps://radar-faktual.id/berita/tni-al-pantau-ketat-tiga-kapal-perang-china-di-laut-natuna",
+   "pull_request": 144,
+   "new_issues": [
+    "military"
+   ],
+   "suggested_type": "demonstrative",
+   "location_precision": "subregion",
+   "subregion": "10 Far South",
+   "fldWsFH4vyPE1xjxg": "2026-11-27T21:20:17.000Z",
+   "new_type": "demonstrative",
+   "event_id": "ev-b96e98c70b",
+   "run_id": "GAPS-20261124",
+   "new_subregions": [
+    "10 Far South"
+   ],
+   "note": "continuation of ev-dd4f9413bc",
+   "suggested_dyads": [
+    "IC"
+   ],
+   "summary": "The Indonesian Navy was reported on 7 August 2026 to have stepped up surveillance in the North Natuna Sea, deploying the frigate KRI Sultan Iskandar Muda-367 and a CN-235 patrol aircraft to track three Chinese warships in Indonesia's EEZ in real time; the Fleet Command I commander said the ships had stopped and carried out activities rather than transiting.",
+   "dataset_status": "In review",
+   "date_precision": "month",
+   "date_start": "2026-08-01",
+   "presort": "continuation of ev-dd4f9413bc (a candidate, provisional) — Stepped-up naval surveillance tracking three Chinese warships continues the 2025 response to Chinese ships in the North Natuna Sea (ev-dd4f9413bc in this run) — continuation (provisional on 2025). [claude-code/opus]",
+   "decision": "reject",
+   "fldxtFtzSLOFoALEB": "✓",
+   "suggested_issues": [
+    "military"
+   ],
+   "suggested_domains": [
+    "physical"
+   ],
+   "claimant": "ID",
    "new_domains": [
     "physical"
    ]
@@ -445,6 +1310,122 @@
    "claimant": "MY",
    "new_domains": [
     "domestic"
+   ]
+  },
+  {
+   "airtable_id": "recvEF0ZHlpyQeaUk",
+   "archived_on": "2026-11-30",
+   "actors": "Bakamla RI, KN Marore-322",
+   "suggestion_reasoning": "Expelling a foreign coast-guard ship from waters China claims is enforcement of Indonesia's claim through physical interference. Single minor outlet, no Bakamla release found and no incident date, so low confidence. [confidence: low]",
+   "date_end": "2025-05-31",
+   "new_dyads": "IC",
+   "excerpt": "Kami bertindak tegas sesuai dengan hukum nasional dan internasional",
+   "fldDaG8ZsjVVmdNQt": "2026-11-24T20:33:41.000Z",
+   "flags": [
+    "Date approximate",
+    "Low confidence"
+   ],
+   "location_name": "North Natuna Sea, Indonesian EEZ",
+   "run": [
+    "GAPS-20261124"
+   ],
+   "reviewer": "Angelo",
+   "sources": "Kembali Terjadi, Bakamla Usir Kapal China di Laut Natuna Utara — Fakta Maluku 2025-05-06\nhttps://faktamaluku.org/kembali-terjadi-bakamla-usir-kapal-china-di-laut-natuna-utara/",
+   "pull_request": 144,
+   "new_issues": [
+    "military",
+    "administrative"
+   ],
+   "suggested_type": "coercive",
+   "location_precision": "subregion",
+   "subregion": "10 Far South",
+   "fldWsFH4vyPE1xjxg": "2026-11-27T21:15:28.000Z",
+   "new_type": "coercive",
+   "event_id": "ev-dd4f9413bc",
+   "run_id": "GAPS-20261124",
+   "new_subregions": [
+    "10 Far South"
+   ],
+   "note": "continuation of ev-172c2ceb83 ",
+   "suggested_dyads": [
+    "IC"
+   ],
+   "summary": "Bakamla's patrol ship KN Marore-322 was reported (6 May 2025) to have driven the China Coast Guard ship 5901 out of Indonesia's EEZ in the North Natuna Sea using radio warnings and manoeuvres; its commander, Lt. Col. (Bakamla) Yuhanes Antara, said Bakamla acted firmly under national and international law.",
+   "dataset_status": "In review",
+   "date_precision": "month",
+   "date_start": "2025-05-01",
+   "presort": "continuation of ev-172c2ceb83 (a candidate, provisional) — Bakamla driving CCG 5901 out with radio warnings and manoeuvres repeats the 2024 shadowing-out of CCG 5402 (ev-172c2ceb83, ID-2021-2026) — continuation (provisional on 2024). It is the Indonesian side of the incident in ev-8db7aac8ea. [claude-code/opus]",
+   "decision": "reject",
+   "fldxtFtzSLOFoALEB": "✓",
+   "suggested_issues": [
+    "military",
+    "administrative"
+   ],
+   "suggested_domains": [
+    "physical"
+   ],
+   "claimant": "ID",
+   "new_domains": [
+    "physical"
+   ]
+  },
+  {
+   "airtable_id": "recGhGYDabZfaOITB",
+   "archived_on": "2026-11-30",
+   "actors": "TNI AL (navy chief, unnamed); CCG 5901",
+   "possible_duplicate_of": "ev-b96e98c70b",
+   "suggestion_reasoning": "A military monitoring deployment tied explicitly to a CCG ship in Indonesian waters. Caution: the only source is a November 2026 commentary, and the details (CCG 5901, warship plus patrol aircraft plus drone, 'no suspicious activity') closely match the January 2023 episode, so the date may be wrong; low confidence. [confidence: low]",
+   "date_end": "2026-09-30",
+   "new_dyads": "IC",
+   "excerpt": "pada September 2026 ketika Indonesia mengerahkan kapal perang",
+   "fldDaG8ZsjVVmdNQt": "2026-11-24T20:33:31.000Z",
+   "flags": [
+    "Possible duplicate",
+    "Date approximate",
+    "Low confidence"
+   ],
+   "location_name": "North Natuna Sea",
+   "run": [
+    "GAPS-20261124"
+   ],
+   "machine_note": "Possible duplicate of ev-b96e98c70b.",
+   "reviewer": "Angelo",
+   "sources": "Natuna, Jalur Laut Strategis, dan Ujian Otonomi Indonesia di Tengah Rivalitas Kekuatan Global — Indo Maritim 2026-11-08\nhttps://www.indomaritim.com/2026/11/08/natuna-jalur-laut-strategis-dan-ujian-otonomi-indonesia-di-tengah-rivalitas-kekuatan-global/",
+   "pull_request": 144,
+   "new_issues": [
+    "military"
+   ],
+   "suggested_type": "demonstrative",
+   "location_precision": "subregion",
+   "subregion": "10 Far South",
+   "fldWsFH4vyPE1xjxg": "2026-11-27T21:20:40.000Z",
+   "new_type": "demonstrative",
+   "event_id": "ev-e346d69a81",
+   "run_id": "GAPS-20261124",
+   "new_subregions": [
+    "10 Far South"
+   ],
+   "note": "continuation of ev-dd4f9413bc ",
+   "suggested_dyads": [
+    "IC"
+   ],
+   "duplicate_of": "ev-b96e98c70b",
+   "summary": "In September 2026 Indonesia deployed warships, maritime patrol aircraft and drones to monitor the China Coast Guard ship CCG 5901 in the North Natuna Sea; the navy chief said the ship was doing nothing suspicious but its presence still required monitoring.",
+   "dataset_status": "In review",
+   "date_precision": "month",
+   "date_start": "2026-09-01",
+   "presort": "continuation of ev-dd4f9413bc (a candidate, provisional) — Monitoring CCG 5901 with warships, aircraft and drones continues the 2025 response (ev-dd4f9413bc in this run) — continuation (provisional on 2025). It is a separate month's report, not a duplicate of ev-b96e98c70b. [claude-code/opus]",
+   "decision": "reject",
+   "fldxtFtzSLOFoALEB": "✓",
+   "suggested_issues": [
+    "military"
+   ],
+   "suggested_domains": [
+    "physical"
+   ],
+   "claimant": "ID",
+   "new_domains": [
+    "physical"
    ]
   },
   {
