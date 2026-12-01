@@ -1,9 +1,24 @@
 {
  "decisions": [
   {
-   "event_id": "ev-882ee918e9",
+   "event_id": "ev-39c8780a10",
    "action": "reject",
-   "note": "Already coded"
+   "note": "continuation of ev-f2a7a0758f"
+  },
+  {
+   "event_id": "ev-848d969c25",
+   "action": "reject",
+   "note": "continuation of ev-1647520548"
+  },
+  {
+   "event_id": "ev-9692a591d1",
+   "action": "reject",
+   "note": "continuation of ev-662ba989f5"
+  },
+  {
+   "event_id": "ev-a6cf48d0c6",
+   "action": "reject",
+   "note": "continuation of ev-77b669121f"
   }
  ],
  "reviewer": "Angelo"
