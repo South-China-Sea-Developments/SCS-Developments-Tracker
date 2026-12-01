@@ -1,0 +1,288 @@
+{
+ "decisions": [
+  {
+   "event_id": "ev-06c5a9367e",
+   "action": "new_move",
+   "note": "",
+   "new_move": {
+    "type": "declarative",
+    "intensification_criterion": "novelty",
+    "year": "",
+    "ongoing_through": "",
+    "dyads": [
+     "RP"
+    ],
+    "domains": [
+     "diplomatic"
+    ],
+    "issues": [
+     "politics",
+     "military"
+    ],
+    "subregions": [
+     "5"
+    ],
+    "description": ""
+   }
+  },
+  {
+   "event_id": "ev-21e8304a9d",
+   "action": "reject",
+   "note": "Routine behaviour - the gap in 1973 is more likely a source gap"
+  },
+  {
+   "event_id": "ev-42a9f03f0f",
+   "action": "reject",
+   "note": "continuation of ev-fc74ad4d38"
+  },
+  {
+   "event_id": "ev-4b2e001dec",
+   "action": "new_move",
+   "note": "",
+   "new_move": {
+    "type": "demonstrative",
+    "intensification_criterion": "novelty",
+    "year": "",
+    "ongoing_through": "",
+    "dyads": [
+     "RC"
+    ],
+    "domains": [
+     "domestic"
+    ],
+    "issues": [
+     "administrative"
+    ],
+    "subregions": [
+     "4"
+    ],
+    "description": ""
+   }
+  },
+  {
+   "event_id": "ev-5b6570a550",
+   "action": "merge",
+   "note": "",
+   "move_of_event": "ev-fc74ad4d38"
+  },
+  {
+   "event_id": "ev-5e304e4673",
+   "action": "reject",
+   "note": "continuation of ev-fc74ad4d38"
+  },
+  {
+   "event_id": "ev-6fb31e7f6a",
+   "action": "reject",
+   "note": "continuation of ev-907159dbc4"
+  },
+  {
+   "event_id": "ev-7ab7550369",
+   "action": "reject",
+   "note": "Unclear dating and probably routine statement"
+  },
+  {
+   "event_id": "ev-8b2b5389fd",
+   "action": "reject",
+   "note": "continuation of ev-d55ce9b4cc"
+  },
+  {
+   "event_id": "ev-907159dbc4",
+   "action": "merge",
+   "note": "",
+   "move_of_event": "ev-a3b1a78dee"
+  },
+  {
+   "event_id": "ev-9a9ad21bd5",
+   "action": "reject",
+   "note": "continuation of ev-21e8304a9d"
+  },
+  {
+   "event_id": "ev-9aac2dceda",
+   "action": "reject",
+   "note": "Outside the SCS, more of a Taiwan Strait and ECS statute"
+  },
+  {
+   "event_id": "ev-9e60a35763",
+   "action": "reject",
+   "note": "continuation of ev-d55ce9b4cc"
+  },
+  {
+   "event_id": "ev-a3b1a78dee",
+   "action": "new_move",
+   "note": "",
+   "new_move": {
+    "type": "declarative",
+    "intensification_criterion": "novelty",
+    "year": "",
+    "ongoing_through": "",
+    "dyads": [
+     "RA"
+    ],
+    "domains": [
+     "diplomatic"
+    ],
+    "issues": [
+     "politics"
+    ],
+    "subregions": [
+     "4"
+    ],
+    "description": ""
+   }
+  },
+  {
+   "event_id": "ev-ae2fb3fb40",
+   "action": "new_move",
+   "note": "",
+   "new_move": {
+    "type": "demonstrative",
+    "intensification_criterion": "novelty",
+    "year": "",
+    "ongoing_through": "",
+    "dyads": [
+     "RC"
+    ],
+    "domains": [
+     "physical",
+     "domestic"
+    ],
+    "issues": [
+     "military"
+    ],
+    "subregions": [
+     "4"
+    ],
+    "description": ""
+   }
+  },
+  {
+   "event_id": "ev-b6606d2062",
+   "action": "new_move",
+   "note": "",
+   "new_move": {
+    "type": "demonstrative",
+    "intensification_criterion": "novelty",
+    "year": "",
+    "ongoing_through": "",
+    "dyads": [
+     "RA"
+    ],
+    "domains": [
+     "physical"
+    ],
+    "issues": [
+     "administrative"
+    ],
+    "subregions": [
+     "5"
+    ],
+    "description": ""
+   }
+  },
+  {
+   "event_id": "ev-c4a06ec943",
+   "action": "merge",
+   "note": "",
+   "move_of_event": "ev-fc74ad4d38"
+  },
+  {
+   "event_id": "ev-d55ce9b4cc",
+   "action": "reject",
+   "note": "continuation of ev-a3b1a78dee"
+  },
+  {
+   "event_id": "ev-ea7a173eee",
+   "action": "new_move",
+   "note": "",
+   "new_move": {
+    "type": "declarative",
+    "intensification_criterion": "novelty",
+    "year": "",
+    "ongoing_through": "",
+    "dyads": [
+     "RA"
+    ],
+    "domains": [
+     "domestic"
+    ],
+    "issues": [
+     "administrative",
+     "fisheries",
+     "energy"
+    ],
+    "subregions": [
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8",
+     "9",
+     "10"
+    ],
+    "description": ""
+   }
+  },
+  {
+   "event_id": "ev-f8087d66e1",
+   "action": "merge",
+   "note": "",
+   "move_of_event": "ev-fc74ad4d38"
+  },
+  {
+   "event_id": "ev-fc74ad4d38",
+   "action": "new_move",
+   "note": "",
+   "new_move": {
+    "type": "declarative",
+    "intensification_criterion": "novelty",
+    "year": "",
+    "ongoing_through": "",
+    "dyads": [
+     "RV",
+     "RP"
+    ],
+    "domains": [
+     "diplomatic"
+    ],
+    "issues": [
+     "politics"
+    ],
+    "subregions": [
+     "2",
+     "5",
+     "6",
+     "7",
+     "8"
+    ],
+    "description": ""
+   }
+  },
+  {
+   "event_id": "ev-fd8b5b448d",
+   "action": "new_move",
+   "note": "",
+   "new_move": {
+    "type": "coercive",
+    "intensification_criterion": "novelty",
+    "year": "",
+    "ongoing_through": "",
+    "dyads": [
+     "RP"
+    ],
+    "domains": [
+     "physical"
+    ],
+    "issues": [
+     "military"
+    ],
+    "subregions": [
+     "5"
+    ],
+    "description": ""
+   }
+  }
+ ],
+ "reviewer": "Angelo"
+}

@@ -1,0 +1,1856 @@
+{
+ "run_id": "TW-1990s",
+ "exported_on": "2026-12-01",
+ "records": [
+  {
+   "airtable_id": "recCXPUr6lotHXfw5",
+   "archived_on": "2026-12-01",
+   "actors": "Combined Logistics Command (聯勤總司令部), ROC armed forces",
+   "suggestion_reasoning": "A state survey establishing a geodetic control point on a held feature is unilateral administration supporting construction; demonstrative, low salience. The Coast Guard's description of the monument is the only source; it is a PDF, so the excerpt cannot be machine-checked. The PRC is the only other claimant to the Pratas. [confidence: medium]",
+   "date_end": "1991-11-30",
+   "new_dyads": "RC",
+   "excerpt": "此碑為聯勤總司令羅上將於民國 80 年 11 月進行整建美化工 程，利用衛星定位測量與重力測量之技術，設置基準點",
+   "fldDaG8ZsjVVmdNQt": "2026-11-17T15:11:22.000Z",
+   "flags": [
+    "Excerpt not checked",
+    "Date approximate"
+   ],
+   "location_name": "Pratas Islands",
+   "run": [
+    "TW-1990s"
+   ],
+   "machine_note": "Source is application/pdf; excerpt not checked. Source's wording for the place: “Dongsha (Pratas) Island”.",
+   "reviewer": "Angelo",
+   "sources": "轄區特色-東沙 (Dongsha: features of the jurisdiction), 東沙基準點 — Coast Guard Administration, Republic of China (海巡署東南沙分署)\nhttps://www.cga.gov.tw/GipOpen/wSite/public/Attachment/f1386835858418.pdf",
+   "pull_request": 80,
+   "new_issues": [
+    "military",
+    "administrative"
+   ],
+   "suggested_type": "demonstrative",
+   "location_precision": "unknown",
+   "fldWsFH4vyPE1xjxg": "2026-11-30T22:31:52.000Z",
+   "new_type": "demonstrative",
+   "event_id": "ev-01399e569c",
+   "run_id": "TW-1990s",
+   "new_subregions": [
+    "4 Central-East"
+   ],
+   "suggested_dyads": [
+    "RC"
+   ],
+   "summary": "In November 1991 the Combined Logistics Command under its commander General Lo set up a geodetic datum point on Dongsha (Pratas) Island, using satellite positioning and gravity surveys, as the reference for military and economic construction surveys on the island.",
+   "dataset_status": "In review",
+   "date_precision": "month",
+   "date_start": "1991-11-01",
+   "presort": "new move (novelty) — A military geodetic datum survey on Pratas for construction surveys is a new kind of state activity on the feature, against 1990's Taiping administrative committee ev-9ae176e838 and stele ev-52c1d45738; low salience. [claude-code/opus]",
+   "decision": "new_move",
+   "new_criterion": "novelty",
+   "fldxtFtzSLOFoALEB": "✓",
+   "suggested_issues": [
+    "military",
+    "administrative"
+   ],
+   "suggested_domains": [
+    "physical"
+   ],
+   "claimant": "TW",
+   "new_domains": [
+    "physical"
+   ]
+  },
+  {
+   "airtable_id": "recsKhLHGlwnnQI4o",
+   "archived_on": "2026-12-01",
+   "actors": "Executive Yuan (draft Territorial Sea and EEZ bills)",
+   "suggestion_reasoning": "Cabinet approval of draft maritime-zone legislation covering the Spratlys is a legislative assertion; declarative, and it drew Vietnamese and Philippine reactions. The report (Philippine Daily Inquirer, 4 June 1992) says 'last week', so the day is not known. The reported fortification of Itu Aba is not otherwise confirmed. [confidence: medium]",
+   "date_end": "1992-05-31",
+   "new_dyads": "RV RP",
+   "excerpt": "Last week, the Taipei government approved a bill declaring a 200-nautical-mile economic zone by another 12 nautical miles its territorial waters, including those in the Spratlys.",
+   "fldDaG8ZsjVVmdNQt": "2026-11-17T15:11:22.000Z",
+   "flags": [
+    "Date approximate"
+   ],
+   "location_name": "Spratly Islands; Taiping Island",
+   "run": [
+    "TW-1990s"
+   ],
+   "machine_note": "Source's wording for the place: “Spratly Islands; Itu Aba”.\nSub-regions suggested: 5 Spratly NW (Taiping Island).",
+   "reviewer": "Angelo",
+   "sources": "FBIS Daily Report: East Asia, No. 108, 4 June 1992 ('Indonesia To Host Spratly Islands Talks in Jul', Philippine Daily Inquirer 4 Jun 92) — Foreign Broadcast Information Service (via Internet Archive) 1992-06-04\nhttps://archive.org/download/micro_IA1176901_0682/micro_IA1176901_0682_djvu.txt",
+   "pull_request": 80,
+   "new_issues": [
+    "administrative",
+    "politics"
+   ],
+   "suggested_type": "declarative",
+   "location_precision": "unknown",
+   "subregion": "5 Spratly NW",
+   "fldWsFH4vyPE1xjxg": "2026-11-30T22:32:45.000Z",
+   "new_type": "declarative",
+   "event_id": "ev-02d67c1211",
+   "run_id": "TW-1990s",
+   "new_subregions": [
+    "5 Spratly NW"
+   ],
+   "suggested_dyads": [
+    "RV",
+    "RP"
+   ],
+   "summary": "In late May 1992 the Taipei government approved a bill declaring a 12-nautical-mile territorial sea and a 200-nautical-mile exclusive economic zone that would include waters in the Spratlys; Vietnam protested and the Philippine foreign office, reacting also to reports that Taiwan was fortifying its defences on Itu Aba, asked its Taipei office to raise the matter.",
+   "dataset_status": "In review",
+   "date_precision": "month",
+   "date_start": "1992-05-01",
+   "presort": "new move (novelty) — Cabinet approval of 12-nm territorial sea and 200-nm EEZ bills covering Spratly waters is a legislative step beyond 1991's verbal historic-waters statement ev-898c54618e; lead of the 1992 maritime-jurisdiction move. Vietnam and the Philippines reacted. (group TW1992-maritime-zones) [claude-code/opus]",
+   "decision": "new_move",
+   "new_criterion": "novelty",
+   "fldxtFtzSLOFoALEB": "✓",
+   "suggested_issues": [
+    "administrative",
+    "politics"
+   ],
+   "suggested_domains": [
+    "domestic",
+    "diplomatic"
+   ],
+   "claimant": "TW",
+   "new_domains": [
+    "domestic",
+    "diplomatic"
+   ]
+  },
+  {
+   "airtable_id": "recoQ03BotwyI8HZz",
+   "archived_on": "2026-12-01",
+   "actors": "Executive Yuan; Ministry of the Interior (South China Sea Task Force)",
+   "suggestion_reasoning": "Creating a standing cabinet body to manage the claim is an institutional (administrative) step; coded declarative as a policy act without physical action. PCA Annex 910 instead records a reorganisation of the 'Nansha Group' by the Ministry of the Interior on 12 June 1992; the Control Yuan date of Executive Yuan approval is used; Dzurek (citing the Straits Times, 30 Nov 1992) records a public announcement of the task force in November 1992. Sources are PDFs, excerpts not machine-checkable. [confidence: high]",
+   "date_end": "1992-08-05",
+   "new_dyads": "RA",
+   "excerpt": "行政院為維護我國南海諸島、南海水域之權益 及和帄開發、管理，81 年 8 月 5 日核定於內政 部設置跨部會之「南海小組」\n\nOn 12 June 1992, the Ministry of the Interior undertook the reorganization of the Nansha Group.\n\nIn November Taiwanese officials said that Taiwan would set up a task force to deal with the Spratly dispute.",
+   "fldDaG8ZsjVVmdNQt": "2026-11-17T15:11:22.000Z",
+   "flags": [
+    "Excerpt not checked"
+   ],
+   "location_name": "South China Sea",
+   "run": [
+    "TW-1990s"
+   ],
+   "machine_note": "Source is application/pdf; excerpt not checked.\n\n[Excerpt re-check 2026-11-24] Confirmed on https://cybsbox.cy.gov.tw/CYBSBoxSSL/edoc/download/38766.",
+   "reviewer": "Angelo",
+   "sources": "監察院調查報告（節略版）：南海諸群島主權競合與太平島護土任務 (Control Yuan investigation report on South China Sea sovereignty and Taiping Island defence) — Control Yuan, Republic of China (監察院)\nhttps://cybsbox.cy.gov.tw/CYBSBoxSSL/edoc/download/38766\nAnnex 910: ROC Coast Guard Administration, 'Historical Background' (English translation), in The Philippines' Written Responses on Itu Aba, Annexes 893-913 — Permanent Court of Arbitration, South China Sea Arbitration (PCA Case 2013-19) 2016-04-25\nhttps://files.pca-cpa.org/pcadocs/The%20Philippines'%20Written%20Responses%20on%20Itu%20Aba%20(25%20April%202016)%20(Annexes%20893-913).pdf\nDaniel J. Dzurek, 'The Spratly Islands Dispute: Who's On First?', IBRU Maritime Briefing 2(1), 1996 — International Boundaries Research Unit, Durham University 1996-01-01\nhttps://dur.ac.uk/media/durham-university/research-/research-centres/ibru-centre-for-borders-research/maps-and-databases/publications-database/Maritime-Briefings-(Vol.-2-no.-1).pdf",
+   "pull_request": 80,
+   "new_issues": [
+    "administrative",
+    "politics"
+   ],
+   "suggested_type": "declarative",
+   "location_precision": "feature",
+   "fldWsFH4vyPE1xjxg": "2026-11-30T22:33:28.000Z",
+   "new_type": "declarative",
+   "event_id": "ev-1860b8c161",
+   "run_id": "TW-1990s",
+   "new_subregions": [
+    "2 Paracels",
+    "3 Central-West",
+    "4 Central-East",
+    "5 Spratly NW",
+    "6 Spratly NE",
+    "7 Spratly SE",
+    "8 Spratly SW",
+    "9 Nam Con Son",
+    "10 Far South"
+   ],
+   "note": "Is an administrative agreement and due to thin data for this time period, it was approved",
+   "suggested_dyads": [
+    "RA"
+   ],
+   "summary": "On 5 August 1992 the Executive Yuan approved the creation within the Ministry of the Interior of an inter-ministerial South China Sea Task Force (南海小組), chaired by the Interior Minister with vice-ministers of foreign affairs, defence and other ministries and the Mayor of Kaohsiung, to study the internal, diplomatic, security, resource and other aspects of the South China Sea islands and waters and propose policy.",
+   "dataset_status": "In review",
+   "date_precision": "day",
+   "date_start": "1992-08-05",
+   "presort": "new move (novelty) — A standing inter-ministerial South China Sea Task Force is a new administrative arrangement for managing the claim, nothing comparable in 1991 (ev-8c8bcba4df was a one-off conference); distinct from the maritime-zone bills ev-02d67c1211. [claude-code/opus]",
+   "decision": "new_move",
+   "new_criterion": "novelty",
+   "fldxtFtzSLOFoALEB": "✓",
+   "suggested_issues": [
+    "administrative",
+    "politics"
+   ],
+   "suggested_domains": [
+    "domestic"
+   ],
+   "claimant": "TW",
+   "new_domains": [
+    "domestic"
+   ]
+  },
+  {
+   "airtable_id": "recQuOfj3c5MhByEO",
+   "archived_on": "2026-12-01",
+   "actors": "Ministry of the Interior / Executive Yuan (government-sponsored conference)",
+   "suggestion_reasoning": "The conference itself is low-salience, but it launched preparations for more frequent Spratly patrols; coded declarative (policy decision). Sun calls it a government-sponsored seminar in September 1993; the Control Yuan dates the 'international conference on South China Sea issues' to 6-7 September 1993 (PCA Annex 900 gives 6-7 September 1994, which conflicts with its own April 1994 survey that the meeting had commissioned). Sources are PDFs, excerpts not machine-checkable. [confidence: medium]",
+   "date_end": "1993-09-07",
+   "new_dyads": "RA",
+   "excerpt": "At a government-sponsored seminar on the South China Sea held in Taipei in September 1993, a proposal to enhance the ROC’s\n\n82 年 9 月 6、7 日召 開「南海問題國際研討會」",
+   "fldDaG8ZsjVVmdNQt": "2026-11-17T15:11:22.000Z",
+   "flags": [
+    "Excerpt not checked"
+   ],
+   "location_name": "South China Sea; Spratly Islands",
+   "run": [
+    "TW-1990s"
+   ],
+   "machine_note": "Source is application/pdf; excerpt not checked.\n\n[Excerpt re-check 2026-11-24] Confirmed on https://cybsbox.cy.gov.tw/CYBSBoxSSL/edoc/download/38766.",
+   "reviewer": "Angelo",
+   "sources": "Kuan-Ming Sun, 'The Republic of China's Policy Toward the South China Sea: A Review', Issues & Studies 32(3), March 1996, pp. 40-54 — Institute of International Relations, National Chengchi University (NCCU repository) 1996-03-01\nhttps://ah.lib.nccu.edu.tw/bitstream/140.119/102097/1/32(3)-40-54.pdf\n監察院調查報告（節略版）：南海諸群島主權競合與太平島護土任務 (Control Yuan investigation report on South China Sea sovereignty and Taiping Island defence) — Control Yuan, Republic of China (監察院)\nhttps://cybsbox.cy.gov.tw/CYBSBoxSSL/edoc/download/38766",
+   "pull_request": 80,
+   "new_issues": [
+    "military",
+    "politics"
+   ],
+   "suggested_type": "declarative",
+   "location_precision": "unknown",
+   "fldWsFH4vyPE1xjxg": "2026-11-30T22:42:23.000Z",
+   "new_type": "declarative",
+   "event_id": "ev-19a89a8cdd",
+   "run_id": "TW-1990s",
+   "suggested_dyads": [
+    "RA"
+   ],
+   "summary": "On 6-7 September 1993, under the South China Sea Policy Guidelines' implementation plan, the government held a South China Sea issues conference in Taipei at which a proposal to enhance the ROC's military and civilian presence in the region was submitted, after which preparations began to increase sea patrols in the Spratlys.",
+   "dataset_status": "In review",
+   "date_precision": "day",
+   "date_start": "1993-09-06",
+   "merge_into_candidate": "ev-ca42aa19a0 ",
+   "presort": "same move as ev-ca42aa19a0 — The September conference held under the guidelines' implementation plan, proposing more presence and patrols, belongs with ev-ca42aa19a0; a decision, not behaviour, so a coder may reject it and code the patrols when they appear. (group TW1993-policy-guidelines) [claude-code/opus]",
+   "decision": "merge",
+   "fldxtFtzSLOFoALEB": "✓",
+   "suggested_issues": [
+    "military",
+    "politics"
+   ],
+   "suggested_domains": [
+    "domestic"
+   ],
+   "claimant": "TW",
+   "new_domains": [
+    "domestic"
+   ]
+  },
+  {
+   "airtable_id": "recu5f1WzVjXXYTJT",
+   "archived_on": "2026-12-01",
+   "actors": "Ministry of the Interior (Minister Wu Poh-hsiung); Seventh Peace Preservation Police Corps; Academia Sinica Institute of History and Philology (Chen Chung-yu)",
+   "lat": 10.375,
+   "suggestion_reasoning": "Installing a state commemorative mural and conducting ministry-commissioned archaeology on a disputed feature are unilateral symbolic and administrative acts; demonstrative, low salience. The Coast Guard dates the mural to 1994 (when it was commissioned); the Control Yuan's table dates the acceptance. Sources are PDFs, excerpts not machine-checkable. [confidence: medium]",
+   "date_end": "1995-04-06",
+   "new_dyads": "RA",
+   "excerpt": "理南海考古工作之中研院歷 史所陳教授仲玉於4月6日代 為驗收\n\n民國 83 年時任內政部長吳伯雄先生所設立，繪述太平及中 業二艦接收南沙群島情形",
+   "fldDaG8ZsjVVmdNQt": "2026-11-17T15:14:05.000Z",
+   "flags": [
+    "Excerpt not checked"
+   ],
+   "location_name": "Taiping Island",
+   "run": [
+    "TW-1990s"
+   ],
+   "machine_note": "Source is application/pdf; excerpt not checked. Source's wording for the place: “Taiping Island (Itu Aba)”.\n\n[Excerpt re-check 2026-11-24] Confirmed on https://cybsbox.cy.gov.tw/CYBSBoxSSL/edoc/download/38766.",
+   "reviewer": "Angelo",
+   "sources": "監察院調查報告（節略版）：南海諸群島主權競合與太平島護土任務 (Control Yuan investigation report on South China Sea sovereignty and Taiping Island defence) — Control Yuan, Republic of China (監察院)\nhttps://cybsbox.cy.gov.tw/CYBSBoxSSL/edoc/download/38766\n轄區特色-南沙 (Nansha: features of the jurisdiction), 收復南沙太平島紀念史畫 — Coast Guard Administration, Republic of China (海巡署東南沙分署)\nhttps://www.cga.gov.tw/GipOpen/wSite/public/Attachment/f1386835266360.pdf",
+   "pull_request": 80,
+   "new_issues": [
+    "administrative"
+   ],
+   "suggested_type": "demonstrative",
+   "location_precision": "feature",
+   "subregion": "5 Spratly NW",
+   "fldWsFH4vyPE1xjxg": "2026-11-30T22:48:33.000Z",
+   "new_type": "demonstrative",
+   "event_id": "ev-1fbc55f7ff",
+   "run_id": "TW-1990s",
+   "new_subregions": [
+    "5 Spratly NW"
+   ],
+   "suggested_dyads": [
+    "RA"
+   ],
+   "summary": "A memorial wall depicting the 1946 recovery of the Spratlys, commissioned in 1994 by Interior Minister Wu Poh-hsiung, was completed on Taiping Island; the commander of the Seventh Peace Preservation Police Corps, sent on 1 April 1995 to accept it, could not proceed because of the PRC-Philippine dispute, and on 6 April Professor Chen Chung-yu of Academia Sinica, commissioned by the Ministry of the Interior for archaeological work in the South China Sea, accepted it on the ministry's behalf.",
+   "dataset_status": "In review",
+   "date_precision": "day",
+   "date_start": "1995-04-01",
+   "presort": "new move (novelty) — A state memorial wall and ministry-commissioned archaeology on Taiping: monuments were absent in 1994 (ev-d30d956294 group), so new again; low salience, and the planned acceptance by the police patrol links it to ev-319c398726, with which a coder may merge it. [claude-code/opus]",
+   "decision": "new_move",
+   "new_criterion": "novelty",
+   "lon": 114.36667,
+   "fldxtFtzSLOFoALEB": "✓",
+   "suggested_issues": [
+    "administrative"
+   ],
+   "suggested_domains": [
+    "physical",
+    "domestic"
+   ],
+   "claimant": "TW",
+   "new_domains": [
+    "physical",
+    "domestic"
+   ]
+  },
+  {
+   "airtable_id": "recq6HNIN9lXTILDL",
+   "archived_on": "2026-12-01",
+   "actors": "ROC government (agency not named)",
+   "lat": 10.375,
+   "suggestion_reasoning": "Planning port, airfield and navigation-aid construction on a disputed feature extends the 1993 airstrip plan to a wider set of works; demonstrative (plans without works; a coder may treat it as declarative). Known only through Vietnam's reaction; the date of the Taiwanese report is not given, so the range ends on the day of the Vietnamese statement. [confidence: medium]",
+   "date_end": "1994-02-03",
+   "new_dyads": "RV",
+   "excerpt": "and that Taiwan has planned to build an airport, a seaport, and a lighthouse in area of these islands\n\nOn 3 February a Vietnam Foreign Ministry spokeswoman accused Taiwan of violating Vietnamese sovereignty by considering building an airport, port, and lighthouse on Itu Aba.",
+   "fldDaG8ZsjVVmdNQt": "2026-11-17T15:11:22.000Z",
+   "flags": [
+    "Date approximate"
+   ],
+   "location_name": "Taiping Island",
+   "run": [
+    "TW-1990s"
+   ],
+   "machine_note": "Source's wording for the place: “Itu Aba (Taiping Island)”.",
+   "reviewer": "Angelo",
+   "sources": "FBIS Daily Report: East Asia, No. 023, 3 February 1994 (Vietnamese Foreign Ministry press conference) — Foreign Broadcast Information Service (via Internet Archive) 1994-02-03\nhttps://archive.org/download/micro_IA1176901_1112/micro_IA1176901_1112_djvu.txt\nDaniel J. Dzurek, 'The Spratly Islands Dispute: Who's On First?', IBRU Maritime Briefing 2(1), 1996 — International Boundaries Research Unit, Durham University 1996-01-01\nhttps://dur.ac.uk/media/durham-university/research-/research-centres/ibru-centre-for-borders-research/maps-and-databases/publications-database/Maritime-Briefings-(Vol.-2-no.-1).pdf",
+   "pull_request": 80,
+   "new_issues": [
+    "military",
+    "administrative"
+   ],
+   "suggested_type": "demonstrative",
+   "location_precision": "feature",
+   "subregion": "5 Spratly NW",
+   "fldWsFH4vyPE1xjxg": "2026-11-30T22:42:40.000Z",
+   "new_type": "demonstrative",
+   "event_id": "ev-262ba8e3ea",
+   "run_id": "TW-1990s",
+   "new_subregions": [
+    "5 Spratly NW"
+   ],
+   "note": "continuation of ev-81e97c9e67",
+   "suggested_dyads": [
+    "RV"
+   ],
+   "summary": "By early February 1994 Taiwan was reported to be planning to build an airport, a seaport and a lighthouse on or around Itu Aba; on 3 February Vietnam's Foreign Ministry said the plans, and reported China-Taiwan cooperation in exploring the area, violated Vietnamese sovereignty.",
+   "dataset_status": "In review",
+   "date_precision": "month",
+   "date_start": "1994-01-01",
+   "presort": "continuation of ev-81e97c9e67 (a candidate, provisional) — Reported plans for an airport, seaport and lighthouse at Itu Aba carry forward the unexecuted 1993 airstrip plan ev-81e97c9e67, again known only via Vietnam; provisional. If the coder takes the added port and lighthouse as a wider plan, scope. [claude-code/opus]",
+   "decision": "reject",
+   "lon": 114.36667,
+   "fldxtFtzSLOFoALEB": "✓",
+   "suggested_issues": [
+    "military",
+    "administrative"
+   ],
+   "suggested_domains": [
+    "physical"
+   ],
+   "claimant": "TW",
+   "new_domains": [
+    "physical"
+   ]
+  },
+  {
+   "airtable_id": "recGNyAUkam3c61oI",
+   "archived_on": "2026-12-01",
+   "actors": "Ministry of Foreign Affairs (Foreign Minister)",
+   "suggestion_reasoning": "A ministerial reaffirmation of sovereignty is a verbal assertion; declarative. Known from Dzurek's 1996 chronology (citing Chang Pao-min 1991); the occasion and wording are not given. Source is a PDF, excerpt not machine-checkable. [confidence: medium]",
+   "date_end": "1990-12-29",
+   "new_dyads": "RA",
+   "excerpt": "On 29 December 1990 the ROC Foreign Minister reaffirmed its claim to the Spratly islands.",
+   "fldDaG8ZsjVVmdNQt": "2026-11-17T15:11:22.000Z",
+   "flags": [
+    "Excerpt not checked"
+   ],
+   "location_name": "Spratly Islands",
+   "run": [
+    "TW-1990s"
+   ],
+   "machine_note": "Source is application/pdf; excerpt not checked.",
+   "reviewer": "Angelo",
+   "sources": "Daniel J. Dzurek, 'The Spratly Islands Dispute: Who's On First?', IBRU Maritime Briefing 2(1), 1996 — International Boundaries Research Unit, Durham University 1996-01-01\nhttps://dur.ac.uk/media/durham-university/research-/research-centres/ibru-centre-for-borders-research/maps-and-databases/publications-database/Maritime-Briefings-(Vol.-2-no.-1).pdf",
+   "pull_request": 80,
+   "new_issues": [
+    "politics"
+   ],
+   "suggested_type": "declarative",
+   "location_precision": "unknown",
+   "fldWsFH4vyPE1xjxg": "2026-11-30T22:28:45.000Z",
+   "new_type": "declarative",
+   "event_id": "ev-285ff72e79",
+   "run_id": "TW-1990s",
+   "new_subregions": [
+    "5 Spratly NW",
+    "6 Spratly NE",
+    "7 Spratly SE",
+    "8 Spratly SW"
+   ],
+   "suggested_dyads": [
+    "RA"
+   ],
+   "summary": "On 29 December 1990 the ROC Foreign Minister reaffirmed the Republic of China's claim to the Spratly Islands.",
+   "dataset_status": "In review",
+   "date_precision": "day",
+   "date_start": "1990-12-29",
+   "presort": "new move (novelty) — A Foreign Minister's reaffirmation of the Spratly claim, against no ROC claim statement in 1989 (ev-3c246a4303, prev file, is a monument); the 1988 reassertions were absent in 1989, so it is new again. Weak: occasion and wording unknown, and a coder may fold it with the stele's reiteration (ev-52c1d45738). [claude-code/opus]",
+   "decision": "new_move",
+   "new_criterion": "novelty",
+   "fldxtFtzSLOFoALEB": "✓",
+   "suggested_issues": [
+    "politics"
+   ],
+   "suggested_domains": [
+    "diplomatic"
+   ],
+   "claimant": "TW",
+   "new_domains": [
+    "diplomatic"
+   ]
+  },
+  {
+   "airtable_id": "recSm7dFSdAkw2qw2",
+   "archived_on": "2026-12-01",
+   "actors": "Ministry of the Interior (Minister Wu Poh-hsiung)",
+   "suggestion_reasoning": "A ministerial visit to inaugurate a sovereignty monument on a held feature is a unilateral symbolic act; demonstrative. The two sources disagree on the day (30 May in the Control Yuan's table of official visits, 19 May in Hung); the Control Yuan date is used. First source is a PDF, excerpt not machine-checkable. [confidence: medium]",
+   "date_end": "1992-05-30",
+   "new_dyads": "RC",
+   "excerpt": "主持「南海屏障」國碑迴廊落 成，率勞軍團勞軍\n\nA national monument and a corridor were set up on the main island on June 30, 1989 and May 19, 1992 respectively, to assert sovereignty over the entire archipelago.",
+   "fldDaG8ZsjVVmdNQt": "2026-11-17T15:11:22.000Z",
+   "flags": [
+    "Excerpt not checked"
+   ],
+   "location_name": "Pratas Islands",
+   "run": [
+    "TW-1990s"
+   ],
+   "machine_note": "Source is application/pdf; excerpt not checked. Source's wording for the place: “Dongsha (Pratas) Island”.\n\n[Excerpt re-check 2026-11-24] Confirmed on https://cybsbox.cy.gov.tw/CYBSBoxSSL/edoc/download/38766.",
+   "reviewer": "Angelo",
+   "sources": "監察院調查報告（節略版）：南海諸群島主權競合與太平島護土任務 (Control Yuan investigation report on South China Sea sovereignty and Taiping Island defence) — Control Yuan, Republic of China (監察院)\nhttps://cybsbox.cy.gov.tw/CYBSBoxSSL/edoc/download/38766\nSovereignty over the Spratly Islands (Hung Chien-chao) — National Policy Foundation (orig. The China Post) 2009-07-10\nhttps://www.npf.org.tw/3/6120",
+   "pull_request": 80,
+   "new_issues": [
+    "administrative",
+    "politics"
+   ],
+   "suggested_type": "demonstrative",
+   "location_precision": "unknown",
+   "fldWsFH4vyPE1xjxg": "2026-11-30T22:33:08.000Z",
+   "new_type": "demonstrative",
+   "event_id": "ev-2fa81fe86c",
+   "run_id": "TW-1990s",
+   "new_subregions": [
+    "4 Central-East"
+   ],
+   "suggested_dyads": [
+    "RC"
+   ],
+   "summary": "On 30 May 1992 Interior Minister Wu Poh-hsiung visited Dongsha (Pratas) Island to inaugurate a corridor built around the 'South China Sea Barrier' (南海屏障) national stele and led a troop-comforting delegation; Hung Chien-chao dates the corridor to 19 May 1992.",
+   "dataset_status": "In review",
+   "date_precision": "day",
+   "date_start": "1992-05-30",
+   "presort": "new move (novelty) — The Interior Minister's own visit to Pratas to inaugurate the corridor around the national stele: ministerial landings and monuments were seen in 1990 (ev-52c1d45738) but absent in 1991 (ev-01399e569c is a survey), so new again. Low salience. [claude-code/opus]",
+   "decision": "new_move",
+   "new_criterion": "novelty",
+   "fldxtFtzSLOFoALEB": "✓",
+   "suggested_issues": [
+    "administrative",
+    "politics"
+   ],
+   "suggested_domains": [
+    "physical",
+    "domestic"
+   ],
+   "claimant": "TW",
+   "new_domains": [
+    "physical",
+    "domestic"
+   ]
+  },
+  {
+   "airtable_id": "rec66dTE79RYhxh7M",
+   "archived_on": "2026-12-01",
+   "actors": "National Police Administration, Seventh Peace Preservation Police Corps; Ministry of National Defense",
+   "suggestion_reasoning": "Announcing and dispatching an armed police patrol into the Spratlys during the Mischief Reef crisis is a show of presence; demonstrative. The patrol was recalled before reaching the Spratlys, so its physical reach was the Pratas only; a coder may weigh the announcement as the main act. Philippine Defense Secretary de Villa said the move would worsen tension. [confidence: high]",
+   "date_end": "1995-04-02",
+   "new_dyads": "RP RV",
+   "excerpt": "Taiwan has confirmed that it is sending armed patrol boats to the Spratlys today.\n\nFive days later the Nationalists on Taiwan said that they would send patrol boats to the Spratlys. The Philippines and Vietnam objected. Taiwan recalled the patrol.\n\nCanceling the Patrol Mission to the Spratlys, the Patrol Boats of the Seventh Peace Preservation Police Corps Land on the Pratas",
+   "fldDaG8ZsjVVmdNQt": "2026-11-17T15:14:05.000Z",
+   "location_name": "Spratly Islands; Pratas Islands",
+   "run": [
+    "TW-1990s"
+   ],
+   "machine_note": "Source's wording for the place: “Spratly Islands; Dongsha (Pratas) Island”.",
+   "reviewer": "Angelo",
+   "sources": "FBIS Daily Report: East Asia, No. 062, 31 March 1995 ('Defense Head: Taiwan Fueling Tension', GMA-7 Radio-Television 30 Mar 95) — Foreign Broadcast Information Service (via Internet Archive) 1995-03-31\nhttps://archive.org/download/micro_IA1176901_1423/micro_IA1176901_1423_djvu.txt\nDaniel J. Dzurek, 'The Spratly Islands Dispute: Who's On First?', IBRU Maritime Briefing 2(1), 1996 — International Boundaries Research Unit, Durham University 1996-01-01\nhttps://dur.ac.uk/media/durham-university/research-/research-centres/ibru-centre-for-borders-research/maps-and-databases/publications-database/Maritime-Briefings-(Vol.-2-no.-1).pdf\nKuan-Ming Sun, 'The Republic of China's Policy Toward the South China Sea: A Review', Issues & Studies 32(3), March 1996, pp. 40-54 — Institute of International Relations, National Chengchi University (NCCU repository) 1996-03-01\nhttps://ah.lib.nccu.edu.tw/bitstream/140.119/102097/1/32(3)-40-54.pdf",
+   "pull_request": 80,
+   "new_issues": [
+    "military",
+    "fisheries"
+   ],
+   "suggested_type": "demonstrative",
+   "location_precision": "unknown",
+   "fldWsFH4vyPE1xjxg": "2026-11-30T22:47:30.000Z",
+   "new_type": "demonstrative",
+   "event_id": "ev-319c398726",
+   "run_id": "TW-1990s",
+   "new_subregions": [
+    "4 Central-East"
+   ],
+   "suggested_dyads": [
+    "RP",
+    "RV"
+   ],
+   "summary": "On 30 March 1995 Taiwan announced that armed patrol boats of the Seventh Peace Preservation Police Corps would leave Kaohsiung on 31 March to patrol the Spratly and Pratas islands held by ROC marines; after Philippine and Vietnamese objections the Spratly leg was cancelled and the boats landed on the Pratas instead (reported 2 April), and on about 10 April the Defence Minister said Taiwan would not send more forces to the Spratlys.",
+   "dataset_status": "In review",
+   "date_precision": "day",
+   "date_start": "1995-03-30",
+   "presort": "new move (novelty) — Dispatch of an armed police patrol to the Spratlys and Pratas is a new presence method against 1994 (no patrols in the candidates); recalled from the Spratly leg, it reached only Pratas, so a coder may weigh the announcement as the act. [claude-code/opus]",
+   "decision": "new_move",
+   "new_criterion": "novelty",
+   "fldxtFtzSLOFoALEB": "✓",
+   "suggested_issues": [
+    "military",
+    "fisheries"
+   ],
+   "suggested_domains": [
+    "physical",
+    "diplomatic"
+   ],
+   "claimant": "TW",
+   "new_domains": [
+    "physical",
+    "diplomatic"
+   ]
+  },
+  {
+   "airtable_id": "rech1QdywvO7x8oHi",
+   "archived_on": "2026-12-01",
+   "actors": "Executive Yuan Research, Development and Evaluation Commission (chairman)",
+   "suggestion_reasoning": "An official public interpretation of the U-line as a historic-waters boundary is a verbal assertion of maritime scope; declarative. Sun (citing Central Daily News, 9 Aug 1993) gives the month only; scanned PDF read by OCR, excerpt not machine-checkable. [confidence: medium]",
+   "date_end": "1993-08-31",
+   "new_dyads": "RA",
+   "excerpt": "During an August 1993 press conference, the chairman of the Research, Development, and Evaluation Commission of the Executive Yuan further explained the ROC’s position in this regard.",
+   "fldDaG8ZsjVVmdNQt": "2026-11-17T15:11:22.000Z",
+   "flags": [
+    "Excerpt not checked",
+    "Date approximate"
+   ],
+   "location_name": "South China Sea (U-shaped line)",
+   "run": [
+    "TW-1990s"
+   ],
+   "machine_note": "Source is application/pdf; excerpt not checked.",
+   "reviewer": "Angelo",
+   "sources": "Kuan-Ming Sun, 'The Republic of China's Policy Toward the South China Sea: A Review', Issues & Studies 32(3), March 1996, pp. 40-54 — Institute of International Relations, National Chengchi University (NCCU repository) 1996-03-01\nhttps://ah.lib.nccu.edu.tw/bitstream/140.119/102097/1/32(3)-40-54.pdf",
+   "pull_request": 80,
+   "new_issues": [
+    "politics",
+    "administrative"
+   ],
+   "suggested_type": "declarative",
+   "location_precision": "feature",
+   "fldWsFH4vyPE1xjxg": "2026-11-30T22:41:41.000Z",
+   "new_type": "declarative",
+   "event_id": "ev-31d989d6cc",
+   "run_id": "TW-1990s",
+   "suggested_dyads": [
+    "RA"
+   ],
+   "summary": "At a press conference in August 1993 the chairman of the Executive Yuan's Research, Development and Evaluation Commission explained that, on the basis of the 1948 map's U-shaped line, the waters inside the line were ROC historic waters, analogous to archipelagic waters, in which the ROC had preferential maritime rights in addition to sovereignty over the islands.",
+   "dataset_status": "In review",
+   "date_precision": "month",
+   "date_start": "1993-08-01",
+   "merge_into_candidate": "ev-ca42aa19a0",
+   "presort": "same move as ev-ca42aa19a0 — The RDEC chairman's public explanation of the U-line as historic waters expounds the guidelines adopted in ev-ca42aa19a0; same intensification. (group TW1993-policy-guidelines) [claude-code/opus]",
+   "decision": "merge",
+   "fldxtFtzSLOFoALEB": "✓",
+   "suggested_issues": [
+    "politics",
+    "administrative"
+   ],
+   "suggested_domains": [
+    "domestic",
+    "diplomatic"
+   ],
+   "claimant": "TW",
+   "new_domains": [
+    "domestic",
+    "diplomatic"
+   ]
+  },
+  {
+   "airtable_id": "rechEz9SR2s6rVC1I",
+   "archived_on": "2026-12-01",
+   "actors": "Taipei Economic and Cultural Office in Manila (Information Director)",
+   "suggestion_reasoning": "A diplomatic official's public signal that the ROC may extend its maritime claims is a (conditional) verbal assertion; declarative, low salience. Known from Dzurek (citing a PNA report transcribed in FBIS East Asia, 21 June 1996); the official is not named. PDF source, excerpt not machine-checkable. [confidence: low]",
+   "date_end": "1996-06-18",
+   "new_dyads": "RP RA",
+   "excerpt": "On 18 June the Information Director of Taiwan’s office in Manila said that the ROC may follow Beijing in claiming extended maritime jurisdiction.",
+   "fldDaG8ZsjVVmdNQt": "2026-11-17T15:14:05.000Z",
+   "flags": [
+    "Excerpt not checked",
+    "Low confidence"
+   ],
+   "location_name": "Spratly Islands",
+   "run": [
+    "TW-1990s"
+   ],
+   "machine_note": "Source is application/pdf; excerpt not checked.\n\n[Excerpt re-check 2026-11-24] Confirmed on https://dur.ac.uk/media/durham-university/research-/research-centres/ibru-centre-for-borders-research/maps-and-databases/publications-database/Maritime-Briefings-(Vol.-2-no.-1).pdf.",
+   "reviewer": "Angelo",
+   "sources": "Daniel J. Dzurek, 'The Spratly Islands Dispute: Who's On First?', IBRU Maritime Briefing 2(1), 1996 — International Boundaries Research Unit, Durham University 1996-01-01\nhttps://dur.ac.uk/media/durham-university/research-/research-centres/ibru-centre-for-borders-research/maps-and-databases/publications-database/Maritime-Briefings-(Vol.-2-no.-1).pdf",
+   "pull_request": 80,
+   "new_issues": [
+    "politics",
+    "administrative"
+   ],
+   "suggested_type": "declarative",
+   "location_precision": "unknown",
+   "fldWsFH4vyPE1xjxg": "2026-11-30T22:49:39.000Z",
+   "new_type": "declarative",
+   "event_id": "ev-39ffce2ffb",
+   "run_id": "TW-1990s",
+   "note": "Just a consideration",
+   "suggested_dyads": [
+    "RP",
+    "RA"
+   ],
+   "summary": "On 18 June 1996, after the PRC's May 1996 baselines and EEZ declaration, the Information Director of Taiwan's office in Manila said that the ROC might follow Beijing in claiming extended maritime jurisdiction in the Spratlys.",
+   "dataset_status": "In review",
+   "date_precision": "day",
+   "date_start": "1996-06-18",
+   "presort": "unclear — An unnamed Manila office official's remark that the ROC might follow Beijing in extending maritime claims asserts nothing yet; likely reject as a conditional signal, unless the coder reads it as a declarative step after 1995's statements (ev-d3dcb50147's MOFA line). [claude-code/opus]",
+   "decision": "reject",
+   "fldxtFtzSLOFoALEB": "✓",
+   "suggested_issues": [
+    "politics",
+    "administrative"
+   ],
+   "suggested_domains": [
+    "diplomatic"
+   ],
+   "claimant": "TW",
+   "new_domains": [
+    "diplomatic"
+   ]
+  },
+  {
+   "airtable_id": "recSWjPHLSYTbk231",
+   "archived_on": "2026-12-01",
+   "actors": "President of the ROC; Legislative Yuan; Ministry of the Interior (competent authority)",
+   "suggestion_reasoning": "Enacting maritime-zone legislation with enforcement penalties is a legislative assertion; declarative, and new for the ROC (its first statutory territorial sea and EEZ). The laws do not name the South China Sea islands; their SCS reach comes through the baselines announced in February 1999. The draft 'historic waters' language debated since 1992 does not appear in the enacted text. [confidence: high]",
+   "date_end": "1998-01-21",
+   "new_dyads": "RA",
+   "excerpt": "中華民國八十七年一月二十一日總統（87）華總（一）義字第 8700010\n\nThe exclusive economic zone of the Republic of China denotes the sea area contiguous to the outer limits of the territorial sea and to a distance measuring outwardly 200 nautical miles from the baseline of the territorial sea.",
+   "fldDaG8ZsjVVmdNQt": "2026-11-17T15:14:05.000Z",
+   "location_name": "ROC maritime zones (incl. Pratas and Spratly waters)",
+   "run": [
+    "TW-1990s"
+   ],
+   "reviewer": "Angelo",
+   "sources": "中華民國領海及鄰接區法 沿革 (Law on the Territorial Sea and the Contiguous Zone: legislative history) — Laws & Regulations Database of the ROC, Ministry of Justice 1998-01-21\nhttps://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=A0000009\nLaw on the Exclusive Economic Zone and the Continental Shelf of the Republic of China — Laws & Regulations Database of the ROC, Ministry of Justice 1998-01-21\nhttps://law.moj.gov.tw/ENG/LawClass/LawAll.aspx?pcode=A0000010",
+   "pull_request": 80,
+   "new_issues": [
+    "administrative",
+    "fisheries",
+    "energy"
+   ],
+   "suggested_type": "declarative",
+   "location_precision": "unknown",
+   "fldWsFH4vyPE1xjxg": "2026-11-30T22:51:21.000Z",
+   "new_type": "declarative",
+   "event_id": "ev-4b5c2da0dc",
+   "run_id": "TW-1990s",
+   "new_subregions": [
+    "2 Paracels",
+    "3 Central-West",
+    "4 Central-East",
+    "5 Spratly NW",
+    "6 Spratly NE",
+    "7 Spratly SE",
+    "8 Spratly SW",
+    "9 Nam Con Son",
+    "10 Far South"
+   ],
+   "suggested_dyads": [
+    "RA"
+   ],
+   "summary": "On 21 January 1998 President Lee Teng-hui promulgated the Law on the Territorial Sea and the Contiguous Zone (12-nm territorial sea, baselines to be set by the Executive Yuan and announced in batches) and the Law on the Exclusive Economic Zone and the Continental Shelf (200-nm EEZ in which the ROC claims sovereign rights over resources and jurisdiction over artificial islands, marine research and the environment, with fines and confiscation for unpermitted fishing or research), the legal basis for the ROC's maritime claims around the Pratas and Spratlys.",
+   "dataset_status": "In review",
+   "date_precision": "day",
+   "date_start": "1998-01-21",
+   "presort": "new move (novelty) — First statutory territorial sea, contiguous zone and EEZ with enforcement penalties, against nothing in 1997 (no candidates); the 1992 bills ev-02d67c1211 are too old to count against novelty. [claude-code/opus]",
+   "decision": "new_move",
+   "new_criterion": "novelty",
+   "fldxtFtzSLOFoALEB": "✓",
+   "suggested_issues": [
+    "administrative",
+    "fisheries",
+    "energy"
+   ],
+   "suggested_domains": [
+    "domestic"
+   ],
+   "claimant": "TW",
+   "new_domains": [
+    "domestic"
+   ]
+  },
+  {
+   "airtable_id": "recDnfjy7qIefwI9g",
+   "archived_on": "2026-12-01",
+   "actors": "Ministry of the Interior (Department of Land Administration; Minister Hsu Shui-teh, represented by Wang Hsing-chuan)",
+   "lat": 10.375,
+   "suggestion_reasoning": "A ministerial landing to erect a sovereignty stele and restate the claim is a unilateral symbolic act of possession; demonstrative (with a declarative element). Both sources are PDFs (a Control Yuan report and the Coast Guard history filed as PCA Annex 910), so the excerpts cannot be machine-checked; the Control Yuan report's table of official visits gives the same date (79.1.12). Taiping is held against Vietnamese, Philippine and PRC claims, hence RA. [confidence: high]",
+   "date_end": "1990-01-12",
+   "new_dyads": "RA",
+   "excerpt": "79 年 1 月 12 日，內政部地政司司長代表部長， 登島設立「南疆鎖鑰」石碑乙座，並重申我國對 南海之主權\n\nOn 12 January 1990, Ministry of the Interior department head Wang Xingquan represented Minister Xu Shuide in erecting a monument inscribed with the words “Lock and Key to the Southern Territory,” and reiterated the Republic of China’s claim to the sovereignty of the South China Sea",
+   "fldDaG8ZsjVVmdNQt": "2026-11-17T15:11:22.000Z",
+   "flags": [
+    "Excerpt not checked"
+   ],
+   "location_name": "Taiping Island",
+   "run": [
+    "TW-1990s"
+   ],
+   "machine_note": "Source is application/pdf; excerpt not checked. Source's wording for the place: “Taiping Island (Itu Aba)”.",
+   "reviewer": "Angelo",
+   "sources": "監察院調查報告（節略版）：南海諸群島主權競合與太平島護土任務 (Control Yuan investigation report on South China Sea sovereignty and Taiping Island defence) — Control Yuan, Republic of China (監察院)\nhttps://cybsbox.cy.gov.tw/CYBSBoxSSL/edoc/download/38766\nAnnex 910: ROC Coast Guard Administration, 'Historical Background' (English translation), in The Philippines' Written Responses on Itu Aba, Annexes 893-913 — Permanent Court of Arbitration, South China Sea Arbitration (PCA Case 2013-19) 2016-04-25\nhttps://files.pca-cpa.org/pcadocs/The%20Philippines'%20Written%20Responses%20on%20Itu%20Aba%20(25%20April%202016)%20(Annexes%20893-913).pdf",
+   "pull_request": 80,
+   "new_issues": [
+    "administrative",
+    "politics"
+   ],
+   "suggested_type": "demonstrative",
+   "location_precision": "feature",
+   "subregion": "5 Spratly NW",
+   "fldWsFH4vyPE1xjxg": "2026-11-30T22:28:06.000Z",
+   "new_type": "demonstrative",
+   "event_id": "ev-52c1d45738",
+   "run_id": "TW-1990s",
+   "new_subregions": [
+    "5 Spratly NW"
+   ],
+   "note": "continuation of ev-3c246a4303",
+   "suggested_dyads": [
+    "RA"
+   ],
+   "summary": "On 12 January 1990 the Director of the Ministry of the Interior's Department of Land Administration, Wang Hsing-chuan, standing in for Interior Minister Hsu Shui-teh, landed on Taiping Island, erected the national stele 'Lock and Key to the Southern Territory' (南疆鎖鑰) and reiterated the ROC's sovereignty over the South China Sea; the ministry also led a troop-comforting delegation to the garrison.",
+   "dataset_status": "In review",
+   "date_precision": "day",
+   "date_start": "1990-01-12",
+   "presort": "continuation of ev-3c246a4303 (a candidate, provisional) — A Ministry of the Interior national stele on Taiping with a restatement of sovereignty repeats, at the same level, the MOI national monument erected on Pratas in 1989 (ev-3c246a4303, the previous run's undecided candidate); provisional until 1989 is decided. If the coder reads the Taiping stele as wider scope than Pratas, it is a scope move. [claude-code/opus]",
+   "decision": "reject",
+   "lon": 114.36667,
+   "fldxtFtzSLOFoALEB": "✓",
+   "suggested_issues": [
+    "administrative",
+    "politics"
+   ],
+   "suggested_domains": [
+    "physical",
+    "domestic"
+   ],
+   "claimant": "TW",
+   "new_domains": [
+    "physical",
+    "domestic"
+   ]
+  },
+  {
+   "airtable_id": "recfDUkjDYPhYFqh0",
+   "archived_on": "2026-12-01",
+   "actors": "ROC government (agency not named in the source)",
+   "lat": 10.375,
+   "suggestion_reasoning": "A public claim of a right to patrol the waters and airspace around a disputed feature is a verbal assertion; declarative. Known only from Vietnam's protest as carried by VNA; the issuing ROC agency and the exact wording are not given. [confidence: medium]",
+   "date_end": "1992-10-14",
+   "new_dyads": "RV",
+   "excerpt": "a reported statement of October 14, 1992 by the Taiwan authorities on their right to conduct sea and air patrols",
+   "fldDaG8ZsjVVmdNQt": "2026-11-17T15:11:22.000Z",
+   "location_name": "Taiping Island",
+   "run": [
+    "TW-1990s"
+   ],
+   "machine_note": "Source's wording for the place: “Itu Aba (Ba Binh / Taiping Island)”.",
+   "reviewer": "Angelo",
+   "sources": "FBIS Daily Report: East Asia, No. 202, 19 October 1992 ('Sovereignty Over Spratlys, Paracels Reiterated', Hanoi VNA 18 Oct 92) — Foreign Broadcast Information Service (via Internet Archive) 1992-10-19\nhttps://archive.org/download/micro_IA1176901_0788/micro_IA1176901_0788_djvu.txt",
+   "pull_request": 80,
+   "new_issues": [
+    "military",
+    "politics"
+   ],
+   "suggested_type": "declarative",
+   "location_precision": "feature",
+   "subregion": "5 Spratly NW",
+   "fldWsFH4vyPE1xjxg": "2026-11-30T22:37:27.000Z",
+   "new_type": "declarative",
+   "event_id": "ev-61d0cb477d",
+   "run_id": "TW-1990s",
+   "new_subregions": [
+    "5 Spratly NW"
+   ],
+   "suggested_dyads": [
+    "RV"
+   ],
+   "summary": "On 14 October 1992 the Taiwan authorities reportedly stated that they had the right to conduct sea and air patrols around Taiwan and other islands including Itu Aba in the Spratlys; Vietnam's Foreign Ministry protested on 18 October.",
+   "dataset_status": "In review",
+   "date_precision": "day",
+   "date_start": "1992-10-14",
+   "merge_into_candidate": "ev-02d67c1211 ",
+   "presort": "same move as ev-02d67c1211 — The claimed right to sea and air patrols around Itu Aba is part of the same 1992 assertion of maritime jurisdiction led by ev-02d67c1211; known only from Vietnam's protest. (group TW1992-maritime-zones) [claude-code/opus]",
+   "decision": "merge",
+   "lon": 114.36667,
+   "fldxtFtzSLOFoALEB": "✓",
+   "suggested_issues": [
+    "military",
+    "politics"
+   ],
+   "suggested_domains": [
+    "diplomatic"
+   ],
+   "claimant": "TW",
+   "new_domains": [
+    "diplomatic"
+   ]
+  },
+  {
+   "airtable_id": "recuuHi8TxCaPsAwx",
+   "archived_on": "2026-12-01",
+   "actors": "Ministry of Transportation and Communications (Central Weather Bureau)",
+   "lat": 10.375,
+   "suggestion_reasoning": "Upgrading a state facility on a disputed feature, announced with a sovereignty statement, is unilateral administration; demonstrative with a declarative element. The date is that of the Reuters report Dzurek cites ('Taiwan to Build Up Weather Station in Spratlys', 17 Oct 1994). PDF source, excerpt not machine-checkable. [confidence: medium]",
+   "date_end": "1994-10-17",
+   "new_dyads": "RA",
+   "excerpt": "Taiwan’s Ministry of Transportation and Communication announced that it would equip a weather station on Itu Aba.",
+   "fldDaG8ZsjVVmdNQt": "2026-11-17T15:14:05.000Z",
+   "flags": [
+    "Excerpt not checked"
+   ],
+   "location_name": "Taiping Island",
+   "run": [
+    "TW-1990s"
+   ],
+   "machine_note": "Source is application/pdf; excerpt not checked. Source's wording for the place: “Itu Aba (Taiping Island)”.\n\n[Excerpt re-check 2026-11-24] Confirmed on https://dur.ac.uk/media/durham-university/research-/research-centres/ibru-centre-for-borders-research/maps-and-databases/publications-database/Maritime-Briefings-(Vol.-2-no.-1).pdf.",
+   "reviewer": "Angelo",
+   "sources": "Daniel J. Dzurek, 'The Spratly Islands Dispute: Who's On First?', IBRU Maritime Briefing 2(1), 1996 — International Boundaries Research Unit, Durham University 1996-01-01\nhttps://dur.ac.uk/media/durham-university/research-/research-centres/ibru-centre-for-borders-research/maps-and-databases/publications-database/Maritime-Briefings-(Vol.-2-no.-1).pdf",
+   "pull_request": 80,
+   "new_issues": [
+    "administrative"
+   ],
+   "suggested_type": "demonstrative",
+   "location_precision": "feature",
+   "subregion": "5 Spratly NW",
+   "fldWsFH4vyPE1xjxg": "2026-11-30T22:45:29.000Z",
+   "new_type": "demonstrative",
+   "event_id": "ev-79152e15ac",
+   "run_id": "TW-1990s",
+   "new_subregions": [
+    "5 Spratly NW"
+   ],
+   "suggested_dyads": [
+    "RA"
+   ],
+   "summary": "Around 17 October 1994 Taiwan's Ministry of Transportation and Communications announced that it would equip (build up) the weather station on Itu Aba, saying Taiwan would never renounce its sovereignty claim though it was willing to shelve the dispute to cooperate in economic development.",
+   "dataset_status": "In review",
+   "date_precision": "day",
+   "date_start": "1994-10-17",
+   "merge_into_candidate": "ev-d30d956294 ",
+   "presort": "same move as ev-d30d956294 — The MOTC's announced build-up of the Itu Aba weather station, with a no-renunciation statement, belongs with the 1994 implementation led by ev-d30d956294; a coder may split it off. (group TW1994-guidelines-implementation) [claude-code/opus]",
+   "decision": "merge",
+   "lon": 114.36667,
+   "fldxtFtzSLOFoALEB": "✓",
+   "suggested_issues": [
+    "administrative"
+   ],
+   "suggested_domains": [
+    "physical",
+    "diplomatic"
+   ],
+   "claimant": "TW",
+   "new_domains": [
+    "physical",
+    "diplomatic"
+   ]
+  },
+  {
+   "airtable_id": "recDx37knFFlhcKZh",
+   "archived_on": "2026-12-01",
+   "actors": "ROC government (agency not named; plan reported by AFP/BBC)",
+   "lat": 10.375,
+   "suggestion_reasoning": "Drafting a military-capable airstrip plan for a disputed feature is a step toward construction; demonstrative (a coder may treat a plan without works as declarative). Known only through Vietnamese reactions as reported by AFP and the Voice of Vietnam; the plan was not executed in the 1990s (an airbase scheme was reported postponed in January 1996). [confidence: medium]",
+   "date_end": "1993-08-31",
+   "new_dyads": "RV RA",
+   "excerpt": "Taiwan has completed a draft plan to build a tarmac two km long in on Thai Binh Island of the Truong Sa [Spratly Islands] archipelago at a total cost of $139 million\n\nA separate report from Taipei said Taiwan was considering building an airbase in the Spratlys.",
+   "fldDaG8ZsjVVmdNQt": "2026-11-17T15:11:22.000Z",
+   "flags": [
+    "Date approximate"
+   ],
+   "location_name": "Taiping Island",
+   "run": [
+    "TW-1990s"
+   ],
+   "machine_note": "Source's wording for the place: “Taiping Island (Itu Aba / Thai Binh)”.",
+   "reviewer": "Angelo",
+   "sources": "FBIS Daily Report: East Asia, No. 160, 20 August 1993 ('Ministry Spokesman on Cambodia, Spratlys', Voice of Vietnam 19 Aug 93) — Foreign Broadcast Information Service (via Internet Archive) 1993-08-20\nhttps://archive.org/download/micro_IA1176901_0998/micro_IA1176901_0998_djvu.txt\nFBIS Daily Report: East Asia, No. 134, 15 July 1993 ('Government Reasserts Sovereignty Over Spratlys', AFP 15 Jul 93) — Foreign Broadcast Information Service (via Internet Archive) 1993-07-15\nhttps://archive.org/download/micro_IA1176901_0973/micro_IA1176901_0973_djvu.txt",
+   "pull_request": 80,
+   "new_issues": [
+    "military"
+   ],
+   "suggested_type": "demonstrative",
+   "location_precision": "feature",
+   "subregion": "5 Spratly NW",
+   "fldWsFH4vyPE1xjxg": "2026-11-30T22:39:37.000Z",
+   "new_type": "demonstrative",
+   "event_id": "ev-81e97c9e67",
+   "run_id": "TW-1990s",
+   "new_subregions": [
+    "5 Spratly NW"
+   ],
+   "note": "No clear decision yet",
+   "suggested_dyads": [
+    "RV",
+    "RA"
+   ],
+   "summary": "In July 1993 reports from Taipei said Taiwan was considering building an airbase in the Spratlys, and by mid-August AFP and BBC reported that Taiwan had completed a draft plan for a two-kilometre runway on Taiping Island, costing US$139 million, usable by military aircraft and upgradeable to a full air base; Vietnam's Foreign Ministry said on 15 July and 19 August that such activities only raised tension.",
+   "dataset_status": "In review",
+   "date_precision": "month",
+   "date_start": "1993-07-01",
+   "presort": "unclear — A draft plan for a military-capable runway on Taiping would be a novelty against 1992 (no airfield), but it is a plan known only through Vietnamese reactions and was not carried out in the decade. Settled by an ROC announcement of the plan (a declarative novelty) or by works on the ground. [claude-code/opus]",
+   "decision": "reject",
+   "lon": 114.36667,
+   "fldxtFtzSLOFoALEB": "✓",
+   "suggested_issues": [
+    "military"
+   ],
+   "suggested_domains": [
+    "physical"
+   ],
+   "claimant": "TW",
+   "new_domains": [
+    "physical"
+   ]
+  },
+  {
+   "airtable_id": "rectUtdPjdkhfFeMt",
+   "archived_on": "2026-12-01",
+   "actors": "Taipei Economic and Trade Office in Jakarta (Representative Tzen Wen-hua), ROC delegation to the Indonesian-hosted SCS workshop",
+   "suggestion_reasoning": "Attending the workshop is cooperative, but claiming jurisdiction over the whole sea and a right of approval over others' activities is a verbal assertion of wider scope than the ROC's earlier island claims; declarative. Dzurek gives the day and the quotation; Sun says this was the first ROC statement of the historic-waters claim and that Malaysia and Indonesia immediately objected. Dzurek's text and Sun (scanned, OCR) are PDFs, excerpts not machine-checkable. [confidence: high]",
+   "date_end": "1991-07-18",
+   "new_dyads": "RA",
+   "excerpt": "On 18 July 1991 at the Second Workshop on Managing Potential Conflicts in the South China Sea (Bandung, Indonesia), Tzen Wen-hua, Representative of the Taipei Economic and Trade Office in Jakarta, stated:\n\nwhen the ROC government first introduced the claim of historic waters in 1991, Malaysia, together with Indonesia, immediately aired its opposition.\n\nJuly 1991 - Indonesia hosts 2nd Workshop on Managing Potential Conflicts in the South China Sea in Bandung; attended by ASEAN members as well as PRC and ROC (but not Vietnam)",
+   "fldDaG8ZsjVVmdNQt": "2026-11-17T15:11:22.000Z",
+   "flags": [
+    "Excerpt not checked"
+   ],
+   "location_name": "South China Sea",
+   "run": [
+    "TW-1990s"
+   ],
+   "machine_note": "Source is application/pdf; excerpt not checked.\n\n[Excerpt re-check 2026-11-24] Confirmed on https://dur.ac.uk/media/durham-university/research-/research-centres/ibru-centre-for-borders-research/maps-and-databases/publications-database/Maritime-Briefings-(Vol.-2-no.-1).pdf.",
+   "reviewer": "Angelo",
+   "sources": "Daniel J. Dzurek, 'The Spratly Islands Dispute: Who's On First?', IBRU Maritime Briefing 2(1), 1996 — International Boundaries Research Unit, Durham University 1996-01-01\nhttps://dur.ac.uk/media/durham-university/research-/research-centres/ibru-centre-for-borders-research/maps-and-databases/publications-database/Maritime-Briefings-(Vol.-2-no.-1).pdf\nKuan-Ming Sun, 'The Republic of China's Policy Toward the South China Sea: A Review', Issues & Studies 32(3), March 1996, pp. 40-54 — Institute of International Relations, National Chengchi University (NCCU repository) 1996-03-01\nhttps://ah.lib.nccu.edu.tw/bitstream/140.119/102097/1/32(3)-40-54.pdf\nEdward D. Smith Jr., The Spratly Islands Dispute (thesis), DTIC ADA280214, appendix chronology — Defense Technical Information Center (via Internet Archive) 1994-01-01\nhttps://archive.org/download/DTIC_ADA280214/DTIC_ADA280214_djvu.txt",
+   "pull_request": 80,
+   "new_issues": [
+    "politics"
+   ],
+   "suggested_type": "declarative",
+   "location_precision": "feature",
+   "fldWsFH4vyPE1xjxg": "2026-11-30T22:31:12.000Z",
+   "new_type": "declarative",
+   "event_id": "ev-898c54618e",
+   "run_id": "TW-1990s",
+   "new_subregions": [
+    "2 Paracels",
+    "3 Central-West",
+    "4 Central-East",
+    "5 Spratly NW",
+    "6 Spratly NE",
+    "7 Spratly SE",
+    "8 Spratly SW",
+    "9 Nam Con Son",
+    "10 Far South"
+   ],
+   "suggested_dyads": [
+    "RA"
+   ],
+   "summary": "On 18 July 1991, at the Second Workshop on Managing Potential Conflicts in the South China Sea in Bandung (the first the ROC attended), Tzen Wen-hua, Representative of the Taipei Economic and Trade Office in Jakarta, stated that the South China Sea was a body of water under ROC jurisdiction in which the ROC had rights and privileges and that any activities there required the approval of the ROC government; Malaysia and Indonesia objected to this historic-waters claim.",
+   "dataset_status": "In review",
+   "date_precision": "day",
+   "date_start": "1991-07-18",
+   "presort": "new move (novelty) — First ROC public claim that the SCS is a body of water under ROC jurisdiction where others need its approval (historic waters), against 1990's island-only reaffirmation ev-285ff72e79 and the internal committees ev-d06478552c; a new kind of claim, also wider in scope. [claude-code/opus]",
+   "decision": "new_move",
+   "new_criterion": "novelty",
+   "fldxtFtzSLOFoALEB": "✓",
+   "suggested_issues": [
+    "politics"
+   ],
+   "suggested_domains": [
+    "diplomatic"
+   ],
+   "claimant": "TW",
+   "new_domains": [
+    "diplomatic"
+   ]
+  },
+  {
+   "airtable_id": "recSmU6lDzD9PfuaF",
+   "archived_on": "2026-12-01",
+   "actors": "ROC armed forces (Taiping garrison)",
+   "lat": 10.375,
+   "suggestion_reasoning": "Installing permanent utilities on a held feature is unilateral construction; demonstrative, low salience. Year only; source is a Control Yuan report PDF, excerpt not machine-checkable. [confidence: low]",
+   "date_end": "1993-12-31",
+   "new_dyads": "RA",
+   "excerpt": "82 年，設置完成 2 部海水淡化機，足供駐島 人員日常生活所需",
+   "fldDaG8ZsjVVmdNQt": "2026-11-17T15:11:22.000Z",
+   "flags": [
+    "Excerpt not checked",
+    "Date approximate",
+    "Low confidence"
+   ],
+   "location_name": "Taiping Island",
+   "run": [
+    "TW-1990s"
+   ],
+   "machine_note": "Source is application/pdf; excerpt not checked. Source's wording for the place: “Taiping Island (Itu Aba)”.\n\n[Excerpt re-check 2026-11-24] Confirmed on https://cybsbox.cy.gov.tw/CYBSBoxSSL/edoc/download/38766.",
+   "reviewer": "Angelo",
+   "sources": "監察院調查報告（節略版）：南海諸群島主權競合與太平島護土任務 (Control Yuan investigation report on South China Sea sovereignty and Taiping Island defence) — Control Yuan, Republic of China (監察院)\nhttps://cybsbox.cy.gov.tw/CYBSBoxSSL/edoc/download/38766",
+   "pull_request": 80,
+   "new_issues": [
+    "military"
+   ],
+   "suggested_type": "demonstrative",
+   "location_precision": "feature",
+   "subregion": "5 Spratly NW",
+   "fldWsFH4vyPE1xjxg": "2026-11-30T22:37:44.000Z",
+   "new_type": "demonstrative",
+   "event_id": "ev-8ae61b1da6",
+   "run_id": "TW-1990s",
+   "new_subregions": [
+    "5 Spratly NW"
+   ],
+   "note": "continuation of ev-ae8d604e7c",
+   "suggested_dyads": [
+    "RA"
+   ],
+   "summary": "In 1993 two seawater desalination units were installed on Taiping Island, enough to meet the daily needs of the personnel stationed there.",
+   "dataset_status": "In review",
+   "date_precision": "year",
+   "date_start": "1993-01-01",
+   "presort": "continuation of ev-ae8d604e7c (a candidate, provisional) — Desalination units on Taiping continue the 1992 water-supply works for the garrison (ev-ae8d604e7c) at the same level; provisional until 1992 is decided. [claude-code/opus]",
+   "decision": "reject",
+   "lon": 114.36667,
+   "fldxtFtzSLOFoALEB": "✓",
+   "suggested_issues": [
+    "military"
+   ],
+   "suggested_domains": [
+    "physical"
+   ],
+   "claimant": "TW",
+   "new_domains": [
+    "physical"
+   ]
+  },
+  {
+   "airtable_id": "recbe5SUCJQnckan3",
+   "archived_on": "2026-12-01",
+   "actors": "Ministry of the Interior; Adm. (ret.) Liu Ta-tsai",
+   "suggestion_reasoning": "A government-hosted sovereignty conference is a low-level domestic assertion; declarative. The hawkish remark came from a retired officer, not an official, so a coder may judge the event marginal. Known only from a one-line entry in Smith's 1994 chronology. [confidence: low]",
+   "date_end": "1991-01-31",
+   "new_dyads": "RA",
+   "excerpt": "January 1991 - Taiwan (ROC) Interior ministry hosts conference on Spratlys; Admiral Liu Ta-Tsai says it is time for China to \"drive foreign troops\" out of the Spratlys.",
+   "fldDaG8ZsjVVmdNQt": "2026-11-17T15:11:22.000Z",
+   "flags": [
+    "Date approximate",
+    "Low confidence"
+   ],
+   "location_name": "Spratly Islands",
+   "run": [
+    "TW-1990s"
+   ],
+   "reviewer": "Angelo",
+   "sources": "Edward D. Smith Jr., The Spratly Islands Dispute (thesis), DTIC ADA280214, appendix chronology — Defense Technical Information Center (via Internet Archive) 1994-01-01\nhttps://archive.org/download/DTIC_ADA280214/DTIC_ADA280214_djvu.txt",
+   "pull_request": 80,
+   "new_issues": [
+    "politics"
+   ],
+   "suggested_type": "declarative",
+   "location_precision": "unknown",
+   "fldWsFH4vyPE1xjxg": "2026-11-30T22:29:36.000Z",
+   "new_type": "declarative",
+   "event_id": "ev-8c8bcba4df",
+   "run_id": "TW-1990s",
+   "note": "Not a public assertive act",
+   "suggested_dyads": [
+    "RA"
+   ],
+   "summary": "In January 1991 the ROC Ministry of the Interior hosted a conference on the Spratly Islands, at which retired Admiral Liu Ta-tsai said it was time for China to 'drive foreign troops' out of the Spratlys.",
+   "dataset_status": "In review",
+   "date_precision": "month",
+   "date_start": "1991-01-01",
+   "presort": "unclear — An MOI-hosted conference at which a retired admiral urged driving out foreign troops: the hawkish words are not an official's, so not an assertive act of the claimant — likely reject; one-line source. [claude-code/opus]",
+   "decision": "reject",
+   "fldxtFtzSLOFoALEB": "✓",
+   "suggested_issues": [
+    "politics"
+   ],
+   "suggested_domains": [
+    "domestic"
+   ],
+   "claimant": "TW",
+   "new_domains": [
+    "domestic"
+   ]
+  },
+  {
+   "airtable_id": "recTNLq7miSRzivuj",
+   "archived_on": "2026-12-01",
+   "actors": "Executive Yuan; Kaohsiung City Government",
+   "lat": 10.375,
+   "suggestion_reasoning": "Placing a disputed feature under a named municipal body is unilateral civil administration; demonstrative. The Pratas and Spratlys had been assigned to Kaohsiung in 1979, so this is a deepening rather than a first assignment. Sources are PDFs (Control Yuan report; PCA Annex 910), excerpts not machine-checkable. [confidence: high]",
+   "date_end": "1990-02-16",
+   "new_dyads": "RA",
+   "excerpt": "2 月 16 日，行政院核定高雄市成立 管理委員會，接管太帄島，隸屬高雄市旗津區\n\nin the same year on February 16, the Executive Yuan ratified the establishment of an administrative committee from Kaohsiung City to accept jurisdiction over Taiping Island, as part of the Kaohsiung City Qijin District",
+   "fldDaG8ZsjVVmdNQt": "2026-11-17T15:11:22.000Z",
+   "flags": [
+    "Excerpt not checked"
+   ],
+   "location_name": "Taiping Island",
+   "run": [
+    "TW-1990s"
+   ],
+   "machine_note": "Source is application/pdf; excerpt not checked. Source's wording for the place: “Taiping Island (Itu Aba)”.\n\n[Excerpt re-check 2026-11-24] Confirmed on https://cybsbox.cy.gov.tw/CYBSBoxSSL/edoc/download/38766.",
+   "reviewer": "Angelo",
+   "sources": "監察院調查報告（節略版）：南海諸群島主權競合與太平島護土任務 (Control Yuan investigation report on South China Sea sovereignty and Taiping Island defence) — Control Yuan, Republic of China (監察院)\nhttps://cybsbox.cy.gov.tw/CYBSBoxSSL/edoc/download/38766\nAnnex 910: ROC Coast Guard Administration, 'Historical Background' (English translation), in The Philippines' Written Responses on Itu Aba, Annexes 893-913 — Permanent Court of Arbitration, South China Sea Arbitration (PCA Case 2013-19) 2016-04-25\nhttps://files.pca-cpa.org/pcadocs/The%20Philippines'%20Written%20Responses%20on%20Itu%20Aba%20(25%20April%202016)%20(Annexes%20893-913).pdf",
+   "pull_request": 80,
+   "new_issues": [
+    "administrative",
+    "fisheries"
+   ],
+   "suggested_type": "demonstrative",
+   "location_precision": "feature",
+   "subregion": "5 Spratly NW",
+   "fldWsFH4vyPE1xjxg": "2026-11-30T22:28:23.000Z",
+   "new_type": "demonstrative",
+   "event_id": "ev-9ae176e838",
+   "run_id": "TW-1990s",
+   "new_subregions": [
+    "5 Spratly NW"
+   ],
+   "suggested_dyads": [
+    "RA"
+   ],
+   "summary": "On 16 February 1990 the Executive Yuan approved the establishment by Kaohsiung City of an administrative committee to take over the administration of Taiping Island as part of Kaohsiung's Qijin District, and the setting up of a fishery station there.",
+   "dataset_status": "In review",
+   "date_precision": "day",
+   "date_start": "1990-02-16",
+   "presort": "new move (novelty) — A Kaohsiung administrative committee taking over Taiping as part of Qijin District, with a fishery station, is a new civil-administration arrangement for the Spratlys, against only a monument in 1989 (ev-3c246a4303, prev file); the 1979 Kaohsiung assignment is too old to count against novelty. [claude-code/opus]",
+   "decision": "new_move",
+   "new_criterion": "novelty",
+   "lon": 114.36667,
+   "fldxtFtzSLOFoALEB": "✓",
+   "suggested_issues": [
+    "administrative",
+    "fisheries"
+   ],
+   "suggested_domains": [
+    "domestic"
+   ],
+   "claimant": "TW",
+   "new_domains": [
+    "domestic"
+   ]
+  },
+  {
+   "airtable_id": "rec4MDfTR6N2XHSVO",
+   "archived_on": "2026-12-01",
+   "actors": "Council of Agriculture, Executive Yuan; Fishery Sailor Training Center vessel 'Fishery Training No. 2'",
+   "lat": 10.375,
+   "suggestion_reasoning": "A state scientific survey of a disputed feature's waters, carried out under the 1993 guidelines, is unilateral resource and environmental activity; demonstrative, and new in kind for the decade. Source is the COA report filed as PCA Annex 900 (PDF), excerpt not machine-checkable; Dzurek records the Vietnamese accusation. [confidence: high]",
+   "date_end": "1994-04-23",
+   "new_dyads": "RA",
+   "excerpt": "departing on April 15, Year 83 of the Republic [1994] to Taiping Island sea region in the Nansha Islands\n\nIn May Vietnam accused the PRC and Taiwan of coordinating surveys in the Spratly islands.",
+   "fldDaG8ZsjVVmdNQt": "2026-11-17T15:11:22.000Z",
+   "flags": [
+    "Excerpt not checked",
+    "Possible duplicate"
+   ],
+   "location_name": "Taiping Island and Spratly Islands / Pratas Islands sea areas",
+   "run": [
+    "TW-1990s"
+   ],
+   "machine_note": "Source is application/pdf; excerpt not checked. Possible duplicate of ev-d30d956294. Source's wording for the place: “Taiping Island and Nansha / Dongsha sea areas”.",
+   "reviewer": "Angelo",
+   "sources": "Annex 900: Chen I-Ming, 'Water Quality Survey in South China Sea and Taiping Island Sea Region' (Council of Agriculture, 1994), in The Philippines' Written Responses on Itu Aba, Annexes 893-913 — Permanent Court of Arbitration, South China Sea Arbitration (PCA Case 2013-19) 2016-04-25\nhttps://files.pca-cpa.org/pcadocs/The%20Philippines'%20Written%20Responses%20on%20Itu%20Aba%20(25%20April%202016)%20(Annexes%20893-913).pdf\nDaniel J. Dzurek, 'The Spratly Islands Dispute: Who's On First?', IBRU Maritime Briefing 2(1), 1996 — International Boundaries Research Unit, Durham University 1996-01-01\nhttps://dur.ac.uk/media/durham-university/research-/research-centres/ibru-centre-for-borders-research/maps-and-databases/publications-database/Maritime-Briefings-(Vol.-2-no.-1).pdf",
+   "pull_request": 80,
+   "new_issues": [
+    "fisheries",
+    "administrative"
+   ],
+   "suggested_type": "demonstrative",
+   "location_precision": "feature",
+   "subregion": "5 Spratly NW",
+   "fldWsFH4vyPE1xjxg": "2026-11-30T22:44:15.000Z",
+   "new_type": "demonstrative",
+   "event_id": "ev-a7dc0e9405",
+   "run_id": "TW-1990s",
+   "new_subregions": [
+    "5 Spratly NW"
+   ],
+   "suggested_dyads": [
+    "RA"
+   ],
+   "summary": "From 15 April 1994 the Council of Agriculture sent the training vessel 'Fishery Training No. 2' to the waters of Taiping Island to survey water quality, plankton and fish under the South China Sea Policy Guidelines, sampling around Taiping on 21-23 April and at eight stations en route; in May Vietnam accused the PRC and Taiwan of coordinating surveys in the Spratlys.",
+   "dataset_status": "In review",
+   "date_precision": "day",
+   "date_start": "1994-04-15",
+   "merge_into_candidate": "ev-d30d956294 ",
+   "presort": "same move as ev-d30d956294 — The COA's marine survey of Taiping waters under the guidelines is part of the 1994 implementation led by ev-d30d956294; a coder may split it as a separate novelty (state scientific survey, none in 1993). (group TW1994-guidelines-implementation) [claude-code/opus]",
+   "decision": "merge",
+   "lon": 114.36667,
+   "fldxtFtzSLOFoALEB": "✓",
+   "suggested_issues": [
+    "fisheries",
+    "administrative"
+   ],
+   "suggested_domains": [
+    "physical"
+   ],
+   "claimant": "TW",
+   "new_domains": [
+    "physical"
+   ]
+  },
+  {
+   "airtable_id": "recL0WceRNtFNBvB6",
+   "archived_on": "2026-12-01",
+   "actors": "ROC armed forces (Taiping garrison)",
+   "lat": 10.375,
+   "suggestion_reasoning": "Building permanent water infrastructure on a held feature is unilateral construction; demonstrative, low salience. Year only; source is a Control Yuan report PDF, excerpt not machine-checkable. [confidence: low]",
+   "date_end": "1992-12-31",
+   "new_dyads": "RA",
+   "excerpt": "81 年，興建集水坪、蓄水池等設 施",
+   "fldDaG8ZsjVVmdNQt": "2026-11-17T15:11:22.000Z",
+   "flags": [
+    "Excerpt not checked",
+    "Date approximate",
+    "Low confidence"
+   ],
+   "location_name": "Taiping Island",
+   "run": [
+    "TW-1990s"
+   ],
+   "machine_note": "Source is application/pdf; excerpt not checked. Source's wording for the place: “Taiping Island (Itu Aba)”.",
+   "reviewer": "Angelo",
+   "sources": "監察院調查報告（節略版）：南海諸群島主權競合與太平島護土任務 (Control Yuan investigation report on South China Sea sovereignty and Taiping Island defence) — Control Yuan, Republic of China (監察院)\nhttps://cybsbox.cy.gov.tw/CYBSBoxSSL/edoc/download/38766",
+   "pull_request": 80,
+   "new_issues": [
+    "military"
+   ],
+   "suggested_type": "demonstrative",
+   "location_precision": "feature",
+   "subregion": "5 Spratly NW",
+   "fldWsFH4vyPE1xjxg": "2026-11-30T22:32:14.000Z",
+   "new_type": "demonstrative",
+   "event_id": "ev-ae8d604e7c",
+   "run_id": "TW-1990s",
+   "new_subregions": [
+    "5 Spratly NW"
+   ],
+   "suggested_dyads": [
+    "RA"
+   ],
+   "summary": "In 1992 rainwater catchment aprons and reservoirs were built on Taiping Island to supply the garrison.",
+   "dataset_status": "In review",
+   "date_precision": "year",
+   "date_start": "1992-01-01",
+   "presort": "new move (novelty) — Permanent water infrastructure (catchment aprons, reservoirs) on Taiping is construction with nothing comparable in 1991 (the Pratas datum ev-01399e569c only prepared construction). Year only; a coder may read garrison utilities as maintenance and reject. [claude-code/opus]",
+   "decision": "new_move",
+   "new_criterion": "novelty",
+   "lon": 114.36667,
+   "fldxtFtzSLOFoALEB": "✓",
+   "suggested_issues": [
+    "military"
+   ],
+   "suggested_domains": [
+    "physical"
+   ],
+   "claimant": "TW",
+   "new_domains": [
+    "physical"
+   ]
+  },
+  {
+   "airtable_id": "recaOCTTz2vzNJ73Q",
+   "archived_on": "2026-12-01",
+   "actors": "Kaohsiung City Government (Mayor)",
+   "suggestion_reasoning": "A mayoral visit to fix a municipal address on a disputed feature, explicitly 'to declare sovereignty', is a unilateral symbolic act of civil administration; demonstrative. The mayor is not named in the source (Wu Den-yih held the office then). Control Yuan report PDF, excerpt not machine-checkable. [confidence: medium]",
+   "date_end": "1999-05-31",
+   "new_dyads": "RC",
+   "excerpt": "88 年 5 月，高雄市長至島上漁民服務站掛上「旗 津區中興里 18 鄰東沙 31 號」門牌，以宣示主權",
+   "fldDaG8ZsjVVmdNQt": "2026-11-17T15:14:05.000Z",
+   "flags": [
+    "Excerpt not checked",
+    "Date approximate"
+   ],
+   "location_name": "Pratas Islands",
+   "run": [
+    "TW-1990s"
+   ],
+   "machine_note": "Source is application/pdf; excerpt not checked. Source's wording for the place: “Dongsha (Pratas) Island”.\n\n[Excerpt re-check 2026-11-24] Confirmed on https://cybsbox.cy.gov.tw/CYBSBoxSSL/edoc/download/38766.",
+   "reviewer": "Angelo",
+   "sources": "監察院調查報告（節略版）：南海諸群島主權競合與太平島護土任務 (Control Yuan investigation report on South China Sea sovereignty and Taiping Island defence) — Control Yuan, Republic of China (監察院)\nhttps://cybsbox.cy.gov.tw/CYBSBoxSSL/edoc/download/38766",
+   "pull_request": 80,
+   "new_issues": [
+    "administrative"
+   ],
+   "suggested_type": "demonstrative",
+   "location_precision": "unknown",
+   "fldWsFH4vyPE1xjxg": "2026-11-30T22:53:20.000Z",
+   "new_type": "demonstrative",
+   "event_id": "ev-b5af29b0b4",
+   "run_id": "TW-1990s",
+   "new_subregions": [
+    "4 Central-East"
+   ],
+   "suggested_dyads": [
+    "RC"
+   ],
+   "summary": "In May 1999 the Mayor of Kaohsiung went to Dongsha (Pratas) Island and hung a house-number plate, 'No. 31 Dongsha, Neighbourhood 18, Zhongxing Village, Qijin District', on the island's fishermen's service station to assert sovereignty.",
+   "dataset_status": "In review",
+   "date_precision": "month",
+   "date_start": "1999-05-01",
+   "presort": "new move (novelty) — The Kaohsiung mayor fixing a municipal house number on Pratas 'to declare sovereignty' is a new civil-administrative act, against 1998's military visit to Taiping ev-f1f1f5745a; low salience. [claude-code/opus]",
+   "decision": "new_move",
+   "new_criterion": "novelty",
+   "fldxtFtzSLOFoALEB": "✓",
+   "suggested_issues": [
+    "administrative"
+   ],
+   "suggested_domains": [
+    "physical",
+    "domestic"
+   ],
+   "claimant": "TW",
+   "new_domains": [
+    "physical",
+    "domestic"
+   ]
+  },
+  {
+   "airtable_id": "recCZQqASx0HppBrc",
+   "archived_on": "2026-12-01",
+   "actors": "Executive Yuan; Ministry of the Interior (South China Sea Task Force)",
+   "suggestion_reasoning": "A cabinet policy instrument claiming sovereignty over all four archipelagos and jurisdiction over 'historic waters' is a formal verbal and administrative assertion of wider scope than before; declarative. Sun dates adoption to 10 March 1993 (the cabinet's passage of the draft, reported 12 March); the Control Yuan gives 13 April as the date of approval, used here. Sources are PDFs (Sun scanned, read by OCR), excerpts not machine-checkable; the full text on cga.gov.tw (f1259488571867.pdf) has an unextractable font. [confidence: high]",
+   "date_end": "1993-04-13",
+   "new_dyads": "RA",
+   "excerpt": "行政院 82 年 4 月 13 日核定「南海政策綱領」 ，明示東沙群島、中沙群島、西沙群島及南沙 群島無論尌歷史、地理、國際法及事實，向為 我國固有領土之一部分，其主權屬於我國；南 海歷史性水域界線內之海域為我國管轄之海 域，我國擁有一切權益\n\nThe Executive Yuan Passes the ‘Policy Guidelines for the South China Sea’ Draft, Reaffirming the ROC’s Sovereignty over the Macclesfield Bank",
+   "fldDaG8ZsjVVmdNQt": "2026-11-17T15:11:22.000Z",
+   "flags": [
+    "Excerpt not checked"
+   ],
+   "location_name": "South China Sea (Pratas, Paracels, Macclesfield Bank, Spratlys)",
+   "run": [
+    "TW-1990s"
+   ],
+   "machine_note": "Source is application/pdf; excerpt not checked.\nSub-regions suggested: 4 Central-East (Macclesfield Bank).",
+   "reviewer": "Angelo",
+   "sources": "監察院調查報告（節略版）：南海諸群島主權競合與太平島護土任務 (Control Yuan investigation report on South China Sea sovereignty and Taiping Island defence) — Control Yuan, Republic of China (監察院)\nhttps://cybsbox.cy.gov.tw/CYBSBoxSSL/edoc/download/38766\nKuan-Ming Sun, 'The Republic of China's Policy Toward the South China Sea: A Review', Issues & Studies 32(3), March 1996, pp. 40-54 — Institute of International Relations, National Chengchi University (NCCU repository) 1996-03-01\nhttps://ah.lib.nccu.edu.tw/bitstream/140.119/102097/1/32(3)-40-54.pdf",
+   "pull_request": 80,
+   "new_issues": [
+    "administrative",
+    "politics",
+    "energy",
+    "fisheries"
+   ],
+   "suggested_type": "declarative",
+   "location_precision": "unknown",
+   "subregion": "4 Central-East",
+   "fldWsFH4vyPE1xjxg": "2026-11-30T22:39:16.000Z",
+   "new_type": "declarative",
+   "event_id": "ev-ca42aa19a0",
+   "run_id": "TW-1990s",
+   "new_subregions": [
+    "4 Central-East"
+   ],
+   "suggested_dyads": [
+    "RA"
+   ],
+   "summary": "On 13 April 1993 the Executive Yuan approved the South China Sea Policy Guidelines (南海政策綱領), which declared that the Pratas, Macclesfield Bank, Paracel and Spratly islands are ROC territory and that the sea area within the South China Sea historic-waters line is under ROC jurisdiction with all rights and interests, set five goals beginning with firmly safeguarding sovereignty, and were accompanied by an implementation plan assigning tasks to ministries (the cabinet had passed the draft in March 1993).",
+   "dataset_status": "In review",
+   "date_precision": "day",
+   "date_start": "1993-04-13",
+   "presort": "new move (novelty) — The cabinet's South China Sea Policy Guidelines formally claim all four archipelagos and jurisdiction over historic waters, an official instrument going beyond 1992's maritime-zone bills ev-02d67c1211 and Task Force ev-1860b8c161; lead of the 1993 guidelines move. (group TW1993-policy-guidelines) [claude-code/opus]",
+   "decision": "new_move",
+   "new_criterion": "novelty",
+   "fldxtFtzSLOFoALEB": "✓",
+   "suggested_issues": [
+    "administrative",
+    "politics",
+    "energy",
+    "fisheries"
+   ],
+   "suggested_domains": [
+    "domestic",
+    "diplomatic"
+   ],
+   "claimant": "TW",
+   "new_domains": [
+    "domestic",
+    "diplomatic"
+   ]
+  },
+  {
+   "airtable_id": "recKpnYYhQdcKcbEk",
+   "archived_on": "2026-12-01",
+   "actors": "Chang King-yu, Minister without Portfolio, Executive Yuan",
+   "suggestion_reasoning": "A cabinet minister's public restatement of the historic-waters claim is a verbal assertion; declarative. Dzurek cites the United Daily News of 29 June 1994 (the conference was probably the 28-29 June cross-strait and overseas Chinese seminar, but this is not stated). PDF source, excerpt not machine-checkable. [confidence: medium]",
+   "date_end": "1994-06-30",
+   "new_dyads": "RA",
+   "excerpt": "In June 1994 Chang King-yu, Minister without Portfolio of the Executive Yuan, said that “the waters enclosed by the ‘U’-shaped line in the South China Sea are our historic waters and the ROC is entitled to all the rights therein.”",
+   "fldDaG8ZsjVVmdNQt": "2026-11-17T15:14:05.000Z",
+   "flags": [
+    "Excerpt not checked",
+    "Date approximate"
+   ],
+   "location_name": "South China Sea (U-shaped line)",
+   "run": [
+    "TW-1990s"
+   ],
+   "machine_note": "Source is application/pdf; excerpt not checked.",
+   "reviewer": "Angelo",
+   "sources": "Daniel J. Dzurek, 'The Spratly Islands Dispute: Who's On First?', IBRU Maritime Briefing 2(1), 1996 — International Boundaries Research Unit, Durham University 1996-01-01\nhttps://dur.ac.uk/media/durham-university/research-/research-centres/ibru-centre-for-borders-research/maps-and-databases/publications-database/Maritime-Briefings-(Vol.-2-no.-1).pdf",
+   "pull_request": 80,
+   "new_issues": [
+    "politics"
+   ],
+   "suggested_type": "declarative",
+   "location_precision": "feature",
+   "fldWsFH4vyPE1xjxg": "2026-11-30T22:45:14.000Z",
+   "new_type": "declarative",
+   "event_id": "ev-cc9f9ded2d",
+   "run_id": "TW-1990s",
+   "note": "continuation of ev-31d989d6cc",
+   "suggested_dyads": [
+    "RA"
+   ],
+   "summary": "In June 1994 Chang King-yu, Minister without Portfolio of the Executive Yuan, said at a conference of the Chinese Society of International Law in Taipei that the waters enclosed by the U-shaped line were ROC historic waters and that the ROC was entitled to all rights therein.",
+   "dataset_status": "In review",
+   "date_precision": "month",
+   "date_start": "1994-06-01",
+   "presort": "continuation of ev-31d989d6cc (a candidate, provisional) — A minister's restatement that the U-line waters are ROC historic waters repeats the 1993 official public line (ev-31d989d6cc, group of ev-ca42aa19a0) at the same level; provisional until 1993 is decided. [claude-code/opus]",
+   "decision": "reject",
+   "fldxtFtzSLOFoALEB": "✓",
+   "suggested_issues": [
+    "politics"
+   ],
+   "suggested_domains": [
+    "domestic"
+   ],
+   "claimant": "TW",
+   "new_domains": [
+    "domestic"
+   ]
+  },
+  {
+   "airtable_id": "recLpYzfaGPXPqHJ5",
+   "archived_on": "2026-12-01",
+   "actors": "Ministry of the Interior (ad hoc baseline and maritime-law drafting committees)",
+   "suggestion_reasoning": "Starting work on baselines and maritime-zone legislation, and adopting a 'historic waters' reading of the U-line, is the preparatory stage of a legislative claim; declarative, low salience and internal. Only source is Sun (1996), a scanned PDF read by OCR, so the excerpt cannot be machine-checked; no month is given. [confidence: medium]",
+   "date_end": "1990-12-31",
+   "new_dyads": "RA",
+   "excerpt": "established an ad hoc committee to help determine the basepoints and baselines to be used for measuring the breadth of the ROC’s territorial waters",
+   "fldDaG8ZsjVVmdNQt": "2026-11-17T15:11:22.000Z",
+   "flags": [
+    "Excerpt not checked",
+    "Date approximate"
+   ],
+   "location_name": "South China Sea (U-shaped line)",
+   "run": [
+    "TW-1990s"
+   ],
+   "machine_note": "Source is application/pdf; excerpt not checked.",
+   "reviewer": "Angelo",
+   "sources": "Kuan-Ming Sun, 'The Republic of China's Policy Toward the South China Sea: A Review', Issues & Studies 32(3), March 1996, pp. 40-54 — Institute of International Relations, National Chengchi University (NCCU repository) 1996-03-01\nhttps://ah.lib.nccu.edu.tw/bitstream/140.119/102097/1/32(3)-40-54.pdf",
+   "pull_request": 80,
+   "new_issues": [
+    "administrative",
+    "politics"
+   ],
+   "suggested_type": "declarative",
+   "location_precision": "feature",
+   "fldWsFH4vyPE1xjxg": "2026-11-30T22:26:23.000Z",
+   "new_type": "declarative",
+   "event_id": "ev-d06478552c",
+   "run_id": "TW-1990s",
+   "note": "No implemented measure",
+   "suggested_dyads": [
+    "RA"
+   ],
+   "summary": "In 1990 the Ministry of the Interior set up an ad hoc committee to determine the basepoints and baselines for the ROC's territorial sea and another to draft laws on the territorial sea and the exclusive economic zone; in these committees the waters inside the U-shaped line were first argued to be ROC 'historic waters', a position the committees adopted.",
+   "dataset_status": "In review",
+   "date_precision": "year",
+   "date_start": "1990-01-01",
+   "presort": "unclear — Internal MOI committees to draft baselines and maritime laws, adopting a historic-waters reading, are a decision rather than observable behaviour; the assertion surfaces in 1991's Bandung statement (ev-898c54618e) and the 1993 guidelines. Likely reject unless the coder treats the committees as an administrative arrangement governing the area. [claude-code/opus]",
+   "decision": "reject",
+   "fldxtFtzSLOFoALEB": "✓",
+   "suggested_issues": [
+    "administrative",
+    "politics"
+   ],
+   "suggested_domains": [
+    "domestic"
+   ],
+   "claimant": "TW",
+   "new_domains": [
+    "domestic"
+   ]
+  },
+  {
+   "airtable_id": "recrWIKNYBZYeK96Z",
+   "archived_on": "2026-12-01",
+   "actors": "Ministry of the Interior; Kaohsiung City Government (land administration)",
+   "suggestion_reasoning": "Cadastral survey and registration of held features is unilateral civil administration; demonstrative, and new in kind (earlier administration had not extended to land registration). Year only; source is a Control Yuan report PDF, excerpt not machine-checkable. [confidence: medium]",
+   "date_end": "1994-12-31",
+   "new_dyads": "RA",
+   "excerpt": "83 年辦竣東沙島及太 帄島之土地測量與登記",
+   "fldDaG8ZsjVVmdNQt": "2026-11-17T15:11:22.000Z",
+   "flags": [
+    "Excerpt not checked",
+    "Date approximate"
+   ],
+   "location_name": "Pratas Islands; Taiping Island",
+   "run": [
+    "TW-1990s"
+   ],
+   "machine_note": "Source is application/pdf; excerpt not checked. Source's wording for the place: “Dongsha (Pratas) Island; Taiping Island”.\nSub-regions suggested: 5 Spratly NW (Taiping Island).\n\n[Excerpt re-check 2026-11-24] Confirmed on https://cybsbox.cy.gov.tw/CYBSBoxSSL/edoc/download/38766.",
+   "reviewer": "Angelo",
+   "sources": "監察院調查報告（節略版）：南海諸群島主權競合與太平島護土任務 (Control Yuan investigation report on South China Sea sovereignty and Taiping Island defence) — Control Yuan, Republic of China (監察院)\nhttps://cybsbox.cy.gov.tw/CYBSBoxSSL/edoc/download/38766",
+   "pull_request": 80,
+   "new_issues": [
+    "administrative"
+   ],
+   "suggested_type": "demonstrative",
+   "location_precision": "unknown",
+   "subregion": "5 Spratly NW",
+   "fldWsFH4vyPE1xjxg": "2026-11-30T22:43:01.000Z",
+   "new_type": "demonstrative",
+   "event_id": "ev-d30d956294",
+   "run_id": "TW-1990s",
+   "new_subregions": [
+    "5 Spratly NW"
+   ],
+   "suggested_dyads": [
+    "RA"
+   ],
+   "summary": "In 1994, under the South China Sea Policy Guidelines' implementation plan, the government completed land surveys and land registration of Dongsha (Pratas) Island and Taiping Island.",
+   "dataset_status": "In review",
+   "date_precision": "year",
+   "date_start": "1994-01-01",
+   "presort": "new move (novelty) — Cadastral survey and land registration of Pratas and Taiping is a new administrative method, against 1993's guidelines ev-ca42aa19a0 (which ordered it) and desalination units ev-8ae61b1da6; lead of the 1994 implementation move on the features. (group TW1994-guidelines-implementation) [claude-code/opus]",
+   "decision": "new_move",
+   "new_criterion": "novelty",
+   "fldxtFtzSLOFoALEB": "✓",
+   "suggested_issues": [
+    "administrative"
+   ],
+   "suggested_domains": [
+    "domestic"
+   ],
+   "claimant": "TW",
+   "new_domains": [
+    "domestic"
+   ]
+  },
+  {
+   "airtable_id": "rec56ba8gS55ChUDB",
+   "archived_on": "2026-12-01",
+   "actors": "ROC Marine Corps garrison on Itu Aba (Taiping)",
+   "possible_duplicate_of": "ev-e318e2c970",
+   "lat": 10.375,
+   "suggestion_reasoning": "Artillery fire landing metres from another claimant's vessel near a held feature is a threat of force short of a hit; coercive (warning fire), and a coder may weigh it as force. It is the first ROC firing incident of the decade found. The detailed account is Vietnam's (Voice of Vietnam via FBIS; Dzurek); a 2016 ROC Navy journal article (PDF, columns interleaved in extraction) records the MOFA's characterisation as warning fire, without giving the date of the MOFA statement. [confidence: high]",
+   "date_end": "1995-03-25",
+   "new_dyads": "RV",
+   "excerpt": "Taiwanese troops firing on a Vietnamese cargo ship in the area\n\nVietnam reported that Taiwanese forces on Itu Aba (Dao Ba Binh in Vietnamese) shelled one of its cargo ships, which was sailing from Discovery Great Reef to Sand Cay.\n\n的越南貨船施以警告性射擊，越南方面隨即",
+   "fldDaG8ZsjVVmdNQt": "2026-11-17T15:14:05.000Z",
+   "flags": [
+    "Possible duplicate"
+   ],
+   "location_name": "Taiping Island; Ban Than Reef",
+   "run": [
+    "TW-1990s"
+   ],
+   "machine_note": "Possible duplicate of ev-e318e2c970. Source's wording for the place: “Itu Aba (Ba Binh / Taiping Island); Ban Than (Zhongzhou) Reef”.",
+   "reviewer": "Angelo",
+   "sources": "FBIS Daily Report: East Asia, No. 065, 5 April 1995 ('Ministry Spokesman on Taiwan Action in Spratlys', Voice of Vietnam 4 Apr 95) — Foreign Broadcast Information Service (via Internet Archive) 1995-04-05\nhttps://archive.org/download/micro_IA1176901_1427/micro_IA1176901_1427_djvu.txt\nDaniel J. Dzurek, 'The Spratly Islands Dispute: Who's On First?', IBRU Maritime Briefing 2(1), 1996 — International Boundaries Research Unit, Durham University 1996-01-01\nhttps://dur.ac.uk/media/durham-university/research-/research-centres/ibru-centre-for-borders-research/maps-and-databases/publications-database/Maritime-Briefings-(Vol.-2-no.-1).pdf\n劉世緯，〈南沙群島領海基線試繪之研究〉，《海軍學術雙月刊》(2016年4月) — Ministry of National Defense, ROC (Navy Professional Journal) 2016-04-01\nhttps://www.mnd.gov.tw/File/23411",
+   "pull_request": 80,
+   "new_issues": [
+    "military"
+   ],
+   "suggested_type": "coercive",
+   "location_precision": "feature",
+   "subregion": "5 Spratly NW",
+   "fldWsFH4vyPE1xjxg": "2026-11-30T22:46:41.000Z",
+   "new_type": "coercive",
+   "event_id": "ev-d3dcb50147",
+   "run_id": "TW-1990s",
+   "new_subregions": [
+    "5 Spratly NW"
+   ],
+   "suggested_dyads": [
+    "RV"
+   ],
+   "duplicate_of": "ev-e318e2c970",
+   "summary": "At 15:00 on 25 March 1995 ROC troops on Itu Aba fired 25-37 mm artillery shells at the Vietnamese cargo ship Bien Dong 80 as it passed about 800 metres south-southwest of Ban Than reef en route from Discovery Great Reef to Sand Cay; the shells fell 3-15 metres from the ship and no damage was reported. Vietnam protested to Taiwan on 4 April; the ROC Ministry of Foreign Affairs described the firing as warning fire to safeguard sovereignty and restated that sovereignty belonged to the ROC.",
+   "dataset_status": "In review",
+   "date_precision": "day",
+   "date_start": "1995-03-25",
+   "presort": "new move (novelty) — Artillery warning fire at the Vietnamese ship Bien Dong 80 near Ban Than is a coercive method with nothing comparable in 1994 (surveys, registration, statements: ev-d30d956294 group, ev-cc9f9ded2d); MOFA confirmed it as warning fire. [claude-code/opus]",
+   "decision": "new_move",
+   "new_criterion": "novelty",
+   "lon": 114.36667,
+   "fldxtFtzSLOFoALEB": "✓",
+   "suggested_issues": [
+    "military"
+   ],
+   "suggested_domains": [
+    "physical"
+   ],
+   "claimant": "TW",
+   "new_domains": [
+    "physical"
+   ]
+  },
+  {
+   "airtable_id": "rec8cCn9qP9voj8Qg",
+   "archived_on": "2026-12-01",
+   "actors": "ROC Ministry of National Defense; Marine Corps Pratas garrison (Gen. Chang Cheng-chung quoted)",
+   "suggestion_reasoning": "A military-organised press visit to publicise the garrison of a disputed feature is a show of presence; demonstrative, low salience. The Taipei Times report is dated 21 October 1999; the visit's day is not given, so the range runs from the start of the month to the report date. Taipei Times returns 403 to scripts; the excerpt was read through a web fetch and may need confirmation. [confidence: low]",
+   "date_end": "1999-10-21",
+   "new_dyads": "RC",
+   "excerpt": "A small group of reporters was briefed by the military during a rare visit to the horseshoe-shaped coral reef archipelago",
+   "fldDaG8ZsjVVmdNQt": "2026-11-17T15:14:05.000Z",
+   "flags": [
+    "Excerpt not checked",
+    "Source unreachable",
+    "Date approximate",
+    "Low confidence"
+   ],
+   "location_name": "Pratas Islands",
+   "run": [
+    "TW-1990s"
+   ],
+   "machine_note": "Source page could not be fetched (HTTP 403); excerpt not checked. Source's wording for the place: “Dongsha (Pratas) Islands”.",
+   "reviewer": "Angelo",
+   "sources": "(Taipei Times, local news, 21 Oct 1999) Marines keep heavy presence on Pratas — Taipei Times 1999-10-21\nhttps://www.taipeitimes.com/News/local/archives/1999/10/21/0000007573",
+   "pull_request": 80,
+   "new_issues": [
+    "military"
+   ],
+   "suggested_type": "demonstrative",
+   "location_precision": "unknown",
+   "fldWsFH4vyPE1xjxg": "2026-11-30T22:54:50.000Z",
+   "new_type": "demonstrative",
+   "event_id": "ev-df7250f50c",
+   "run_id": "TW-1990s",
+   "note": "Not assertive",
+   "suggested_dyads": [
+    "RC"
+   ],
+   "summary": "In October 1999 the ROC military took a small group of reporters on a rare visit to the Pratas, where commanders briefed them on the marines' heavy presence and the archipelago's role as a South China Sea base against Chinese attack, while declining to give troop numbers.",
+   "dataset_status": "In review",
+   "date_precision": "month",
+   "date_start": "1999-10-01",
+   "presort": "unclear — A military press tour of the existing Pratas garrison publicises presence without changing it; no 1998 candidate shows such tours to name as continued. Likely reject as maintenance unless the coder treats publicising the garrison as a novelty. [claude-code/opus]",
+   "decision": "reject",
+   "fldxtFtzSLOFoALEB": "✓",
+   "suggested_issues": [
+    "military"
+   ],
+   "suggested_domains": [
+    "physical",
+    "domestic"
+   ],
+   "claimant": "TW",
+   "new_domains": [
+    "physical",
+    "domestic"
+   ]
+  },
+  {
+   "airtable_id": "recCLfuw8Qzg0bqxh",
+   "archived_on": "2026-12-01",
+   "actors": "ROC armed forces (Taiping garrison)",
+   "lat": 10.38611,
+   "suggestion_reasoning": "Building a structure on a second, unoccupied feature extends the ROC's physical presence beyond Itu Aba; demonstrative, and of wider scope than before. Known only from Vietnamese statements; the nature of the structure is not given, and the start date is 'late March', so month precision is used. [confidence: medium]",
+   "date_end": "1995-04-04",
+   "new_dyads": "RV",
+   "excerpt": "Since late March 1995, the Taiwanese side has started a construction project on this coral reef.\n\nMeanwhile, Taiwan is building a structure at Banchan",
+   "fldDaG8ZsjVVmdNQt": "2026-11-17T15:14:05.000Z",
+   "flags": [
+    "Date approximate"
+   ],
+   "location_name": "Ban Than Reef, Tizard Bank",
+   "run": [
+    "TW-1990s"
+   ],
+   "machine_note": "Source's wording for the place: “Ban Than Reef (Zhongzhou Reef, 中洲礁), Tizard Bank”.",
+   "reviewer": "Angelo",
+   "sources": "FBIS Daily Report: East Asia, No. 065, 5 April 1995 ('Ministry Spokesman on Taiwan Action in Spratlys', Voice of Vietnam 4 Apr 95) — Foreign Broadcast Information Service (via Internet Archive) 1995-04-05\nhttps://archive.org/download/micro_IA1176901_1427/micro_IA1176901_1427_djvu.txt\nFBIS Daily Report: East Asia, No. 069, 11 April 1995 (Voice of Vietnam commentary) — Foreign Broadcast Information Service (via Internet Archive) 1995-04-11\nhttps://archive.org/download/micro_IA1176901_1431/micro_IA1176901_1431_djvu.txt",
+   "pull_request": 80,
+   "new_issues": [
+    "military"
+   ],
+   "suggested_type": "demonstrative",
+   "location_precision": "feature",
+   "subregion": "5 Spratly NW",
+   "fldWsFH4vyPE1xjxg": "2026-11-30T22:46:18.000Z",
+   "new_type": "demonstrative",
+   "event_id": "ev-e318e2c970",
+   "run_id": "TW-1990s",
+   "new_subregions": [
+    "5 Spratly NW"
+   ],
+   "suggested_dyads": [
+    "RV"
+   ],
+   "summary": "From late March 1995 Taiwan began a construction project on Ban Than reef (10°23'N, 114°24.5'E, the ROC-held Zhongzhou Reef next to Itu Aba); Vietnam demanded on 4 April that Taiwan withdraw its forces, facilities and equipment from the reef.",
+   "dataset_status": "In review",
+   "date_precision": "month",
+   "date_start": "1995-03-01",
+   "presort": "new move (scope) — Construction on Ban Than (Zhongzhou) reef extends ROC physical presence to a second Spratly feature beyond Itu Aba, against 1994 activity confined to Taiping and Pratas (ev-d30d956294 group); known only from Vietnam's statements. [claude-code/opus]",
+   "decision": "new_move",
+   "new_criterion": "scope",
+   "lon": 114.41361,
+   "fldxtFtzSLOFoALEB": "✓",
+   "suggested_issues": [
+    "military"
+   ],
+   "suggested_domains": [
+    "physical"
+   ],
+   "claimant": "TW",
+   "new_domains": [
+    "physical"
+   ]
+  },
+  {
+   "airtable_id": "recELvZ3W6YUAslba",
+   "archived_on": "2026-12-01",
+   "actors": "Chief of the General Staff Gen. Tang Fei; ROC Navy (ROCS Cheng Ho)",
+   "lat": 10.375,
+   "suggestion_reasoning": "A visit by the armed forces' top officer to a disputed garrison, commemorated by a monument, is a unilateral show of military presence; demonstrative, and higher in rank than any previous visit. Source is a Coast Guard PDF, excerpt not machine-checkable. [confidence: high]",
+   "date_end": "1998-07-12",
+   "new_dyads": "RA",
+   "excerpt": "民國 87 年 7 月 12 日唐飛先生搭乘鄭和艦登島紀念所豎立。 當時唐飛為參謀總長，也是第一位最高階長官登臨本島。",
+   "fldDaG8ZsjVVmdNQt": "2026-11-17T15:14:05.000Z",
+   "flags": [
+    "Excerpt not checked"
+   ],
+   "location_name": "Taiping Island",
+   "run": [
+    "TW-1990s"
+   ],
+   "machine_note": "Source is application/pdf; excerpt not checked. Source's wording for the place: “Taiping Island (Itu Aba)”.",
+   "reviewer": "Angelo",
+   "sources": "轄區特色-南沙 (Nansha: features of the jurisdiction), 『海疆砥柱』紀念碑 — Coast Guard Administration, Republic of China (海巡署東南沙分署)\nhttps://www.cga.gov.tw/GipOpen/wSite/public/Attachment/f1386835266360.pdf",
+   "pull_request": 80,
+   "new_issues": [
+    "military"
+   ],
+   "suggested_type": "demonstrative",
+   "location_precision": "feature",
+   "subregion": "5 Spratly NW",
+   "fldWsFH4vyPE1xjxg": "2026-11-30T22:52:09.000Z",
+   "new_type": "demonstrative",
+   "event_id": "ev-f1f1f5745a",
+   "run_id": "TW-1990s",
+   "new_subregions": [
+    "5 Spratly NW"
+   ],
+   "suggested_dyads": [
+    "RA"
+   ],
+   "summary": "On 12 July 1998 Chief of the General Staff Tang Fei landed on Taiping Island from the Navy ship ROCS Cheng Ho (鄭和艦), the highest-ranking officer ever to visit the island; a 'Pillar of the Maritime Frontier' (海疆砥柱) monument was erected to mark the visit.",
+   "dataset_status": "In review",
+   "date_precision": "day",
+   "date_start": "1998-07-12",
+   "presort": "new move (novelty) — Chief of the General Staff Tang Fei's landing on Taiping, the highest-ranking ever, with a monument: a top-level display of military presence against nothing in 1997; separate from the maritime laws ev-4b5c2da0dc. [claude-code/opus]",
+   "decision": "new_move",
+   "new_criterion": "novelty",
+   "lon": 114.36667,
+   "fldxtFtzSLOFoALEB": "✓",
+   "suggested_issues": [
+    "military"
+   ],
+   "suggested_domains": [
+    "physical"
+   ],
+   "claimant": "TW",
+   "new_domains": [
+    "physical"
+   ]
+  },
+  {
+   "airtable_id": "recX7kkjIkyAeQv0t",
+   "archived_on": "2026-12-01",
+   "actors": "Executive Yuan; Ministry of the Interior",
+   "suggestion_reasoning": "Publishing baselines for disputed features and declaring all Spratly features inside the U-line ROC territory is a formal legal assertion; declarative, and new in kind (the first ROC baselines in the South China Sea, including Scarborough Shoal, claimed also by the Philippines). The text used is the 2009 amended table, which reproduces the 1999 order's number and date; the Paracels are omitted. Both sources are PDFs, excerpts not machine-checkable. [confidence: high]",
+   "date_end": "1999-02-10",
+   "new_dyads": "RA RP",
+   "excerpt": "中華民國 88 年 2 月 10 日行政院台 88 內字第 06161 號令公告\n\n在我國傳統 U 形線內之南沙群島全部島礁均為我國領土，其領海基線採直線基線及正常基 線混合基線法劃定，有關基點名稱、地理坐標及海圖另案公告。\n\n88 年 2 月公告 我國第一批領海基線（含東沙群島、中沙黃岩 島及南沙群島）",
+   "fldDaG8ZsjVVmdNQt": "2026-11-17T15:14:05.000Z",
+   "flags": [
+    "Excerpt not checked"
+   ],
+   "location_name": "Pratas Islands; Scarborough Shoal; Spratly Islands",
+   "run": [
+    "TW-1990s"
+   ],
+   "machine_note": "Source is application/pdf; excerpt not checked. Source's wording for the place: “Dongsha (Pratas) Islands; Scarborough Shoal (Huangyan Dao); Spratly Islands”.\nSub-regions suggested: 4 Central-East (Scarborough Shoal).\n\n[Excerpt re-check 2026-11-24] Confirmed on https://cybsbox.cy.gov.tw/CYBSBoxSSL/edoc/download/38766.",
+   "reviewer": "Angelo",
+   "sources": "中華民國第一批領海基線、領海及鄰接區外界線 (ROC First Batch of Territorial Sea Baselines; text of the 1999 order as amended 2009) — Institute for China-America Studies (reproducing the Executive Yuan announcement) 2019-08-01\nhttps://chinaus-icas.org/wp-content/uploads/2019/08/Taiwans-Straight-Baseline-Claim.pdf\n中華民國第一批領海基線、領海及鄰接區外界線 (ROC First Batch of Territorial Sea Baselines; text of the 1999 order as amended 2009) — Institute for China-America Studies (reproducing the Executive Yuan announcement) 2019-08-01\nhttps://chinaus-icas.org/wp-content/uploads/2019/08/Taiwans-Straight-Baseline-Claim.pdf\n監察院調查報告（節略版）：南海諸群島主權競合與太平島護土任務 (Control Yuan investigation report on South China Sea sovereignty and Taiping Island defence) — Control Yuan, Republic of China (監察院)\nhttps://cybsbox.cy.gov.tw/CYBSBoxSSL/edoc/download/38766",
+   "pull_request": 80,
+   "new_issues": [
+    "administrative"
+   ],
+   "suggested_type": "declarative",
+   "location_precision": "unknown",
+   "subregion": "4 Central-East",
+   "fldWsFH4vyPE1xjxg": "2026-11-30T22:52:43.000Z",
+   "new_type": "declarative",
+   "event_id": "ev-f4bdfb22a7",
+   "run_id": "TW-1990s",
+   "new_subregions": [
+    "4 Central-East"
+   ],
+   "suggested_dyads": [
+    "RA",
+    "RP"
+   ],
+   "summary": "On 10 February 1999 the Executive Yuan, by order Tai-88-Nei No. 06161, announced the ROC's first batch of territorial-sea baselines and outer limits of the territorial sea and contiguous zone: straight and normal baselines around the Pratas (basepoints D1-D4), a normal baseline for Scarborough Shoal (Huangyan Dao) in the Macclesfield group, and a statement that all the Spratly features within the traditional U-shaped line are ROC territory, with Spratly basepoints, coordinates and charts to be announced separately.",
+   "dataset_status": "In review",
+   "date_precision": "day",
+   "date_start": "1999-02-10",
+   "presort": "new move (novelty) — First ROC territorial-sea baselines in the SCS (Pratas, Scarborough) and a declaration of all Spratly features inside the U-line, a new legal method against 1998's framework laws ev-4b5c2da0dc which left baselines to come; a coder may type it coercive under Chubb's baselines rule. [claude-code/opus]",
+   "decision": "new_move",
+   "new_criterion": "novelty",
+   "fldxtFtzSLOFoALEB": "✓",
+   "suggested_issues": [
+    "administrative"
+   ],
+   "suggested_domains": [
+    "domestic",
+    "diplomatic"
+   ],
+   "claimant": "TW",
+   "new_domains": [
+    "domestic",
+    "diplomatic"
+   ]
+  }
+ ]
+}

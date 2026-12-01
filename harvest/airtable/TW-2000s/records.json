@@ -1,0 +1,2183 @@
+{
+ "run_id": "TW-2000s",
+ "exported_on": "2026-12-01",
+ "records": [
+  {
+   "airtable_id": "recyiVY1zGCOowerW",
+   "archived_on": "2026-12-01",
+   "actors": "Vice President Annette Lu; Vice Minister of National Defense Chen Chao-min; CGA Deputy Director-General Yu Chien-hsi",
+   "suggestion_reasoning": "A vice-presidential visit to a disputed garrison with an explicit sovereignty claim is a show of presence; demonstrative (with a declarative element). Presidential Office release reproducing a CNA report. [confidence: high]",
+   "date_end": "2003-01-01",
+   "new_dyads": "RC",
+   "excerpt": "claimed the Republic of China's sovereignty over the Taiwan-held islands",
+   "fldDaG8ZsjVVmdNQt": "2026-11-17T16:00:21.000Z",
+   "location_name": "Pratas Islands",
+   "run": [
+    "TW-2000s"
+   ],
+   "machine_note": "Source's wording for the place: “Pratas (Tungsha) Islands”.",
+   "reviewer": "Angelo",
+   "sources": "Vice President Lu Visits the Tungsha Islands — Office of the President, ROC (CNA) 2003-01-01\nhttps://english.president.gov.tw/NEWS/367",
+   "pull_request": 82,
+   "new_issues": [
+    "politics",
+    "military"
+   ],
+   "suggested_type": "demonstrative",
+   "location_precision": "unknown",
+   "fldWsFH4vyPE1xjxg": "2026-11-30T23:04:52.000Z",
+   "new_type": "demonstrative",
+   "event_id": "ev-0c66e9740c",
+   "run_id": "TW-2000s",
+   "note": "continuation of ev-25e092e50c",
+   "suggested_dyads": [
+    "RC"
+   ],
+   "summary": "On 1 January 2003 Vice President Annette Lu flew to the Pratas with the Vice Minister of National Defense and the Coast Guard's deputy director-general, claimed ROC sovereignty over the islands and called for building them into a springboard for Taiwan to become a maritime power.",
+   "dataset_status": "In review",
+   "date_precision": "day",
+   "date_start": "2003-01-01",
+   "presort": "continuation of ev-25e092e50c (a candidate, provisional) — Provisional continuation of ev-25e092e50c (2002 Interior Minister's Pratas visit, undecided): another official sovereignty visit to Pratas, the same practice at a similar level. [claude-code/opus]",
+   "decision": "reject",
+   "fldxtFtzSLOFoALEB": "✓",
+   "suggested_issues": [
+    "politics",
+    "military"
+   ],
+   "suggested_domains": [
+    "physical",
+    "domestic"
+   ],
+   "claimant": "TW",
+   "new_domains": [
+    "physical",
+    "domestic"
+   ]
+  },
+  {
+   "airtable_id": "recNkAiKkC5iP2ZRw",
+   "archived_on": "2026-12-01",
+   "actors": "Ministry of the Interior (Construction and Planning Agency); Marine National Park Headquarters",
+   "suggestion_reasoning": "Placing a disputed atoll and its territorial sea under a national-park regime with access and fishing controls is a unilateral administrative act; demonstrative, new in kind (the first ROC national park in the South China Sea). Date caveat: the Control Yuan report gives 17 January in one passage and 19 January in another; the checkable National Park Service page gives only January 2007. [confidence: high]",
+   "date_end": "2007-01-17",
+   "new_dyads": "RC",
+   "excerpt": "eventually led to Dongsha's establishment in January 2007\n\n７、我國於 96 年 1 月 17 日時成立東沙環礁國家公\n\nIn January last year, the Dongsha Marine National Park was established",
+   "fldDaG8ZsjVVmdNQt": "2026-11-17T16:04:07.000Z",
+   "location_name": "Pratas Atoll and surrounding waters",
+   "run": [
+    "TW-2000s"
+   ],
+   "machine_note": "Source's wording for the place: “Dongsha Atoll (Pratas) and surrounding waters”.",
+   "reviewer": "Angelo",
+   "sources": "National Park Quarterly: Dongsha Atoll — National Park Service of Taiwan\nhttps://www.taiwan.nps.gov.tw/home/en-us/NP_Quarterly/31691/9342.html\n監察院調查報告：我國南海諸島主權維護（東沙島、太平島）調查案 — Control Yuan (監察院)\nhttps://cybsbox.cy.gov.tw/CYBSBoxSSL/edoc/download/38766\nChen pays visit to Dongsha Islands (Taipei Times, 11 Feb 2008, p. 1; mirror) — Taipei Times (mirrored by Taiwan Tati Cultural Foundation) 2008-02-11\nhttps://taiwantt.org.tw/taipeitimes/2008/02/20080211.htm",
+   "pull_request": 82,
+   "new_issues": [
+    "administrative",
+    "fisheries"
+   ],
+   "suggested_type": "demonstrative",
+   "location_precision": "unknown",
+   "fldWsFH4vyPE1xjxg": "2026-12-01T14:08:23.000Z",
+   "new_type": "demonstrative",
+   "event_id": "ev-0f7c4ec784",
+   "run_id": "TW-2000s",
+   "new_subregions": [
+    "4 Central-East"
+   ],
+   "suggested_dyads": [
+    "RC"
+   ],
+   "summary": "In January 2007 the Ministry of the Interior established Dongsha Atoll National Park, Taiwan's seventh and first marine national park (about 353,668 ha, covering the atoll and waters out to 12 nm), under the Construction and Planning Agency; a Marine National Park Headquarters in Kaohsiung was set up on 4 October 2007 to manage it.",
+   "dataset_status": "In review",
+   "date_precision": "day",
+   "date_start": "2007-01-17",
+   "presort": "new move (novelty) — The first national park regime over a disputed SCS atoll and its 12-nm sea is a new administrative method; nothing comparable in the 2006 record (ev-34efe69b3e, ev-620ab0ae56). (group TW2007-parks) [claude-code/opus]",
+   "decision": "new_move",
+   "new_criterion": "novelty",
+   "fldxtFtzSLOFoALEB": "✓",
+   "suggested_issues": [
+    "administrative",
+    "fisheries"
+   ],
+   "suggested_domains": [
+    "domestic",
+    "physical"
+   ],
+   "claimant": "TW",
+   "new_domains": [
+    "domestic",
+    "physical"
+   ]
+  },
+  {
+   "airtable_id": "recniSpgtNShyarD6",
+   "archived_on": "2026-12-01",
+   "actors": "Minister of the Interior Yu Cheng-hsien",
+   "suggestion_reasoning": "A ministerial reaffirmation of sovereignty in answer to a Vietnamese protest is a verbal assertion; declarative. CNA report on GlobalSecurity, which returns 402 to scripts; excerpt read through a web fetch. [confidence: medium]",
+   "date_end": "2004-04-01",
+   "new_dyads": "RV",
+   "excerpt": "is ready to give a helping hand at any time",
+   "fldDaG8ZsjVVmdNQt": "2026-11-17T16:00:21.000Z",
+   "flags": [
+    "Excerpt not checked",
+    "Source unreachable"
+   ],
+   "location_name": "Spratly Islands",
+   "run": [
+    "TW-2000s"
+   ],
+   "machine_note": "Source page could not be fetched (HTTP 402); excerpt not checked.\n\n[Excerpt re-check 2026-11-24] Confirmed on https://www.globalsecurity.org/wmd/library/news/taiwan/2004/taiwan-040401-cna02.htm.",
+   "reviewer": "Angelo",
+   "sources": "Interior Minister Insists on ROC Sovereignty over Spratly Islands — Central News Agency (via GlobalSecurity.org) 2004-04-01\nhttps://www.globalsecurity.org/wmd/library/news/taiwan/2004/taiwan-040401-cna02.htm",
+   "pull_request": 82,
+   "new_issues": [
+    "politics"
+   ],
+   "suggested_type": "declarative",
+   "location_precision": "unknown",
+   "fldWsFH4vyPE1xjxg": "2026-11-30T23:13:44.000Z",
+   "new_type": "declarative",
+   "event_id": "ev-11528739e7",
+   "run_id": "TW-2000s",
+   "suggested_dyads": [
+    "RV"
+   ],
+   "summary": "On 1 April 2004, after Vietnam warned that a stilted house Taiwan had built on a Spratly islet violated its sovereignty, Interior Minister Yu Cheng-hsien reaffirmed that the Spratly Islands are part of the ROC's traditional territory on historical, geographic and legal grounds and offered his ministry's help to the Foreign Ministry.",
+   "dataset_status": "In review",
+   "date_precision": "day",
+   "date_start": "2004-04-01",
+   "merge_into_candidate": "ev-ad0e2ec86f",
+   "presort": "same move as ev-ad0e2ec86f — The Interior Minister's reaffirmation answers Vietnam's protest of the Zhongzhou pavilion, so it belongs with ev-ad0e2ec86f, not as a separate declarative move. (group TW2004-Zhongzhou) [claude-code/opus]",
+   "decision": "merge",
+   "fldxtFtzSLOFoALEB": "✓",
+   "suggested_issues": [
+    "politics"
+   ],
+   "suggested_domains": [
+    "domestic",
+    "diplomatic"
+   ],
+   "claimant": "TW",
+   "new_domains": [
+    "domestic",
+    "diplomatic"
+   ]
+  },
+  {
+   "airtable_id": "recEnH7rbQ4el5y2e",
+   "archived_on": "2026-12-01",
+   "actors": "Ministry of the Interior",
+   "lat": 10.375,
+   "suggestion_reasoning": "A new state survey installation on a disputed feature is unilateral construction; demonstrative, low salience (it follows the 2003 control-point groundbreaking). Source is an article in an MND journal (PDF), excerpt not machine-checkable. [confidence: low]",
+   "date_end": "2005-07-31",
+   "new_dyads": "RA",
+   "excerpt": "政部雖於民國 94 年 7 月於太平島建立南沙衛星追蹤站（如圖十一），惟太平島",
+   "fldDaG8ZsjVVmdNQt": "2026-11-17T16:00:21.000Z",
+   "flags": [
+    "Excerpt not checked",
+    "Date approximate",
+    "Low confidence"
+   ],
+   "location_name": "Taiping Island",
+   "run": [
+    "TW-2000s"
+   ],
+   "machine_note": "Source is application/pdf; excerpt not checked. Source's wording for the place: “Taiping Island (Itu Aba)”.\n\n[Excerpt re-check 2026-11-24] Confirmed on https://www.mnd.gov.tw/File/24869.",
+   "reviewer": "Angelo",
+   "sources": "黃盈智，〈海巡署建立南沙太平島測地統制之研究〉 — Ministry of National Defense (journal article)\nhttps://www.mnd.gov.tw/File/24869\n",
+   "pull_request": 82,
+   "new_issues": [
+    "administrative"
+   ],
+   "suggested_type": "demonstrative",
+   "location_precision": "feature",
+   "subregion": "5 Spratly NW",
+   "fldWsFH4vyPE1xjxg": "2026-12-01T14:05:01.000Z",
+   "new_type": "demonstrative",
+   "event_id": "ev-1526955fc1",
+   "run_id": "TW-2000s",
+   "new_subregions": [
+    "5 Spratly NW"
+   ],
+   "suggested_dyads": [
+    "RA"
+   ],
+   "summary": "In July 2005 the Ministry of the Interior set up a Nansha satellite tracking station on Taiping Island.",
+   "dataset_status": "In review",
+   "date_precision": "month",
+   "date_start": "2005-07-01",
+   "presort": "unclear — The Taiping satellite tracking station may complete the control point broken ground in 2003 (ev-e479824bd4), with nothing in 2004. Settle by whether it is that project's completion (part of the 2003 move) or a new installation (a novelty against 2004). [claude-code/opus]",
+   "decision": "new_move",
+   "new_criterion": "novelty",
+   "lon": 114.36667,
+   "fldxtFtzSLOFoALEB": "✓",
+   "suggested_issues": [
+    "administrative"
+   ],
+   "suggested_domains": [
+    "physical"
+   ],
+   "claimant": "TW",
+   "new_domains": [
+    "physical"
+   ]
+  },
+  {
+   "airtable_id": "reclk5oDSY7xsXGkE",
+   "archived_on": "2026-12-01",
+   "actors": "Coast Guard Administration (海巡署), Nansha Command (南沙指揮部); ROC Marine Corps",
+   "lat": 10.375,
+   "suggestion_reasoning": "Installing a new coast guard command to hold and police a disputed Spratly feature is a unilateral administrative act; demonstrative and new in kind. The government itself later presented the handover as a demilitarising step, which a coder may weigh. The Presidential Office page is checkable; the CGA and Control Yuan sources (which give 1 Feb and 16 Feb) are PDFs. The Control Yuan report also gives 28 Jan 2000 as the CGA's founding date. [confidence: high]",
+   "date_end": "2000-02-16",
+   "new_dyads": "RA",
+   "excerpt": "in 2000, the Coast Guard Administration (CGA) took over defense of Taiping Island from the ROC Marine Corps\n\n89 年 2 月 1 日，行政院海岸巡防署接防南沙太平島，並成立",
+   "fldDaG8ZsjVVmdNQt": "2026-11-17T16:00:21.000Z",
+   "location_name": "Taiping Island",
+   "run": [
+    "TW-2000s"
+   ],
+   "machine_note": "Source's wording for the place: “Taiping Island (Itu Aba)”.",
+   "reviewer": "Angelo",
+   "sources": "Remarks by President Ma on Taiping Island — Office of the President, ROC 2016-01-28\nhttps://english.president.gov.tw/NEWS/4832\n南沙太平島（海巡署東南沙分署簡介） — Coast Guard Administration (海巡署)\nhttps://www.cga.gov.tw/GipOpen/wSite/public/Attachment/f1386835266360.pdf",
+   "pull_request": 82,
+   "new_issues": [
+    "military",
+    "administrative"
+   ],
+   "suggested_type": "demonstrative",
+   "location_precision": "feature",
+   "subregion": "5 Spratly NW",
+   "fldWsFH4vyPE1xjxg": "2026-11-30T22:59:10.000Z",
+   "new_type": "demonstrative",
+   "event_id": "ev-17f5914086",
+   "run_id": "TW-2000s",
+   "new_subregions": [
+    "5 Spratly NW"
+   ],
+   "suggested_dyads": [
+    "RA"
+   ],
+   "summary": "On 1 February 2000 the Coast Guard Administration took over the defence of Taiping Island (Itu Aba) from the ROC Marine Corps, and on 16 February it established its Nansha Command (南沙指揮部) on the island.",
+   "dataset_status": "In review",
+   "date_precision": "day",
+   "date_start": "2000-02-01",
+   "merge_into_candidate": "ev-3a2b87b7bd",
+   "presort": "same move as ev-3a2b87b7bd — The same day's CGA takeover of the Taiping garrison is the same intensification as the Pratas handover ev-3a2b87b7bd (one reorganisation, two features). (group TW2000-CGA) [claude-code/opus]",
+   "decision": "merge",
+   "lon": 114.36667,
+   "fldxtFtzSLOFoALEB": "✓",
+   "suggested_issues": [
+    "military",
+    "administrative"
+   ],
+   "suggested_domains": [
+    "physical",
+    "domestic"
+   ],
+   "claimant": "TW",
+   "new_domains": [
+    "physical",
+    "domestic"
+   ]
+  },
+  {
+   "airtable_id": "rec8FkUxHN5jgW48p",
+   "archived_on": "2026-12-01",
+   "actors": "ROC Air Force",
+   "lat": 10.375,
+   "suggestion_reasoning": "The first military aircraft landing on a disputed Spratly feature, and the stationing of an air force detachment, is a new kind of physical presence; demonstrative. Vietnam and the Philippines voiced concern. Control Yuan report (PDF) and Jamestown China Brief. [confidence: high]",
+   "date_end": "2008-01-21",
+   "new_dyads": "RA RV RP",
+   "excerpt": "１８、97 年 1 月 21 日，我國空軍 C-130 運輸機首度\n\nconducted a one-day mission to the Spratly Islets",
+   "fldDaG8ZsjVVmdNQt": "2026-11-17T16:04:07.000Z",
+   "flags": [
+    "Excerpt not checked"
+   ],
+   "location_name": "Taiping Island",
+   "run": [
+    "TW-2000s"
+   ],
+   "machine_note": "Source is application/pdf; excerpt not checked. Source's wording for the place: “Taiping Island (Itu Aba)”.\n\n[Excerpt re-check 2026-11-24] Confirmed on https://jamestown.org/?p=38568.",
+   "reviewer": "Angelo",
+   "sources": "監察院調查報告：我國南海諸島主權維護（東沙島、太平島）調查案 — Control Yuan (監察院)\nhttps://cybsbox.cy.gov.tw/CYBSBoxSSL/edoc/download/38766\nTaiwan Lands on the Spratlys — Jamestown Foundation, China Brief 8(3)\nhttps://jamestown.org/?p=38568",
+   "pull_request": 82,
+   "new_issues": [
+    "military"
+   ],
+   "suggested_type": "demonstrative",
+   "location_precision": "feature",
+   "subregion": "5 Spratly NW",
+   "fldWsFH4vyPE1xjxg": "2026-12-01T14:09:28.000Z",
+   "new_type": "demonstrative",
+   "event_id": "ev-19f6af2eae",
+   "run_id": "TW-2000s",
+   "new_subregions": [
+    "5 Spratly NW"
+   ],
+   "suggested_dyads": [
+    "RA",
+    "RV",
+    "RP"
+   ],
+   "summary": "On 21 January 2008 an ROC Air Force C-130 transport landed on Taiping Island for the first time, testing the new runway, and an air force service detachment was stationed on the island to maintain it.",
+   "dataset_status": "In review",
+   "date_precision": "day",
+   "date_start": "2008-01-21",
+   "presort": "new move (novelty) — The first military aircraft landing on Taiping and a stationed air force detachment are a new kind of presence; in 2007 the runway was only being built (ev-6ca149a394, ev-e3717bc2bf). (group TW2008-Taiping-air) [claude-code/opus]",
+   "decision": "new_move",
+   "new_criterion": "novelty",
+   "lon": 114.36667,
+   "fldxtFtzSLOFoALEB": "✓",
+   "suggested_issues": [
+    "military"
+   ],
+   "suggested_domains": [
+    "physical"
+   ],
+   "claimant": "TW",
+   "new_domains": [
+    "physical"
+   ]
+  },
+  {
+   "airtable_id": "recoV97LmMnia2rUi",
+   "archived_on": "2026-12-01",
+   "actors": "Kaohsiung City Government Marine Bureau (高雄市政府海洋局)",
+   "lat": 10.375,
+   "suggestion_reasoning": "A fisheries-law zoning order covering a disputed feature's 12-nm sea is a legal-administrative assertion of jurisdiction; declarative (a coder could also read it as demonstrative administration), and new in kind (the first ROC conservation zone at Taiping). Sources are the PCA translation of the CGA chronology and the Control Yuan report (PDFs). [confidence: high]",
+   "date_end": "2007-03-03",
+   "new_dyads": "RA",
+   "excerpt": "In 3 March 2007, the Kaohsiung City Government Maritime Office considered the local activities of sea turtles\n\n１７、96 年 3 月 3 日，高雄市政府海洋局為保護當地",
+   "fldDaG8ZsjVVmdNQt": "2026-11-17T16:04:07.000Z",
+   "flags": [
+    "Excerpt not checked"
+   ],
+   "location_name": "Taiping Island and waters to 12 nm",
+   "run": [
+    "TW-2000s"
+   ],
+   "machine_note": "Source is application/pdf; excerpt not checked. Source's wording for the place: “Taiping Island (Itu Aba) and waters to 12 nm”.\n\n[Excerpt re-check 2026-11-24] Confirmed on https://cybsbox.cy.gov.tw/CYBSBoxSSL/edoc/download/38766.",
+   "reviewer": "Angelo",
+   "sources": "Annex 910: ROC Coast Guard Administration, 'Historical Background' (translation), in The Philippines' Written Responses on Itu Aba, Annexes 893-913 — Permanent Court of Arbitration (South China Sea Arbitration) 2016-04-25\nhttps://files.pca-cpa.org/pcadocs/The%20Philippines'%20Written%20Responses%20on%20Itu%20Aba%20(25%20April%202016)%20(Annexes%20893-913).pdf\n監察院調查報告：我國南海諸島主權維護（東沙島、太平島）調查案 — Control Yuan (監察院)\nhttps://cybsbox.cy.gov.tw/CYBSBoxSSL/edoc/download/38766",
+   "pull_request": 82,
+   "new_issues": [
+    "fisheries",
+    "administrative"
+   ],
+   "suggested_type": "declarative",
+   "location_precision": "feature",
+   "subregion": "5 Spratly NW",
+   "fldWsFH4vyPE1xjxg": "2026-12-01T14:08:39.000Z",
+   "new_type": "declarative",
+   "event_id": "ev-201ba334c7",
+   "run_id": "TW-2000s",
+   "new_subregions": [
+    "5 Spratly NW"
+   ],
+   "suggested_dyads": [
+    "RA"
+   ],
+   "summary": "On 3 March 2007 the Kaohsiung City Government's Marine Bureau, under Article 45 of the Fisheries Act, designated a Taiping Island sea turtle breeding conservation area covering the island's nesting beaches and the sea from the low-tide line out to 12 nautical miles.",
+   "dataset_status": "In review",
+   "date_precision": "day",
+   "date_start": "2007-03-03",
+   "merge_into_candidate": "ev-0f7c4ec784",
+   "presort": "same move as ev-0f7c4ec784 — A 12-nm conservation zone at Taiping applies the same new method (environmental zoning over a disputed feature's sea) as the Dongsha park ev-0f7c4ec784 in the same year. A coder may keep it separate because the feature and authority differ. (group TW2007-parks) [claude-code/opus]",
+   "decision": "merge",
+   "lon": 114.36667,
+   "fldxtFtzSLOFoALEB": "✓",
+   "suggested_issues": [
+    "fisheries",
+    "administrative"
+   ],
+   "suggested_domains": [
+    "domestic"
+   ],
+   "claimant": "TW",
+   "new_domains": [
+    "domestic"
+   ]
+  },
+  {
+   "airtable_id": "rec9gVxykE8Hn7LFS",
+   "archived_on": "2026-12-01",
+   "actors": "Ministry of National Defense (order (93)猛獅字第0930001493號)",
+   "suggestion_reasoning": "Proclaiming enforcement zones around a disputed feature against PRC vessels is a legal-administrative assertion; declarative. Source is a Control Yuan investigation (PDF), excerpt not machine-checkable. [confidence: high]",
+   "date_end": "2004-06-15",
+   "new_dyads": "RC",
+   "excerpt": "告東沙禁止水域範圍為自領海基線起 12 浬水域，",
+   "fldDaG8ZsjVVmdNQt": "2026-11-17T16:00:21.000Z",
+   "flags": [
+    "Excerpt not checked"
+   ],
+   "location_name": "Pratas Islands",
+   "run": [
+    "TW-2000s"
+   ],
+   "machine_note": "Source is application/pdf; excerpt not checked. Source's wording for the place: “Dongsha (Pratas) Islands”.",
+   "reviewer": "Angelo",
+   "sources": "監察院調查意見：大陸漁船入侵東沙海域及99年元旦非法登島案 — Control Yuan (監察院)\nhttps://cybsbox.cy.gov.tw/CYBSBoxSSL/edoc/download/38753",
+   "pull_request": 82,
+   "new_issues": [
+    "administrative",
+    "fisheries",
+    "military"
+   ],
+   "suggested_type": "declarative",
+   "location_precision": "unknown",
+   "fldWsFH4vyPE1xjxg": "2026-11-30T23:14:14.000Z",
+   "new_type": "declarative",
+   "event_id": "ev-2370bbf5af",
+   "run_id": "TW-2000s",
+   "note": "No assertive increase",
+   "suggested_dyads": [
+    "RC"
+   ],
+   "summary": "On 7 June 2004 the Ministry of National Defense announced revised restricted and prohibited waters for mainland Chinese vessels around Dongsha: a prohibited zone of 12 nm and a restricted zone of 24 nm from the territorial-sea baselines, in force from 15 June 2004.",
+   "dataset_status": "In review",
+   "date_precision": "day",
+   "date_start": "2004-06-07",
+   "presort": "unclear — The order revises existing prohibited and restricted waters off Dongsha; 2003 shows nothing comparable, but a revision is only a move if it widens or tightens the zones. Settle by comparing the 2004 limits (12/24 nm) with the earlier ones. [claude-code/opus]",
+   "decision": "reject",
+   "fldxtFtzSLOFoALEB": "✓",
+   "suggested_issues": [
+    "administrative",
+    "fisheries",
+    "military"
+   ],
+   "suggested_domains": [
+    "domestic"
+   ],
+   "claimant": "TW",
+   "new_domains": [
+    "domestic"
+   ]
+  },
+  {
+   "airtable_id": "reci4CRQQDOfGDgDi",
+   "archived_on": "2026-12-01",
+   "actors": "Minister of the Interior Yu Cheng-hsien",
+   "suggestion_reasoning": "A ministerial inspection of a disputed feature is a symbolic act of administration; demonstrative, low salience. Known only from the Control Yuan's table of official visits (91.11.8), a PDF, so the excerpt cannot be machine-checked. [confidence: medium]",
+   "date_end": "2002-11-08",
+   "new_dyads": "RC",
+   "excerpt": "91.11.8    余政憲部長    東沙島   視察東沙島",
+   "fldDaG8ZsjVVmdNQt": "2026-11-17T16:00:21.000Z",
+   "flags": [
+    "Excerpt not checked"
+   ],
+   "location_name": "Pratas Islands",
+   "run": [
+    "TW-2000s"
+   ],
+   "machine_note": "Source is application/pdf; excerpt not checked. Source's wording for the place: “Dongsha (Pratas) Island”.\n\n[Excerpt re-check 2026-11-24] Confirmed on https://cybsbox.cy.gov.tw/CYBSBoxSSL/edoc/download/38766.",
+   "reviewer": "Angelo",
+   "sources": "監察院調查報告：我國南海諸島主權維護（東沙島、太平島）調查案 — Control Yuan (監察院)\nhttps://cybsbox.cy.gov.tw/CYBSBoxSSL/edoc/download/38766",
+   "pull_request": 82,
+   "new_issues": [
+    "administrative",
+    "politics"
+   ],
+   "suggested_type": "demonstrative",
+   "location_precision": "unknown",
+   "fldWsFH4vyPE1xjxg": "2026-11-30T23:03:19.000Z",
+   "new_type": "demonstrative",
+   "event_id": "ev-25e092e50c",
+   "run_id": "TW-2000s",
+   "note": "continuation of ev-e24c6cc6a3",
+   "suggested_dyads": [
+    "RC"
+   ],
+   "summary": "On 8 November 2002 Interior Minister Yu Cheng-hsien (余政憲) inspected Dongsha (Pratas) Island, one of the official visits the Control Yuan lists as exercises of ROC sovereignty over the South China Sea islands.",
+   "dataset_status": "In review",
+   "date_precision": "day",
+   "date_start": "2002-11-08",
+   "presort": "continuation of ev-e24c6cc6a3 (a candidate, provisional) — Provisional continuation of ev-e24c6cc6a3 (2000 presidential Pratas visit, undecided): 2001's record holds a single act, so by the sparse-data rule official Pratas visits are taken as continuing; a ministerial visit is no step up. [claude-code/opus]",
+   "decision": "reject",
+   "fldxtFtzSLOFoALEB": "✓",
+   "suggested_issues": [
+    "administrative",
+    "politics"
+   ],
+   "suggested_domains": [
+    "physical",
+    "domestic"
+   ],
+   "claimant": "TW",
+   "new_domains": [
+    "physical",
+    "domestic"
+   ]
+  },
+  {
+   "airtable_id": "rec5R92ZrhqGOFvtf",
+   "archived_on": "2026-12-01",
+   "actors": "Ministry of Foreign Affairs",
+   "lat": 7.5,
+   "suggestion_reasoning": "A formal non-recognition statement against another claimant's sovereignty act is a verbal assertion; declarative. Primary MOFA press release. [confidence: high]",
+   "date_end": "2009-03-06",
+   "new_dyads": "RM",
+   "excerpt": "中華民國政府一概不予承認",
+   "fldDaG8ZsjVVmdNQt": "2026-11-17T16:04:07.000Z",
+   "location_name": "Swallow Reef",
+   "run": [
+    "TW-2000s"
+   ],
+   "machine_note": "Source's wording for the place: “Swallow Reef (Layang-Layang, 彈丸礁)”.",
+   "reviewer": "Angelo",
+   "sources": "外交部重申我國對南沙群島及周遭水域擁有主權之立場 — Ministry of Foreign Affairs, ROC (外交部新聞稿) 2009-03-06\nhttps://www.mofa.gov.tw/News_Content.aspx?n=96&s=70019",
+   "pull_request": 82,
+   "new_issues": [
+    "politics"
+   ],
+   "suggested_type": "declarative",
+   "location_precision": "feature",
+   "subregion": "7 Spratly SE",
+   "fldWsFH4vyPE1xjxg": "2026-12-01T14:31:22.000Z",
+   "new_type": "declarative",
+   "event_id": "ev-2fe1cabac4",
+   "run_id": "TW-2000s",
+   "new_subregions": [
+    "7 Spratly SE"
+   ],
+   "note": "continuation of ev-623ecf13e7",
+   "suggested_dyads": [
+    "RM"
+   ],
+   "summary": "On 6 March 2009 the Foreign Ministry responded to Malaysian Prime Minister Abdullah Badawi's 5 March visit to Swallow Reef by declaring that the Spratly, Paracel, Macclesfield and Pratas groups and their waters are ROC territory and that the ROC does not recognise any other state's claim to or occupation of them, and urged neighbours to avoid unilateral measures.",
+   "dataset_status": "In review",
+   "date_precision": "day",
+   "date_start": "2009-03-06",
+   "presort": "continuation of ev-623ecf13e7 (a candidate, provisional) — Provisional continuation of ev-623ecf13e7: rebuts another Malaysian leader's Swallow Reef visit exactly as in Aug 2008, the same target and method. [claude-code/opus]",
+   "decision": "reject",
+   "lon": 113.75,
+   "fldxtFtzSLOFoALEB": "✓",
+   "suggested_issues": [
+    "politics"
+   ],
+   "suggested_domains": [
+    "diplomatic"
+   ],
+   "claimant": "TW",
+   "new_domains": [
+    "diplomatic"
+   ]
+  },
+  {
+   "airtable_id": "recXgq09y0TbRCpLF",
+   "archived_on": "2026-12-01",
+   "actors": "Ministry of Foreign Affairs",
+   "lat": 10.375,
+   "suggestion_reasoning": "A public rejection of another claimant's protest with a full sovereignty claim is a verbal assertion; declarative. Primary MOFA press release, confirmed by the Taipei Times (6 Jan 2006). [confidence: high]",
+   "date_end": "2006-01-03",
+   "new_dyads": "RV",
+   "excerpt": "南沙、西沙、中沙及東沙等四群島皆為我國固有領土之一部分\n\nrejected Vietnam's demand that it cease building airstrips",
+   "fldDaG8ZsjVVmdNQt": "2026-11-17T16:04:07.000Z",
+   "location_name": "Taiping Island; Spratly, Paracel, Macclesfield and Pratas islands",
+   "run": [
+    "TW-2000s"
+   ],
+   "machine_note": "Source's wording for the place: “Taiping Island (Itu Aba); Spratly, Paracel, Macclesfield and Pratas islands”.",
+   "reviewer": "Angelo",
+   "sources": "外交部重申：我為南海諸島主權聲索國之一，在南沙太平島興建機場跑道並無政治意圖，亦無關軍事目的。 — Ministry of Foreign Affairs, ROC (外交部新聞稿) 2006-01-03\nhttps://www.mofa.gov.tw/News_Content.aspx?n=96&s=68694\n(Taipei Times, 6 Jan 2006) Taiping airstrip has strategic motives, official says — Taipei Times 2006-01-06\nhttps://www.taipeitimes.com/News/taiwan/archives/2006/01/06/2003287638",
+   "pull_request": 82,
+   "new_issues": [
+    "politics",
+    "military"
+   ],
+   "suggested_type": "declarative",
+   "location_precision": "feature",
+   "subregion": "5 Spratly NW",
+   "fldWsFH4vyPE1xjxg": "2026-12-01T14:07:20.000Z",
+   "new_type": "declarative",
+   "event_id": "ev-34efe69b3e",
+   "run_id": "TW-2000s",
+   "new_subregions": [
+    "5 Spratly NW"
+   ],
+   "note": "continuation of ev-4735accd22",
+   "suggested_dyads": [
+    "RV"
+   ],
+   "summary": "On 3 January 2006 the Foreign Ministry rejected Vietnam's 29 December 2005 statement and demand that Taiwan stop building the Taiping airstrip, declaring the Spratly, Paracel, Macclesfield and Pratas groups inherent ROC territory, saying the airstrip had no political or military purpose, and urging ASEAN governments to let Taiwan join the Declaration on the Conduct of Parties.",
+   "dataset_status": "In review",
+   "date_precision": "day",
+   "date_start": "2006-01-03",
+   "presort": "continuation of ev-4735accd22 (a candidate, provisional) — Provisional continuation of ev-4735accd22 (Dec 2005 protest to Vietnam over the airstrip, undecided): the public follow-up rebuttal of the same Vietnamese protest, the same method. [claude-code/opus]",
+   "decision": "reject",
+   "lon": 114.36667,
+   "fldxtFtzSLOFoALEB": "✓",
+   "suggested_issues": [
+    "politics",
+    "military"
+   ],
+   "suggested_domains": [
+    "diplomatic"
+   ],
+   "claimant": "TW",
+   "new_domains": [
+    "diplomatic"
+   ]
+  },
+  {
+   "airtable_id": "recnK22kYbppF4vUV",
+   "archived_on": "2026-12-01",
+   "actors": "President Ma Ying-jeou",
+   "suggestion_reasoning": "A presidential visit to a disputed garrison is a show of presence; demonstrative, low salience (Ma's predecessor had visited three times and Ma made no reported sovereignty statement). Sources are the Presidential Office Gazette's activity log (no. 6822, 17 Sep 2008) and the Control Yuan table of official visits (97.9.10), both PDFs; no contemporary news report was reached. [confidence: medium]",
+   "date_end": "2008-09-10",
+   "new_dyads": "RC",
+   "excerpt": "視導屏東縣大漢山雷達站與東沙島頒發加菜金並賀秋節\n\n97.9.10    馬英九總統    東沙島 視察東沙島",
+   "fldDaG8ZsjVVmdNQt": "2026-11-17T16:04:07.000Z",
+   "flags": [
+    "Excerpt not checked",
+    "Source unreachable"
+   ],
+   "location_name": "Pratas Islands",
+   "run": [
+    "TW-2000s"
+   ],
+   "machine_note": "Source page could not be fetched (HTTP error); excerpt not checked. Source's wording for the place: “Dongsha (Pratas) Island”.\n\n[Excerpt re-check 2026-11-24] Confirmed on https://cybsbox.cy.gov.tw/CYBSBoxSSL/edoc/download/38766.",
+   "reviewer": "Angelo",
+   "sources": "總統府公報 第6822號（總統活動紀要，97年9月10日） — Office of the President, ROC (Presidential Office Gazette) 2008-09-17\nhttps://www.president.gov.tw/File/Doc/36e2d98d-cac0-493f-803e-50467b623312\n監察院調查報告：我國南海諸島主權維護（東沙島、太平島）調查案 — Control Yuan (監察院)\nhttps://cybsbox.cy.gov.tw/CYBSBoxSSL/edoc/download/38766",
+   "pull_request": 82,
+   "new_issues": [
+    "politics",
+    "military"
+   ],
+   "suggested_type": "demonstrative",
+   "location_precision": "unknown",
+   "fldWsFH4vyPE1xjxg": "2026-12-01T14:24:56.000Z",
+   "new_type": "demonstrative",
+   "event_id": "ev-3597e7e14b",
+   "run_id": "TW-2000s",
+   "note": "It is a presidential visit and such moves were usually coded as assertive, but it remains a demonstrative move and such an increase was already recorded for 2008",
+   "suggested_dyads": [
+    "RC"
+   ],
+   "summary": "On 10 September 2008 President Ma Ying-jeou inspected the Dahanshan radar station in Pingtung and Dongsha (Pratas) Island, where he handed out Mid-Autumn Festival bonuses to the garrison; it was his first visit to a South China Sea feature as president.",
+   "dataset_status": "In review",
+   "date_precision": "day",
+   "date_start": "2008-09-10",
+   "presort": "unclear — Ma's Pratas garrison visit made no sovereignty statement. The 2007 record has no Pratas visit, but Chen's was earlier in 2008 (ev-d74a55eb3a). Settle by whether the coder counts it with the Feb 2008 tour or as routine; likely reject. [claude-code/opus]",
+   "decision": "reject",
+   "new_criterion": "novelty",
+   "fldxtFtzSLOFoALEB": "✓",
+   "suggested_issues": [
+    "politics",
+    "military"
+   ],
+   "suggested_domains": [
+    "physical",
+    "domestic"
+   ],
+   "claimant": "TW",
+   "new_domains": [
+    "physical",
+    "domestic"
+   ]
+  },
+  {
+   "airtable_id": "recQcS6QAQuMANpEC",
+   "archived_on": "2026-12-01",
+   "actors": "Ministry of Foreign Affairs",
+   "lat": 10.375,
+   "suggestion_reasoning": "Publicly rejecting another claimant's protest and restating the full claim is a verbal assertion; declarative. Primary MOFA press release. [confidence: high]",
+   "date_end": "2007-11-20",
+   "new_dyads": "RV",
+   "excerpt": "我國政府對該諸島之主權不容質疑並享有一切應有之權益",
+   "fldDaG8ZsjVVmdNQt": "2026-11-17T16:04:07.000Z",
+   "location_name": "Taiping Island; South China Sea islands",
+   "run": [
+    "TW-2000s"
+   ],
+   "machine_note": "Source's wording for the place: “Taiping Island (Itu Aba); South China Sea islands”.",
+   "reviewer": "Angelo",
+   "sources": "外交部針對我於南海水域及諸島主權之立場 — Ministry of Foreign Affairs, ROC (外交部新聞稿) 2007-11-20\nhttps://www.mofa.gov.tw/News_Content.aspx?n=96&s=70065",
+   "pull_request": 82,
+   "new_issues": [
+    "politics",
+    "military"
+   ],
+   "suggested_type": "declarative",
+   "location_precision": "feature",
+   "subregion": "5 Spratly NW",
+   "fldWsFH4vyPE1xjxg": "2026-12-01T14:09:02.000Z",
+   "new_type": "declarative",
+   "event_id": "ev-399b5ee74c",
+   "run_id": "TW-2000s",
+   "new_subregions": [
+    "5 Spratly NW"
+   ],
+   "note": "continuation of ev-34efe69b3e ",
+   "suggested_dyads": [
+    "RV"
+   ],
+   "summary": "On 20 November 2007 the Foreign Ministry answered Vietnam's 15 November statement that the Taiping airstrip seriously violated Vietnamese sovereignty, declaring the Spratly, Paracel, Macclesfield and Pratas groups inherent ROC territory whose sovereignty is beyond question and urging all states to recognise Taiwan as a claimant.",
+   "dataset_status": "In review",
+   "date_precision": "day",
+   "date_start": "2007-11-20",
+   "presort": "continuation of ev-34efe69b3e (a candidate, provisional) — Provisional continuation of ev-34efe69b3e (Jan 2006 MOFA rebuttal of Vietnam over the airstrip, undecided): the same rebuttal of a renewed Vietnamese protest, the same method. [claude-code/opus]",
+   "decision": "reject",
+   "lon": 114.36667,
+   "fldxtFtzSLOFoALEB": "✓",
+   "suggested_issues": [
+    "politics",
+    "military"
+   ],
+   "suggested_domains": [
+    "diplomatic"
+   ],
+   "claimant": "TW",
+   "new_domains": [
+    "diplomatic"
+   ]
+  },
+  {
+   "airtable_id": "recK6YkRUKhjkmrJN",
+   "archived_on": "2026-12-01",
+   "actors": "Coast Guard Administration (海巡署), Dongsha Command (東沙指揮部)",
+   "suggestion_reasoning": "Replacing the marine garrison with a new law-enforcement agency that administers and patrols the feature is a unilateral administrative act of presence; demonstrative, and new in kind (a civilian coast guard holding a disputed feature). A coder may read the withdrawal of troops as de-escalatory. A 2005 AIT cable says the military completed the turnover of Pratas's airstrip and port only 'by 2002'. The CGA source is a PDF, so the excerpt cannot be machine-checked. [confidence: high]",
+   "date_end": "2000-02-01",
+   "new_dyads": "RC",
+   "excerpt": "89年2月1日，海巡署成立「東沙指揮部」駐守東沙島本署駐\n\nturnover of the facility on Pratas to the Taiwan Coast Guard",
+   "fldDaG8ZsjVVmdNQt": "2026-11-17T16:00:21.000Z",
+   "flags": [
+    "Excerpt not checked"
+   ],
+   "location_name": "Pratas Islands",
+   "run": [
+    "TW-2000s"
+   ],
+   "machine_note": "Source is application/pdf; excerpt not checked. Source's wording for the place: “Dongsha (Pratas) Island”.",
+   "reviewer": "Angelo",
+   "sources": "東沙島環境與歷史沿革（海巡署東南沙分署簡介） — Coast Guard Administration (海巡署)\nhttps://www.cga.gov.tw/GipOpen/wSite/public/Attachment/f1386835858418.pdf\nPratas Island: Taiwan's Strategic Weakest Link? (cable 05TAIPEI2655) — American Institute in Taiwan, via WikiLeaks 2005-06-16\nhttps://wikileaks.jcvignoli.com/cable_05TAIPEI2655",
+   "pull_request": 82,
+   "new_issues": [
+    "military",
+    "administrative",
+    "fisheries"
+   ],
+   "suggested_type": "demonstrative",
+   "location_precision": "unknown",
+   "fldWsFH4vyPE1xjxg": "2026-11-30T22:55:09.000Z",
+   "new_type": "demonstrative",
+   "event_id": "ev-3a2b87b7bd",
+   "run_id": "TW-2000s",
+   "new_subregions": [
+    "4 Central-East"
+   ],
+   "suggested_dyads": [
+    "RC"
+   ],
+   "summary": "On 1 February 2000 the newly created Coast Guard Administration (CGA) set up its Dongsha Command (東沙指揮部) and took over the garrison of Dongsha (Pratas) Island from the armed forces; the CGA later added radar and used its vessels to drive off boats fishing illegally in the atoll's waters.",
+   "dataset_status": "In review",
+   "date_precision": "day",
+   "date_start": "2000-02-01",
+   "presort": "new move (novelty) — Change of method: a new civilian Coast Guard command takes over and administers Pratas and starts driving off illegal fishing boats, against a 1999 record (TW-1990s candidates ev-b5af29b0b4, ev-df7250f50c, undecided) of a marine garrison and symbolic visits only. A coder may instead read the troop withdrawal as maintenance or de-escalation. (group TW2000-CGA) [claude-code/opus]",
+   "decision": "new_move",
+   "new_criterion": "novelty",
+   "fldxtFtzSLOFoALEB": "✓",
+   "suggested_issues": [
+    "military",
+    "administrative",
+    "fisheries"
+   ],
+   "suggested_domains": [
+    "physical",
+    "domestic"
+   ],
+   "claimant": "TW",
+   "new_domains": [
+    "physical",
+    "domestic"
+   ]
+  },
+  {
+   "airtable_id": "recUxMFq6r08NOfdX",
+   "archived_on": "2026-12-01",
+   "actors": "Ministry of Foreign Affairs",
+   "suggestion_reasoning": "A public sovereignty statement responding to another claimant's legislation is a verbal assertion; declarative. CNA report on GlobalSecurity (402 to scripts); excerpt is the headline read through a web fetch. [confidence: medium]",
+   "date_end": "2009-02-04",
+   "new_dyads": "RP",
+   "excerpt": "MOFA reaffirms sovereignty over Spratlys in South China Sea",
+   "fldDaG8ZsjVVmdNQt": "2026-11-17T16:04:07.000Z",
+   "flags": [
+    "Excerpt not checked",
+    "Source unreachable"
+   ],
+   "location_name": "Spratly Islands; Macclesfield Bank (incl. Scarborough Shoal)",
+   "run": [
+    "TW-2000s"
+   ],
+   "machine_note": "Source page could not be fetched (HTTP 402); excerpt not checked.\nSub-regions suggested: 4 Central-East (Macclesfield Bank; Scarborough Shoal).\n\n[Excerpt re-check 2026-11-24] Confirmed on https://www.globalsecurity.org/wmd/library/news/taiwan/2009/taiwan-090204-cna01.htm.",
+   "reviewer": "Angelo",
+   "sources": "MOFA reaffirms sovereignty over Spratlys in South China Sea — Central News Agency (via GlobalSecurity.org) 2009-02-04\nhttps://www.globalsecurity.org/wmd/library/news/taiwan/2009/taiwan-090204-cna01.htm",
+   "pull_request": 82,
+   "new_issues": [
+    "politics",
+    "administrative"
+   ],
+   "suggested_type": "declarative",
+   "location_precision": "unknown",
+   "subregion": "4 Central-East",
+   "fldWsFH4vyPE1xjxg": "2026-12-01T14:26:24.000Z",
+   "new_type": "declarative",
+   "event_id": "ev-3fc38a46fe",
+   "run_id": "TW-2000s",
+   "new_subregions": [
+    "4 Central-East"
+   ],
+   "note": "continuation of ev-623ecf13e7 ",
+   "suggested_dyads": [
+    "RP"
+   ],
+   "summary": "On 4 February 2009, after the Philippine Congress voted in late January and early February on a baselines bill placing some Spratly and Macclesfield Bank features under Philippine territory, the Foreign Ministry issued a statement reaffirming the ROC's sovereignty over the South China Sea islands, including the Spratlys.",
+   "dataset_status": "In review",
+   "date_precision": "day",
+   "date_start": "2009-02-04",
+   "presort": "continuation of ev-623ecf13e7 (a candidate, provisional) — Provisional continuation of ev-623ecf13e7 (Aug 2008 MOFA rebuttal, undecided): the same rebuttal method, now of the Philippine baselines bill. [claude-code/opus]",
+   "decision": "reject",
+   "fldxtFtzSLOFoALEB": "✓",
+   "suggested_issues": [
+    "politics",
+    "administrative"
+   ],
+   "suggested_domains": [
+    "diplomatic"
+   ],
+   "claimant": "TW",
+   "new_domains": [
+    "diplomatic"
+   ]
+  },
+  {
+   "airtable_id": "recxxg21MqYypLD2w",
+   "archived_on": "2026-12-01",
+   "actors": "President Chen Shui-bian; Minister of National Defense Lee Tien-yu; Minister of the Interior Lee Yi-yang; CGA Minister Wang Jinn-wang; ROC Navy",
+   "lat": 10.375,
+   "suggestion_reasoning": "The first presidential visit to a disputed Spratly feature, escorted by about half the navy's main warships, is a show of presence at the highest level; demonstrative, with a declarative element (the Spratly Initiative). First source is a mirror of the Taipei Times article; the original (taipeitimes.com, 403 to scripts) and a CNA report are listed too. [confidence: high]",
+   "date_end": "2008-02-02",
+   "new_dyads": "RA RP RV",
+   "excerpt": "In his speech at the opening ceremony for the airstrip, Chen proposed a\n\nA navy deployment this large has been rare in recent years.\n\nis for humanitarian purpose only.",
+   "fldDaG8ZsjVVmdNQt": "2026-11-17T16:04:07.000Z",
+   "location_name": "Taiping Island",
+   "run": [
+    "TW-2000s"
+   ],
+   "machine_note": "Source's wording for the place: “Taiping Island (Itu Aba)”.",
+   "reviewer": "Angelo",
+   "sources": "President visits disputed islands (Taipei Times, 3 Feb 2008, p. 1; mirror) — Taipei Times (mirrored by Taiwan Tati Cultural Foundation) 2008-02-03\nhttps://taiwantt.org.tw/taipeitimes/2008/02/20080203.htm\nPresident visits disputed islands — Taipei Times 2008-02-03\nhttps://www.taipeitimes.com/News/front/archives/2008/02/03/2003400014\nTaiwan defends Taiping Island airstrip as humanitarian project — Central News Agency (via GlobalSecurity.org) 2008-02-02\nhttps://www.globalsecurity.org/wmd/library/news/taiwan/2008/taiwan-080202-cna02.htm",
+   "pull_request": 82,
+   "new_issues": [
+    "military",
+    "politics"
+   ],
+   "suggested_type": "demonstrative",
+   "location_precision": "feature",
+   "subregion": "5 Spratly NW",
+   "fldWsFH4vyPE1xjxg": "2026-12-01T14:09:43.000Z",
+   "new_type": "demonstrative",
+   "event_id": "ev-46a693d690",
+   "run_id": "TW-2000s",
+   "new_subregions": [
+    "5 Spratly NW"
+   ],
+   "suggested_dyads": [
+    "RA",
+    "RP",
+    "RV"
+   ],
+   "summary": "On 2 February 2008 President Chen Shui-bian became the first ROC president to land on Taiping Island, flying in by C-130 with the defence and interior ministers and the Coast Guard minister under the cover of a large naval deployment; he opened the new airstrip and proposed a 'Spratly Initiative' to set aside sovereignty disputes and make the area an ecological protection zone. The Philippines called the visit 'lamentable' and Vietnam protested.",
+   "dataset_status": "In review",
+   "date_precision": "day",
+   "date_start": "2008-02-02",
+   "merge_into_candidate": "ev-19f6af2eae",
+   "presort": "same move as ev-19f6af2eae — Chen's landing by C-130 to open the airstrip, under a naval escort, is the same Taiping air-link intensification as ev-19f6af2eae. A coder may also count the first presidential Spratly visit as a novelty of its own. (group TW2008-Taiping-air) [claude-code/opus]",
+   "decision": "merge",
+   "lon": 114.36667,
+   "fldxtFtzSLOFoALEB": "✓",
+   "suggested_issues": [
+    "military",
+    "politics"
+   ],
+   "suggested_domains": [
+    "physical",
+    "diplomatic"
+   ],
+   "claimant": "TW",
+   "new_domains": [
+    "physical",
+    "diplomatic"
+   ]
+  },
+  {
+   "airtable_id": "recD3GtpS1SiNnvyJ",
+   "archived_on": "2026-12-01",
+   "actors": "Ministry of Foreign Affairs (Director-General Lee Chuan-tong)",
+   "lat": 10.375,
+   "suggestion_reasoning": "A formal protest to another claimant over a tripartite survey covering a ROC-held island is a diplomatic assertion; declarative, and new in target (the first ROC protest against the JMSU found). The protest was delivered to Vietnam only, though it concerns the Philippines and China too. The MOFA press release is dated 3 January 2006. [confidence: high]",
+   "date_end": "2005-12-29",
+   "new_dyads": "RV",
+   "excerpt": "未曾知會我方即將我太平島劃入探勘領域乙節表達嚴正抗議",
+   "fldDaG8ZsjVVmdNQt": "2026-11-17T16:00:21.000Z",
+   "flags": [
+    "Excerpt not checked",
+    "Source unreachable"
+   ],
+   "location_name": "Taiping Island; JMSU agreement area",
+   "run": [
+    "TW-2000s"
+   ],
+   "machine_note": "Source page could not be fetched (HTTP error); excerpt not checked. Source's wording for the place: “Taiping Island (Itu Aba); JMSU agreement area”.",
+   "reviewer": "Angelo",
+   "sources": "外交部重申：我為南海諸島主權聲索國之一，在南沙太平島興建機場跑道並無政治意圖，亦無關軍事目的。 — Ministry of Foreign Affairs, ROC (外交部新聞稿) 2006-01-03\nhttps://www.mofa.gov.tw/News_Content.aspx?n=96&s=68694",
+   "pull_request": 82,
+   "new_issues": [
+    "energy",
+    "politics"
+   ],
+   "suggested_type": "declarative",
+   "location_precision": "feature",
+   "subregion": "5 Spratly NW",
+   "fldWsFH4vyPE1xjxg": "2026-12-01T14:06:06.000Z",
+   "new_type": "declarative",
+   "event_id": "ev-4735accd22",
+   "run_id": "TW-2000s",
+   "new_subregions": [
+    "5 Spratly NW"
+   ],
+   "note": "continuation of ev-4b1f445596",
+   "suggested_dyads": [
+    "RV"
+   ],
+   "summary": "On 29 December 2005 the director-general of MOFA's East Asian and Pacific Affairs department, Lee Chuan-tong, called in the head of Vietnam's office in Taipei to reject Vietnam's statement against the Taiping airstrip and to lodge a strong protest that the March 2005 Vietnam-Philippines-China Joint Marine Seismic Undertaking had included Taiping Island in its survey area without informing Taiwan; MOFA also had its office in Hanoi convey the position.",
+   "dataset_status": "In review",
+   "date_precision": "day",
+   "date_start": "2005-12-29",
+   "presort": "continuation of ev-4b1f445596 (a candidate, provisional) — Provisional continuation of ev-4b1f445596 (2004 summons of Vietnam's representative, undecided): a summons of the Vietnamese envoy again, now over the airstrip and the JMSU. A coder may see the first protest against the JMSU as new in target. [claude-code/opus]",
+   "decision": "reject",
+   "lon": 114.36667,
+   "fldxtFtzSLOFoALEB": "✓",
+   "suggested_issues": [
+    "energy",
+    "politics"
+   ],
+   "suggested_domains": [
+    "diplomatic"
+   ],
+   "claimant": "TW",
+   "new_domains": [
+    "diplomatic"
+   ]
+  },
+  {
+   "airtable_id": "recqar4hjEnh4ccyg",
+   "archived_on": "2026-12-01",
+   "actors": "Ministry of Foreign Affairs; Ministry of National Defense (spokesman Huang Suey-sheng)",
+   "suggestion_reasoning": "Summoning another claimant's envoy over its activity in the disputed area is a diplomatic protest; declarative. The CNA report is dated 20 April; the summonses' days are not given. GlobalSecurity returns 402 to scripts; excerpt read through a web fetch. [confidence: medium]",
+   "date_end": "2004-04-20",
+   "new_dyads": "RV",
+   "excerpt": "The Ministry of National Defense will act in line with the government's policy",
+   "fldDaG8ZsjVVmdNQt": "2026-11-17T16:00:21.000Z",
+   "flags": [
+    "Excerpt not checked",
+    "Source unreachable",
+    "Date approximate"
+   ],
+   "location_name": "Spratly Islands",
+   "run": [
+    "TW-2000s"
+   ],
+   "machine_note": "Source page could not be fetched (HTTP 402); excerpt not checked.\n\n[Excerpt re-check 2026-11-24] Confirmed on https://www.globalsecurity.org/wmd/library/news/taiwan/2004/taiwan-040420-cna03.htm.",
+   "reviewer": "Angelo",
+   "sources": "Defense Ministry Will Act Accordingly on Vietnam Tourists to Spratlys — Central News Agency (via GlobalSecurity.org) 2004-04-20\nhttps://www.globalsecurity.org/wmd/library/news/taiwan/2004/taiwan-040420-cna03.htm",
+   "pull_request": 82,
+   "new_issues": [
+    "politics",
+    "military"
+   ],
+   "suggested_type": "declarative",
+   "location_precision": "unknown",
+   "fldWsFH4vyPE1xjxg": "2026-11-30T23:13:56.000Z",
+   "new_type": "declarative",
+   "event_id": "ev-4b1f445596",
+   "run_id": "TW-2000s",
+   "new_subregions": [
+    "5 Spratly NW",
+    "8 Spratly SW"
+   ],
+   "suggested_dyads": [
+    "RV"
+   ],
+   "summary": "In April 2004, as Vietnam took a tourist ship with about 60 tourists and 40 officials to its Spratly outposts, Taiwan's Foreign Ministry voiced serious concern and twice called in Vietnam's representative in Taipei, urging restraint, and the Ministry of National Defense said it had a contingency plan to defend Taiwan's territorial claims.",
+   "dataset_status": "In review",
+   "date_precision": "month",
+   "date_start": "2004-04-01",
+   "presort": "new move (novelty) — Twice summoning Vietnam's representative, and the MND's talk of a contingency plan, are a diplomatic-protest method absent from the 2003 record (visits and a survey only, ev-0c66e9740c, ev-e479824bd4). A coder could instead fold it with the April statement ev-11528739e7 into one move on Vietnam. [claude-code/opus]",
+   "decision": "new_move",
+   "new_criterion": "novelty",
+   "fldxtFtzSLOFoALEB": "✓",
+   "suggested_issues": [
+    "politics",
+    "military"
+   ],
+   "suggested_domains": [
+    "diplomatic"
+   ],
+   "claimant": "TW",
+   "new_domains": [
+    "diplomatic"
+   ]
+  },
+  {
+   "airtable_id": "reccynpWM6kpFb8Cy",
+   "archived_on": "2026-12-01",
+   "actors": "Ministry of Foreign Affairs (Director-General of Asia-Pacific Affairs Yu Te-sheng)",
+   "suggestion_reasoning": "Summoning another claimant's envoy to protest its legislation is a formal diplomatic protest; declarative. The meeting's day is not stated; the range of the event is taken as the press-release date, 13 March 2009 (it falls between 10 and 13 March). [confidence: high]",
+   "date_end": "2009-03-13",
+   "new_dyads": "RP",
+   "excerpt": "代表我國政府向菲國提出抗議",
+   "fldDaG8ZsjVVmdNQt": "2026-11-17T16:04:07.000Z",
+   "location_name": "Spratly Islands; Scarborough Shoal",
+   "run": [
+    "TW-2000s"
+   ],
+   "machine_note": "Source's wording for the place: “Spratly Islands; Scarborough Shoal (黃岩島)”.\nSub-regions suggested: 4 Central-East (Scarborough Shoal).",
+   "reviewer": "Angelo",
+   "sources": "外交部重申我國對南沙群島及周遭水域擁有主權之立場 — Ministry of Foreign Affairs, ROC (外交部新聞稿) 2009-03-13\nhttps://www.mofa.gov.tw/News_Content.aspx?n=96&s=73388",
+   "pull_request": 82,
+   "new_issues": [
+    "politics",
+    "administrative"
+   ],
+   "suggested_type": "declarative",
+   "location_precision": "unknown",
+   "subregion": "4 Central-East",
+   "fldWsFH4vyPE1xjxg": "2026-12-01T14:31:29.000Z",
+   "new_type": "declarative",
+   "event_id": "ev-4bd978830b",
+   "run_id": "TW-2000s",
+   "new_subregions": [
+    "4 Central-East"
+   ],
+   "note": "continuation of ev-623ecf13e7",
+   "suggested_dyads": [
+    "RP"
+   ],
+   "summary": "After Philippine President Gloria Macapagal-Arroyo signed the archipelagic baselines law (Republic Act 9522) on 10 March 2009, placing some ROC-claimed Spratly features and Scarborough Shoal within Philippine territory, MOFA's Asia-Pacific director-general Yu Te-sheng called in the Philippine representative in Taipei and lodged a protest, reaffirming ROC sovereignty over the four island groups and the South China Sea waters (press release of 13 March).",
+   "dataset_status": "In review",
+   "date_precision": "day",
+   "date_start": "2009-03-13",
+   "presort": "continuation of ev-623ecf13e7 (a candidate, provisional) — Provisional continuation of ev-623ecf13e7: a protest to the Philippine envoy over RA 9522. A summons is a firmer form than the 2008 press release, and a coder could read the first protest to Manila as new. [claude-code/opus]",
+   "decision": "reject",
+   "fldxtFtzSLOFoALEB": "✓",
+   "suggested_issues": [
+    "politics",
+    "administrative"
+   ],
+   "suggested_domains": [
+    "diplomatic"
+   ],
+   "claimant": "TW",
+   "new_domains": [
+    "diplomatic"
+   ]
+  },
+  {
+   "airtable_id": "recAweqj4Zy7o64SG",
+   "archived_on": "2026-12-01",
+   "actors": "Coast Guard Administration, Dongsha Command",
+   "suggestion_reasoning": "Physically stopping PRC fishermen from building on a held feature and denying them landing is imposition by force short of military force; coercive. Known from a US diplomatic cable reporting what Taiwan officials told AIT; the blockade is reported, not confirmed, and its date is not given. [confidence: medium]",
+   "date_end": "2005-02-28",
+   "new_dyads": "RC",
+   "excerpt": "with PRC fishermen attempting to construct a temporary",
+   "fldDaG8ZsjVVmdNQt": "2026-11-17T16:00:21.000Z",
+   "flags": [
+    "Excerpt not checked",
+    "Source unreachable",
+    "Date approximate"
+   ],
+   "location_name": "Pratas Islands",
+   "run": [
+    "TW-2000s"
+   ],
+   "machine_note": "Source page could not be fetched (HTTP error); excerpt not checked. Source's wording for the place: “Dongsha (Pratas) Island”.\n\n[Excerpt re-check 2026-11-24] Confirmed on https://wikileaks.jcvignoli.com/cable_05TAIPEI2655.",
+   "reviewer": "Angelo",
+   "sources": "Pratas Island: Taiwan's Strategic Weakest Link? (cable 05TAIPEI2655) — American Institute in Taiwan, via WikiLeaks 2005-06-16\nhttps://wikileaks.jcvignoli.com/cable_05TAIPEI2655",
+   "pull_request": 82,
+   "new_issues": [
+    "fisheries",
+    "administrative"
+   ],
+   "suggested_type": "coercive",
+   "location_precision": "unknown",
+   "fldWsFH4vyPE1xjxg": "2026-11-30T23:14:34.000Z",
+   "new_type": "coercive",
+   "event_id": "ev-5058d48b9b",
+   "run_id": "TW-2000s",
+   "suggested_dyads": [
+    "RC"
+   ],
+   "summary": "In February 2005 the Coast Guard detachment on Pratas scuffled with PRC fishermen who were trying to build a temporary shelter on the island; afterwards up to 200 PRC fishing vessels reportedly tried to blockade the Coast Guard facility in protest at Taiwan's refusal to let PRC fishermen land during bad weather.",
+   "dataset_status": "In review",
+   "date_precision": "month",
+   "date_start": "2005-02-01",
+   "merge_into_candidate": "ev-5983888b99",
+   "presort": "same move as ev-5983888b99 — The CGA's physical denial of a PRC fishermen's landing on Pratas is the same 2005 enforcement at Pratas as ev-5983888b99. Alone, Chubb's counterfactual (more PRC boats to react to) would make it a doubtful move. (group TW2005-Pratas-enforcement) [claude-code/opus]",
+   "decision": "merge",
+   "fldxtFtzSLOFoALEB": "✓",
+   "suggested_issues": [
+    "fisheries",
+    "administrative"
+   ],
+   "suggested_domains": [
+    "physical"
+   ],
+   "claimant": "TW",
+   "new_domains": [
+    "physical"
+   ]
+  },
+  {
+   "airtable_id": "recFYBoiFODr8Qcf6",
+   "archived_on": "2026-12-01",
+   "actors": "Coast Guard Administration; ROC government",
+   "suggestion_reasoning": "Demanding that another state's survey ship leave and dispatching a patrol ship to drive it out is enforcement against a foreign state vessel; coercive. The Taipei Times report of 5 May says 'yesterday'; CNA (26 May) gives 3 May for the Tanbao's entry. Taipei Times returns 403 to scripts; excerpt read through a web fetch. [confidence: medium]",
+   "date_end": "2005-05-04",
+   "new_dyads": "RC",
+   "excerpt": "our coast guard has sent a ship to handle the situation\n\nIn May of this year, Chinese oceanographic ships intruded into our country's waters twice in less than 20 days.",
+   "fldDaG8ZsjVVmdNQt": "2026-11-17T16:00:21.000Z",
+   "flags": [
+    "Excerpt not checked",
+    "Source unreachable"
+   ],
+   "location_name": "Waters off the Pratas Islands",
+   "run": [
+    "TW-2000s"
+   ],
+   "machine_note": "Source page could not be fetched (HTTP 403); excerpt not checked. Source's wording for the place: “Waters off the Pratas (Tungsha) Islands”.",
+   "reviewer": "Angelo",
+   "sources": "(Taipei Times, front page, 5 May 2005) Taiwan tells Chinese vessel to leave Pratas waters — Taipei Times 2005-05-05\nhttps://www.taipeitimes.com/News/front/archives/2005/05/05/2003253186\nPresident Chen Visits Tungsha Islands — Office of the President, ROC 2005-07-28\nhttps://english.president.gov.tw/NEWS/2009",
+   "pull_request": 82,
+   "new_issues": [
+    "energy",
+    "military"
+   ],
+   "suggested_type": "coercive",
+   "location_precision": "unknown",
+   "fldWsFH4vyPE1xjxg": "2026-12-01T13:53:42.000Z",
+   "new_type": "coercive",
+   "event_id": "ev-5983888b99",
+   "run_id": "TW-2000s",
+   "new_subregions": [
+    "4 Central-East"
+   ],
+   "suggested_dyads": [
+    "RC"
+   ],
+   "summary": "After the PRC survey ship Tanbao entered waters around the Pratas from 3 May 2005, Taiwan on 4 May demanded that the Chinese exploration vessel leave and the Coast Guard sent a ship to the area; President Chen later said the Coast Guard's intervention made two Chinese survey intrusions that May end.",
+   "dataset_status": "In review",
+   "date_precision": "day",
+   "date_start": "2005-05-03",
+   "presort": "new move (novelty) — Ordering a PRC state survey ship out of the Pratas waters and sending a CGA ship to chase it is coercion against a state vessel, a method absent from the 2004 record, which has zones declared (ev-2370bbf5af) but no enforcement. (group TW2005-Pratas-enforcement) [claude-code/opus]",
+   "decision": "new_move",
+   "new_criterion": "novelty",
+   "fldxtFtzSLOFoALEB": "✓",
+   "suggested_issues": [
+    "energy",
+    "military"
+   ],
+   "suggested_domains": [
+    "physical",
+    "diplomatic"
+   ],
+   "claimant": "TW",
+   "new_domains": [
+    "physical",
+    "diplomatic"
+   ]
+  },
+  {
+   "airtable_id": "recfMbf1pLyn1Qir8",
+   "archived_on": "2026-12-01",
+   "actors": "ROC government (builder not named; Coast Guard / armed forces)",
+   "lat": 10.375,
+   "suggestion_reasoning": "New port infrastructure on a disputed feature is unilateral construction; demonstrative, low salience. Source is an MND journal article (PDF), excerpt not machine-checkable. [confidence: low]",
+   "date_end": "2006-12-31",
+   "new_dyads": "RA",
+   "excerpt": "原有的棧橋碼頭於民國 81 年損壞，直至民國 95 年 12 月於損壞之棧橋碼頭",
+   "fldDaG8ZsjVVmdNQt": "2026-11-17T16:04:07.000Z",
+   "flags": [
+    "Excerpt not checked",
+    "Date approximate",
+    "Low confidence"
+   ],
+   "location_name": "Taiping Island",
+   "run": [
+    "TW-2000s"
+   ],
+   "machine_note": "Source is application/pdf; excerpt not checked. Source's wording for the place: “Taiping Island (Itu Aba)”.\n\n[Excerpt re-check 2026-11-24] Confirmed on https://www.mnd.gov.tw/File/24869.",
+   "reviewer": "Angelo",
+   "sources": "黃盈智，〈海巡署建立南沙太平島測地統制之研究〉 — Ministry of National Defense (journal article)\nhttps://www.mnd.gov.tw/File/24869",
+   "pull_request": 82,
+   "new_issues": [
+    "military",
+    "administrative"
+   ],
+   "suggested_type": "demonstrative",
+   "location_precision": "feature",
+   "subregion": "5 Spratly NW",
+   "fldWsFH4vyPE1xjxg": "2026-12-01T14:07:28.000Z",
+   "new_type": "demonstrative",
+   "event_id": "ev-620ab0ae56",
+   "run_id": "TW-2000s",
+   "new_subregions": [
+    "5 Spratly NW"
+   ],
+   "note": "continuation of ev-cdb51ba2b7 ",
+   "suggested_dyads": [
+    "RA"
+   ],
+   "summary": "In December 2006 an L-shaped berthing platform, known as the Nanxing wharf (南星碼頭, 30 m by 15 m), was completed beside Taiping Island's broken trestle pier for amphibious resupply and Coast Guard boats.",
+   "dataset_status": "In review",
+   "date_precision": "month",
+   "date_start": "2006-12-01",
+   "presort": "continuation of ev-cdb51ba2b7 (a candidate, provisional) — Provisional continuation of ev-cdb51ba2b7 (2005 airstrip start, undecided): a resupply wharf beside the broken pier continues Taiping construction at the same level and is not a new kind of facility. [claude-code/opus]",
+   "decision": "reject",
+   "lon": 114.36667,
+   "fldxtFtzSLOFoALEB": "✓",
+   "suggested_issues": [
+    "military",
+    "administrative"
+   ],
+   "suggested_domains": [
+    "physical"
+   ],
+   "claimant": "TW",
+   "new_domains": [
+    "physical"
+   ]
+  },
+  {
+   "airtable_id": "recZ9BrPYrnlCo8SW",
+   "archived_on": "2026-12-01",
+   "actors": "Ministry of Foreign Affairs",
+   "lat": 7.5,
+   "suggestion_reasoning": "A public rebuttal of another claimant's sovereignty act is a verbal assertion; declarative, and new in target (a statement aimed at Malaysia). Primary MOFA press release. [confidence: high]",
+   "date_end": "2008-08-13",
+   "new_dyads": "RM",
+   "excerpt": "南沙群島包括拉央拉央島（又稱彈丸礁或燕子島）向屬於中華民國",
+   "fldDaG8ZsjVVmdNQt": "2026-11-17T16:04:07.000Z",
+   "location_name": "Swallow Reef",
+   "run": [
+    "TW-2000s"
+   ],
+   "machine_note": "Source's wording for the place: “Swallow Reef (Layang-Layang, 彈丸礁)”.",
+   "reviewer": "Angelo",
+   "sources": "中華民國政府重申擁有南沙群島主權並提出「南沙倡議」主張應以環境保護取代主權爭議 — Ministry of Foreign Affairs, ROC (外交部新聞稿) 2008-08-13\nhttps://www.mofa.gov.tw/News_Content.aspx?n=96&s=70942",
+   "pull_request": 82,
+   "new_issues": [
+    "politics"
+   ],
+   "suggested_type": "declarative",
+   "location_precision": "feature",
+   "subregion": "7 Spratly SE",
+   "fldWsFH4vyPE1xjxg": "2026-12-01T14:16:02.000Z",
+   "new_type": "declarative",
+   "event_id": "ev-623ecf13e7",
+   "run_id": "TW-2000s",
+   "new_subregions": [
+    "7 Spratly SE"
+   ],
+   "note": "continuation of ev-399b5ee74c ",
+   "suggested_dyads": [
+    "RM"
+   ],
+   "summary": "On 13 August 2008, after Malaysian Deputy Prime Minister Najib Razak took reporters to Swallow Reef (Pulau Layang-Layang) on 11 August to assert Malaysian sovereignty, the Foreign Ministry stated that the reef and the Spratlys belong to ROC waters and territory, and called on neighbouring states to shelve disputes and develop resources jointly under its Spratly Initiative.",
+   "dataset_status": "In review",
+   "date_precision": "day",
+   "date_start": "2008-08-13",
+   "presort": "continuation of ev-399b5ee74c (a candidate, provisional) — Provisional continuation of ev-399b5ee74c (Nov 2007 MOFA rebuttal of Vietnam, undecided): the same method of a press-release rebuttal of a rival's sovereignty act, now aimed at Malaysia. More to react to is not a move. [claude-code/opus]",
+   "decision": "reject",
+   "lon": 113.75,
+   "fldxtFtzSLOFoALEB": "✓",
+   "suggested_issues": [
+    "politics"
+   ],
+   "suggested_domains": [
+    "diplomatic"
+   ],
+   "claimant": "TW",
+   "new_domains": [
+    "diplomatic"
+   ]
+  },
+  {
+   "airtable_id": "recXJrpLUSfMtHDEZ",
+   "archived_on": "2026-12-01",
+   "actors": "Ministry of National Defense; ROC armed forces; Executive Yuan (funding)",
+   "lat": 10.375,
+   "suggestion_reasoning": "Completing an airstrip on a disputed feature is construction of wider scope than anything before at Taiping; demonstrative. Date caveat: the Control Yuan report gives 12 Dec 2007, an MND journal article 17 Dec 2007, the PCA-translated CGA chronology 'December 2007', and the Taipei Times (3 Feb 2008) says the runway was completed 'late last month' (January 2008). CNA (31 Aug 2007) reported the MND's defence of the project and a planned 25 Sept restart. [confidence: medium]",
+   "date_end": "2007-12-12",
+   "new_dyads": "RA RV",
+   "excerpt": "帶暨低潮線以深至 12 浬。12 月 12 日，太帄專案\n\nthe road is needed for sustainable development and as an emergency runway\n\nVietnam has protested to Taiwan twice in the last two months as airstrip",
+   "fldDaG8ZsjVVmdNQt": "2026-11-17T16:04:07.000Z",
+   "flags": [
+    "Excerpt not checked"
+   ],
+   "location_name": "Taiping Island",
+   "run": [
+    "TW-2000s"
+   ],
+   "machine_note": "Source is application/pdf; excerpt not checked. Source's wording for the place: “Taiping Island (Itu Aba)”.\n\n[Excerpt re-check 2026-11-24] Confirmed on https://cybsbox.cy.gov.tw/CYBSBoxSSL/edoc/download/38766.",
+   "reviewer": "Angelo",
+   "sources": "監察院調查報告：我國南海諸島主權維護（東沙島、太平島）調查案 — Control Yuan (監察院)\nhttps://cybsbox.cy.gov.tw/CYBSBoxSSL/edoc/download/38766\nDefense Ministry defends islet road expansion project — Central News Agency (via GlobalSecurity.org) 2007-08-31\nhttps://www.globalsecurity.org/wmd/library/news/taiwan/2007/taiwan-070831-cna02.htm\nPresident visits disputed islands (Taipei Times, 3 Feb 2008, p. 1; mirror) — Taipei Times (mirrored by Taiwan Tati Cultural Foundation) 2008-02-03\nhttps://taiwantt.org.tw/taipeitimes/2008/02/20080203.htm",
+   "pull_request": 82,
+   "new_issues": [
+    "military",
+    "administrative"
+   ],
+   "suggested_type": "demonstrative",
+   "location_precision": "feature",
+   "subregion": "5 Spratly NW",
+   "fldWsFH4vyPE1xjxg": "2026-12-01T14:09:09.000Z",
+   "new_type": "demonstrative",
+   "event_id": "ev-6ca149a394",
+   "run_id": "TW-2000s",
+   "new_subregions": [
+    "5 Spratly NW"
+   ],
+   "note": "continuation of ev-cdb51ba2b7",
+   "suggested_dyads": [
+    "RA",
+    "RV"
+   ],
+   "summary": "The Taiping Project (太平專案) runway on Taiping Island, built by troops by widening the island's main road into a 1,150 m by 30 m strip able to take C-130 transports, was completed on 12 December 2007 after work resumed in autumn 2007; Vietnam protested twice as construction progressed.",
+   "dataset_status": "In review",
+   "date_precision": "day",
+   "date_start": "2007-12-12",
+   "presort": "continuation of ev-cdb51ba2b7 (a candidate, provisional) — Provisional continuation of ev-cdb51ba2b7: completing the runway begun in Dec 2005 is the same project. 2006 had work until the July freeze, so it is not new again. The date (Dec 2007 or Jan 2008) is disputed. [claude-code/opus]",
+   "decision": "reject",
+   "lon": 114.36667,
+   "fldxtFtzSLOFoALEB": "✓",
+   "suggested_issues": [
+    "military",
+    "administrative"
+   ],
+   "suggested_domains": [
+    "physical"
+   ],
+   "claimant": "TW",
+   "new_domains": [
+    "physical"
+   ]
+  },
+  {
+   "airtable_id": "recM7270QIm7zsZC7",
+   "archived_on": "2026-12-01",
+   "actors": "Coast Guard Administration, Nansha Command",
+   "lat": 10.375,
+   "suggestion_reasoning": "New permanent government buildings on a disputed feature are unilateral construction; demonstrative, low salience. CGA booklet and the PCA translation of the CGA chronology (PDFs). [confidence: medium]",
+   "date_end": "2009-01-25",
+   "new_dyads": "RA",
+   "excerpt": "98 年 1 月 25 日落成搬遷，兼供駐島人員住宿，設施完善，\n\non 25 January 2009, the moving was completed.",
+   "fldDaG8ZsjVVmdNQt": "2026-11-17T16:04:07.000Z",
+   "flags": [
+    "Excerpt not checked"
+   ],
+   "location_name": "Taiping Island",
+   "run": [
+    "TW-2000s"
+   ],
+   "machine_note": "Source is application/pdf; excerpt not checked. Source's wording for the place: “Taiping Island (Itu Aba)”.",
+   "reviewer": "Angelo",
+   "sources": "南沙太平島（海巡署東南沙分署簡介） — Coast Guard Administration (海巡署)\nhttps://www.cga.gov.tw/GipOpen/wSite/public/Attachment/f1386835266360.pdf\nAnnex 910: ROC Coast Guard Administration, 'Historical Background' (translation), in The Philippines' Written Responses on Itu Aba, Annexes 893-913 — Permanent Court of Arbitration (South China Sea Arbitration) 2016-04-25\nhttps://files.pca-cpa.org/pcadocs/The%20Philippines'%20Written%20Responses%20on%20Itu%20Aba%20(25%20April%202016)%20(Annexes%20893-913).pdf",
+   "pull_request": 82,
+   "new_issues": [
+    "administrative"
+   ],
+   "suggested_type": "demonstrative",
+   "location_precision": "feature",
+   "subregion": "5 Spratly NW",
+   "fldWsFH4vyPE1xjxg": "2026-12-01T14:26:03.000Z",
+   "new_type": "demonstrative",
+   "event_id": "ev-9ec3c74d35",
+   "run_id": "TW-2000s",
+   "new_subregions": [
+    "5 Spratly NW"
+   ],
+   "note": "Maintenance and not new assertive move",
+   "suggested_dyads": [
+    "RA"
+   ],
+   "summary": "On 25 January 2009 the Coast Guard's Nansha Command moved into a new administrative building on Taiping Island, built by the CGA under a 2007 project (groundbreaking 7 December 2007) and given a house-number plate, which also houses island personnel.",
+   "dataset_status": "In review",
+   "date_precision": "day",
+   "date_start": "2009-01-25",
+   "presort": "unclear — A replacement administrative building for the Taiping CGA command, broken ground in 2007. 2008 shows air presence (ev-19f6af2eae) but no comparable building. Settle by whether garrison housing counts as new presence or maintenance; likely reject. [claude-code/opus]",
+   "decision": "reject",
+   "lon": 114.36667,
+   "fldxtFtzSLOFoALEB": "✓",
+   "suggested_issues": [
+    "administrative"
+   ],
+   "suggested_domains": [
+    "physical"
+   ],
+   "claimant": "TW",
+   "new_domains": [
+    "physical"
+   ]
+  },
+  {
+   "airtable_id": "recePF0uXJQeJA0HF",
+   "archived_on": "2026-12-01",
+   "actors": "Ministry of Foreign Affairs",
+   "lat": 16,
+   "suggestion_reasoning": "A sovereignty statement answering other claimants' continental-shelf filings is a verbal assertion; declarative. CNA report on GlobalSecurity (402 to scripts); excerpt read through a web fetch. [confidence: medium]",
+   "date_end": "2009-05-09",
+   "new_dyads": "RM RV",
+   "excerpt": "Taiwan reaffirmed Saturday its sovereignty over several island groups in the South China Sea",
+   "fldDaG8ZsjVVmdNQt": "2026-11-17T16:04:07.000Z",
+   "flags": [
+    "Excerpt not checked",
+    "Source unreachable"
+   ],
+   "location_name": "South China Sea (Spratly, Paracel, Macclesfield, Pratas groups)",
+   "run": [
+    "TW-2000s"
+   ],
+   "machine_note": "Source page could not be fetched (HTTP 402); excerpt not checked.\n\n[Excerpt re-check 2026-11-24] Confirmed on https://www.globalsecurity.org/wmd/library/news/taiwan/2009/taiwan-090509-cna01.htm.",
+   "reviewer": "Angelo",
+   "sources": "Taiwan reaffirms sovereignty over South China Sea islands — Central News Agency (via GlobalSecurity.org) 2009-05-09\nhttps://www.globalsecurity.org/wmd/library/news/taiwan/2009/taiwan-090509-cna01.htm",
+   "pull_request": 82,
+   "new_issues": [
+    "politics",
+    "energy"
+   ],
+   "suggested_type": "declarative",
+   "location_precision": "feature",
+   "subregion": "4 Central-East",
+   "fldWsFH4vyPE1xjxg": "2026-12-01T14:31:41.000Z",
+   "new_type": "declarative",
+   "event_id": "ev-a0fbce106d",
+   "run_id": "TW-2000s",
+   "new_subregions": [
+    "4 Central-East"
+   ],
+   "suggested_dyads": [
+    "RM",
+    "RV"
+   ],
+   "summary": "On 9 May 2009, after Malaysia and Vietnam filed a joint submission to the UN Commission on the Limits of the Continental Shelf, the Foreign Ministry reaffirmed ROC sovereignty over the Spratly, Paracel, Macclesfield and Pratas groups and rejected any other country's claims to or occupation of them.",
+   "dataset_status": "In review",
+   "date_precision": "day",
+   "date_start": "2009-05-09",
+   "merge_into_candidate": "ev-aecd64893a",
+   "presort": "same move as ev-aecd64893a — The rebuttal of the Malaysia-Vietnam CLCS submission three days earlier belongs to the same CLCS-deadline episode as ev-aecd64893a. Alone it would be a continuation of ev-623ecf13e7. (group TW2009-CLCS) [claude-code/opus]",
+   "decision": "merge",
+   "lon": 114.5,
+   "fldxtFtzSLOFoALEB": "✓",
+   "suggested_issues": [
+    "politics",
+    "energy"
+   ],
+   "suggested_domains": [
+    "diplomatic"
+   ],
+   "claimant": "TW",
+   "new_domains": [
+    "diplomatic"
+   ]
+  },
+  {
+   "airtable_id": "recjBQjnKzvJynCzQ",
+   "archived_on": "2026-12-01",
+   "actors": "Coast Guard Administration; Ministry of Foreign Affairs (Richard Shih)",
+   "lat": 10.38611,
+   "suggestion_reasoning": "Erecting a structure on an unoccupied reef extends the ROC's physical presence beyond Itu Aba; demonstrative, of wider scope, and it drew a Vietnamese protest. The completion date is from a CGA publication (PDF); IPS (5 April 2004) reports the Vietnamese protest and Taiwan's reply but gives no day, and implies the building began in March. [confidence: high]",
+   "date_end": "2004-03-28",
+   "new_dyads": "RV",
+   "excerpt": "Taiwan sent a speedboat out to a disputed reef and built what Vietnam described as a small house on stilts.\n\n2004 年 3 月 28 日完工，2004 年 7 月 21 日「生",
+   "fldDaG8ZsjVVmdNQt": "2026-11-17T16:00:21.000Z",
+   "location_name": "Zhongzhou Reef (Ban Than / Banthan), Tizard Bank",
+   "run": [
+    "TW-2000s"
+   ],
+   "reviewer": "Angelo",
+   "sources": "VIETNAM-CHINA: Tours, Bird-watching Trigger New Row over Spratlys — Inter Press Service 2004-04-05\nhttps://www.ipsnews.net/?p=10116\nThe Ocean and the Seas of Taiwan, ch. 7: 南沙群島（太平島、中洲礁） — Coast Guard Administration (海巡署)\nhttps://www.cga.gov.tw/GipOpen/wSite/public/Data/spratly_islands.pdf",
+   "pull_request": 82,
+   "new_issues": [
+    "administrative"
+   ],
+   "suggested_type": "demonstrative",
+   "location_precision": "feature",
+   "subregion": "5 Spratly NW",
+   "fldWsFH4vyPE1xjxg": "2026-11-30T23:11:04.000Z",
+   "new_type": "demonstrative",
+   "event_id": "ev-ad0e2ec86f",
+   "run_id": "TW-2000s",
+   "new_subregions": [
+    "5 Spratly NW"
+   ],
+   "suggested_dyads": [
+    "RV"
+   ],
+   "summary": "The Coast Guard Administration built an 'ecological conservation observation pavilion' (生態保育觀測亭) on Zhongzhou Reef (Ban Than), completed on 28 March 2004; Vietnam protested the structure as a stilt house and a grave violation of its sovereignty, and Taiwan's Foreign Ministry replied that it was a bird-watching station. Waves destroyed the pavilion on 21 July 2004.",
+   "dataset_status": "In review",
+   "date_precision": "day",
+   "date_start": "2004-03-28",
+   "presort": "new move (novelty) — A permanent structure on Zhongzhou Reef is a new method there: in 2003 the reef got only a flag (ev-e479824bd4). Demonstrative; it drew a Vietnamese protest. (group TW2004-Zhongzhou) [claude-code/opus]",
+   "decision": "new_move",
+   "new_criterion": "novelty",
+   "lon": 114.41361,
+   "fldxtFtzSLOFoALEB": "✓",
+   "suggested_issues": [
+    "administrative"
+   ],
+   "suggested_domains": [
+    "physical",
+    "diplomatic"
+   ],
+   "claimant": "TW",
+   "new_domains": [
+    "physical",
+    "diplomatic"
+   ]
+  },
+  {
+   "airtable_id": "rec7GqHDzwxllHCPb",
+   "archived_on": "2026-12-01",
+   "actors": "Ministry of Foreign Affairs",
+   "suggestion_reasoning": "A formal statement claiming continental-shelf rights in the South China Sea, timed to the CLCS deadline, is a legal-verbal assertion; declarative, new in kind (the ROC's first continental-shelf statement). Known from the Control Yuan report (PDF); the MOFA release itself was not found in the online press archive. [confidence: medium]",
+   "date_end": "2009-05-12",
+   "new_dyads": "RA",
+   "excerpt": "，98 年 5 月 12 日再發布「我國大陸礁層外部",
+   "fldDaG8ZsjVVmdNQt": "2026-11-17T16:04:07.000Z",
+   "flags": [
+    "Excerpt not checked",
+    "Possible duplicate"
+   ],
+   "location_name": "South China Sea islands and waters",
+   "run": [
+    "TW-2000s"
+   ],
+   "machine_note": "Source is application/pdf; excerpt not checked. Possible duplicate of ev-a0fbce106d.",
+   "reviewer": "Angelo",
+   "sources": "監察院調查報告：我國南海諸島主權維護（東沙島、太平島）調查案 — Control Yuan (監察院)\nhttps://cybsbox.cy.gov.tw/CYBSBoxSSL/edoc/download/38766",
+   "pull_request": 82,
+   "new_issues": [
+    "energy",
+    "politics",
+    "administrative"
+   ],
+   "suggested_type": "declarative",
+   "location_precision": "unknown",
+   "fldWsFH4vyPE1xjxg": "2026-12-01T14:32:30.000Z",
+   "new_type": "declarative",
+   "event_id": "ev-aecd64893a",
+   "run_id": "TW-2000s",
+   "new_subregions": [
+    "2 Paracels",
+    "3 Central-West",
+    "4 Central-East",
+    "5 Spratly NW",
+    "6 Spratly NE",
+    "7 Spratly SE",
+    "8 Spratly SW",
+    "9 Nam Con Son",
+    "10 Far South"
+   ],
+   "suggested_dyads": [
+    "RA"
+   ],
+   "summary": "On 12 May 2009 the Foreign Ministry issued a 'Statement on the Outer Limits of the ROC's Continental Shelf', restating that the South China Sea islands and their surrounding waters are ROC inherent territory and waters, while calling for joint development and resource sharing.",
+   "dataset_status": "In review",
+   "date_precision": "day",
+   "date_start": "2009-05-12",
+   "presort": "new move (novelty) — The ROC's first formal claim to continental-shelf outer limits in the SCS is a new legal method; nothing comparable in the 2008 record (rebuttals such as ev-623ecf13e7). (group TW2009-CLCS) [claude-code/opus]",
+   "decision": "new_move",
+   "new_criterion": "novelty",
+   "fldxtFtzSLOFoALEB": "✓",
+   "suggested_issues": [
+    "energy",
+    "politics",
+    "administrative"
+   ],
+   "suggested_domains": [
+    "diplomatic",
+    "domestic"
+   ],
+   "claimant": "TW",
+   "new_domains": [
+    "diplomatic",
+    "domestic"
+   ]
+  },
+  {
+   "airtable_id": "recfYah1WD4xdqMPz",
+   "archived_on": "2026-12-01",
+   "actors": "President Chen Shui-bian; Coast Guard Administration (Fifth Maritime Patrol Squad)",
+   "suggestion_reasoning": "A presidential visit to a disputed feature that inaugurates a new patrol unit and pledges more patrolling is a show of presence and capacity-building; demonstrative. Presidential Office release (checkable) and Taipei Times report. [confidence: high]",
+   "date_end": "2005-07-28",
+   "new_dyads": "RC",
+   "excerpt": "inaugurated the Fifth Maritime Patrol Squad of the Coast Guard Administration\n\nChen said he would like to promote the establishment of an oceanic national park at the Pratas Islands",
+   "fldDaG8ZsjVVmdNQt": "2026-11-17T16:00:21.000Z",
+   "location_name": "Pratas Islands",
+   "run": [
+    "TW-2000s"
+   ],
+   "machine_note": "Source's wording for the place: “Dongsha (Tungsha / Pratas) Island”.",
+   "reviewer": "Angelo",
+   "sources": "President Chen Visits Tungsha Islands — Office of the President, ROC 2005-07-28\nhttps://english.president.gov.tw/NEWS/2009\n(Taipei Times, 29 Jul 2005) Chen visits Pratas Islands — Taipei Times 2005-07-29\nhttps://www.taipeitimes.com/News/taiwan/archives/2005/07/29/2003265485",
+   "pull_request": 82,
+   "new_issues": [
+    "military",
+    "fisheries",
+    "politics"
+   ],
+   "suggested_type": "demonstrative",
+   "location_precision": "unknown",
+   "fldWsFH4vyPE1xjxg": "2026-12-01T14:05:37.000Z",
+   "new_type": "demonstrative",
+   "event_id": "ev-bc20dbd663",
+   "run_id": "TW-2000s",
+   "suggested_dyads": [
+    "RC"
+   ],
+   "summary": "On 28 July 2005 President Chen Shui-bian made his second visit to Dongsha Island, inaugurated the Coast Guard Administration's Fifth Maritime Patrol Squad, said the visit marked his determination to secure the country's soil and sovereignty, and promised a larger budget and stronger maritime patrol capacity for the Pratas and Spratlys.",
+   "dataset_status": "In review",
+   "date_precision": "day",
+   "date_start": "2005-07-28",
+   "merge_into_candidate": "ev-5983888b99",
+   "presort": "same move as ev-5983888b99 — Chen inaugurated a new CGA patrol squad for Pratas and pledged more patrol capacity, the capacity side of the 2005 enforcement step-up ev-5983888b99. A coder may treat it as a separate presence move, since 2004 had no visits. (group TW2005-Pratas-enforcement) [claude-code/opus]",
+   "decision": "merge",
+   "fldxtFtzSLOFoALEB": "✓",
+   "suggested_issues": [
+    "military",
+    "fisheries",
+    "politics"
+   ],
+   "suggested_domains": [
+    "physical",
+    "domestic"
+   ],
+   "claimant": "TW",
+   "new_domains": [
+    "physical",
+    "domestic"
+   ]
+  },
+  {
+   "airtable_id": "rec0lY13R3mI3SKCi",
+   "archived_on": "2026-12-01",
+   "actors": "Coast Guard Administration (Minister Syu Huei-you); Straits Exchange Foundation",
+   "suggestion_reasoning": "A threat to board a foreign state research vessel is a threat of enforcement; coercive, and a step up from the earlier expulsions. Location caveat: the AIT cable places the 27 May confrontation off Pratas, but CNA (26 May) says the Fen Dou No. 4 was operating off Taiwan's south-western coast from 22 May, which may be outside the South China Sea proper; a coder should check. [confidence: medium]",
+   "date_end": "2005-05-27",
+   "new_dyads": "RC",
+   "excerpt": "to board the PRC research vessel Feng-Dow No. 4 if it did not\n\nTaiwan's coast guard patrol vessels will chase the ship away.",
+   "fldDaG8ZsjVVmdNQt": "2026-11-17T16:00:21.000Z",
+   "location_name": "Waters off the Pratas Island / Taiwan's south-western EEZ",
+   "run": [
+    "TW-2000s"
+   ],
+   "reviewer": "Angelo",
+   "sources": "Pratas Island: Taiwan's Strategic Weakest Link? (cable 05TAIPEI2655) — American Institute in Taiwan, via WikiLeaks 2005-06-16\nhttps://wikileaks.jcvignoli.com/cable_05TAIPEI2655\nTaiwan again asks China to recall intruding research ship — Central News Agency (via GlobalSecurity.org) 2005-05-26\nhttps://www.globalsecurity.org/wmd/library/news/taiwan/2005/taiwan-050526-cna01.htm",
+   "pull_request": 82,
+   "new_issues": [
+    "energy",
+    "military"
+   ],
+   "suggested_type": "coercive",
+   "location_precision": "unknown",
+   "fldWsFH4vyPE1xjxg": "2026-12-01T13:54:26.000Z",
+   "new_type": "coercive",
+   "event_id": "ev-bd245f9ba6",
+   "run_id": "TW-2000s",
+   "suggested_dyads": [
+    "RC"
+   ],
+   "summary": "On 26 May 2005 Taiwan, through the Straits Exchange Foundation, told Beijing to recall the research vessel Fen Dou (Feng-Dow) No. 4 and warned that Coast Guard patrol ships would chase it away, and on 27 May a Coast Guard vessel threatened to board the ship if it did not leave immediately.",
+   "dataset_status": "In review",
+   "date_precision": "day",
+   "date_start": "2005-05-26",
+   "merge_into_candidate": "ev-5983888b99",
+   "presort": "same move as ev-5983888b99 — The threat to board the Fen Dou No. 4 is the second expulsion of the same May campaign as ev-5983888b99. Check the location: CNA puts the ship off south-western Taiwan, possibly outside the SCS. (group TW2005-Pratas-enforcement) [claude-code/opus]",
+   "decision": "merge",
+   "fldxtFtzSLOFoALEB": "✓",
+   "suggested_issues": [
+    "energy",
+    "military"
+   ],
+   "suggested_domains": [
+    "physical",
+    "diplomatic"
+   ],
+   "claimant": "TW",
+   "new_domains": [
+    "physical",
+    "diplomatic"
+   ]
+  },
+  {
+   "airtable_id": "recmOSDtKcHVsTjkF",
+   "archived_on": "2026-12-01",
+   "actors": "Ministry of National Defense (Vice Minister Huo Shou-yeh); Coast Guard Administration (Shi Hwei-yow)",
+   "lat": 10.375,
+   "suggestion_reasoning": "Starting military construction of a runway on a disputed feature is unilateral construction of wider scope (first airfield in the ROC's Spratly holding); demonstrative. Vietnam protested on 29 December. An MND journal article instead dates the start of construction to November 2004 (民國93年11月) and others to mid-2006; work stopped in July 2006 when the legislature froze funds and resumed in 2007. Taipei Times excerpt read through a web fetch. [confidence: medium]",
+   "date_end": "2005-12-15",
+   "new_dyads": "RA RV",
+   "excerpt": "the Ministry of National Defense will assist by sending soldiers there for the construction work.\n\nIn the middle of December 2005, the Ministry of Defense started work on its Pacific Defense Papers",
+   "fldDaG8ZsjVVmdNQt": "2026-11-17T16:00:21.000Z",
+   "flags": [
+    "Excerpt not checked",
+    "Source unreachable"
+   ],
+   "location_name": "Taiping Island",
+   "run": [
+    "TW-2000s"
+   ],
+   "machine_note": "Source page could not be fetched (HTTP 403); excerpt not checked. Source's wording for the place: “Taiping Island (Itu Aba)”.",
+   "reviewer": "Angelo",
+   "sources": "(Taipei Times, 16 Dec 2005) Military to help build Taiping airstrip — Taipei Times 2005-12-16\nhttps://www.taipeitimes.com/News/taiwan/archives/2005/12/16/2003284626\nAnnex 910: ROC Coast Guard Administration, 'Historical Background' (translation), in The Philippines' Written Responses on Itu Aba, Annexes 893-913 — Permanent Court of Arbitration (South China Sea Arbitration) 2016-04-25\nhttps://files.pca-cpa.org/pcadocs/The%20Philippines'%20Written%20Responses%20on%20Itu%20Aba%20(25%20April%202016)%20(Annexes%20893-913).pdf",
+   "pull_request": 82,
+   "new_issues": [
+    "military",
+    "administrative"
+   ],
+   "suggested_type": "demonstrative",
+   "location_precision": "feature",
+   "subregion": "5 Spratly NW",
+   "fldWsFH4vyPE1xjxg": "2026-12-01T14:05:53.000Z",
+   "new_type": "demonstrative",
+   "event_id": "ev-cdb51ba2b7",
+   "run_id": "TW-2000s",
+   "new_subregions": [
+    "5 Spratly NW"
+   ],
+   "suggested_dyads": [
+    "RA",
+    "RV"
+   ],
+   "summary": "On 15 December 2005 Vice Defence Minister Huo Shou-yeh and CGA Director-General Shi Hwei-yow confirmed to legislators the plan to build an airstrip on Taiping Island, with the defence ministry sending soldiers to do the construction; the CGA chronology dates the start of work to mid-December 2005.",
+   "dataset_status": "In review",
+   "date_precision": "day",
+   "date_start": "2005-12-15",
+   "presort": "new move (novelty) — Starting military construction of the first runway on Taiping is a new method, with nothing comparable in the 2004 record (the Zhongzhou pavilion ev-ad0e2ec86f was a small structure). Date caveat: the MND journal says Nov 2004. (group TW2005-airstrip) [claude-code/opus]",
+   "decision": "new_move",
+   "new_criterion": "novelty",
+   "lon": 114.36667,
+   "fldxtFtzSLOFoALEB": "✓",
+   "suggested_issues": [
+    "military",
+    "administrative"
+   ],
+   "suggested_domains": [
+    "physical",
+    "domestic"
+   ],
+   "claimant": "TW",
+   "new_domains": [
+    "physical",
+    "domestic"
+   ]
+  },
+  {
+   "airtable_id": "recU2wOEL7SIDskKy",
+   "archived_on": "2026-12-01",
+   "actors": "President Chen Shui-bian; Minister of National Defense Lee Tien-yu",
+   "suggestion_reasoning": "A presidential visit to a disputed feature is a show of presence; demonstrative, low added salience after the Taiping visit. Taipei Times (mirror; 'yesterday' in the 11 Feb issue) and the Control Yuan table (97.2.10). [confidence: high]",
+   "date_end": "2008-02-10",
+   "new_dyads": "RC RA",
+   "excerpt": "yesterday paid a third visit to the Dongsha\n\n97.2.10    陳水扁總統    東沙島 視察東沙島",
+   "fldDaG8ZsjVVmdNQt": "2026-11-17T16:04:07.000Z",
+   "location_name": "Pratas Islands",
+   "run": [
+    "TW-2000s"
+   ],
+   "machine_note": "Source's wording for the place: “Dongsha (Pratas) Islands”.",
+   "reviewer": "Angelo",
+   "sources": "Chen pays visit to Dongsha Islands (Taipei Times, 11 Feb 2008, p. 1; mirror) — Taipei Times (mirrored by Taiwan Tati Cultural Foundation) 2008-02-11\nhttps://taiwantt.org.tw/taipeitimes/2008/02/20080211.htm\n監察院調查報告：我國南海諸島主權維護（東沙島、太平島）調查案 — Control Yuan (監察院)\nhttps://cybsbox.cy.gov.tw/CYBSBoxSSL/edoc/download/38766",
+   "pull_request": 82,
+   "new_issues": [
+    "politics"
+   ],
+   "suggested_type": "demonstrative",
+   "location_precision": "unknown",
+   "fldWsFH4vyPE1xjxg": "2026-12-01T14:15:47.000Z",
+   "new_type": "demonstrative",
+   "event_id": "ev-d74a55eb3a",
+   "run_id": "TW-2000s",
+   "suggested_dyads": [
+    "RC",
+    "RA"
+   ],
+   "summary": "On 10 February 2008 President Chen Shui-bian, with Defence Minister Lee Tien-yu, made his third visit to the Dongsha Islands, repeated his Spratly Initiative and called on neighbouring countries to settle sovereignty disputes with Taiwan peacefully.",
+   "dataset_status": "In review",
+   "date_precision": "day",
+   "date_start": "2008-02-10",
+   "merge_into_candidate": "ev-19f6af2eae",
+   "presort": "same move as ev-19f6af2eae — Chen's Pratas stop eight days later repeats the Spratly Initiative from the same tour (ev-46a693d690). There was no Pratas visit in 2007, but alone it adds little, so it goes with the tour's move. (group TW2008-Taiping-air) [claude-code/opus]",
+   "decision": "merge",
+   "fldxtFtzSLOFoALEB": "✓",
+   "suggested_issues": [
+    "politics"
+   ],
+   "suggested_domains": [
+    "physical",
+    "diplomatic"
+   ],
+   "claimant": "TW",
+   "new_domains": [
+    "physical",
+    "diplomatic"
+   ]
+  },
+  {
+   "airtable_id": "recMNU2MsAq4RZRVT",
+   "archived_on": "2026-12-01",
+   "actors": "ROC government (agency not named); Coast Guard Administration Nansha Command",
+   "lat": 10.375,
+   "suggestion_reasoning": "Building permanent infrastructure on a disputed feature is a unilateral construction act; demonstrative, very low salience. It is the only dated 2001 act found. Source is the Control Yuan report (PDF), so the excerpt cannot be machine-checked. [confidence: low]",
+   "date_end": "2001-12-31",
+   "new_dyads": "RA",
+   "excerpt": "運補。90 年 12 月，完成太陽能裝置當備用電源。",
+   "fldDaG8ZsjVVmdNQt": "2026-11-17T16:00:21.000Z",
+   "flags": [
+    "Excerpt not checked",
+    "Date approximate",
+    "Low confidence"
+   ],
+   "location_name": "Taiping Island",
+   "run": [
+    "TW-2000s"
+   ],
+   "machine_note": "Source is application/pdf; excerpt not checked. Source's wording for the place: “Taiping Island (Itu Aba)”.",
+   "reviewer": "Angelo",
+   "sources": "監察院調查報告：我國南海諸島主權維護（東沙島、太平島）調查案 — Control Yuan (監察院)\nhttps://cybsbox.cy.gov.tw/CYBSBoxSSL/edoc/download/38766",
+   "pull_request": 82,
+   "new_issues": [
+    "administrative"
+   ],
+   "suggested_type": "demonstrative",
+   "location_precision": "feature",
+   "subregion": "5 Spratly NW",
+   "fldWsFH4vyPE1xjxg": "2026-11-30T23:01:31.000Z",
+   "new_type": "demonstrative",
+   "event_id": "ev-dddf0cf2ec",
+   "run_id": "TW-2000s",
+   "new_subregions": [
+    "5 Spratly NW"
+   ],
+   "note": "Maintenance and no increase in assertiveness",
+   "suggested_dyads": [
+    "RA"
+   ],
+   "summary": "In December 2001 a solar power installation was completed on Taiping Island as a backup to the diesel generators that supply the Coast Guard garrison.",
+   "dataset_status": "In review",
+   "date_precision": "month",
+   "date_start": "2001-12-01",
+   "presort": "unclear — A backup solar plant for the existing Taiping garrison; 2000 shows the CGA takeover (ev-17f5914086) but no construction. Settle by whether a utility upgrade to a held garrison counts as new presence or as maintenance (likely reject). [claude-code/opus]",
+   "decision": "reject",
+   "lon": 114.36667,
+   "fldxtFtzSLOFoALEB": "✓",
+   "suggested_issues": [
+    "administrative"
+   ],
+   "suggested_domains": [
+    "physical"
+   ],
+   "claimant": "TW",
+   "new_domains": [
+    "physical"
+   ]
+  },
+  {
+   "airtable_id": "rechzX0lyqYPAN6f2",
+   "archived_on": "2026-12-01",
+   "actors": "President Chen Shui-bian; Coast Guard Administration",
+   "suggestion_reasoning": "A presidential visit to a disputed garrison, with an instruction to expel foreign fishing boats, is a show of presence; demonstrative, and higher in rank than any earlier Pratas visit. The day is from Chen's own 2005 speech and the Control Yuan table (89.12.21); the Taipei Times report of 22 Dec 2000 gives the content. [confidence: high]",
+   "date_end": "2000-12-21",
+   "new_dyads": "RC",
+   "excerpt": "My first trip was on December 21st, 2000 and now five years later\n\nIt was the first time that Chen had visited the Pratas since taking office.",
+   "fldDaG8ZsjVVmdNQt": "2026-11-17T16:00:21.000Z",
+   "location_name": "Pratas Islands",
+   "run": [
+    "TW-2000s"
+   ],
+   "machine_note": "Source's wording for the place: “Dongsha (Pratas) Islands”.",
+   "reviewer": "Angelo",
+   "sources": "President Chen Visits Tungsha Islands — Office of the President, ROC 2005-07-28\nhttps://english.president.gov.tw/NEWS/2009\n(Taipei Times, local news, 22 Dec 2000) Chen visits the Pratas — Taipei Times 2000-12-22\nhttps://www.taipeitimes.com/News/local/archives/2000/12/22/0000066524",
+   "pull_request": 82,
+   "new_issues": [
+    "fisheries",
+    "politics"
+   ],
+   "suggested_type": "demonstrative",
+   "location_precision": "unknown",
+   "fldWsFH4vyPE1xjxg": "2026-11-30T23:01:10.000Z",
+   "new_type": "demonstrative",
+   "event_id": "ev-e24c6cc6a3",
+   "run_id": "TW-2000s",
+   "note": "continuation of ev-b5af29b0b4",
+   "suggested_dyads": [
+    "RC"
+   ],
+   "summary": "On 21 December 2000 President Chen Shui-bian made a half-day visit to the Pratas, his first as president, and told the Coast Guard to drive away Chinese and other foreign fishing boats illegally entering Taiwan's territorial waters there.",
+   "dataset_status": "In review",
+   "date_precision": "day",
+   "date_start": "2000-12-21",
+   "presort": "continuation of ev-b5af29b0b4 (a candidate, provisional) — Provisional continuation of ev-b5af29b0b4 (1999, undecided TW-1990s candidate): official sovereignty visits to Pratas were already in the 1999 record; a higher-ranking visitor is the same method. A coder may count the order to expel foreign boats as part of the CGA move ev-3a2b87b7bd instead. [claude-code/opus]",
+   "decision": "reject",
+   "fldxtFtzSLOFoALEB": "✓",
+   "suggested_issues": [
+    "fisheries",
+    "politics"
+   ],
+   "suggested_domains": [
+    "physical",
+    "domestic"
+   ],
+   "claimant": "TW",
+   "new_domains": [
+    "physical",
+    "domestic"
+   ]
+  },
+  {
+   "airtable_id": "recjWg7qubOE7MS2U",
+   "archived_on": "2026-12-01",
+   "actors": "Minister of National Defense Lee Tien-yu",
+   "lat": 10.375,
+   "suggestion_reasoning": "A defence minister's inspection of military construction on a disputed feature is a show of presence; demonstrative. CNA gives only the return day ('Tuesday', 6 November); the visit's start is not stated. GlobalSecurity returns 402 to scripts; excerpt read through a web fetch. [confidence: medium]",
+   "date_end": "2007-11-06",
+   "new_dyads": "RA",
+   "excerpt": "an inspection tour of a road expansion project on the Taiwan-held Taiping Island",
+   "fldDaG8ZsjVVmdNQt": "2026-11-17T16:04:07.000Z",
+   "flags": [
+    "Excerpt not checked",
+    "Source unreachable"
+   ],
+   "location_name": "Taiping Island",
+   "run": [
+    "TW-2000s"
+   ],
+   "machine_note": "Source page could not be fetched (HTTP 402); excerpt not checked. Source's wording for the place: “Taiping Island (Itu Aba)”.\n\n[Excerpt re-check 2026-11-24] Confirmed on https://www.globalsecurity.org/wmd/library/news/taiwan/2007/taiwan-071106-cna01.htm.",
+   "reviewer": "Angelo",
+   "sources": "Defense minister returns from low-key visit to Taiping Island — Central News Agency (via GlobalSecurity.org) 2007-11-06\nhttps://www.globalsecurity.org/wmd/library/news/taiwan/2007/taiwan-071106-cna01.htm",
+   "pull_request": 82,
+   "new_issues": [
+    "military"
+   ],
+   "suggested_type": "demonstrative",
+   "location_precision": "feature",
+   "subregion": "5 Spratly NW",
+   "fldWsFH4vyPE1xjxg": "2026-12-01T14:08:55.000Z",
+   "new_type": "demonstrative",
+   "event_id": "ev-e3717bc2bf",
+   "run_id": "TW-2000s",
+   "new_subregions": [
+    "5 Spratly NW"
+   ],
+   "note": "continuation of ev-cdb51ba2b7 ",
+   "suggested_dyads": [
+    "RA"
+   ],
+   "summary": "Defence Minister Lee Tien-yu made a low-key visit to Taiping Island to inspect the military's widening of the island's main road into a runway, returning on 6 November 2007.",
+   "dataset_status": "In review",
+   "date_precision": "day",
+   "date_start": "2007-11-06",
+   "presort": "continuation of ev-cdb51ba2b7 (a candidate, provisional) — Provisional continuation of ev-cdb51ba2b7: a ministerial inspection of the airstrip works begun in 2005 and pursued into mid-2006. Only the 2008 first use (ev-19f6af2eae) changes the level. [claude-code/opus]",
+   "decision": "reject",
+   "lon": 114.36667,
+   "fldxtFtzSLOFoALEB": "✓",
+   "suggested_issues": [
+    "military"
+   ],
+   "suggested_domains": [
+    "physical"
+   ],
+   "claimant": "TW",
+   "new_domains": [
+    "physical"
+   ]
+  },
+  {
+   "airtable_id": "recGKOYn0U6qAB1Am",
+   "archived_on": "2026-12-01",
+   "actors": "ROC government; Kaohsiung City Government; ROC armed forces",
+   "suggestion_reasoning": "A tourism-opening plan explicitly framed as an assertion of sovereignty, together with new air-defence missiles on the feature, is unilateral presence-building; demonstrative, low salience. The report (25 May 2000) gives no date for the missile deployment ('recently'), so the range runs from the start of the month to the report date. Taipei Times returns 403 to scripts; the excerpt was read through a web fetch. [confidence: low]",
+   "date_end": "2000-05-25",
+   "new_dyads": "RC",
+   "excerpt": "Military hardware on the island group has recently been upgraded with the addition of Chaparral surface-to-air missiles",
+   "fldDaG8ZsjVVmdNQt": "2026-11-17T16:00:21.000Z",
+   "flags": [
+    "Excerpt not checked",
+    "Source unreachable",
+    "Date approximate",
+    "Low confidence"
+   ],
+   "location_name": "Pratas Islands",
+   "run": [
+    "TW-2000s"
+   ],
+   "machine_note": "Source page could not be fetched (HTTP 403); excerpt not checked. Source's wording for the place: “Pratas (Dongsha) Islands”.",
+   "reviewer": "Angelo",
+   "sources": "(Taipei Times, local news, 25 May 2000) Pratas Islands to open to tourism — Taipei Times 2000-05-25\nhttps://www.taipeitimes.com/News/local/archives/2000/05/25/0000037371",
+   "pull_request": 82,
+   "new_issues": [
+    "military",
+    "administrative"
+   ],
+   "suggested_type": "demonstrative",
+   "location_precision": "unknown",
+   "fldWsFH4vyPE1xjxg": "2026-11-30T23:00:32.000Z",
+   "new_type": "demonstrative",
+   "event_id": "ev-e3c58ff17b",
+   "run_id": "TW-2000s",
+   "note": "Just a plan",
+   "suggested_dyads": [
+    "RC"
+   ],
+   "summary": "In May 2000 the Taipei Times reported that the government planned to open the restricted Pratas Islands to capped tourism, reasoning that this would assert Taiwan's sovereignty and help develop South China Sea resources, and that the island group's defences had recently been upgraded with Chaparral surface-to-air missiles.",
+   "dataset_status": "In review",
+   "date_precision": "month",
+   "date_start": "2000-05-01",
+   "presort": "unclear — A tourism plan is a plan, not behaviour, and the Chaparral deployment is undated ('recently'), so it may fall in 1999, when the military was already showing off the Pratas defences (ev-df7250f50c, TW-1990s). Settle by the missile deployment date and whether tourism actually began. [claude-code/opus]",
+   "decision": "reject",
+   "fldxtFtzSLOFoALEB": "✓",
+   "suggested_issues": [
+    "military",
+    "administrative"
+   ],
+   "suggested_domains": [
+    "physical",
+    "domestic"
+   ],
+   "claimant": "TW",
+   "new_domains": [
+    "physical",
+    "domestic"
+   ]
+  },
+  {
+   "airtable_id": "recjrE61nZovJO1dY",
+   "archived_on": "2026-12-01",
+   "actors": "Minister of the Interior Yu Cheng-hsien; CEPD, RDEC and CGA deputy heads; Kaohsiung Deputy Mayor Lin Yung-chien",
+   "lat": 10.375,
+   "suggestion_reasoning": "A ministerial landing and flag-planting on a second, unoccupied reef next to Itu Aba, with a new survey installation, is a symbolic act of possession of wider scope than a garrison visit; demonstrative. Zhongzhou Reef lies about 4 nm from Vietnamese-held Sand Cay. The date is from the PCA translation of the CGA chronology and the Control Yuan table (92.8.16); all sources are PDFs. [confidence: high]",
+   "date_end": "2003-08-16",
+   "new_dyads": "RA RV",
+   "excerpt": "On 16 August 2003, the Republic of China Minister of the Interior Yu Zhengxian led the Executive Yuan\n\n中洲島插示國旗，宣示我國擁有南沙主權。",
+   "fldDaG8ZsjVVmdNQt": "2026-11-17T16:00:21.000Z",
+   "flags": [
+    "Excerpt not checked"
+   ],
+   "location_name": "Taiping Island; Ban Than Reef",
+   "run": [
+    "TW-2000s"
+   ],
+   "machine_note": "Source is application/pdf; excerpt not checked. Source's wording for the place: “Taiping Island (Itu Aba); Zhongzhou Reef (Ban Than)”.",
+   "reviewer": "Angelo",
+   "sources": "Annex 910: ROC Coast Guard Administration, 'Historical Background' (translation), in The Philippines' Written Responses on Itu Aba, Annexes 893-913 — Permanent Court of Arbitration (South China Sea Arbitration) 2016-04-25\nhttps://files.pca-cpa.org/pcadocs/The%20Philippines'%20Written%20Responses%20on%20Itu%20Aba%20(25%20April%202016)%20(Annexes%20893-913).pdf\n南沙太平島（海巡署東南沙分署簡介） — Coast Guard Administration (海巡署)\nhttps://www.cga.gov.tw/GipOpen/wSite/public/Attachment/f1386835266360.pdf",
+   "pull_request": 82,
+   "new_issues": [
+    "administrative",
+    "politics"
+   ],
+   "suggested_type": "demonstrative",
+   "location_precision": "feature",
+   "subregion": "5 Spratly NW",
+   "fldWsFH4vyPE1xjxg": "2026-11-30T23:06:28.000Z",
+   "new_type": "demonstrative",
+   "event_id": "ev-e479824bd4",
+   "run_id": "TW-2000s",
+   "new_subregions": [
+    "5 Spratly NW"
+   ],
+   "suggested_dyads": [
+    "RA",
+    "RV"
+   ],
+   "summary": "On 16 August 2003 Interior Minister Yu Cheng-hsien led a delegation of senior officials to Taiping Island, broke ground for a first-class satellite control point and proposed a marine national park, then landed on nearby Zhongzhou Reef (Ban Than) and planted the ROC flag to proclaim sovereignty over the Spratlys.",
+   "dataset_status": "In review",
+   "date_precision": "day",
+   "date_start": "2003-08-16",
+   "presort": "new move (scope) — Landing and planting the flag on unoccupied Zhongzhou Reef extends ROC presence beyond Itu Aba, and the satellite control point is a new survey installation; nothing comparable in the 2002 record (ev-25e092e50c, a Pratas visit). (group TW2003-MOI-Taiping) [claude-code/opus]",
+   "decision": "new_move",
+   "new_criterion": "scope",
+   "lon": 114.36667,
+   "fldxtFtzSLOFoALEB": "✓",
+   "suggested_issues": [
+    "administrative",
+    "politics"
+   ],
+   "suggested_domains": [
+    "physical",
+    "domestic"
+   ],
+   "claimant": "TW",
+   "new_domains": [
+    "physical",
+    "domestic"
+   ]
+  },
+  {
+   "airtable_id": "recTRiQEVhyhPlXUl",
+   "archived_on": "2026-12-01",
+   "actors": "Kaohsiung City Government",
+   "lat": 10.375,
+   "suggestion_reasoning": "A municipal land survey of a disputed feature is a unilateral administrative act; demonstrative, low salience. The Coast Guard dates it only to 民國92年 (2003); it may be linked to the Interior Minister's August visit. PDF source, excerpt not machine-checkable. [confidence: medium]",
+   "date_end": "2003-12-31",
+   "new_dyads": "RA",
+   "excerpt": "府完成南沙太平島地籍測量工作。當時內政部長余政憲先生",
+   "fldDaG8ZsjVVmdNQt": "2026-11-17T16:00:21.000Z",
+   "flags": [
+    "Excerpt not checked",
+    "Date approximate"
+   ],
+   "location_name": "Taiping Island",
+   "run": [
+    "TW-2000s"
+   ],
+   "machine_note": "Source is application/pdf; excerpt not checked. Source's wording for the place: “Taiping Island (Itu Aba)”.\n\n[Excerpt re-check 2026-11-24] Confirmed on https://www.cga.gov.tw/GipOpen/wSite/public/Attachment/f1386835266360.pdf.",
+   "reviewer": "Angelo",
+   "sources": "南沙太平島（海巡署東南沙分署簡介） — Coast Guard Administration (海巡署)\nhttps://www.cga.gov.tw/GipOpen/wSite/public/Attachment/f1386835266360.pdf",
+   "pull_request": 82,
+   "new_issues": [
+    "administrative"
+   ],
+   "suggested_type": "demonstrative",
+   "location_precision": "feature",
+   "subregion": "5 Spratly NW",
+   "fldWsFH4vyPE1xjxg": "2026-11-30T23:04:26.000Z",
+   "new_type": "demonstrative",
+   "event_id": "ev-e4e4d9c83f",
+   "run_id": "TW-2000s",
+   "new_subregions": [
+    "5 Spratly NW"
+   ],
+   "suggested_dyads": [
+    "RA"
+   ],
+   "summary": "In 2003 the Kaohsiung City Government completed a cadastral (land-registry) survey of Taiping Island, which it administers as part of Cijin District.",
+   "dataset_status": "In review",
+   "date_precision": "year",
+   "date_start": "2003-01-01",
+   "merge_into_candidate": "ev-e479824bd4 ",
+   "presort": "same move as ev-e479824bd4 — The 2003 cadastral survey of Taiping is part of the same Interior Ministry survey-and-registration push as the August trip ev-e479824bd4; if dated independently, it is a novelty in its own right (no 2002 equivalent). (group TW2003-MOI-Taiping) [claude-code/opus]",
+   "decision": "merge",
+   "lon": 114.36667,
+   "fldxtFtzSLOFoALEB": "✓",
+   "suggested_issues": [
+    "administrative"
+   ],
+   "suggested_domains": [
+    "domestic"
+   ],
+   "claimant": "TW",
+   "new_domains": [
+    "domestic"
+   ]
+  }
+ ]
+}
