@@ -4,6 +4,7 @@ One section per release tag, newest first. The section's body becomes the GitHub
 
 ## Unreleased
 
+- Every weekly harvest is now pre-sorted (ticket 23): the new `harvest-presort` skill writes `harvest/presort/<run>.json` and the review page after `queue open`, so the run's Airtable rows carry a Pre-sort; the weekly task runs it as step B5a, and pre-sorts a waiting run that has none before pushing it. The weekly runs of 23 and 30 November had gone out without one.
 - First project-coded moves: `CN201601`–`CN201605` (China, 2016), decided by the maintainer; `CN198201` and `CN200802` extended through 2016 (documented in `data/corrections.csv`).
 - Correction: `CN201605` given sub-region 8 (Spratly SW, Fiery Cross Reef), which its decision left blank; the validator now refuses a project move without a sub-region.
 - The map counts every event on its sub-region; events with coordinates are drawn at them as well.

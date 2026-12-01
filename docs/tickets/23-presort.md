@@ -41,3 +41,5 @@ the move's coding, not the disposition); a `disposition` row in that report woul
 the first decided run exists. For 2016 onward of a claimant whose previous year is itself undecided
 candidates, the pre-sorter reasons from those candidates, so its "continuation" calls are provisional until
 that year is decided.
+
+**2026-12-01.** The weekly harvests had no pre-sort step: the 17 November pre-sorts were made by hand, 20261123T0720's by hand on 27 November, and 20261130T0718 went into Airtable with none. Now `.claude/skills/harvest-presort/SKILL.md` does it and the weekly task (step B5a, safety net in C3; `docs/scheduled-task-prompt.md`) runs it for every run. Pre-sort written only onto undecided Airtable rows: on a reject with a blank note, a "continuation of X" pre-sort counts as the coder's confirmation. 20261130T0718 pre-sorted the same day (6 continuation, 1 duplicate, 8 unclear).
