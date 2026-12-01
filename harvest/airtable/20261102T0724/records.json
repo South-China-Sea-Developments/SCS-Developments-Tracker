@@ -1,6 +1,6 @@
 {
  "run_id": "20261102T0724",
- "exported_on": "2026-11-30",
+ "exported_on": "2026-12-01",
  "records": [
   {
    "airtable_id": "recZdEOH2QGzoL2PO",
@@ -232,6 +232,67 @@
    "claimant": "VN",
    "new_domains": [
     "diplomatic"
+   ]
+  },
+  {
+   "airtable_id": "rec4r4rhjJlp2D8KC",
+   "archived_on": "2026-12-01",
+   "actors": "Philippine Navy BRP Sierra Madre",
+   "lat": 9.65,
+   "suggestion_reasoning": "Deliberately grounding a naval vessel to occupy a disputed feature is a direct seizure/occupation of a disputed possession, which falls under Chubb's 'force' category. This is historical background in an analytical article, dated only to the year, and is almost certainly already in the MATS dataset, so confidence is low. [confidence: low]",
+   "date_end": "1999-12-31",
+   "new_dyads": "PC",
+   "excerpt": "Since 1999, when the Philippines deliberately grounded the warship BRP Sierra Madre on the shoal, the feature has steadily evolved into a key front line in the broader maritime contest between the two sides.",
+   "fldDaG8ZsjVVmdNQt": "2026-11-24T02:26:43.000Z",
+   "flags": [
+    "Date approximate",
+    "Low confidence"
+   ],
+   "location_name": "Second Thomas Shoal",
+   "run": [
+    "20261102T0724"
+   ],
+   "reviewer": "Angelo",
+   "sources": "Divergence and Tacit Understanding in the China–Philippines Provisional Arrangement at Second Thomas Shoal — Asia Maritime Transparency Initiative (CSIS) 2026-03-23\nhttps://amti.csis.org/divergence-and-tacit-understanding-in-the-china-philippines-provisional-arrangement-at-second-thomas-shoal/",
+   "pull_request": 31,
+   "new_issues": [
+    "military",
+    "administrative"
+   ],
+   "suggested_type": "force",
+   "location_precision": "feature",
+   "subregion": "6 Spratly NE",
+   "fldWsFH4vyPE1xjxg": "2026-12-01T16:04:07.000Z",
+   "new_type": "force",
+   "event_id": "ev-882ee918e9",
+   "run_id": "20261102T0724",
+   "new_subregions": [
+    "6 Spratly NE"
+   ],
+   "note": "Already coded",
+   "same_year_moves": "PH199901 [coercive, through 1999]: 1999 May-July: Three sinkings of PRC trawlers in as many months. In May Philippine warship sank a Chinese fishing boat in collision off Scarborough Shoal. (Van…\nPH199902 [force, through 2015]: 1999, May 7: Occupation of Second Thomas Shoal via grounding of BRP Sierra Madre (Philippines vs. China Award, p. 438). Scarborough Shoal is also briefly…\nPH199903 [coercive, through 1999]: 1999 October: “According to Philippine defense sources, two Malaysian fighter planes and two Philippine air force surveillance planes nearly engaged over a…",
+   "suggested_dyads": [
+    "PC"
+   ],
+   "summary": "In 1999 the Philippines deliberately grounded the warship BRP Sierra Madre on Second Thomas Shoal, establishing an occupied outpost on the disputed feature.",
+   "dataset_status": "In review",
+   "date_precision": "year",
+   "date_start": "1999-01-01",
+   "presort": "unclear — The grounding of BRP Sierra Madre is already the accepted Chubb move PH199902 (1999), which has no accepted event to mark this as a duplicate of; likely decision is to merge it into PH199902 as its event (or reject as already coded), not to form a new move. [claude-code/opus]",
+   "previous_year_moves": "PH199801 [declarative, through 2002]: 1998: Manila's multilateral and internationalizing diplomacy intensifies, as Manila begins a concerted push for an official code of conduct at the Second…\nPH199802 [demonstrative, through 2015]: 1998 August: Shell Philippines Exploration BV awarded Brown & Root a $432m design, procurement, fabrication, installation and commissioning contract for the…\nPH199803 [demonstrative, through 1999]: 1998, August 5 the  US and Philippines stage 18-hour live-fire air and sea drills near the disputed area. On August 7 President Estrada flags \"six more…\nPH199804 [coercive, through 1999]: 1998, October: PRC  complains about the low-flying PHL surveillance flights around Mischief Reef (PHL Memorial Annex 34-35).  PHL reportedly also instructs its…\nPH199805 [declarative, through 1998]: 1998 October: Philippine government publishes images of Chinese vessels unloading construction materials at Mischief Reef. (Storey, Creeping Assertiveness,…\nPH199702 [coercive, through 2000]: 1997 May-July: Detaining and charging of Chinese fishers for poaching around Scarborough Shoal begins, and lasts through to at least 2000. In May Philippines…\nPH199705 [demonstrative, through 2015]: 1997, June 30-July 2: Philippines' geodetic survey agency NAMRIA conducts topographic survey of Scarborough Shoal, leaves markers on its 6 protruding rocks.…\nPH199601 [demonstrative, through 2015]: 1996, December: Philippines starts bolstering its capabilities in the Spratlys.  In April 1997 the Philippines deployed an additional company of marines…\nPH199501 [declarative, through 1998]: 1995 February-August: Philippines government publicizes photographic evidence of China occupying Mischief Reef and presses for further ASEAN involvement,…\nPH199502 [demonstrative, through 2015]: 1995, February 15: Philippines sends additional troops to the Spratlys and increases reconnaissance (Dzurek, \"China Occupies Mischief Reef,\" p. 67)\nPH199301 [demonstrative, through 2015]: 1993 May: Philippines president Ramos orders extension of airstrip in the Spratlys on Thitu/Pagasa/Zhongye (NSQDDSJ 247) Unclear exactly when work began.\nPH199303 [demonstrative, through 2015]: 1993, July-August: Philippines Navy removes PRC markers at Mischief Reef and other features (Zhang, \"Appendix II,\" p. 3, citing Hainan Provincial Office…\nPH199204 [demonstrative, through 2015]: 1992: Philippines military rebuilds Scarborough Shoal lighthouse. Manila registers it with the International Maritime Organization (Rosen, \"Philippine Claims,\"…\nPH199001 [demonstrative, through 2015]: 1990: Shell drilling finds significant gas at Malampaya, 80km off Palawan, straddling the nine-dash line (State Department, \"08MANILA2238\").\nPH198801 [demonstrative, through 2015]: 1988, January 18: Kalayaan Municipality demilitarized. A Vietnamese source states that in April the \"government of the Philippines had a mayor elected as head…\nPH198501 [demonstrative, through 2015]: 1980-1985: Philippines strengthens its defenses on occupied islands in the Spratlys. (NSQDDSJ 203) Marcos in 1982 ordered an increased presence in Spratlys.…\nPH198301 [demonstrative, through 2015]: 1983 January 1: Marcos issues Presidential Decree no. 1857 granting new incentives for deepwater oil exploration, revising 1972's Presidential Decree no. 87,…\nPH198001 [demonstrative, through 2015]: 1980, January 20: First Kalayaan Mayoral election. (Luci-Atienza & Cahiles-Magkilat, \"Friendly settlemenet of Pag-asa\"; Municipality of Kalayaan, \"Historical…\nPH198002 [force, through 2015]: 1980 July 28: Philippines occupies Commodore Reef (司令礁), establishes garrison, destroys Malaysian markers, and erects Phlippine flag. (NSZGSZHS 122, 205-206;…\nPH197801 [force, through 2015]: 1978 March: Philippines occupies Loaita Nan (双黄沙洲) (NSZGSZHS 121; Chen Jie PhD p.152). According to Philippines deputy defense minister, Philippines now…\nPH197802 [demonstrative, through 2015]: 1978 June 11: President Marcos issues Presidential Decree no. 1596 (Declaring Certain Areas Part of the Philippine Territory and Providing for their Government…\nPH197803 [demonstrative, through 2015]: 1978 Febuary: Philippines builds airstrip on Pagasa (Nansha, \"Nanhai Zhudao dashi nianbiao\"). Other sources confirm as being constructed in the 1970s (Venzon,…\nPH197701 [demonstrative, through 2015]: 1977: Philippines occupies Flat Island (Patag/费信岛) (AMTI, \"Island Features\"). Reportedly not occupied full-time until 2011, and controlled instead from…\nPH197601 [demonstrative, through 2015]: 1976 January: Philippines National Oil (菲律宾国家石油局) and Swedish \"Salan Group\" (萨兰集团) sign a joint service contract, permitting some foreign (including Swedish…\nPH197402 [demonstrative, through 2015]: 1974: Philippine government forces Tomas Cloma to sell Freedomland to the Philippine government for one peso. (Hayton, The South China Sea, 70).\nPH197301 [demonstrative, through 2015]: 1973 May 25: Philippines government and an American oil company, Wendell Phillips Oil Co., sign an oil exploration and development contract for west of…\nPH197201 [declarative, through 2015]: 1972, April: Kalayaan Islands officially designated as part of Palawan Province. (Marlay, \"China, the Philippines, and the Spratly Islands\", p. 203; Dolven,…\nPH197202 [demonstrative, through 2015]: 1972 December: The Philippine-Texaco Oil Company, Philippine-California Mobil Oil Company, and several Philippine companies enter into a partnership to conduct…\nPH197101 [force, through 2016]: 1971, April-May: Philippines occupies Thitu (aka Pagasa, aka Zhongye) Island. (NSZGSZHS 118, 233-234, 237\nPH197104 [declarative, through 2015]: 1971 July 11: President Marcos says the Spratly Islands are disputed, that the Philippines has occupied Nanshan, Flat, and Thitu Islands, and has started oil…\nPH197105 [force, through 2015]: 1971 July: Philippines occupies Loaita Island (July 14), Northeast Cay (July 30), and West York Island (July 10 or 30). (NSQDDSJ 17-18; NSZGSZHS 118, 236-237).…\nPH197001 [force, through 2015]: 1970, August: Philippines occupies Nanshan Island, and possibly Flat Island. Most accounts say August, but July and September are also mentioned (NSQDDSJ…",
+   "decision": "reject",
+   "lon": 115.85,
+   "fldxtFtzSLOFoALEB": "✓",
+   "suggested_issues": [
+    "military",
+    "administrative"
+   ],
+   "suggested_domains": [
+    "physical"
+   ],
+   "claimant": "PH",
+   "new_domains": [
+    "physical"
    ]
   },
   {

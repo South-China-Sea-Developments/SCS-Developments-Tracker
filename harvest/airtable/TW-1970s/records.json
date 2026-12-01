@@ -1,0 +1,1204 @@
+{
+ "run_id": "TW-1970s",
+ "exported_on": "2026-12-01",
+ "records": [
+  {
+   "airtable_id": "rectBQWjLOG4UzbWl",
+   "archived_on": "2026-12-01",
+   "actors": "ROC Foreign Minister (Chow Shu-kai); Ministry of Foreign Affairs",
+   "suggestion_reasoning": "A foreign minister's public rejection, in the claimant's capital, of a demand to withdraw is a verbal assertion of the claim; declarative. The only source found is a UK FCO research paper hosted behind a Cloudflare challenge, read through a summarising fetcher, so the excerpt may not be character-exact and cannot be machine-checked; Hung (NPF 2009) confirms the July 1971 Philippine protest and that 'Taipei took no action'. [confidence: medium]",
+   "date_end": "1971-07-12",
+   "new_dyads": "RP",
+   "excerpt": "told the press on 12 July that the Spratlys had been Chinese \"since time immemorial\".\n\nIn July 1971, the Filipino Ministry of Foreign Affairs lodged protests with Taipei against the deployment of marines on Taiping Island",
+   "fldDaG8ZsjVVmdNQt": "2026-11-17T02:31:21.000Z",
+   "flags": [
+    "Excerpt not checked",
+    "Source unreachable"
+   ],
+   "location_name": "Spratly Islands",
+   "run": [
+    "TW-1970s"
+   ],
+   "machine_note": "Source page could not be fetched (HTTP 403); excerpt not checked. Source's wording for the place: “Spratly Islands (Nansha)”.\nSub-regions suggested: 5 Spratly NW (Taiping Island).",
+   "reviewer": "Angelo",
+   "sources": "[UK FCO research paper on the Paracel and Spratly Islands claims, c. 1971-72], p. 2 — UK Foreign and Commonwealth Office (via hkintexts.histsyn.com)\nhttps://hkintexts.histsyn.com/page/1387929\nSovereignty over the Spratlys II — National Policy Foundation (Hung Chien-chao) 2009-07-10\nhttps://www.npf.org.tw/3/6121",
+   "pull_request": 76,
+   "new_issues": [
+    "politics",
+    "military"
+   ],
+   "suggested_type": "declarative",
+   "location_precision": "unknown",
+   "subregion": "5 Spratly NW",
+   "fldWsFH4vyPE1xjxg": "2026-11-30T21:58:26.000Z",
+   "new_type": "declarative",
+   "event_id": "ev-06c5a9367e",
+   "run_id": "TW-1970s",
+   "new_subregions": [
+    "5 Spratly NW"
+   ],
+   "suggested_dyads": [
+    "RP"
+   ],
+   "summary": "Attending the ASPAC ministerial conference in Manila two days after President Marcos demanded the withdrawal of the ROC garrison from Itu Aba, the ROC Foreign Minister (Chow Shu-kai) told the press that the Spratlys had been Chinese 'since time immemorial' and had been garrisoned by Nationalist Chinese forces since 1946; Taipei did not withdraw the garrison.",
+   "dataset_status": "In review",
+   "date_precision": "day",
+   "date_start": "1971-07-12",
+   "presort": "new move (novelty) — The Foreign Minister's public rejection in Manila of Marcos's withdrawal demand is the first verbal assertion of the Spratly claim in the run, nothing comparable in 1970 (ev-9aac2dceda is a shelf statute naming no feature); a declarative reaction distinct from the garrison's warning shots ev-fd8b5b448d. [claude-code/opus]",
+   "decision": "new_move",
+   "new_criterion": "novelty",
+   "fldxtFtzSLOFoALEB": "✓",
+   "suggested_issues": [
+    "politics",
+    "military"
+   ],
+   "suggested_domains": [
+    "diplomatic"
+   ],
+   "claimant": "TW",
+   "new_domains": [
+    "diplomatic"
+   ]
+  },
+  {
+   "airtable_id": "recfKS7CHu6ifM3Ri",
+   "archived_on": "2026-12-01",
+   "actors": "ROC Navy (two destroyer escorts, one LST)",
+   "suggestion_reasoning": "A naval resupply run to a garrisoned feature is unilateral presence without confrontation; demonstrative. The ROC described it as routine (the garrison was resupplied quarterly), but it coincided with South Vietnam's occupation operation and Manila treated it as a show of force. MOFA told the US embassy on 8 February that the garrison had been neither withdrawn nor strengthened. [confidence: high]",
+   "date_end": "1974-02-09",
+   "new_dyads": "RV RP",
+   "excerpt": "ONE LST LEFT TSOYING FEB 4 BOUND FOR SPRATLY ETA\n\nPRESENCE OF TWO ROC WARSHIPS DURING VIETNAMESE OPERATION",
+   "fldDaG8ZsjVVmdNQt": "2026-11-17T02:31:21.000Z",
+   "location_name": "Spratly Islands; ROC garrison on Taiping Island",
+   "run": [
+    "TW-1970s"
+   ],
+   "machine_note": "Source's wording for the place: “Spratly Islands; ROC garrison on Itu Aba (Taiping Island)”.",
+   "reviewer": "Angelo",
+   "sources": "ROC Navy resupply mission to Spratlys (Taipei 751) — US Embassy Taipei / Department of State telegram (WikiLeaks PlusD) 1974-02-05\nhttps://search.wikileaks.org/plusd/cables/1974TAIPEI00751_b.html\nGOP protests ROC and RVN show of force in Spratleys (Manila 1389) — US Embassy Manila / Department of State telegram (WikiLeaks PlusD) 1974-02-06\nhttps://search.wikileaks.org/plusd/cables/1974MANILA01389_b.html",
+   "pull_request": 76,
+   "new_issues": [
+    "military"
+   ],
+   "suggested_type": "demonstrative",
+   "location_precision": "subregion",
+   "subregion": "5 Spratly NW",
+   "fldWsFH4vyPE1xjxg": "2026-11-30T22:02:53.000Z",
+   "new_type": "demonstrative",
+   "event_id": "ev-21e8304a9d",
+   "run_id": "TW-1970s",
+   "new_subregions": [
+    "5 Spratly NW"
+   ],
+   "note": "Routine behaviour - the gap in 1973 is more likely a source gap",
+   "suggested_dyads": [
+    "RV",
+    "RP"
+   ],
+   "summary": "Two ROC Navy destroyer escorts and one LST sailed from Tsoying on 4 February bound for the Spratlys (ETA 9 February) on what the Navy called a normal resupply mission, delayed from mid-January by the Paracels clash; the Philippine protest note of 5 February to the ROC cited the presence of two ROC warships in the Spratlys during South Vietnam's landing operation.",
+   "dataset_status": "In review",
+   "date_precision": "day",
+   "date_start": "1974-02-04",
+   "presort": "unclear — Quarterly resupply of the Itu Aba garrison held since 1956 (baseline) is maintenance, and MOFA said the garrison was neither withdrawn nor strengthened; no 1973 candidate records the resupply runs to name as continued. Not an intensification on the sources — likely reject as maintenance unless the escort's role during the RVN landing is judged a show of force. [claude-code/opus]",
+   "decision": "reject",
+   "fldxtFtzSLOFoALEB": "✓",
+   "suggested_issues": [
+    "military"
+   ],
+   "suggested_domains": [
+    "physical"
+   ],
+   "claimant": "TW",
+   "new_domains": [
+    "physical"
+   ]
+  },
+  {
+   "airtable_id": "receVqzojssHzadZd",
+   "archived_on": "2026-12-01",
+   "actors": "ROC Foreign Minister Shen Chang-huan; Ministry of Foreign Affairs (East Asia and Pacific Director Chou Tung-hua)",
+   "suggestion_reasoning": "A formal protest delivered to the rival claimant's envoy is declarative. Keesing's reports that an official spokesman in Taiwan had already said on 4 February that the government had protested, so the protest may have been lodged by 4 February and formalised on 7 February. [confidence: high]",
+   "date_end": "1974-02-07",
+   "new_dyads": "RV",
+   "excerpt": "CHARGE' NGUYEN VAN KIEU FEB 7 TO DELIVER PROTEST\n\nTOLD EMBOFF THAT FEB 7 PROTEST TO SOUTH VIETNAM\n\nan official spokesman in Taiwan said on the same day that the Nationalist Government had also protested",
+   "fldDaG8ZsjVVmdNQt": "2026-11-17T02:31:21.000Z",
+   "location_name": "Spratly Islands",
+   "run": [
+    "TW-1970s"
+   ],
+   "machine_note": "Source's wording for the place: “Nansha (Spratly) archipelago”.",
+   "reviewer": "Angelo",
+   "sources": "ROC reiterates claim to Spratlys (Taipei 807) — US Embassy Taipei / Department of State telegram (WikiLeaks PlusD) 1974-02-07\nhttps://search.wikileaks.org/plusd/cables/1974TAIPEI00807_b.html\nROC claim to Spratleys (Taipei 827) — US Embassy Taipei / Department of State telegram (WikiLeaks PlusD) 1974-02-08\nhttps://search.wikileaks.org/plusd/cables/1974TAIPEI00827_b.html\nDispute over Paracel and Spratly Islands (Keesing's Contemporary Archives vol. 20, p. 26388) — Keesing's Contemporary Archives (via Stanford Tomz group)\nhttps://web.stanford.edu/group/tomzgroup/pmwiki/uploads/3217-1974-03-KS-a-EYJ.pdf",
+   "pull_request": 76,
+   "new_issues": [
+    "politics"
+   ],
+   "suggested_type": "declarative",
+   "location_precision": "unknown",
+   "fldWsFH4vyPE1xjxg": "2026-11-30T22:03:27.000Z",
+   "new_type": "declarative",
+   "event_id": "ev-42a9f03f0f",
+   "run_id": "TW-1970s",
+   "note": "continuation of ev-fc74ad4d38",
+   "suggested_dyads": [
+    "RV"
+   ],
+   "summary": "Foreign Minister Shen Chang-huan called in the South Vietnamese chargé d'affaires, Nguyen Van Kieu, and delivered a strong protest against Vietnam's claim to the Spratlys, reaffirming that the Nansha archipelago is inherently ROC territory and that this position 'is not subject to change by whatever measures taken by any country'; MOFA said privately it had protested with great reluctance and asked Saigon to show restraint.",
+   "dataset_status": "In review",
+   "date_precision": "day",
+   "date_start": "1974-02-07",
+   "presort": "continuation of ev-fc74ad4d38 (a candidate, provisional) — Formal protest to South Vietnam over the Spratlys continues the 1973 protest practice (ev-fc74ad4d38 series, probably also addressed to Saigon) at the same level; if 1973's protests were not delivered by summoning the envoy, a coder may read the call-in of the chargé as a novelty of method. [claude-code/opus]",
+   "decision": "reject",
+   "fldxtFtzSLOFoALEB": "✓",
+   "suggested_issues": [
+    "politics"
+   ],
+   "suggested_domains": [
+    "diplomatic"
+   ],
+   "claimant": "TW",
+   "new_domains": [
+    "diplomatic"
+   ]
+  },
+  {
+   "airtable_id": "recRwIgyP8o5X4yzG",
+   "archived_on": "2026-12-01",
+   "actors": "ROC government (Executive Yuan); Kaohsiung municipal government",
+   "suggestion_reasoning": "Assigning an island group to a municipality is an administrative act of jurisdiction; demonstrative (unilateral administration). The source gives only the year, and the Coast Guard's own history says only that Kaohsiung later brought Dongsha into its Qijin district; date and instrument are unverified. [confidence: low]",
+   "date_end": "1979-12-31",
+   "new_dyads": "RC",
+   "excerpt": "placed the Pratas group under the jurisdiction of the special municipality of Kaohsiung in 1979",
+   "fldDaG8ZsjVVmdNQt": "2026-11-17T02:31:43.000Z",
+   "flags": [
+    "Date approximate",
+    "Low confidence"
+   ],
+   "location_name": "Pratas Islands",
+   "run": [
+    "TW-1970s"
+   ],
+   "machine_note": "Source's wording for the place: “Pratas (Tungsha) Islands”.",
+   "reviewer": "Angelo",
+   "sources": "Sovereignty over the Spratly Islands — National Policy Foundation (Hung Chien-chao) 2009-07-10\nhttps://www.npf.org.tw/3/6120\n\nFurther evidence (collected by Angelo):\nhttps://www.npf.org.tw/3/6120 ; https://gis.rchss.sinica.edu.tw/mapdap/archives/2950/ ; https://cijin.kcg.gov.tw/Content_List.aspx?n=085DC755337146CA ",
+   "pull_request": 76,
+   "new_issues": [
+    "administrative"
+   ],
+   "suggested_type": "demonstrative",
+   "location_precision": "unknown",
+   "fldWsFH4vyPE1xjxg": "2026-11-30T22:12:17.000Z",
+   "new_type": "demonstrative",
+   "event_id": "ev-4b2e001dec",
+   "run_id": "TW-1970s",
+   "new_subregions": [
+    "4 Central-East"
+   ],
+   "suggested_dyads": [
+    "RC"
+   ],
+   "summary": "The ROC government placed the Pratas group under the jurisdiction of Kaohsiung, which became a special municipality in 1979.",
+   "dataset_status": "In review",
+   "date_precision": "year",
+   "date_start": "1979-01-01",
+   "presort": "new move (novelty) — Placing Pratas under the new Kaohsiung special municipality is a new administrative arrangement, nothing comparable in 1978 (ev-b6606d2062 is a Spratly station); separate from the EEZ decree ev-ea7a173eee. Date and instrument unverified (year only). [claude-code/opus]",
+   "decision": "new_move",
+   "new_criterion": "novelty",
+   "fldxtFtzSLOFoALEB": "✓",
+   "suggested_issues": [
+    "administrative"
+   ],
+   "suggested_domains": [
+    "domestic"
+   ],
+   "claimant": "TW",
+   "new_domains": [
+    "domestic"
+   ]
+  },
+  {
+   "airtable_id": "recCEKMRyqNitJLo2",
+   "archived_on": "2026-12-01",
+   "actors": "ROC Ministry of Foreign Affairs",
+   "suggestion_reasoning": "A diplomatic protest asserting sovereignty is declarative. The MOFA statement gives only the dates and not the recipient or the trigger; South Vietnam (garrison on Namyit and oil concessions in mid-1973; the September 1973 decree attaching the Spratlys to Phuoc Tuy province) and the Philippines (January 1973 constitution and aide-memoire) are the likely addressees, so the dyads are a guess a coder should check. [confidence: medium]",
+   "date_end": "1973-08-27",
+   "new_dyads": "RV RP",
+   "excerpt": "PROTESTS, ON JANUARY 25, AUGUST 9, AUGUST 27, AND",
+   "fldDaG8ZsjVVmdNQt": "2026-11-17T02:31:21.000Z",
+   "location_name": "Spratly Islands and Paracel Islands",
+   "run": [
+    "TW-1970s"
+   ],
+   "machine_note": "Source's wording for the place: “Nansha (Spratly) and Hsisha (Paracel) islands”.",
+   "reviewer": "Angelo",
+   "sources": "Conflicting claims to South China Sea islands (Taipei 427; text of MOFA statement of 18 Jan 1974) — US Embassy Taipei / Department of State telegram (WikiLeaks PlusD) 1974-01-19\nhttps://search.wikileaks.org/plusd/cables/1974TAIPEI00427_b.html",
+   "pull_request": 76,
+   "new_issues": [
+    "politics"
+   ],
+   "suggested_type": "declarative",
+   "location_precision": "unknown",
+   "fldWsFH4vyPE1xjxg": "2026-11-30T22:00:52.000Z",
+   "new_type": "declarative",
+   "event_id": "ev-5b6570a550",
+   "run_id": "TW-1970s",
+   "suggested_dyads": [
+    "RV",
+    "RP"
+   ],
+   "summary": "The ROC government lodged a written and/or verbal protest with one or more of the governments claiming the South China Sea islands, reaffirming that only the ROC has sovereignty over them; it was the third of four such protests in 1973 listed in the MOFA statement of 18 January 1974.",
+   "dataset_status": "In review",
+   "date_precision": "day",
+   "date_start": "1973-08-27",
+   "merge_into_candidate": "ev-fc74ad4d38",
+   "presort": "same move as ev-fc74ad4d38 — Third of the four 1973 protests from the same MOFA list; part of the protest series led by ev-fc74ad4d38. (group TW1973-protests) [claude-code/opus]",
+   "decision": "merge",
+   "fldxtFtzSLOFoALEB": "✓",
+   "suggested_issues": [
+    "politics"
+   ],
+   "suggested_domains": [
+    "diplomatic"
+   ],
+   "claimant": "TW",
+   "new_domains": [
+    "diplomatic"
+   ]
+  },
+  {
+   "airtable_id": "recTcdKriSz0KlGOs",
+   "archived_on": "2026-12-01",
+   "actors": "ROC Ministry of Foreign Affairs; ROC Embassy in Manila",
+   "suggestion_reasoning": "A diplomatic reply restating sovereignty is declarative. The cable (8 February) gives no date for the reply, which falls between 5 and 8 February 1974; month precision. [confidence: medium]",
+   "date_end": "1974-02-08",
+   "new_dyads": "RP",
+   "excerpt": "5. FILIPINO CLAIMS: WHILE ROC REITERATED ITS CLAIM",
+   "fldDaG8ZsjVVmdNQt": "2026-11-17T02:31:21.000Z",
+   "flags": [
+    "Date approximate"
+   ],
+   "location_name": "Spratly Islands",
+   "run": [
+    "TW-1970s"
+   ],
+   "machine_note": "Source's wording for the place: “Spratly Islands (Kalayaan)”.",
+   "reviewer": "Angelo",
+   "sources": "ROC claim to Spratleys (Taipei 827) — US Embassy Taipei / Department of State telegram (WikiLeaks PlusD) 1974-02-08\nhttps://search.wikileaks.org/plusd/cables/1974TAIPEI00827_b.html",
+   "pull_request": 76,
+   "new_issues": [
+    "politics"
+   ],
+   "suggested_type": "declarative",
+   "location_precision": "unknown",
+   "fldWsFH4vyPE1xjxg": "2026-11-30T22:02:12.000Z",
+   "new_type": "declarative",
+   "event_id": "ev-5e304e4673",
+   "run_id": "TW-1970s",
+   "note": "continuation of ev-fc74ad4d38 ",
+   "suggested_dyads": [
+    "RP"
+   ],
+   "summary": "In reply to the Philippine protest note of 5 February 1974 against the ROC and South Vietnamese presence in the Spratlys, the ROC reiterated its claim to the islands, an exchange MOFA said was handled in Manila with an understanding between the two sides to minimise conflict.",
+   "dataset_status": "In review",
+   "date_precision": "month",
+   "date_start": "1974-02-01",
+   "presort": "continuation of ev-fc74ad4d38 (a candidate, provisional) — A diplomatic reply restating the claim to the Philippines continues the 1973 practice of protests to rival claimants (ev-fc74ad4d38 series) at the same level; provisional until 1973 is decided. [claude-code/opus]",
+   "decision": "reject",
+   "fldxtFtzSLOFoALEB": "✓",
+   "suggested_issues": [
+    "politics"
+   ],
+   "suggested_domains": [
+    "diplomatic"
+   ],
+   "claimant": "TW",
+   "new_domains": [
+    "diplomatic"
+   ]
+  },
+  {
+   "airtable_id": "recqP763mTA121OgE",
+   "archived_on": "2026-12-01",
+   "actors": "ROC Ministry of National Defense spokesman",
+   "lat": 10.375,
+   "suggestion_reasoning": "A public statement affirming continued occupation of a feature is a mild verbal assertion; declarative and low salience. In April 1975 the Itu Aba garrison had been ordered to keep close watch on the Vietnamese-held Sand Cay and Namyit (Taipei 2087), without other action. [confidence: low]",
+   "date_end": "1975-05-06",
+   "new_dyads": "RV",
+   "excerpt": "ROC DEFENSE SPOKESMAN CLAIMED MAY 6 THAT ROC TROOPS STILL OCCUPY",
+   "fldDaG8ZsjVVmdNQt": "2026-11-17T02:31:21.000Z",
+   "flags": [
+    "Low confidence"
+   ],
+   "location_name": "Taiping Island",
+   "run": [
+    "TW-1970s"
+   ],
+   "machine_note": "Source's wording for the place: “Itu Aba (Taiping Island)”.",
+   "reviewer": "Angelo",
+   "sources": "Spratly Islands (Manila 6055) — US Embassy Manila / Department of State telegram (WikiLeaks PlusD) 1975-05-07\nhttps://search.wikileaks.org/plusd/cables/1975MANILA06055_b.html",
+   "pull_request": 76,
+   "new_issues": [
+    "military"
+   ],
+   "suggested_type": "declarative",
+   "location_precision": "feature",
+   "subregion": "5 Spratly NW",
+   "fldWsFH4vyPE1xjxg": "2026-11-30T22:05:50.000Z",
+   "new_type": "declarative",
+   "event_id": "ev-6fb31e7f6a",
+   "run_id": "TW-1970s",
+   "new_subregions": [
+    "5 Spratly NW"
+   ],
+   "note": "continuation of ev-907159dbc4 ",
+   "suggested_dyads": [
+    "RV"
+   ],
+   "summary": "After the new Vietnamese government's forces took over the South Vietnamese-held Spratly features, an ROC Ministry of National Defense spokesman said that ROC troops still occupied Itu Aba and that all was quiet there.",
+   "dataset_status": "In review",
+   "date_precision": "day",
+   "date_start": "1975-05-06",
+   "presort": "continuation of ev-907159dbc4 (a candidate, provisional) — MND statement that the troops still hold Itu Aba repeats the 1974 public line that the garrison would be maintained (ev-907159dbc4, in the group led by ev-a3b1a78dee), with no change on the ground; provisional until 1974 is decided. [claude-code/opus]",
+   "decision": "reject",
+   "lon": 114.36667,
+   "fldxtFtzSLOFoALEB": "✓",
+   "suggested_issues": [
+    "military"
+   ],
+   "suggested_domains": [
+    "diplomatic"
+   ],
+   "claimant": "TW",
+   "new_domains": [
+    "diplomatic"
+   ]
+  },
+  {
+   "airtable_id": "recLHqtOvPwCKKNWk",
+   "archived_on": "2026-12-01",
+   "actors": "Government of the Republic of China",
+   "suggestion_reasoning": "An official warning against other claimants' incursions is a verbal assertion; declarative (a coder may read 'warning' as a threat and weigh coercive). The source gives only the year and no text; it may be the same act as the 15 February 1975 reiteration below. The source is the English translation of the CGA 'Historical Background' filed as PCA Annex 910, a PDF, so the excerpt cannot be machine-checked. [confidence: low]",
+   "date_end": "1975-12-31",
+   "new_dyads": "RP RV RM",
+   "excerpt": "issued the one and only valid legal warning regarding the Nansha Islands",
+   "fldDaG8ZsjVVmdNQt": "2026-11-17T02:31:21.000Z",
+   "flags": [
+    "Excerpt not checked",
+    "Date approximate",
+    "Low confidence"
+   ],
+   "location_name": "Spratly Islands",
+   "run": [
+    "TW-1970s"
+   ],
+   "machine_note": "Source is application/pdf; excerpt not checked. Source's wording for the place: “Nansha (Spratly) Islands”.",
+   "reviewer": "Angelo",
+   "sources": "Annex 910: ROC Coast Guard Administration, 'Historical Background' (Taiping Island), in The Philippines' Written Responses on Itu Aba (Annexes 893-913) — Permanent Court of Arbitration (PCA Case 2013-19) 2016-04-25\nhttps://files.pca-cpa.org/pcadocs/The%20Philippines'%20Written%20Responses%20on%20Itu%20Aba%20(25%20April%202016)%20(Annexes%20893-913).pdf",
+   "pull_request": 76,
+   "new_issues": [
+    "politics"
+   ],
+   "suggested_type": "declarative",
+   "location_precision": "unknown",
+   "fldWsFH4vyPE1xjxg": "2026-11-30T22:04:51.000Z",
+   "new_type": "declarative",
+   "event_id": "ev-7ab7550369",
+   "run_id": "TW-1970s",
+   "note": "Unclear dating and probably routine statement",
+   "suggested_dyads": [
+    "RP",
+    "RV",
+    "RM"
+   ],
+   "summary": "The ROC government issued what its Coast Guard Administration's official history calls 'the one and only valid legal warning' regarding the Nansha Islands, in response to incursions by the Philippines, Vietnam and Malaysia.",
+   "dataset_status": "In review",
+   "date_precision": "year",
+   "date_start": "1975-01-01",
+   "presort": "unclear — The CGA history's 1975 'one and only valid legal warning' has no date or text and may be the 15 Feb reiteration ev-d55ce9b4cc (then a continuation of 1974's ev-a3b1a78dee); if it was a distinct warning conveying a threat, or the first addressed to Malaysia, it could be a novelty or scope move. Settled by finding the warning's text and date. [claude-code/opus]",
+   "decision": "reject",
+   "fldxtFtzSLOFoALEB": "✓",
+   "suggested_issues": [
+    "politics"
+   ],
+   "suggested_domains": [
+    "diplomatic"
+   ],
+   "claimant": "TW",
+   "new_domains": [
+    "diplomatic"
+   ]
+  },
+  {
+   "airtable_id": "recqNTfVFx4mFWJ0E",
+   "archived_on": "2026-12-01",
+   "actors": "ROC government",
+   "suggestion_reasoning": "Government statements on the islands are declarative. Only the US cable's title survives (its text is unavailable) and no other record of the statements was found, so their content, date and addressee are unknown; the Reed Bank drilling is the likely trigger, hence RP, but a coder should treat both the dyad and the content as unverified. [confidence: low]",
+   "date_end": "1976-06-28",
+   "new_dyads": "RP",
+   "excerpt": "ROC STATEMENTS CONCERNING THE SPRATLYS AND OTHER ISLANDS",
+   "fldDaG8ZsjVVmdNQt": "2026-11-17T02:31:21.000Z",
+   "flags": [
+    "Date approximate",
+    "Low confidence"
+   ],
+   "location_name": "Spratly Islands and other South China Sea islands",
+   "run": [
+    "TW-1970s"
+   ],
+   "machine_note": "Sub-regions suggested: 6 Spratly NE (Reed Bank).",
+   "reviewer": "Angelo",
+   "sources": "ROC statements concerning the Spratlys and other islands (Taipei 4360; text unavailable) — US Embassy Taipei / Department of State telegram (WikiLeaks PlusD) 1976-06-28\nhttps://search.wikileaks.org/plusd/cables/1976TAIPEI04360_b.html",
+   "pull_request": 76,
+   "new_issues": [
+    "politics",
+    "energy"
+   ],
+   "suggested_type": "declarative",
+   "location_precision": "unknown",
+   "subregion": "6 Spratly NE",
+   "fldWsFH4vyPE1xjxg": "2026-11-30T22:06:49.000Z",
+   "new_type": "declarative",
+   "event_id": "ev-8b2b5389fd",
+   "run_id": "TW-1970s",
+   "new_subregions": [
+    "6 Spratly NE"
+   ],
+   "note": "continuation of ev-d55ce9b4cc",
+   "suggested_dyads": [
+    "RP"
+   ],
+   "summary": "The ROC government made statements concerning the Spratlys and the other South China Sea islands in June 1976, when Philippine-licensed drilling had begun at Reed Bank (spudded 29 April) and the PRC had issued its 14 June statement on the islands.",
+   "dataset_status": "In review",
+   "date_precision": "month",
+   "date_start": "1976-06-01",
+   "presort": "continuation of ev-d55ce9b4cc (a candidate, provisional) — June 1976 government statements on the islands, known only from a cable title, are on the record a further reiteration of the kind seen in 1975 (ev-d55ce9b4cc); provisional, and their unknown content (a protest of the Reed Bank drilling?) could change the call. [claude-code/opus]",
+   "decision": "reject",
+   "fldxtFtzSLOFoALEB": "✓",
+   "suggested_issues": [
+    "politics",
+    "energy"
+   ],
+   "suggested_domains": [
+    "diplomatic"
+   ],
+   "claimant": "TW",
+   "new_domains": [
+    "diplomatic"
+   ]
+  },
+  {
+   "airtable_id": "rec1DaUglZmrrcmL5",
+   "archived_on": "2026-12-01",
+   "actors": "ROC government (unnamed sources, via UPI Taipei)",
+   "suggestion_reasoning": "A public (if unattributed) statement that the claim will not be renounced and the garrison kept is a verbal assertion; declarative. The US embassy judged the UPI office a channel the ROC used to put its views abroad; unattributed, hence low confidence, and a coder may fold it into the 7 February protest. [confidence: low]",
+   "date_end": "1974-02-01",
+   "new_dyads": "RV",
+   "excerpt": "TERRITORIAL CLAIM OVER SPRATLEYS AND WOULD MAINTAIN GARRISON",
+   "fldDaG8ZsjVVmdNQt": "2026-11-17T02:31:21.000Z",
+   "flags": [
+    "Low confidence"
+   ],
+   "location_name": "Spratly Islands",
+   "run": [
+    "TW-1970s"
+   ],
+   "machine_note": "Source's wording for the place: “Spratly Islands (Nansha)”.",
+   "reviewer": "Angelo",
+   "sources": "ROC concern for Spratleys situation (Taipei 682) — US Embassy Taipei / Department of State telegram (WikiLeaks PlusD) 1974-02-01\nhttps://search.wikileaks.org/plusd/cables/1974TAIPEI00682_b.html",
+   "pull_request": 76,
+   "new_issues": [
+    "politics",
+    "military"
+   ],
+   "suggested_type": "declarative",
+   "location_precision": "unknown",
+   "fldWsFH4vyPE1xjxg": "2026-11-30T22:01:29.000Z",
+   "new_type": "declarative",
+   "event_id": "ev-907159dbc4",
+   "run_id": "TW-1970s",
+   "suggested_dyads": [
+    "RV"
+   ],
+   "summary": "As a South Vietnamese naval force headed for the Spratlys, ROC 'government sources' told UPI in Taipei that the ROC would under no circumstances renounce its territorial claim to the Spratlys and would maintain garrison forces on the major islets, while trying to avoid any military engagement with South Vietnamese forces.",
+   "dataset_status": "In review",
+   "date_precision": "day",
+   "date_start": "1974-02-01",
+   "merge_into_candidate": " ev-a3b1a78dee",
+   "presort": "same move as ev-a3b1a78dee — Unattributed government statement via UPI that the Spratly claim will not be renounced and the garrison kept; part of the same 1974 public reassertion led by ev-a3b1a78dee, not a separate intensification. (group TW1974-public-claim) [claude-code/opus]",
+   "decision": "merge",
+   "fldxtFtzSLOFoALEB": "✓",
+   "suggested_issues": [
+    "politics",
+    "military"
+   ],
+   "suggested_domains": [
+    "diplomatic"
+   ],
+   "claimant": "TW",
+   "new_domains": [
+    "diplomatic"
+   ]
+  },
+  {
+   "airtable_id": "recscoMirzzD7tkrS",
+   "archived_on": "2026-12-01",
+   "actors": "ROC Navy (two LSTs, one PF, one DE)",
+   "suggestion_reasoning": "Routine resupply and rotation of an island garrison is unilateral presence; demonstrative. This is the established quarterly practice (about four runs a year), summarised here as one event for 1975; the departure date is not given, so the window is set to the weeks before the 15 February return. [confidence: medium]",
+   "date_end": "1975-02-15",
+   "new_dyads": "RV RP",
+   "excerpt": "TO TAIWAN FROM A SPRATLEY RESUPPLY MISSION ON",
+   "fldDaG8ZsjVVmdNQt": "2026-11-17T02:31:21.000Z",
+   "flags": [
+    "Date approximate"
+   ],
+   "location_name": "Spratly Islands; ROC garrison on Taiping Island",
+   "run": [
+    "TW-1970s"
+   ],
+   "machine_note": "Source's wording for the place: “Spratly Islands; ROC garrison on Itu Aba (Taiping Island)”.",
+   "reviewer": "Angelo",
+   "sources": "ROC military presence in the Spratleys (Taipei 2087) — US Embassy Taipei / Department of State telegram (WikiLeaks PlusD) 1975-04-19\nhttps://search.wikileaks.org/plusd/cables/1975TAIPEI02087_b.html",
+   "pull_request": 76,
+   "new_issues": [
+    "military"
+   ],
+   "suggested_type": "demonstrative",
+   "location_precision": "subregion",
+   "subregion": "5 Spratly NW",
+   "fldWsFH4vyPE1xjxg": "2026-11-30T22:05:27.000Z",
+   "new_type": "demonstrative",
+   "event_id": "ev-9a9ad21bd5",
+   "run_id": "TW-1970s",
+   "new_subregions": [
+    "5 Spratly NW"
+   ],
+   "note": "continuation of ev-21e8304a9d",
+   "suggested_dyads": [
+    "RV",
+    "RP"
+   ],
+   "summary": "Two ROC Navy LSTs, a patrol frigate and a destroyer escort made a resupply and troop-rotation run to the Spratlys, returning to Taiwan on 15 February 1975; ROC Navy ships deployed to the Spratlys only for such missions, every three months, and none were stationed there.",
+   "dataset_status": "In review",
+   "date_precision": "month",
+   "date_start": "1975-01-01",
+   "presort": "continuation of ev-21e8304a9d (a candidate, provisional) — The 1975 resupply and troop-rotation run is the same quarterly practice as the February 1974 run ev-21e8304a9d, with no change in ships or stationing; provisional until 1974 is decided. [claude-code/opus]",
+   "decision": "reject",
+   "fldxtFtzSLOFoALEB": "✓",
+   "suggested_issues": [
+    "military"
+   ],
+   "suggested_domains": [
+    "physical"
+   ],
+   "claimant": "TW",
+   "new_domains": [
+    "physical"
+   ]
+  },
+  {
+   "airtable_id": "recIdgLJOp8KAAUyi",
+   "archived_on": "2026-12-01",
+   "actors": "President Chiang Kai-shek; Executive Yuan (Premier Yen Chia-kan); Ministry of Economic Affairs (Sun Yun-suan); Chinese Petroleum Corporation (state petroleum enterprise)",
+   "suggestion_reasoning": "Legislation asserting continental-shelf resource jurisdiction is declarative. It was passed mainly with the East China Sea and Taiwan Strait shelf in mind and names no South China Sea feature, so a coder may judge it outside the SCS series. The source is a PDF of the Presidential Office Gazette no. 2198 that uses CJK compatibility code points, so the excerpt (given in normal characters) cannot be machine-checked. [confidence: low]",
+   "date_end": "1970-09-03",
+   "new_dyads": "RA",
+   "excerpt": "為探勘及開採中華民國領海及連接領海外大陸礁層",
+   "fldDaG8ZsjVVmdNQt": "2026-11-17T02:31:21.000Z",
+   "flags": [
+    "Excerpt not checked",
+    "Low confidence"
+   ],
+   "location_name": "Territorial sea and adjacent continental shelf of the Republic of China",
+   "run": [
+    "TW-1970s"
+   ],
+   "machine_note": "Source is application/pdf; excerpt not checked.",
+   "reviewer": "Angelo",
+   "sources": "總統令：茲制定海域石油礦探採條例 (Presidential Office Gazette no. 2198) — Office of the President, ROC (總統府公報) 1970-09-03\nhttps://www.president.gov.tw/Portals/0/Bulletins/paper/pdf/2198-2.pdf",
+   "pull_request": 76,
+   "new_issues": [
+    "energy",
+    "administrative"
+   ],
+   "suggested_type": "declarative",
+   "location_precision": "feature",
+   "fldWsFH4vyPE1xjxg": "2026-11-30T21:55:26.000Z",
+   "new_type": "declarative",
+   "event_id": "ev-9aac2dceda",
+   "run_id": "TW-1970s",
+   "note": "Outside the SCS, more of a Taiwan Strait and ECS statute",
+   "suggested_dyads": [
+    "RA"
+   ],
+   "summary": "President Chiang Kai-shek promulgated the Statute for the Exploration and Exploitation of Petroleum in Offshore Areas, which asserted ROC authority to explore and exploit petroleum and natural gas in the ROC territorial sea and the continental shelf adjacent to it, through state-owned petroleum enterprises alone or with foreign partners.",
+   "dataset_status": "In review",
+   "date_precision": "day",
+   "date_start": "1970-09-03",
+   "presort": "unclear — The 1970 offshore petroleum statute has nothing comparable in the Taiwan baseline (no resource legislation before 1970, only the 1963/1968 Nansha guano office), so if it covers the SCS islands' shelf it would be a novelty move; but it names no SCS feature and was drafted for the East China Sea/Taiwan Strait shelf. Settled by whether the statute or its implementing concessions reach Pratas or Spratly waters; otherwise likely reject as outside the SCS. [claude-code/opus]",
+   "decision": "reject",
+   "fldxtFtzSLOFoALEB": "✓",
+   "suggested_issues": [
+    "energy",
+    "administrative"
+   ],
+   "suggested_domains": [
+    "domestic"
+   ],
+   "claimant": "TW",
+   "new_domains": [
+    "domestic"
+   ]
+  },
+  {
+   "airtable_id": "recuPyosN9w8IimjE",
+   "archived_on": "2026-12-01",
+   "actors": "ROC government (Ministry of Foreign Affairs)",
+   "suggestion_reasoning": "A public reassertion of sovereignty is declarative. The US cable (20 March 1976) survives only as a title, its text being unavailable; Hung (NPF 2009) dates a reiteration to 'March 19' without giving the year, and the match with the cable makes 1976 likely. The trigger is not stated (the newly published Vietnamese maps of the islands, reported from Manila on 26 March, are a candidate), so the dyad is set to all states. [confidence: medium]",
+   "date_end": "1976-03-19",
+   "new_dyads": "RA",
+   "excerpt": "GROC REITERATES ITS CLAIM TO SPRATLYS AND PARACELS\n\nTaipei reiterated on March 19 and May 12 that the Paracels and the Spratlys are part of the \"traditional\" territory of the Republic of China.",
+   "fldDaG8ZsjVVmdNQt": "2026-11-17T02:31:21.000Z",
+   "location_name": "Spratly Islands and Paracel Islands",
+   "run": [
+    "TW-1970s"
+   ],
+   "machine_note": "Source's wording for the place: “Spratly (Nansha) and Paracel (Hsisha) islands”.\nSub-regions suggested: 2 Paracels (Paracel Islands).",
+   "reviewer": "Angelo",
+   "sources": "GROC reiterates its claim to Spratlys and Paracels (Taipei 1821; text unavailable) — US Embassy Taipei / Department of State telegram (WikiLeaks PlusD) 1976-03-20\nhttps://search.wikileaks.org/plusd/cables/1976TAIPEI01821_b.html\nSovereignty over the Spratlys II — National Policy Foundation (Hung Chien-chao) 2009-07-10\nhttps://www.npf.org.tw/3/6121",
+   "pull_request": 76,
+   "new_issues": [
+    "politics"
+   ],
+   "suggested_type": "declarative",
+   "location_precision": "unknown",
+   "subregion": "2 Paracels",
+   "fldWsFH4vyPE1xjxg": "2026-11-30T22:06:01.000Z",
+   "new_type": "declarative",
+   "event_id": "ev-9e60a35763",
+   "run_id": "TW-1970s",
+   "new_subregions": [
+    "2 Paracels"
+   ],
+   "note": "continuation of ev-d55ce9b4cc",
+   "suggested_dyads": [
+    "RA"
+   ],
+   "summary": "The ROC government publicly reiterated its claim to the Spratly and Paracel islands as part of the 'traditional' territory of the Republic of China.",
+   "dataset_status": "In review",
+   "date_precision": "day",
+   "date_start": "1976-03-19",
+   "presort": "continuation of ev-d55ce9b4cc (a candidate, provisional) — Public reiteration of the Spratly and Paracel claim, the same practice as the 15 Feb 1975 reiteration ev-d55ce9b4cc; provisional until 1975 is decided. [claude-code/opus]",
+   "decision": "reject",
+   "fldxtFtzSLOFoALEB": "✓",
+   "suggested_issues": [
+    "politics"
+   ],
+   "suggested_domains": [
+    "diplomatic"
+   ],
+   "claimant": "TW",
+   "new_domains": [
+    "diplomatic"
+   ]
+  },
+  {
+   "airtable_id": "recVDxtOUjgKOTMPR",
+   "archived_on": "2026-12-01",
+   "actors": "ROC Ministry of Foreign Affairs",
+   "suggestion_reasoning": "An official statement reasserting sovereignty over all four archipelagos is declarative; it came the day before the PRC-South Vietnam battle in the Paracels and is the ROC's only public statement found for that crisis (the ROC otherwise downplayed the battle, Taipei 602). [confidence: high]",
+   "date_end": "1974-01-18",
+   "new_dyads": "RA",
+   "excerpt": "1. ON JAN 18 THE ROC CHIMED IN ON THE DISPUTE ABOUT",
+   "fldDaG8ZsjVVmdNQt": "2026-11-17T02:31:21.000Z",
+   "location_name": "Pratas, Paracel, Macclesfield Bank and Spratly Islands",
+   "run": [
+    "TW-1970s"
+   ],
+   "machine_note": "Source's wording for the place: “Tungsha (Pratas), Hsisha (Paracel), Chungsha (Macclesfield Bank) and Nansha (Spratly) islands”.\nSub-regions suggested: 4 Central-East (Macclesfield Bank).",
+   "reviewer": "Angelo",
+   "sources": "Conflicting claims to South China Sea islands (Taipei 427) — US Embassy Taipei / Department of State telegram (WikiLeaks PlusD) 1974-01-19\nhttps://search.wikileaks.org/plusd/cables/1974TAIPEI00427_b.html",
+   "pull_request": 76,
+   "new_issues": [
+    "politics"
+   ],
+   "suggested_type": "declarative",
+   "location_precision": "unknown",
+   "subregion": "4 Central-East",
+   "fldWsFH4vyPE1xjxg": "2026-11-30T22:01:53.000Z",
+   "new_type": "declarative",
+   "event_id": "ev-a3b1a78dee",
+   "run_id": "TW-1970s",
+   "new_subregions": [
+    "4 Central-East"
+   ],
+   "suggested_dyads": [
+    "RA"
+   ],
+   "summary": "In connection with foreign wire reports on the status of the Spratly and Paracel islands (after the PRC's 11 January statement and South Vietnam's counter-claim), the ROC Ministry of Foreign Affairs issued a statement reiterating ROC sovereignty over the Pratas, Paracel, Macclesfield Bank and Spratly islands, citing the 1946 naval takeover, the garrisons and the 1947 standard names, and disclosing four protests lodged with rival claimants in 1973.",
+   "dataset_status": "In review",
+   "date_precision": "day",
+   "date_start": "1974-01-18",
+   "presort": "new move (scope) — Against 1973's protests (ev-fc74ad4d38 and three others), which were private and named only the Nansha and Hsisha, the 18 Jan 1974 MOFA statement is a public reassertion extending to all four groups (Pratas and Macclesfield added); scope, arguably novelty of method (public statement vs. protest). A coder applying the counterfactual may see it as reaction to the PRC-SVN crisis at the same level. (group TW1974-public-claim) [claude-code/opus]",
+   "decision": "new_move",
+   "new_criterion": "novelty",
+   "fldxtFtzSLOFoALEB": "✓",
+   "suggested_issues": [
+    "politics"
+   ],
+   "suggested_domains": [
+    "diplomatic"
+   ],
+   "claimant": "TW",
+   "new_domains": [
+    "diplomatic"
+   ]
+  },
+  {
+   "airtable_id": "recat1ODPqRVQgePL",
+   "archived_on": "2026-12-01",
+   "actors": "ROC Chief of the General Staff Gen. Lai Ming-tang; Marine Corps Dongsha garrison",
+   "suggestion_reasoning": "A visit by the armed forces' chief of staff to a garrisoned island is a display of presence without confrontation; demonstrative, low salience. The source gives only ROC year 65 (1976) and the Dragon Boat Festival, which fell on 2 June 1976; month precision. The source is a Coast Guard PDF, so the excerpt cannot be machine-checked. [confidence: low]",
+   "date_end": "1976-06-30",
+   "new_dyads": "RC",
+   "excerpt": "參謀總長上將賴名湯蒞臨東沙島",
+   "fldDaG8ZsjVVmdNQt": "2026-11-17T02:31:21.000Z",
+   "flags": [
+    "Excerpt not checked",
+    "Date approximate",
+    "Low confidence"
+   ],
+   "location_name": "Pratas Islands",
+   "run": [
+    "TW-1970s"
+   ],
+   "machine_note": "Source is application/pdf; excerpt not checked. Source's wording for the place: “Dongsha (Pratas) Island”.",
+   "reviewer": "Angelo",
+   "sources": "轄區特色-東沙 (Dongsha jurisdiction features) — ROC Coast Guard Administration (海巡署)\nhttps://www.cga.gov.tw/GipOpen/wSite/public/Attachment/f1386835858418.pdf",
+   "pull_request": 76,
+   "new_issues": [
+    "military"
+   ],
+   "suggested_type": "demonstrative",
+   "location_precision": "unknown",
+   "fldWsFH4vyPE1xjxg": "2026-11-30T22:06:14.000Z",
+   "new_type": "demonstrative",
+   "event_id": "ev-ae2fb3fb40",
+   "run_id": "TW-1970s",
+   "new_subregions": [
+    "4 Central-East"
+   ],
+   "suggested_dyads": [
+    "RC"
+   ],
+   "summary": "ROC Chief of the General Staff General Lai Ming-tang visited Dongsha (Pratas) Island and spent the Dragon Boat Festival with the garrison, inscribing the motto 'the island is far but hearts are close' (島遠心近), which was erected there as a stele.",
+   "dataset_status": "In review",
+   "date_precision": "month",
+   "date_start": "1976-06-01",
+   "presort": "new move (novelty) — A visit by the Chief of the General Staff to the Pratas garrison, with a stele erected, is a top-level display of presence with nothing comparable in 1975 (only Spratly resupply ev-9a9ad21bd5 and statements); low salience, and a coder may judge such inspection visits routine and unreported in other years. [claude-code/opus]",
+   "decision": "new_move",
+   "new_criterion": "novelty",
+   "fldxtFtzSLOFoALEB": "✓",
+   "suggested_issues": [
+    "military"
+   ],
+   "suggested_domains": [
+    "physical",
+    "domestic"
+   ],
+   "claimant": "TW",
+   "new_domains": [
+    "physical",
+    "domestic"
+   ]
+  },
+  {
+   "airtable_id": "recuMgg50eJ3FSPko",
+   "archived_on": "2026-12-01",
+   "actors": "ROC government (weather service on Taiping Island)",
+   "lat": 10.375,
+   "suggestion_reasoning": "Installing a scientific station on a held feature as part of an international programme is unilateral administration without confrontation; demonstrative, and new in kind for the decade. The source gives only the year; the WMO winter monsoon experiment (Winter MONEX) ran from December 1978 to March 1979. [confidence: medium]",
+   "date_end": "1978-12-31",
+   "new_dyads": "RA",
+   "excerpt": "back in 1978, a station was set up on Taiping Island to monitor the winter monsoon as part of a large-scale global project conducted by the World Meteorological Organization (WMO)",
+   "fldDaG8ZsjVVmdNQt": "2026-11-17T02:31:21.000Z",
+   "flags": [
+    "Date approximate"
+   ],
+   "location_name": "Taiping Island",
+   "run": [
+    "TW-1970s"
+   ],
+   "machine_note": "Source's wording for the place: “Taiping Island (Itu Aba)”.",
+   "reviewer": "Angelo",
+   "sources": "Remarks by President Ma on Taiping Island — Office of the President, ROC 2016-01-28\nhttps://english.president.gov.tw/NEWS/4832\n\nAngelo: found another reference to it here https://english.president.gov.tw/NEWS/4873 and https://www.eol.ucar.edu/field_projects/w-monex ",
+   "pull_request": 76,
+   "new_issues": [
+    "administrative"
+   ],
+   "suggested_type": "demonstrative",
+   "location_precision": "feature",
+   "subregion": "5 Spratly NW",
+   "fldWsFH4vyPE1xjxg": "2026-11-30T22:07:51.000Z",
+   "new_type": "demonstrative",
+   "event_id": "ev-b6606d2062",
+   "run_id": "TW-1970s",
+   "new_subregions": [
+    "5 Spratly NW"
+   ],
+   "suggested_dyads": [
+    "RA"
+   ],
+   "summary": "A station was set up on Taiping Island in 1978 to monitor the winter monsoon as part of a large-scale global World Meteorological Organization project.",
+   "dataset_status": "In review",
+   "date_precision": "year",
+   "date_start": "1978-01-01",
+   "presort": "new move (novelty) — A new monsoon-monitoring station on Taiping Island adds scientific equipment to the held feature, nothing comparable in 1977 (no candidates); the existing weather office (baseline 1960) does not count against novelty. A coder may read the WMO programme as cooperative and reject. [claude-code/opus]",
+   "decision": "new_move",
+   "new_criterion": "novelty",
+   "lon": 114.36667,
+   "fldxtFtzSLOFoALEB": "✓",
+   "suggested_issues": [
+    "administrative"
+   ],
+   "suggested_domains": [
+    "physical"
+   ],
+   "claimant": "TW",
+   "new_domains": [
+    "physical"
+   ]
+  },
+  {
+   "airtable_id": "reczGEzdzLU2T24jD",
+   "archived_on": "2026-12-01",
+   "actors": "ROC Ministry of Foreign Affairs",
+   "suggestion_reasoning": "A diplomatic protest asserting sovereignty is declarative. The MOFA statement gives only the dates and not the recipient or the trigger; South Vietnam (garrison on Namyit and oil concessions in mid-1973; the September 1973 decree attaching the Spratlys to Phuoc Tuy province) and the Philippines (January 1973 constitution and aide-memoire) are the likely addressees, so the dyads are a guess a coder should check. [confidence: medium]",
+   "date_end": "1973-10-26",
+   "new_dyads": "RV RP",
+   "excerpt": "PROTESTS, ON JANUARY 25, AUGUST 9, AUGUST 27, AND",
+   "fldDaG8ZsjVVmdNQt": "2026-11-17T02:31:21.000Z",
+   "location_name": "Spratly Islands and Paracel Islands",
+   "run": [
+    "TW-1970s"
+   ],
+   "machine_note": "Source's wording for the place: “Nansha (Spratly) and Hsisha (Paracel) islands”.",
+   "reviewer": "Angelo",
+   "sources": "Conflicting claims to South China Sea islands (Taipei 427; text of MOFA statement of 18 Jan 1974) — US Embassy Taipei / Department of State telegram (WikiLeaks PlusD) 1974-01-19\nhttps://search.wikileaks.org/plusd/cables/1974TAIPEI00427_b.html",
+   "pull_request": 76,
+   "new_issues": [
+    "politics"
+   ],
+   "suggested_type": "declarative",
+   "location_precision": "unknown",
+   "fldWsFH4vyPE1xjxg": "2026-11-30T22:01:09.000Z",
+   "new_type": "declarative",
+   "event_id": "ev-c4a06ec943",
+   "run_id": "TW-1970s",
+   "suggested_dyads": [
+    "RV",
+    "RP"
+   ],
+   "summary": "The ROC government lodged a written and/or verbal protest with one or more of the governments claiming the South China Sea islands, reaffirming that only the ROC has sovereignty over them; it was the fourth of four such protests in 1973 listed in the MOFA statement of 18 January 1974.",
+   "dataset_status": "In review",
+   "date_precision": "day",
+   "date_start": "1973-10-26",
+   "merge_into_candidate": "ev-fc74ad4d38",
+   "presort": "same move as ev-fc74ad4d38 — Fourth of the four 1973 protests (probably answering South Vietnam's September 1973 Phuoc Tuy decree); part of the protest series led by ev-fc74ad4d38. (group TW1973-protests) [claude-code/opus]",
+   "decision": "merge",
+   "fldxtFtzSLOFoALEB": "✓",
+   "suggested_issues": [
+    "politics"
+   ],
+   "suggested_domains": [
+    "diplomatic"
+   ],
+   "claimant": "TW",
+   "new_domains": [
+    "diplomatic"
+   ]
+  },
+  {
+   "airtable_id": "reckNlgrHy5XLAunn",
+   "archived_on": "2026-12-01",
+   "actors": "ROC government (statement reported by UPI Taipei)",
+   "suggestion_reasoning": "A government statement reasserting sovereignty in answer to a rival's white paper is declarative. Known only from a US consulate cable quoting the UPI despatch; the ROC text was not found. [confidence: medium]",
+   "date_end": "1975-02-15",
+   "new_dyads": "RV",
+   "excerpt": "REITERATION OF ITS CLAIM TO PARACEL AND SPRATLEY ISLANDS",
+   "fldDaG8ZsjVVmdNQt": "2026-11-17T02:31:21.000Z",
+   "location_name": "Paracel Islands and Spratly Islands",
+   "run": [
+    "TW-1970s"
+   ],
+   "machine_note": "Source's wording for the place: “Paracel (Hsisha) and Spratly (Nansha) islands”.",
+   "reviewer": "Angelo",
+   "sources": "UPI cites 'Government of Taiwan' on island claims (Hong Kong 1646) — US Consulate General Hong Kong / Department of State telegram (WikiLeaks PlusD) 1975-02-18\nhttps://search.wikileaks.org/plusd/cables/1975HONGK01646_b.html",
+   "pull_request": 76,
+   "new_issues": [
+    "politics"
+   ],
+   "suggested_type": "declarative",
+   "location_precision": "unknown",
+   "subregion": "2 Paracels",
+   "fldWsFH4vyPE1xjxg": "2026-11-30T22:05:38.000Z",
+   "new_type": "declarative",
+   "event_id": "ev-d55ce9b4cc",
+   "run_id": "TW-1970s",
+   "new_subregions": [
+    "2 Paracels"
+   ],
+   "note": "continuation of ev-a3b1a78dee",
+   "suggested_dyads": [
+    "RV"
+   ],
+   "summary": "The day after South Vietnam issued a white paper on its claim to the Paracel and Spratly islands (14 February 1975), the ROC government officially reiterated its own claim to both archipelagos in a statement reported by UPI from Taipei.",
+   "dataset_status": "In review",
+   "date_precision": "day",
+   "date_start": "1975-02-15",
+   "presort": "continuation of ev-a3b1a78dee (a candidate, provisional) — Public government reiteration of the Paracel and Spratly claim, answering South Vietnam's white paper, continues the 1974 public reassertion ev-a3b1a78dee at the same level; provisional until 1974 is decided. [claude-code/opus]",
+   "decision": "reject",
+   "fldxtFtzSLOFoALEB": "✓",
+   "suggested_issues": [
+    "politics"
+   ],
+   "suggested_domains": [
+    "diplomatic"
+   ],
+   "claimant": "TW",
+   "new_domains": [
+    "diplomatic"
+   ]
+  },
+  {
+   "airtable_id": "recbPIpmWlsRDldMz",
+   "archived_on": "2026-12-01",
+   "actors": "Executive Yuan",
+   "suggestion_reasoning": "A decree proclaiming new maritime zones is legislation; declarative, and a step up on the three-mile limit the ROC had kept. It covered all ROC-claimed territory, including the South China Sea islands, but names none, so a coder may judge its SCS salience low. The source is a law-journal PDF read through a fetcher (curl was blocked), so the excerpt cannot be machine-checked; the Presidential Office proclamation text was not found. [confidence: medium]",
+   "date_end": "1979-09-06",
+   "new_dyads": "RA",
+   "excerpt": "on September 6, 1979, adopted a decree incorporating these recommendations",
+   "fldDaG8ZsjVVmdNQt": "2026-11-17T02:31:43.000Z",
+   "flags": [
+    "Excerpt not checked",
+    "Source unreachable"
+   ],
+   "location_name": "Waters of the Republic of China, including the South China Sea islands",
+   "run": [
+    "TW-1970s"
+   ],
+   "machine_note": "Source page could not be fetched (HTTP 403); excerpt not checked.",
+   "reviewer": "Angelo",
+   "sources": "A Proposed Fishery Conservation and Management Act for the Republic of China (Fordham International Law Journal 5(1)) — Fordham International Law Journal (Joseph W. Dellapenna and Ar-Young Wang), via CORE\nhttps://core.ac.uk/download/144226024.pdf",
+   "pull_request": 76,
+   "new_issues": [
+    "administrative",
+    "fisheries",
+    "energy"
+   ],
+   "suggested_type": "declarative",
+   "location_precision": "unknown",
+   "fldWsFH4vyPE1xjxg": "2026-11-30T22:13:04.000Z",
+   "new_type": "declarative",
+   "event_id": "ev-ea7a173eee",
+   "run_id": "TW-1970s",
+   "new_subregions": [
+    "2 Paracels",
+    "3 Central-West",
+    "4 Central-East",
+    "5 Spratly NW",
+    "6 Spratly NE",
+    "7 Spratly SE",
+    "8 Spratly SW",
+    "9 Nam Con Son",
+    "10 Far South"
+   ],
+   "suggested_dyads": [
+    "RA"
+   ],
+   "summary": "The Executive Yuan adopted a decree extending the ROC territorial sea from three to twelve nautical miles and establishing a 200-nautical-mile exclusive economic zone.",
+   "dataset_status": "In review",
+   "date_precision": "day",
+   "date_start": "1979-09-06",
+   "presort": "new move (novelty) — First 12-nm territorial sea and 200-nm EEZ, replacing the three-mile limit; a new legal method against 1978's station ev-b6606d2062. Covers the SCS islands only implicitly (names none), and a coder may type it coercive under the baselines rule. [claude-code/opus]",
+   "decision": "new_move",
+   "new_criterion": "novelty",
+   "fldxtFtzSLOFoALEB": "✓",
+   "suggested_issues": [
+    "administrative",
+    "fisheries",
+    "energy"
+   ],
+   "suggested_domains": [
+    "domestic"
+   ],
+   "claimant": "TW",
+   "new_domains": [
+    "domestic"
+   ]
+  },
+  {
+   "airtable_id": "recNCbgABDda90n6h",
+   "archived_on": "2026-12-01",
+   "actors": "ROC Ministry of Foreign Affairs",
+   "suggestion_reasoning": "A diplomatic protest asserting sovereignty is declarative. The MOFA statement gives only the dates and not the recipient or the trigger; South Vietnam (garrison on Namyit and oil concessions in mid-1973; the September 1973 decree attaching the Spratlys to Phuoc Tuy province) and the Philippines (January 1973 constitution and aide-memoire) are the likely addressees, so the dyads are a guess a coder should check. [confidence: medium]",
+   "date_end": "1973-08-09",
+   "new_dyads": "RV RP",
+   "excerpt": "PROTESTS, ON JANUARY 25, AUGUST 9, AUGUST 27, AND",
+   "fldDaG8ZsjVVmdNQt": "2026-11-17T02:31:21.000Z",
+   "location_name": "Spratly Islands and Paracel Islands",
+   "run": [
+    "TW-1970s"
+   ],
+   "machine_note": "Source's wording for the place: “Nansha (Spratly) and Hsisha (Paracel) islands”.",
+   "reviewer": "Angelo",
+   "sources": "Conflicting claims to South China Sea islands (Taipei 427; text of MOFA statement of 18 Jan 1974) — US Embassy Taipei / Department of State telegram (WikiLeaks PlusD) 1974-01-19\nhttps://search.wikileaks.org/plusd/cables/1974TAIPEI00427_b.html",
+   "pull_request": 76,
+   "new_issues": [
+    "politics"
+   ],
+   "suggested_type": "declarative",
+   "location_precision": "unknown",
+   "fldWsFH4vyPE1xjxg": "2026-11-30T22:00:43.000Z",
+   "new_type": "declarative",
+   "event_id": "ev-f8087d66e1",
+   "run_id": "TW-1970s",
+   "suggested_dyads": [
+    "RV",
+    "RP"
+   ],
+   "summary": "The ROC government lodged a written and/or verbal protest with one or more of the governments claiming the South China Sea islands, reaffirming that only the ROC has sovereignty over them; it was the second of four such protests in 1973 listed in the MOFA statement of 18 January 1974.",
+   "dataset_status": "In review",
+   "date_precision": "day",
+   "date_start": "1973-08-09",
+   "merge_into_candidate": "ev-fc74ad4d38",
+   "presort": "same move as ev-fc74ad4d38 — Second of the four 1973 protests from the same MOFA list; part of the protest series led by ev-fc74ad4d38. (group TW1973-protests) [claude-code/opus]",
+   "decision": "merge",
+   "fldxtFtzSLOFoALEB": "✓",
+   "suggested_issues": [
+    "politics"
+   ],
+   "suggested_domains": [
+    "diplomatic"
+   ],
+   "claimant": "TW",
+   "new_domains": [
+    "diplomatic"
+   ]
+  },
+  {
+   "airtable_id": "recTlSUc1u7suj0OQ",
+   "archived_on": "2026-12-01",
+   "actors": "ROC Ministry of Foreign Affairs",
+   "suggestion_reasoning": "A diplomatic protest asserting sovereignty is declarative. The MOFA statement gives only the dates and not the recipient or the trigger; South Vietnam (garrison on Namyit and oil concessions in mid-1973; the September 1973 decree attaching the Spratlys to Phuoc Tuy province) and the Philippines (January 1973 constitution and aide-memoire) are the likely addressees, so the dyads are a guess a coder should check. [confidence: medium]",
+   "date_end": "1973-01-25",
+   "new_dyads": "RV RP",
+   "excerpt": "PROTESTS, ON JANUARY 25, AUGUST 9, AUGUST 27, AND",
+   "fldDaG8ZsjVVmdNQt": "2026-11-17T02:31:21.000Z",
+   "location_name": "Spratly Islands and Paracel Islands",
+   "run": [
+    "TW-1970s"
+   ],
+   "machine_note": "Source's wording for the place: “Nansha (Spratly) and Hsisha (Paracel) islands”.",
+   "reviewer": "Angelo",
+   "sources": "Conflicting claims to South China Sea islands (Taipei 427; text of MOFA statement of 18 Jan 1974) — US Embassy Taipei / Department of State telegram (WikiLeaks PlusD) 1974-01-19\nhttps://search.wikileaks.org/plusd/cables/1974TAIPEI00427_b.html",
+   "pull_request": 76,
+   "new_issues": [
+    "politics"
+   ],
+   "suggested_type": "declarative",
+   "location_precision": "unknown",
+   "fldWsFH4vyPE1xjxg": "2026-11-30T21:59:35.000Z",
+   "new_type": "declarative",
+   "event_id": "ev-fc74ad4d38",
+   "run_id": "TW-1970s",
+   "new_subregions": [
+    "2 Paracels",
+    "5 Spratly NW",
+    "6 Spratly NE",
+    "7 Spratly SE",
+    "8 Spratly SW"
+   ],
+   "suggested_dyads": [
+    "RV",
+    "RP"
+   ],
+   "summary": "The ROC government lodged a written and/or verbal protest with one or more of the governments claiming the South China Sea islands, reaffirming that only the ROC has sovereignty over them; it was the first of four such protests in 1973 listed in the MOFA statement of 18 January 1974.",
+   "dataset_status": "In review",
+   "date_precision": "day",
+   "date_start": "1973-01-25",
+   "presort": "new move (novelty) — Lead of the 1973 protest series (four protests listed by MOFA on 18 Jan 1974): diplomatic protests to rival claimants, against nothing comparable in 1972 (no candidates); the 1971 public statement ev-06c5a9367e was absent in 1972, so the practice is new again. (group TW1973-protests) [claude-code/opus]",
+   "decision": "new_move",
+   "new_criterion": "novelty",
+   "fldxtFtzSLOFoALEB": "✓",
+   "suggested_issues": [
+    "politics"
+   ],
+   "suggested_domains": [
+    "diplomatic"
+   ],
+   "claimant": "TW",
+   "new_domains": [
+    "diplomatic"
+   ]
+  },
+  {
+   "airtable_id": "recRhndK51ZDL6tXU",
+   "archived_on": "2026-12-01",
+   "actors": "ROC garrison on Itu Aba (Taiping Island)",
+   "lat": 10.375,
+   "suggestion_reasoning": "Firing warning shots at a claimant's aircraft and boats near a held feature is coercive (physical interference short of force). The account is Philippine (Marcos's 10 July 1971 statement, reproduced verbatim in a US cable of 1973, and Philippine scholarship); no ROC confirmation or denial was found, and no source gives the day, so the window is the first ten days of July 1971 (UK FCO research note: 'early July'). The first source is a PDF, so its excerpt cannot be machine-checked. [confidence: medium]",
+   "date_end": "1971-07-10",
+   "new_dyads": "RP",
+   "excerpt": "by the firing by Chinese artillerymen on a boat which carried former Senator\n\nOF OCCASIONS, FIRED WARNING SHOTS ON RECONNAISSANCE AIR-\n\nTaiwanese on Ligaw Island (which they call Itu Aba Island and occupied) fired on a Philippine fishing vessel carrying Rep. Ramon Mitra Jr.",
+   "fldDaG8ZsjVVmdNQt": "2026-11-17T02:31:21.000Z",
+   "flags": [
+    "Excerpt not checked",
+    "Source unreachable",
+    "Date approximate"
+   ],
+   "location_name": "Taiping Island",
+   "run": [
+    "TW-1970s"
+   ],
+   "machine_note": "Source page could not be fetched (HTTP 403); excerpt not checked. Source's wording for the place: “Itu Aba (Taiping Island; Ligaw)”.",
+   "reviewer": "Angelo",
+   "sources": "Philippine Claim to the Spratly Islands Group (Philippine Law Journal 58) — Philippine Law Journal (Haydee B. Yorac)\nhttps://philippinelawjournal.org/wp-content/uploads/2025/03/58PLJ042_YORAC.pdf\nSpratley Islands (Manila 858; text of Marcos statement of 10 July 1971) — US Embassy Manila / Department of State telegram (WikiLeaks PlusD) 1973-01-23\nhttps://search.wikileaks.org/plusd/cables/1973MANILA00858_b.html\nThe Long View: When did it all begin? (4) — Manuel L. Quezon III (quezon.ph; Philippine Daily Inquirer column) 2026-03-11\nhttps://www.quezon.ph/2026/03/11/the-long-view-when-did-it-all-begin-4/",
+   "pull_request": 76,
+   "new_issues": [
+    "military"
+   ],
+   "suggested_type": "coercive",
+   "location_precision": "feature",
+   "subregion": "5 Spratly NW",
+   "fldWsFH4vyPE1xjxg": "2026-11-30T21:58:02.000Z",
+   "new_type": "coercive",
+   "event_id": "ev-fd8b5b448d",
+   "run_id": "TW-1970s",
+   "new_subregions": [
+    "5 Spratly NW"
+   ],
+   "suggested_dyads": [
+    "RP"
+   ],
+   "summary": "According to the Philippine government, the Nationalist Chinese garrison on Itu Aba, which had fortified the island with gun emplacements, fired warning shots on a number of occasions at reconnaissance aircraft and vessels; in the incident that prompted Manila's demand of July 1971, ROC artillerymen fired on a boat carrying Palawan congressman Ramon Mitra Jr. on an inspection tour of the islands.",
+   "dataset_status": "In review",
+   "date_precision": "month",
+   "date_start": "1971-07-01",
+   "presort": "new move (novelty) — Warning shots by the Itu Aba garrison at Philippine aircraft and boats (incl. Rep. Mitra's) are a coercive method with nothing comparable in 1970 (only the petroleum statute ev-9aac2dceda); the 1956 boardings in the baseline do not count against novelty. Rests on Philippine accounts alone (Marcos statement), so a coder may want ROC corroboration. [claude-code/opus]",
+   "decision": "new_move",
+   "new_criterion": "novelty",
+   "lon": 114.36667,
+   "fldxtFtzSLOFoALEB": "✓",
+   "suggested_issues": [
+    "military"
+   ],
+   "suggested_domains": [
+    "physical"
+   ],
+   "claimant": "TW",
+   "new_domains": [
+    "physical"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,469 @@
+{
+ "decisions": [
+  {
+   "event_id": "ev-0304343be9",
+   "action": "merge",
+   "note": "",
+   "move_of_event": "ev-ba481f4ff5"
+  },
+  {
+   "event_id": "ev-03169672f5",
+   "action": "new_move",
+   "note": "",
+   "new_move": {
+    "type": "declarative",
+    "intensification_criterion": "novelty",
+    "year": "",
+    "ongoing_through": "",
+    "dyads": [
+     "RP"
+    ],
+    "domains": [
+     "diplomatic"
+    ],
+    "issues": [
+     "politics",
+     "administrative"
+    ],
+    "subregions": [
+     "5"
+    ],
+    "description": ""
+   }
+  },
+  {
+   "event_id": "ev-0416376333",
+   "action": "new_move",
+   "note": "The shipment of these weapons has been reported and recorded, but this is the first record of their use.",
+   "new_move": {
+    "type": "demonstrative",
+    "intensification_criterion": "novelty",
+    "year": "",
+    "ongoing_through": "",
+    "dyads": [
+     "RA"
+    ],
+    "domains": [
+     "physical"
+    ],
+    "issues": [
+     "military"
+    ],
+    "subregions": [
+     "5"
+    ],
+    "description": ""
+   }
+  },
+  {
+   "event_id": "ev-06d0d57e98",
+   "action": "reject",
+   "note": "continuation of ev-e63b523f75"
+  },
+  {
+   "event_id": "ev-07acac4e8e",
+   "action": "reject",
+   "note": "continuation of ev-e63b523f75"
+  },
+  {
+   "event_id": "ev-0a6205cda1",
+   "action": "reject",
+   "note": "continuation of ev-43db79fbcc"
+  },
+  {
+   "event_id": "ev-11fe47614c",
+   "action": "reject",
+   "note": "Lack of perceived assertive intent"
+  },
+  {
+   "event_id": "ev-18a92b559f",
+   "action": "reject",
+   "note": "continuation of ev-f25e15d566"
+  },
+  {
+   "event_id": "ev-1f32ab4b0c",
+   "action": "reject",
+   "note": "continuation of ev-f25e15d566"
+  },
+  {
+   "event_id": "ev-22cb942a65",
+   "action": "new_move",
+   "note": "",
+   "new_move": {
+    "type": "demonstrative",
+    "intensification_criterion": "novelty",
+    "year": "",
+    "ongoing_through": "",
+    "dyads": [
+     "RA",
+     "RV"
+    ],
+    "domains": [
+     "physical"
+    ],
+    "issues": [
+     "military",
+     "politics"
+    ],
+    "subregions": [
+     "5"
+    ],
+    "description": ""
+   }
+  },
+  {
+   "event_id": "ev-2a94a9d2e3",
+   "action": "reject",
+   "note": "continuation of ev-a72d90aae9"
+  },
+  {
+   "event_id": "ev-2b84d7da0c",
+   "action": "reject",
+   "note": "continuation of ev-7fa83b52b7"
+  },
+  {
+   "event_id": "ev-2d967b5f45",
+   "action": "merge",
+   "note": "",
+   "move_of_event": "ev-a831186d56"
+  },
+  {
+   "event_id": "ev-2deaea07da",
+   "action": "merge",
+   "note": "",
+   "move_of_event": "ev-ba481f4ff5"
+  },
+  {
+   "event_id": "ev-2e3e4cefea",
+   "action": "merge",
+   "note": "",
+   "move_of_event": "ev-ba481f4ff5"
+  },
+  {
+   "event_id": "ev-3931cebc72",
+   "action": "reject",
+   "note": "continuation of ev-ef871483a6"
+  },
+  {
+   "event_id": "ev-3b251e2761",
+   "action": "reject",
+   "note": "Hard to assign assertive intent for such a move - rejected (and taking into account the presentism bias)"
+  },
+  {
+   "event_id": "ev-3c8b98780d",
+   "action": "reject",
+   "note": "continuation of ev-03169672f5"
+  },
+  {
+   "event_id": "ev-43db79fbcc",
+   "action": "reject",
+   "note": "continuation of ev-e63b523f75"
+  },
+  {
+   "event_id": "ev-444e55bbd8",
+   "action": "reject",
+   "note": "continuation of ev-32601234e7"
+  },
+  {
+   "event_id": "ev-4598fcf4bc",
+   "action": "reject",
+   "note": "continuation of ev-acf304a500"
+  },
+  {
+   "event_id": "ev-4ec529f469",
+   "action": "merge",
+   "note": "",
+   "move_of_event": "ev-a831186d56"
+  },
+  {
+   "event_id": "ev-5a445d0ffa",
+   "action": "reject",
+   "note": "continuation of ev-03169672f5"
+  },
+  {
+   "event_id": "ev-5b0dc3e2b3",
+   "action": "reject",
+   "note": "Not an assertive move"
+  },
+  {
+   "event_id": "ev-5ef408812c",
+   "action": "reject",
+   "note": "continuation of ev-acf304a500"
+  },
+  {
+   "event_id": "ev-6210ef1384",
+   "action": "reject",
+   "note": "continuation of ev-83465fba0d"
+  },
+  {
+   "event_id": "ev-673a086d86",
+   "action": "reject",
+   "note": "continuation of ev-0416376333"
+  },
+  {
+   "event_id": "ev-7ea1b1a5e7",
+   "action": "reject",
+   "note": "Precedents found"
+  },
+  {
+   "event_id": "ev-7fa83b52b7",
+   "action": "merge",
+   "note": "",
+   "move_of_event": "ev-ba481f4ff5"
+  },
+  {
+   "event_id": "ev-7ff9759a91",
+   "action": "reject",
+   "note": "continuation of ev-83465fba0d"
+  },
+  {
+   "event_id": "ev-8649852916",
+   "action": "reject",
+   "note": "continuation of ev-7ea1b1a5e7"
+  },
+  {
+   "event_id": "ev-8666c321f6",
+   "action": "new_move",
+   "note": "",
+   "new_move": {
+    "type": "coercive",
+    "intensification_criterion": "novelty",
+    "year": "",
+    "ongoing_through": "",
+    "dyads": [
+     "RC"
+    ],
+    "domains": [
+     "physical"
+    ],
+    "issues": [
+     "fisheries",
+     "administrative"
+    ],
+    "subregions": [
+     "4"
+    ],
+    "description": ""
+   }
+  },
+  {
+   "event_id": "ev-88ca18d348",
+   "action": "merge",
+   "note": "",
+   "move_of_event": "ev-c7151410a8"
+  },
+  {
+   "event_id": "ev-89114d8716",
+   "action": "reject",
+   "note": "Found clear precedents"
+  },
+  {
+   "event_id": "ev-90a5fcc550",
+   "action": "reject",
+   "note": "continuation of ev-18a92b559f"
+  },
+  {
+   "event_id": "ev-9178112e72",
+   "action": "reject",
+   "note": "No clear act taken at that moment"
+  },
+  {
+   "event_id": "ev-91e09de539",
+   "action": "reject",
+   "note": "continuation of ev-e190172118"
+  },
+  {
+   "event_id": "ev-97072a47bc",
+   "action": "reject",
+   "note": "continuation of ev-e190172118"
+  },
+  {
+   "event_id": "ev-9ca9695db5",
+   "action": "new_move",
+   "note": "",
+   "new_move": {
+    "type": "declarative",
+    "intensification_criterion": "novelty",
+    "year": "",
+    "ongoing_through": "",
+    "dyads": [
+     "RA"
+    ],
+    "domains": [
+     "diplomatic",
+     "domestic"
+    ],
+    "issues": [
+     "politics",
+     "administrative"
+    ],
+    "subregions": [
+     "4"
+    ],
+    "description": ""
+   }
+  },
+  {
+   "event_id": "ev-9ea126bc40",
+   "action": "merge",
+   "note": "",
+   "move_of_event": "ev-c7151410a8"
+  },
+  {
+   "event_id": "ev-a831186d56",
+   "action": "new_move",
+   "note": "",
+   "new_move": {
+    "type": "demonstrative",
+    "intensification_criterion": "novelty",
+    "year": "",
+    "ongoing_through": "",
+    "dyads": [
+     "RC"
+    ],
+    "domains": [
+     "physical"
+    ],
+    "issues": [
+     "military"
+    ],
+    "subregions": [
+     "4"
+    ],
+    "description": ""
+   }
+  },
+  {
+   "event_id": "ev-a9be367970",
+   "action": "reject",
+   "note": "continuation of ev-8666c321f6"
+  },
+  {
+   "event_id": "ev-acf304a500",
+   "action": "reject",
+   "note": "continuation of ev-f25e15d566"
+  },
+  {
+   "event_id": "ev-b9da9c63ff",
+   "action": "reject",
+   "note": "continuation of ev-a72d90aae9"
+  },
+  {
+   "event_id": "ev-ba481f4ff5",
+   "action": "new_move",
+   "note": "",
+   "new_move": {
+    "type": "demonstrative",
+    "intensification_criterion": "novelty",
+    "year": "",
+    "ongoing_through": "",
+    "dyads": [
+     "RA",
+     "RP"
+    ],
+    "domains": [
+     "physical",
+     "domestic",
+     "diplomatic"
+    ],
+    "issues": [
+     "politics",
+     "administrative"
+    ],
+    "subregions": [
+     "5"
+    ],
+    "description": ""
+   }
+  },
+  {
+   "event_id": "ev-c3c9f27d63",
+   "action": "reject",
+   "note": "continuation of ev-0416376333"
+  },
+  {
+   "event_id": "ev-c7151410a8",
+   "action": "new_move",
+   "note": "",
+   "new_move": {
+    "type": "demonstrative",
+    "intensification_criterion": "novelty",
+    "year": "",
+    "ongoing_through": "",
+    "dyads": [
+     "RA"
+    ],
+    "domains": [
+     "physical",
+     "domestic"
+    ],
+    "issues": [
+     "military",
+     "politics"
+    ],
+    "subregions": [
+     "5"
+    ],
+    "description": ""
+   }
+  },
+  {
+   "event_id": "ev-ccf7384990",
+   "action": "reject",
+   "note": "continuation of ev-9ea126bc40"
+  },
+  {
+   "event_id": "ev-cec90ece50",
+   "action": "reject",
+   "note": "Annual precedents"
+  },
+  {
+   "event_id": "ev-d1eedbbd8d",
+   "action": "merge",
+   "note": "",
+   "move_of_event": "ev-ba481f4ff5"
+  },
+  {
+   "event_id": "ev-def810822f",
+   "action": "reject",
+   "note": "continuation of ev-444e55bbd8"
+  },
+  {
+   "event_id": "ev-e190172118",
+   "action": "reject",
+   "note": "continuation of ev-0416376333"
+  },
+  {
+   "event_id": "ev-e63b523f75",
+   "action": "reject",
+   "note": "continuation of ev-e190172118"
+  },
+  {
+   "event_id": "ev-e9dcab9527",
+   "action": "merge",
+   "note": "",
+   "move_of_event": "ev-c7151410a8"
+  },
+  {
+   "event_id": "ev-edf7e4f82d",
+   "action": "reject",
+   "note": "continuation of ev-f25e15d566"
+  },
+  {
+   "event_id": "ev-ef871483a6",
+   "action": "reject",
+   "note": "continuation of ev-cec90ece50"
+  },
+  {
+   "event_id": "ev-f41ed3da70",
+   "action": "reject",
+   "note": "continuation of ev-43db79fbcc"
+  },
+  {
+   "event_id": "ev-f92e588e29",
+   "action": "reject",
+   "note": "continuation of ev-e190172118"
+  }
+ ],
+ "reviewer": "Angelo"
+}

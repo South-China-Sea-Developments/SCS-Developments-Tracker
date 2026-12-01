@@ -1,6 +1,6 @@
 {
  "run_id": "20261026T1615",
- "exported_on": "2026-11-24",
+ "exported_on": "2026-12-01",
  "records": [
   {
    "airtable_id": "rectcuo4dwzDBohLp",
@@ -51,6 +51,58 @@
    "claimant": "PH",
    "new_domains": [
     "diplomatic"
+   ]
+  },
+  {
+   "airtable_id": "rec2OWTPbDh6MNZj8",
+   "archived_on": "2026-12-01",
+   "actors": "Taiwan authorities (unspecified); China Coast Guard, research and fishing vessels",
+   "suggestion_reasoning": "Taiwan physically expelled Chinese state and civilian vessels from waters it administers, including Pratas in the South China Sea, which is physical interference with another claimant's activities. The date given is that of Taiwan's announcement (the day before the 19 October press conference); the operations themselves are not dated and part of them took place around Taiwan's main island, outside the South China Sea. [confidence: medium]",
+   "date_end": "2026-10-18",
+   "new_dyads": "RC",
+   "excerpt": "Authorities in Taiwan said yesterday that they had driven away 16 mainland Chinese Coast Guard, research and fishing vessels in coordinated operations around Taiwan’s main island and Pratas, also known as the Dongsha Islands.",
+   "fldDaG8ZsjVVmdNQt": "2026-11-24T02:33:07.000Z",
+   "location_name": "Pratas Islands and waters around Taiwan's main island",
+   "run": [
+    "20261026T1615"
+   ],
+   "machine_note": "Source's wording for the place: “Pratas (Dongsha Islands) and waters around Taiwan's main island”.",
+   "reviewer": "Angelo",
+   "sources": "Foreign Ministry Spokesperson Mao Ning’s Regular Press Conference on October 19, 2026_Ministry of Foreign Affairs of the People's Republic of China — China MFA spokesperson regular press conferences\nhttps://www.fmprc.gov.cn/eng/xw/fyrbt/lxjzh/202610/t20261019_12042922.html",
+   "pull_request": 24,
+   "new_issues": [
+    "military",
+    "administrative",
+    "fisheries"
+   ],
+   "suggested_type": "coercive",
+   "location_precision": "unknown",
+   "fldWsFH4vyPE1xjxg": "2026-12-01T16:00:41.000Z",
+   "new_type": "coercive",
+   "event_id": "ev-a9b45d0dac",
+   "run_id": "20261026T1615",
+   "note": "continuation of ev-85fc7d190b",
+   "suggested_dyads": [
+    "RC"
+   ],
+   "summary": "Taiwanese authorities announced on 18 October 2026 that they had driven away 16 mainland Chinese Coast Guard, research and fishing vessels in coordinated operations around Taiwan's main island and Pratas (Dongsha Islands).",
+   "dataset_status": "In review",
+   "date_precision": "day",
+   "date_start": "2026-10-18",
+   "presort": "continuation of ev-85fc7d190b (a candidate, provisional) — Same act/practice already in run TW-2021-2026 as ev-85fc7d190b, which already lists the coordinated drive-off of 16 Chinese coast guard, research and fishing vessels around Pratas about 18 October 2026; provisional until that candidate is decided. [claude-code/opus]",
+   "decision": "reject",
+   "fldxtFtzSLOFoALEB": "✓",
+   "suggested_issues": [
+    "military",
+    "administrative",
+    "fisheries"
+   ],
+   "suggested_domains": [
+    "physical"
+   ],
+   "claimant": "TW",
+   "new_domains": [
+    "physical"
    ]
   }
  ]

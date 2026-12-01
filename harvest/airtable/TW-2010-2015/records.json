@@ -1,0 +1,2246 @@
+{
+ "run_id": "TW-2010-2015",
+ "exported_on": "2026-12-01",
+ "records": [
+  {
+   "airtable_id": "rec42FrYd2y4yMByS",
+   "archived_on": "2026-12-01",
+   "actors": "Coast Guard Administration (Nansha Command)",
+   "lat": 10.375,
+   "suggestion_reasoning": "A municipal address affixed to a disputed feature is unilateral administration; demonstrative, low salience (a Pratas plate was put up in 1999). Only source is the Control Yuan report PDF, so the excerpt (one line of its text layer) cannot be machine-checked. [confidence: medium]",
+   "date_end": "2010-02-01",
+   "new_dyads": "RA",
+   "excerpt": "99 年 2 月 1 日，海巡署於南沙指揮部掛上「旗",
+   "fldDaG8ZsjVVmdNQt": "2026-11-20T23:09:55.000Z",
+   "flags": [
+    "Excerpt not checked"
+   ],
+   "location_name": "Taiping Island, Spratly Islands",
+   "run": [
+    "TW-2010-2015"
+   ],
+   "machine_note": "Source is application/pdf; excerpt not checked. Source's wording for the place: “Taiping Island (Itu Aba), Spratly Islands”.\n\n[Excerpt re-check 2026-11-24] Confirmed on https://cybsbox.cy.gov.tw/CYBSBoxSSL/edoc/download/38766.",
+   "reviewer": "Angelo",
+   "sources": "監察院調查報告（節略版）：南海諸群島主權與太平島護土任務案 — Control Yuan, ROC\nhttps://cybsbox.cy.gov.tw/CYBSBoxSSL/edoc/download/38766",
+   "pull_request": 84,
+   "new_issues": [
+    "administrative"
+   ],
+   "suggested_type": "demonstrative",
+   "location_precision": "feature",
+   "subregion": "5 Spratly NW",
+   "fldWsFH4vyPE1xjxg": "2026-12-01T14:32:44.000Z",
+   "new_type": "demonstrative",
+   "event_id": "ev-00d3ae4eac",
+   "run_id": "TW-2010-2015",
+   "new_subregions": [
+    "5 Spratly NW"
+   ],
+   "note": "continuation of ev-9ec3c74d35 ",
+   "suggested_dyads": [
+    "RA"
+   ],
+   "summary": "On 1 February 2010 the Coast Guard Administration fixed a house-number plate, 'No. 1 Nansha, Neighbourhood 18, Zhongxing Village, Cijin District' (Kaohsiung), on its Nansha Command building on Taiping Island, an act the Control Yuan described as a declaration of sovereignty.",
+   "dataset_status": "In review",
+   "date_precision": "day",
+   "date_start": "2010-02-01",
+   "presort": "continuation of ev-9ec3c74d35 (a candidate, provisional) — Provisional continuation of ev-9ec3c74d35 (2009, undecided TW-2000s candidate): the Nansha Command building on Taiping was already given a house-number plate when the CGA moved in, so the plate is the same administrative practice. [claude-code/opus]",
+   "decision": "reject",
+   "lon": 114.36667,
+   "fldxtFtzSLOFoALEB": "✓",
+   "suggested_issues": [
+    "administrative"
+   ],
+   "suggested_domains": [
+    "domestic",
+    "physical"
+   ],
+   "claimant": "TW",
+   "new_domains": [
+    "domestic",
+    "physical"
+   ]
+  },
+  {
+   "airtable_id": "recZax7kPHFIjQ9mk",
+   "archived_on": "2026-12-01",
+   "actors": "Ministry of Foreign Affairs",
+   "lat": 10.375,
+   "suggestion_reasoning": "A rebuttal of another claimant's objections is a verbal assertion; declarative. Primary MOFA press release. [confidence: high]",
+   "date_end": "2012-07-20",
+   "new_dyads": "RV",
+   "excerpt": "中華民國政府在該島實施有效治理之措施，不容置疑",
+   "fldDaG8ZsjVVmdNQt": "2026-11-20T23:12:33.000Z",
+   "location_name": "Taiping Island, Spratly Islands",
+   "run": [
+    "TW-2010-2015"
+   ],
+   "machine_note": "Source's wording for the place: “Taiping Island (Itu Aba), Spratly Islands”.",
+   "reviewer": "Angelo",
+   "sources": "中華民國外交部嚴正重申太平島屬中華民國固有領土，主權不容置疑 — Ministry of Foreign Affairs, ROC (Taiwan) 2012-07-20\nhttps://www.mofa.gov.tw/News_Content.aspx?n=96&s=70901",
+   "pull_request": 84,
+   "new_issues": [
+    "politics",
+    "military"
+   ],
+   "suggested_type": "declarative",
+   "location_precision": "feature",
+   "subregion": "5 Spratly NW",
+   "fldWsFH4vyPE1xjxg": "2026-12-01T14:42:32.000Z",
+   "new_type": "declarative",
+   "event_id": "ev-03d94220f2",
+   "run_id": "TW-2010-2015",
+   "new_subregions": [
+    "5 Spratly NW"
+   ],
+   "note": "continuation of ev-4865771a27 ",
+   "suggested_dyads": [
+    "RV"
+   ],
+   "summary": "Responding to Vietnam's concern over a possible extension of the Taiping Island airstrip and a visit by university students to the island, the Foreign Ministry declared that the ROC exercises effective governance on Taiping and restated its sovereignty claim.",
+   "dataset_status": "In review",
+   "date_precision": "day",
+   "date_start": "2012-07-20",
+   "presort": "continuation of ev-4865771a27 (a candidate, provisional) — Provisional continuation of ev-4865771a27: the same rebuttal of Vietnamese objections, here over the airstrip and a student visit. [claude-code/opus]",
+   "decision": "reject",
+   "lon": 114.36667,
+   "fldxtFtzSLOFoALEB": "✓",
+   "suggested_issues": [
+    "politics",
+    "military"
+   ],
+   "suggested_domains": [
+    "diplomatic"
+   ],
+   "claimant": "TW",
+   "new_domains": [
+    "diplomatic"
+   ]
+  },
+  {
+   "airtable_id": "rec9RnFH4blnj835j",
+   "archived_on": "2026-12-01",
+   "actors": "Ministry of Transportation and Communications; Ministry of National Defense; Coast Guard Administration",
+   "lat": 10.375,
+   "suggestion_reasoning": "Construction of a port and runway works on a disputed feature is unilateral construction; demonstrative, new in scale. Date from MOFA's 7 Jul 2015 statement (month only); the opening is the 12 Dec 2015 event. Primary MOFA statement. [confidence: medium]",
+   "date_end": "2013-11-30",
+   "new_dyads": "RA",
+   "excerpt": "自民國102年（2013年）11月起，由交通部、國防部與海巡署共同執行南沙太平島交通基礎整建工程。",
+   "fldDaG8ZsjVVmdNQt": "2026-11-20T23:15:56.000Z",
+   "flags": [
+    "Date approximate"
+   ],
+   "location_name": "Taiping Island, Spratly Islands",
+   "run": [
+    "TW-2010-2015"
+   ],
+   "machine_note": "Source's wording for the place: “Taiping Island (Itu Aba), Spratly Islands”.",
+   "reviewer": "Angelo",
+   "sources": "中華民國對南海問題之立場聲明 — Ministry of Foreign Affairs, ROC (Taiwan) 2015-07-07\nhttps://www.mofa.gov.tw/News_Content.aspx?n=97&s=75162",
+   "pull_request": 84,
+   "new_issues": [
+    "military",
+    "administrative"
+   ],
+   "suggested_type": "demonstrative",
+   "location_precision": "feature",
+   "subregion": "5 Spratly NW",
+   "fldWsFH4vyPE1xjxg": "2026-12-01T14:58:54.000Z",
+   "new_type": "demonstrative",
+   "event_id": "ev-0679358160",
+   "run_id": "TW-2010-2015",
+   "new_subregions": [
+    "5 Spratly NW"
+   ],
+   "suggested_dyads": [
+    "RA"
+   ],
+   "summary": "From November 2013 the Ministry of Transportation and Communications, the Ministry of National Defense and the Coast Guard Administration began a transport infrastructure upgrade on Taiping Island, rebuilding the wharf to take 3,000-tonne vessels and improving the runway; Vietnam objected in early November 2013.",
+   "dataset_status": "In review",
+   "date_precision": "month",
+   "date_start": "2013-11-01",
+   "presort": "new move (novelty) — Starts a major port and runway upgrade on Taiping (wharf for 3,000-tonne ships). The 2012 record has weapons and visits but no construction, and the last comparable works were the 2005-07 airstrip (ev-cdb51ba2b7). [claude-code/opus]",
+   "decision": "new_move",
+   "new_criterion": "novelty",
+   "lon": 114.36667,
+   "fldxtFtzSLOFoALEB": "✓",
+   "suggested_issues": [
+    "military",
+    "administrative"
+   ],
+   "suggested_domains": [
+    "physical"
+   ],
+   "claimant": "TW",
+   "new_domains": [
+    "physical"
+   ]
+  },
+  {
+   "airtable_id": "rec8OCl0VgO0zr2jk",
+   "archived_on": "2026-12-01",
+   "actors": "Coast Guard Administration; ROC Marine Corps",
+   "suggestion_reasoning": "Sending better-trained military personnel to garrison disputed features is a unilateral military presence measure; demonstrative, new in kind since the 1999-2000 handover to the CGA. CNA report on GlobalSecurity (402 to scripts); excerpt read through a web fetch. [confidence: medium]",
+   "date_end": "2011-04-27",
+   "new_dyads": "RA",
+   "excerpt": "Taiwan will soon replace army soldiers stationed on remote islands in the South China Sea with marines",
+   "fldDaG8ZsjVVmdNQt": "2026-11-20T23:09:55.000Z",
+   "flags": [
+    "Excerpt not checked",
+    "Source unreachable"
+   ],
+   "location_name": "Pratas Islands; Taiping Island",
+   "run": [
+    "TW-2010-2015"
+   ],
+   "machine_note": "Source page could not be fetched (HTTP 402); excerpt not checked. Source's wording for the place: “Dongsha (Pratas) Island; Taiping Island (Itu Aba)”.\nSub-regions suggested: 5 Spratly NW (Taiping Island).",
+   "reviewer": "Angelo",
+   "sources": "After 11-year hiatus, ROC marines to return to South China Sea: CGA — Central News Agency (via GlobalSecurity.org) 2011-04-18\nhttps://www.globalsecurity.org/wmd/library/news/taiwan/2011/taiwan-110418-cna02.htm",
+   "pull_request": 84,
+   "new_issues": [
+    "military"
+   ],
+   "suggested_type": "demonstrative",
+   "location_precision": "unknown",
+   "subregion": "5 Spratly NW",
+   "fldWsFH4vyPE1xjxg": "2026-12-01T14:35:31.000Z",
+   "new_type": "demonstrative",
+   "event_id": "ev-0f2946457c",
+   "run_id": "TW-2010-2015",
+   "new_subregions": [
+    "5 Spratly NW"
+   ],
+   "suggested_dyads": [
+    "RA"
+   ],
+   "summary": "From 27 April 2011 the army soldiers seconded to the Coast Guard garrisons on Pratas and Taiping islands were replaced by marines, the CGA announced on 18 April, ending an eleven-year absence of marines from the South China Sea outposts.",
+   "dataset_status": "In review",
+   "date_precision": "day",
+   "date_start": "2011-04-27",
+   "presort": "new move (novelty) — Marines return to garrison Pratas and Taiping after eleven years, replacing seconded army soldiers. That is a change of method (military rather than coast-guard garrison), with nothing comparable in the 2010 record (ev-00d3ae4eac, ev-eb81a454a3). (group TW2011-marines) [claude-code/opus]",
+   "decision": "new_move",
+   "new_criterion": "novelty",
+   "fldxtFtzSLOFoALEB": "✓",
+   "suggested_issues": [
+    "military"
+   ],
+   "suggested_domains": [
+    "physical"
+   ],
+   "claimant": "TW",
+   "new_domains": [
+    "physical"
+   ]
+  },
+  {
+   "airtable_id": "rec6FJ2YwzlAhI0WB",
+   "archived_on": "2026-12-01",
+   "actors": "Ministry of Foreign Affairs",
+   "suggestion_reasoning": "A statement rejecting a multilateral arrangement that excludes the ROC is a verbal assertion; declarative, new in target (the DOC process). Primary MOFA press release. [confidence: high]",
+   "date_end": "2011-07-20",
+   "new_dyads": "RA",
+   "excerpt": "對於無我方參與所達成之任何協議，中華民國政府一概不予承認",
+   "fldDaG8ZsjVVmdNQt": "2026-11-20T23:12:33.000Z",
+   "location_name": "South China Sea",
+   "run": [
+    "TW-2010-2015"
+   ],
+   "reviewer": "Angelo",
+   "sources": "外交部重申中華民國對南沙群島、西沙群島、中沙群島、東沙群島及其周遭水域擁有主權，任何與南海相關之機制應邀我國參與，對於無我方參與所達成之任何協議，中華民國政府一概不予承認。 — Ministry of Foreign Affairs, ROC (Taiwan) 2011-07-20\nhttps://www.mofa.gov.tw/News_Content.aspx?n=96&s=71108",
+   "pull_request": 84,
+   "new_issues": [
+    "politics"
+   ],
+   "suggested_type": "declarative",
+   "location_precision": "feature",
+   "fldWsFH4vyPE1xjxg": "2026-12-01T14:39:26.000Z",
+   "new_type": "declarative",
+   "event_id": "ev-10ee4f603d",
+   "run_id": "TW-2010-2015",
+   "note": "continuation of ev-8e3fb7bfff ",
+   "suggested_dyads": [
+    "RA"
+   ],
+   "summary": "On the day ASEAN and China agreed guidelines for implementing the Declaration on the Conduct of Parties, the Foreign Ministry reasserted ROC sovereignty and declared that any South China Sea mechanism should include the ROC and that it would not recognise any agreement reached without its participation.",
+   "dataset_status": "In review",
+   "date_precision": "day",
+   "date_start": "2011-07-20",
+   "presort": "continuation of ev-8e3fb7bfff (a candidate, provisional) — Provisional continuation of ev-8e3fb7bfff: a reassertion plus non-recognition of the DOC guidelines without the ROC. Asking for DOC inclusion goes back to 2006 (ev-34efe69b3e), so the method is not new. [claude-code/opus]",
+   "decision": "reject",
+   "fldxtFtzSLOFoALEB": "✓",
+   "suggested_issues": [
+    "politics"
+   ],
+   "suggested_domains": [
+    "diplomatic"
+   ],
+   "claimant": "TW",
+   "new_domains": [
+    "diplomatic"
+   ]
+  },
+  {
+   "airtable_id": "recBiUNOZMNzD8Ab9",
+   "archived_on": "2026-12-01",
+   "actors": "Ministry of Foreign Affairs",
+   "suggestion_reasoning": "A sovereignty statement on a clash between two other claimants is a verbal assertion; declarative. Primary MOFA press release. [confidence: high]",
+   "date_end": "2014-05-09",
+   "new_dyads": "RC RV",
+   "excerpt": "中華民國擁有主權及主權權利，不容置疑",
+   "fldDaG8ZsjVVmdNQt": "2026-11-20T23:15:56.000Z",
+   "location_name": "Paracel Islands",
+   "run": [
+    "TW-2010-2015"
+   ],
+   "reviewer": "Angelo",
+   "sources": "針對近來西沙群島附近海域衝突事，中華民國外交部表達嚴正關切，並重申我政府立場 — Ministry of Foreign Affairs, ROC (Taiwan) 2014-05-09\nhttps://www.mofa.gov.tw/News_Content.aspx?n=96&s=72197",
+   "pull_request": 84,
+   "new_issues": [
+    "politics",
+    "energy"
+   ],
+   "suggested_type": "declarative",
+   "location_precision": "subregion",
+   "subregion": "2 Paracels",
+   "fldWsFH4vyPE1xjxg": "2026-12-01T15:00:07.000Z",
+   "new_type": "declarative",
+   "event_id": "ev-2a461639dd",
+   "run_id": "TW-2010-2015",
+   "new_subregions": [
+    "2 Paracels"
+   ],
+   "note": "continuation of ev-857caefe60",
+   "suggested_dyads": [
+    "RC",
+    "RV"
+   ],
+   "summary": "During the China-Vietnam confrontation over the Haiyang Shiyou 981 rig, the Foreign Ministry expressed serious concern and reasserted ROC sovereignty and sovereign rights over the four island groups, declaring any other claim or occupation illegal.",
+   "dataset_status": "In review",
+   "date_precision": "day",
+   "date_start": "2014-05-09",
+   "presort": "continuation of ev-857caefe60 (a candidate, provisional) — Provisional continuation of ev-857caefe60 (2013 MOFA non-recognition statement, undecided): the same statement method, prompted by HYSY 981. [claude-code/opus]",
+   "decision": "reject",
+   "fldxtFtzSLOFoALEB": "✓",
+   "suggested_issues": [
+    "politics",
+    "energy"
+   ],
+   "suggested_domains": [
+    "diplomatic"
+   ],
+   "claimant": "TW",
+   "new_domains": [
+    "diplomatic"
+   ]
+  },
+  {
+   "airtable_id": "recWev5FtDjU1B4cA",
+   "archived_on": "2026-12-01",
+   "actors": "Coast Guard Administration (Nansha Command); Legislative Yuan",
+   "lat": 10.375,
+   "suggestion_reasoning": "A live-fire exercise on a disputed feature is a unilateral show of force without confrontation; demonstrative, with greater scope than before (new weapons, legislators present, prior notification). Taipei Times (5 Sep, 'yesterday') read through a web fetch; CNA of 20 Aug gave the planned window 1-5 Sep. [confidence: high]",
+   "date_end": "2012-09-04",
+   "new_dyads": "RA",
+   "excerpt": "visited Itu Aba Island (Taiping Island, 太平島) to observe a live-fire drill held by the Coast Guard Administration.\n\nis scheduled to carry out a live-fire exercise Sept. 1-5 on Taiping Island",
+   "fldDaG8ZsjVVmdNQt": "2026-11-20T23:13:31.000Z",
+   "flags": [
+    "Excerpt not checked",
+    "Source unreachable"
+   ],
+   "location_name": "Taiping Island, Spratly Islands",
+   "run": [
+    "TW-2010-2015"
+   ],
+   "machine_note": "Source page could not be fetched (HTTP 403); excerpt not checked. Source's wording for the place: “Taiping Island (Itu Aba), Spratly Islands”.\n\n[Excerpt re-check 2026-11-24] Confirmed on https://www.taipeitimes.com/News/front/archives/2012/09/05/2003541991.",
+   "reviewer": "Angelo",
+   "sources": "Lawmakers observe live-fire drill on Taiping Island — Taipei Times 2012-09-05\nhttps://www.taipeitimes.com/News/front/archives/2012/09/05/2003541991\nTaiwan to conduct live-fire drill on Taiping Island — Central News Agency (via GlobalSecurity.org) 2012-08-20\nhttps://www.globalsecurity.org/wmd/library/news/taiwan/2012/taiwan-120820-cna02.htm",
+   "pull_request": 84,
+   "new_issues": [
+    "military"
+   ],
+   "suggested_type": "demonstrative",
+   "location_precision": "feature",
+   "subregion": "5 Spratly NW",
+   "fldWsFH4vyPE1xjxg": "2026-12-01T14:51:40.000Z",
+   "new_type": "demonstrative",
+   "event_id": "ev-2e0be83229",
+   "run_id": "TW-2010-2015",
+   "new_subregions": [
+    "5 Spratly NW"
+   ],
+   "suggested_dyads": [
+    "RA"
+   ],
+   "summary": "The Coast Guard held its annual live-fire drill on Taiping Island, firing machine guns and 81mm mortars and practising with the newly delivered 40mm guns and 120mm mortars, watched by three legislators of the Foreign Affairs and National Defense Committee; the Foreign Ministry had notified neighbouring countries of the drill on 20 August.",
+   "dataset_status": "In review",
+   "date_precision": "day",
+   "date_start": "2012-09-04",
+   "merge_into_candidate": "ev-98e9928fc9",
+   "presort": "same move as ev-98e9928fc9 — The annual drill is routine, but this one first fires the newly delivered guns and mortars, with prior notice to neighbours, so it shows the same intensification as ev-98e9928fc9. There is no 2011 drill candidate. (group TW2012-weapons) [claude-code/opus]",
+   "decision": "merge",
+   "lon": 114.36667,
+   "fldxtFtzSLOFoALEB": "✓",
+   "suggested_issues": [
+    "military"
+   ],
+   "suggested_domains": [
+    "physical"
+   ],
+   "claimant": "TW",
+   "new_domains": [
+    "physical"
+   ]
+  },
+  {
+   "airtable_id": "recKP0FYwJzwM45Mp",
+   "archived_on": "2026-12-01",
+   "actors": "Ministry of Foreign Affairs",
+   "lat": 10.375,
+   "suggestion_reasoning": "A rebuttal of another claimant's protest is a verbal assertion; declarative. The reply's day is not stated in the 15 Dec Taipei Times report (Vietnam objected on Sunday 13 Dec), so the range is 13-14 Dec. Read through a web fetch. [confidence: medium]",
+   "date_end": "2015-12-14",
+   "new_dyads": "RV",
+   "excerpt": "was an exercise of Taiwan's sovereignty over its territory",
+   "fldDaG8ZsjVVmdNQt": "2026-11-20T23:17:17.000Z",
+   "flags": [
+    "Excerpt not checked",
+    "Source unreachable"
+   ],
+   "location_name": "Taiping Island, Spratly Islands",
+   "run": [
+    "TW-2010-2015"
+   ],
+   "machine_note": "Source page could not be fetched (HTTP 403); excerpt not checked. Source's wording for the place: “Taiping Island (Itu Aba), Spratly Islands”.",
+   "reviewer": "Angelo",
+   "sources": "Taiping trip none of other nations’ business: MOFA — Taipei Times 2015-12-15\nhttps://www.taipeitimes.com/News/taiwan/archives/2015/12/15/2003634849",
+   "pull_request": 84,
+   "new_issues": [
+    "politics"
+   ],
+   "suggested_type": "declarative",
+   "location_precision": "feature",
+   "subregion": "5 Spratly NW",
+   "fldWsFH4vyPE1xjxg": "2026-12-01T15:01:38.000Z",
+   "new_type": "declarative",
+   "event_id": "ev-32601234e7",
+   "run_id": "TW-2010-2015",
+   "new_subregions": [
+    "5 Spratly NW"
+   ],
+   "note": "continuation of ev-2a461639dd",
+   "suggested_dyads": [
+    "RV"
+   ],
+   "summary": "After Vietnam on 13 December called the wharf and lighthouse opening illegal and invalid, the Foreign Ministry replied that the interior minister's inspection was an exercise of Taiwan's sovereignty over its own territory and none of any other nation's business.",
+   "dataset_status": "In review",
+   "date_precision": "day",
+   "date_start": "2015-12-13",
+   "presort": "continuation of ev-2a461639dd (a candidate, provisional) — Provisional continuation of ev-2a461639dd (2014 MOFA statement, undecided): a rebuttal of Vietnam's protest of the wharf opening, the same declarative method. It follows ev-a72d90aae9 if that becomes a move. [claude-code/opus]",
+   "decision": "reject",
+   "lon": 114.36667,
+   "fldxtFtzSLOFoALEB": "✓",
+   "suggested_issues": [
+    "politics"
+   ],
+   "suggested_domains": [
+    "diplomatic"
+   ],
+   "claimant": "TW",
+   "new_domains": [
+    "diplomatic"
+   ]
+  },
+  {
+   "airtable_id": "rectmlyRwPowZsNO6",
+   "archived_on": "2026-12-01",
+   "actors": "Ministry of Foreign Affairs",
+   "lat": 10.375,
+   "suggestion_reasoning": "A formal statement defending a feature's legal status against an arbitration claim is a legal-verbal assertion; declarative, new in content (Taiping's island status). Primary MOFA statement (聲明 archive). [confidence: high]",
+   "date_end": "2015-07-07",
+   "new_dyads": "RA RP",
+   "excerpt": "中華民國堅決捷衛太平島為一島嶼之事實",
+   "fldDaG8ZsjVVmdNQt": "2026-11-20T23:17:17.000Z",
+   "location_name": "South China Sea; Taiping Island",
+   "run": [
+    "TW-2010-2015"
+   ],
+   "machine_note": "Source's wording for the place: “South China Sea; Taiping Island (Itu Aba)”.",
+   "reviewer": "Angelo",
+   "sources": "中華民國對南海問題之立場聲明 — Ministry of Foreign Affairs, ROC (Taiwan) 2015-07-07\nhttps://www.mofa.gov.tw/News_Content.aspx?n=97&s=75162",
+   "pull_request": 84,
+   "new_issues": [
+    "politics",
+    "administrative"
+   ],
+   "suggested_type": "declarative",
+   "location_precision": "feature",
+   "subregion": "5 Spratly NW",
+   "fldWsFH4vyPE1xjxg": "2026-12-01T15:01:04.000Z",
+   "new_type": "declarative",
+   "event_id": "ev-3b554e2e9b",
+   "run_id": "TW-2010-2015",
+   "new_subregions": [
+    "5 Spratly NW"
+   ],
+   "suggested_dyads": [
+    "RA",
+    "RP"
+   ],
+   "summary": "As the arbitral tribunal held its jurisdiction hearing in the Philippines v. China case, the Foreign Ministry issued a 'Statement on the South China Sea' asserting ROC sovereignty over the four island groups, that Taiping Island is an island and not a rock under UNCLOS Article 121, and that no arrangement on Taiping or other features reached without ROC participation and consent would be recognised.",
+   "dataset_status": "In review",
+   "date_precision": "day",
+   "date_start": "2015-07-07",
+   "presort": "new move (novelty) — A formal legal claim that Taiping is an island under UNCLOS Art. 121, with non-recognition of any arrangement made without the ROC, is new content; the 2014 record has only generic reassertions (ev-2a461639dd). (group TW2015-arbitration) [claude-code/opus]",
+   "decision": "new_move",
+   "new_criterion": "novelty",
+   "lon": 114.36667,
+   "fldxtFtzSLOFoALEB": "✓",
+   "suggested_issues": [
+    "politics",
+    "administrative"
+   ],
+   "suggested_domains": [
+    "diplomatic"
+   ],
+   "claimant": "TW",
+   "new_domains": [
+    "diplomatic"
+   ]
+  },
+  {
+   "airtable_id": "recmqnKSY9MMGrd4t",
+   "archived_on": "2026-12-01",
+   "actors": "Coast Guard Administration",
+   "lat": 10.375,
+   "suggestion_reasoning": "A live-fire exercise on a disputed feature is a unilateral show of force; demonstrative, routine. Reuters via Macau Daily Times and Hanoi Times, read through web fetches. [confidence: medium]",
+   "date_end": "2014-11-04",
+   "new_dyads": "RA",
+   "excerpt": "Taiwan's coast guard was conducting a second day of live-fire drills on an island in the disputed Spratly chain\n\nForeign Ministry spokesman Le Hai Binh said:",
+   "fldDaG8ZsjVVmdNQt": "2026-11-20T23:15:56.000Z",
+   "flags": [
+    "Excerpt not checked",
+    "Source unreachable"
+   ],
+   "location_name": "Taiping Island, Spratly Islands",
+   "run": [
+    "TW-2010-2015"
+   ],
+   "machine_note": "Source page could not be fetched (HTTP 403); excerpt not checked. Source's wording for the place: “Taiping Island (Itu Aba), Spratly Islands”.\n\n[Excerpt re-check 2026-11-24] Confirmed on https://macaudailytimes.com.mo/south-china-sea-disputes-taiwan-conducts-live-fire-drills-spratlys-angering-vietnam.html.",
+   "reviewer": "Angelo",
+   "sources": "Taiwan conducts live fire drills on Spratlys, angering Vietnam — Macau Daily Times (Reuters) 2014-11-05\nhttps://macaudailytimes.com.mo/south-china-sea-disputes-taiwan-conducts-live-fire-drills-spratlys-angering-vietnam.html\nVietnam protests, requests Taiwan to stop fire in Truong Sa — Hanoi Times 2014-11-04\nhttps://hanoitimes.vn/vietnam-protests-requests-taiwan-to-stop-fire-in-truong-sa-17232.html",
+   "pull_request": 84,
+   "new_issues": [
+    "military"
+   ],
+   "suggested_type": "demonstrative",
+   "location_precision": "feature",
+   "subregion": "5 Spratly NW",
+   "fldWsFH4vyPE1xjxg": "2026-12-01T15:00:21.000Z",
+   "new_type": "demonstrative",
+   "event_id": "ev-41069ac246",
+   "run_id": "TW-2010-2015",
+   "new_subregions": [
+    "5 Spratly NW"
+   ],
+   "note": "continuation of ev-7aea854a45",
+   "suggested_dyads": [
+    "RA"
+   ],
+   "summary": "The Coast Guard held live-fire drills on Taiping Island on 3-4 November 2014, which it described as annual; Vietnam's foreign ministry protested and asked Taiwan to stop.",
+   "dataset_status": "In review",
+   "date_precision": "day",
+   "date_start": "2014-11-03",
+   "presort": "continuation of ev-7aea854a45 (a candidate, provisional) — Provisional continuation of ev-7aea854a45 (2013 semi-annual live-fire drill, undecided): a routine repeat that the CGA itself calls annual. [claude-code/opus]",
+   "decision": "reject",
+   "lon": 114.36667,
+   "fldxtFtzSLOFoALEB": "✓",
+   "suggested_issues": [
+    "military"
+   ],
+   "suggested_domains": [
+    "physical"
+   ],
+   "claimant": "TW",
+   "new_domains": [
+    "physical"
+   ]
+  },
+  {
+   "airtable_id": "recOMzDnu6GPY8Rcp",
+   "archived_on": "2026-12-01",
+   "actors": "Ministry of Foreign Affairs",
+   "suggestion_reasoning": "A rebuttal of another claimant's UN filing is a verbal assertion; declarative. Primary MOFA press release. [confidence: high]",
+   "date_end": "2011-05-09",
+   "new_dyads": "RV",
+   "excerpt": "針對越南於本（100）年5月3日向聯合國遞交之No.77/HC-2011節略",
+   "fldDaG8ZsjVVmdNQt": "2026-11-20T23:09:55.000Z",
+   "location_name": "Paracel and Spratly Islands",
+   "run": [
+    "TW-2010-2015"
+   ],
+   "reviewer": "Angelo",
+   "sources": "外交部重申中華民國對南沙群島、西沙群島、中沙群島、東沙群島及其周遭水域擁有主權 — Ministry of Foreign Affairs, ROC (Taiwan) 2011-05-09\nhttps://www.mofa.gov.tw/News_Content.aspx?n=96&s=73385",
+   "pull_request": 84,
+   "new_issues": [
+    "politics"
+   ],
+   "suggested_type": "declarative",
+   "location_precision": "unknown",
+   "fldWsFH4vyPE1xjxg": "2026-12-01T14:37:21.000Z",
+   "new_type": "declarative",
+   "event_id": "ev-4865771a27",
+   "run_id": "TW-2010-2015",
+   "note": "continuation of ev-8e3fb7bfff",
+   "suggested_dyads": [
+    "RV"
+   ],
+   "summary": "Responding to Vietnam's note No. 77/HC-2011 to the United Nations of 3 May 2011 claiming the Paracel and Spratly islands, the Foreign Ministry reasserted ROC sovereignty over the four South China Sea island groups and their waters and non-recognition of any other claim.",
+   "dataset_status": "In review",
+   "date_precision": "day",
+   "date_start": "2011-05-09",
+   "presort": "continuation of ev-8e3fb7bfff (a candidate, provisional) — Provisional continuation of ev-8e3fb7bfff: the same reassertion method, rebutting Vietnam's UN note. [claude-code/opus]",
+   "decision": "reject",
+   "fldxtFtzSLOFoALEB": "✓",
+   "suggested_issues": [
+    "politics"
+   ],
+   "suggested_domains": [
+    "diplomatic"
+   ],
+   "claimant": "TW",
+   "new_domains": [
+    "diplomatic"
+   ]
+  },
+  {
+   "airtable_id": "rec3RBSmB7P6duAK3",
+   "archived_on": "2026-12-01",
+   "actors": "Ministry of Foreign Affairs (spokesman)",
+   "suggestion_reasoning": "A formal sovereignty statement is a verbal assertion; declarative. The link to the Philippine note is context, not stated in the release. Primary MOFA press release. [confidence: high]",
+   "date_end": "2011-04-17",
+   "new_dyads": "RA",
+   "excerpt": "南沙群島及其所屬水域為中華民國固有疆域，中華民國擁有其主權",
+   "fldDaG8ZsjVVmdNQt": "2026-11-20T23:09:55.000Z",
+   "flags": [
+    "Excerpt not checked",
+    "Source unreachable"
+   ],
+   "location_name": "South China Sea (Spratly Islands)",
+   "run": [
+    "TW-2010-2015"
+   ],
+   "machine_note": "Source page could not be fetched (HTTP 502); excerpt not checked.",
+   "reviewer": "Angelo",
+   "sources": "中華民國外交部重申南海議題立場 — Ministry of Foreign Affairs, ROC (Taiwan) 2011-04-17\nhttps://www.mofa.gov.tw/News_Content.aspx?n=96&s=72519",
+   "pull_request": 84,
+   "new_issues": [
+    "politics"
+   ],
+   "suggested_type": "declarative",
+   "location_precision": "unknown",
+   "fldWsFH4vyPE1xjxg": "2026-12-01T14:35:03.000Z",
+   "new_type": "declarative",
+   "event_id": "ev-5b788e86c3",
+   "run_id": "TW-2010-2015",
+   "note": "continuation of ev-8e3fb7bfff",
+   "suggested_dyads": [
+    "RA"
+   ],
+   "summary": "Amid disputes raised by other states over South China Sea features (following the Philippines' 5 April 2011 note to the UN), the Foreign Ministry spokesman and then a formal press release reasserted that the Spratly Islands and their waters are ROC territory and that the ROC recognises no other claim or occupation of the four island groups.",
+   "dataset_status": "In review",
+   "date_precision": "day",
+   "date_start": "2011-04-17",
+   "presort": "continuation of ev-8e3fb7bfff (a candidate, provisional) — Provisional continuation of ev-8e3fb7bfff (2010 MOFA reassertion, undecided): the same formal non-recognition statement. Several releases in 2011 respond to more rival acts, which is not a frequency move under Chubb's counterfactual. [claude-code/opus]",
+   "decision": "reject",
+   "fldxtFtzSLOFoALEB": "✓",
+   "suggested_issues": [
+    "politics"
+   ],
+   "suggested_domains": [
+    "diplomatic"
+   ],
+   "claimant": "TW",
+   "new_domains": [
+    "diplomatic"
+   ]
+  },
+  {
+   "airtable_id": "recMfk4RiEAXWCS61",
+   "archived_on": "2026-12-01",
+   "actors": "ROC Navy; ROC Marine Corps",
+   "lat": 10.375,
+   "suggestion_reasoning": "An amphibious military exercise on a disputed feature is a unilateral show of force without confrontation; demonstrative, new in kind (the largest such drill since the military left in 2000, per The Diplomat). CNA on GlobalSecurity (402 to scripts); excerpt read through a web fetch. [confidence: medium]",
+   "date_end": "2014-04-10",
+   "new_dyads": "RA",
+   "excerpt": "Taiwan's marines, escorted by a fleet of Navy frigates,",
+   "fldDaG8ZsjVVmdNQt": "2026-11-20T23:15:56.000Z",
+   "flags": [
+    "Excerpt not checked",
+    "Source unreachable"
+   ],
+   "location_name": "Taiping Island, Spratly Islands",
+   "run": [
+    "TW-2010-2015"
+   ],
+   "machine_note": "Source page could not be fetched (HTTP 402); excerpt not checked. Source's wording for the place: “Taiping Island (Itu Aba), Spratly Islands”.\n\n[Excerpt re-check 2026-11-24] Confirmed on https://www.globalsecurity.org/wmd/library/news/taiwan/2014/taiwan-140428-cna02.htm.",
+   "reviewer": "Angelo",
+   "sources": "Taiwan marines conduct drill in Spratlys: lawmaker — Central News Agency (via GlobalSecurity.org) 2014-04-28\nhttps://www.globalsecurity.org/wmd/library/news/taiwan/2014/taiwan-140428-cna02.htm",
+   "pull_request": 84,
+   "new_issues": [
+    "military"
+   ],
+   "suggested_type": "demonstrative",
+   "location_precision": "feature",
+   "subregion": "5 Spratly NW",
+   "fldWsFH4vyPE1xjxg": "2026-12-01T14:59:58.000Z",
+   "new_type": "demonstrative",
+   "event_id": "ev-6298a5a055",
+   "run_id": "TW-2010-2015",
+   "new_subregions": [
+    "5 Spratly NW"
+   ],
+   "suggested_dyads": [
+    "RA"
+   ],
+   "summary": "The navy landed marines on Taiping Island in an exercise escorted by navy frigates, with landing craft bringing more than 20 assault vehicles ashore; Deputy Defense Minister Andrew Hsia and legislator Lin Yu-fang described it at the end of April as asserting Taiwan's claim.",
+   "dataset_status": "In review",
+   "date_precision": "day",
+   "date_start": "2014-04-10",
+   "presort": "new move (novelty) — A navy-escorted amphibious marine landing with assault vehicles on Taiping is a new kind of military exercise there; the 2013 record has only the CGA's routine live-fire drills (ev-7aea854a45). [claude-code/opus]",
+   "decision": "new_move",
+   "new_criterion": "novelty",
+   "lon": 114.36667,
+   "fldxtFtzSLOFoALEB": "✓",
+   "suggested_issues": [
+    "military"
+   ],
+   "suggested_domains": [
+    "physical"
+   ],
+   "claimant": "TW",
+   "new_domains": [
+    "physical"
+   ]
+  },
+  {
+   "airtable_id": "recPrZIkoaw3uPArA",
+   "archived_on": "2026-12-01",
+   "actors": "Office of the President; Ministry of Foreign Affairs",
+   "suggestion_reasoning": "An ultimatum threatening diplomatic and economic punishment is a threat of punishment; coercive under Chubb's definitions (the task brief proposed treating it as declarative, so a coder should weigh this). Same location caveat as the 9 May protest. Primary MOFA press release. [confidence: medium]",
+   "date_end": "2013-05-11",
+   "new_dyads": "RP",
+   "excerpt": "中華民國政府向菲律賓政府提出四項嚴正要求",
+   "fldDaG8ZsjVVmdNQt": "2026-11-20T23:15:56.000Z",
+   "location_name": "Taiwan-Philippines overlapping waters",
+   "run": [
+    "TW-2010-2015"
+   ],
+   "reviewer": "Angelo",
+   "sources": "中華民國要求菲律賓政府自5月12日零時起72小時內正面回應我方4項嚴正要求 — Ministry of Foreign Affairs, ROC (Taiwan) 2013-05-11\nhttps://www.mofa.gov.tw/News_Content.aspx?n=96&s=69519",
+   "pull_request": 84,
+   "new_issues": [
+    "fisheries"
+   ],
+   "suggested_type": "coercive",
+   "location_precision": "feature",
+   "fldWsFH4vyPE1xjxg": "2026-12-01T14:56:16.000Z",
+   "new_type": "coercive",
+   "event_id": "ev-687544455e",
+   "run_id": "TW-2010-2015",
+   "note": "Outside disputed SCS waters",
+   "suggested_dyads": [
+    "RP"
+   ],
+   "summary": "The ROC government (President Ma) set the Philippines four demands - formal apology, compensation, investigation and punishment, and the start of fisheries talks - and threatened that if Manila did not respond within 72 hours of midnight on 12 May it would freeze Filipino worker applications, recall its representative and ask the Philippine representative to leave.",
+   "dataset_status": "In review",
+   "date_precision": "day",
+   "date_start": "2013-05-11",
+   "presort": "unclear — The 72-hour ultimatum is coercive in kind, but it concerns the Balintang Channel incident, likely outside the SCS (D(4)). If held in scope, it is the same move as the sanctions ev-6d3714edcb. [claude-code/opus]",
+   "decision": "reject",
+   "fldxtFtzSLOFoALEB": "✓",
+   "suggested_issues": [
+    "fisheries"
+   ],
+   "suggested_domains": [
+    "diplomatic"
+   ],
+   "claimant": "TW",
+   "new_domains": [
+    "diplomatic"
+   ]
+  },
+  {
+   "airtable_id": "recX8FELBcAhfdBFJ",
+   "archived_on": "2026-12-01",
+   "actors": "CPC Corp, Taiwan; Ministry of Economic Affairs",
+   "lat": 10.375,
+   "suggestion_reasoning": "A state-company hydrocarbon survey in disputed waters is unilateral resource activity; demonstrative, new for Taiwan in this period. AFP via The Peninsula (9 Oct, 'Monday' and 'Tuesday'), read through a web fetch. [confidence: medium]",
+   "date_end": "2013-10-08",
+   "new_dyads": "RA",
+   "excerpt": "TAIPEI: Taiwan has conducted a natural gas and oil survey in the disputed Spratly Islands,",
+   "fldDaG8ZsjVVmdNQt": "2026-11-20T23:15:56.000Z",
+   "location_name": "Waters off Taiping Island, Spratly Islands",
+   "run": [
+    "TW-2010-2015"
+   ],
+   "machine_note": "Source's wording for the place: “Waters off Taiping Island (Itu Aba), Spratly Islands”.",
+   "reviewer": "Angelo",
+   "sources": "Taiwan risks tensions with survey of disputed Spratlys — The Peninsula (AFP) 2013-10-09\nhttps://thepeninsulaqatar.com/article/09/10/2013/taiwan-risks-tensions-with-survey-of-disputed-spratlys",
+   "pull_request": 84,
+   "new_issues": [
+    "energy"
+   ],
+   "suggested_type": "demonstrative",
+   "location_precision": "feature",
+   "subregion": "5 Spratly NW",
+   "fldWsFH4vyPE1xjxg": "2026-12-01T14:58:33.000Z",
+   "new_type": "demonstrative",
+   "event_id": "ev-6a967f69cc",
+   "run_id": "TW-2010-2015",
+   "new_subregions": [
+    "5 Spratly NW"
+   ],
+   "suggested_dyads": [
+    "RA"
+   ],
+   "summary": "A team of technicians from state-run CPC Corp sailed to Taiping Island on 7 October 2013 and completed a geological survey for natural gas and oil in the surrounding waters on 8 October, legislator Lin Yu-fang's office announced.",
+   "dataset_status": "In review",
+   "date_precision": "day",
+   "date_start": "2013-10-07",
+   "presort": "new move (novelty) — The first state-company hydrocarbon survey in Taiping's waters is unilateral resource activity; in 2012 it was only announced (ev-99ce375ffd). [claude-code/opus]",
+   "decision": "new_move",
+   "new_criterion": "novelty",
+   "lon": 114.36667,
+   "fldxtFtzSLOFoALEB": "✓",
+   "suggested_issues": [
+    "energy"
+   ],
+   "suggested_domains": [
+    "physical"
+   ],
+   "claimant": "TW",
+   "new_domains": [
+    "physical"
+   ]
+  },
+  {
+   "airtable_id": "rec41YpRKi9PpU97k",
+   "archived_on": "2026-12-01",
+   "actors": "Legislative Yuan (KMT legislators, Foreign Affairs and National Defense Committee)",
+   "lat": 10.375,
+   "suggestion_reasoning": "A visit by state legislators to a disputed feature to assert sovereignty is a show of presence; demonstrative, and it drew a Vietnamese protest. CNA report on GlobalSecurity (402 to scripts); excerpt read through a web fetch. [confidence: medium]",
+   "date_end": "2012-04-30",
+   "new_dyads": "RA",
+   "excerpt": "A group of lawmakers of the ruling Kuomintang visited Taiwan-controlled Taiping Island Monday",
+   "fldDaG8ZsjVVmdNQt": "2026-11-20T23:12:33.000Z",
+   "flags": [
+    "Excerpt not checked",
+    "Source unreachable"
+   ],
+   "location_name": "Taiping Island, Spratly Islands",
+   "run": [
+    "TW-2010-2015"
+   ],
+   "machine_note": "Source page could not be fetched (HTTP 402); excerpt not checked. Source's wording for the place: “Taiping Island (Itu Aba), Spratly Islands”.\n\n[Excerpt re-check 2026-11-24] Confirmed on https://www.globalsecurity.org/military/library/news/2012/04/mil-120430-cna01.htm.",
+   "reviewer": "Angelo",
+   "sources": "Lawmakers visit Taiping Island to defend Taiwan's sovereignty — Central News Agency (via GlobalSecurity.org) 2012-04-30\nhttps://www.globalsecurity.org/military/library/news/2012/04/mil-120430-cna01.htm",
+   "pull_request": 84,
+   "new_issues": [
+    "politics"
+   ],
+   "suggested_type": "demonstrative",
+   "location_precision": "feature",
+   "subregion": "5 Spratly NW",
+   "fldWsFH4vyPE1xjxg": "2026-12-01T14:40:32.000Z",
+   "new_type": "demonstrative",
+   "event_id": "ev-6d00c3c9a7",
+   "run_id": "TW-2010-2015",
+   "new_subregions": [
+    "5 Spratly NW"
+   ],
+   "suggested_dyads": [
+    "RA"
+   ],
+   "summary": "Three ruling KMT legislators of the Foreign Affairs and National Defense Committee visited Taiping Island to defend the country's sovereignty amid regional tensions; Vietnam protested on 10 May that the visit by ROC officials violated its sovereignty.",
+   "dataset_status": "In review",
+   "date_precision": "day",
+   "date_start": "2012-04-30",
+   "merge_into_candidate": "ev-854e396905",
+   "presort": "same move as ev-854e396905 — The KMT legislators' sovereignty visit to Taiping opens the 2012 run of official visits that peaks with the NSC and Interior flag-raising (ev-854e396905); 2011 had no official visit. Alone it would be low salience. (group TW2012-visits) [claude-code/opus]",
+   "decision": "merge",
+   "lon": 114.36667,
+   "fldxtFtzSLOFoALEB": "✓",
+   "suggested_issues": [
+    "politics"
+   ],
+   "suggested_domains": [
+    "physical",
+    "domestic"
+   ],
+   "claimant": "TW",
+   "new_domains": [
+    "physical",
+    "domestic"
+   ]
+  },
+  {
+   "airtable_id": "recrh3iKILGPgLAHV",
+   "archived_on": "2026-12-01",
+   "actors": "Executive Yuan (Premier Jiang Yi-huah); Ministry of Foreign Affairs",
+   "suggestion_reasoning": "Imposing diplomatic and economic sanctions on another state over a fisheries incident in claimed EEZ waters is an imposition of punishment; coercive. Sanctions were lifted on 8 Aug 2013. Taipei Times mirror (16 May issue, 'yesterday') and MOFA release of 17 May. [confidence: medium]",
+   "date_end": "2013-05-15",
+   "new_dyads": "RP",
+   "excerpt": "The government launched eight retaliatory measures, including a travel alert on\n\n在此一事件中，菲國公務船係侵入我專屬經濟海域攻擊我無武裝的漁船",
+   "fldDaG8ZsjVVmdNQt": "2026-11-20T23:15:56.000Z",
+   "location_name": "Taiwan-Philippines overlapping waters",
+   "run": [
+    "TW-2010-2015"
+   ],
+   "reviewer": "Angelo",
+   "sources": "Sanctions on Philippines beefed up as row escalates — Taipei Times (taiwantt.org.tw mirror) 2013-05-16\nhttps://taiwantt.org.tw/taipeitimes/2013/05/20130516-01.htm\n中華民國外交部請馬尼拉經濟文化辦事處理事主席裴瑞茲返回菲律賓向菲國政府傳達我政府嚴正要求 — Ministry of Foreign Affairs, ROC (Taiwan) 2013-05-17\nhttps://www.mofa.gov.tw/News_Content.aspx?n=96&s=72704",
+   "pull_request": 84,
+   "new_issues": [
+    "fisheries"
+   ],
+   "suggested_type": "coercive",
+   "location_precision": "feature",
+   "fldWsFH4vyPE1xjxg": "2026-12-01T14:56:40.000Z",
+   "new_type": "coercive",
+   "event_id": "ev-6d3714edcb",
+   "run_id": "TW-2010-2015",
+   "note": "Outside disputed SCS waters",
+   "suggested_dyads": [
+    "RP"
+   ],
+   "summary": "Judging President Aquino's apology insufficient, Premier Jiang Yi-huah announced at 6pm on 15 May that the first three and a further eight retaliatory measures (eleven in all) were in force, including a freeze on Filipino worker applications, recall of the ROC representative, a travel alert, and suspension of exchanges, while MOFA called the Philippine vessel's entry into Taiwan's EEZ an illegal use of force.",
+   "dataset_status": "In review",
+   "date_precision": "day",
+   "date_start": "2013-05-15",
+   "presort": "unclear — Eleven sanctions on the Philippines would be a coercive novelty (nothing like it in 2012), but the incident site off the Luzon Strait is likely outside the SCS (D(4)). Settle on location; if in scope, this leads a move with ev-c438679bee and ev-687544455e. [claude-code/opus]",
+   "decision": "reject",
+   "fldxtFtzSLOFoALEB": "✓",
+   "suggested_issues": [
+    "fisheries"
+   ],
+   "suggested_domains": [
+    "diplomatic"
+   ],
+   "claimant": "TW",
+   "new_domains": [
+    "diplomatic"
+   ]
+  },
+  {
+   "airtable_id": "receV1wsfemjaVpdP",
+   "archived_on": "2026-12-01",
+   "actors": "Ministry of Foreign Affairs (spokesman Steve Hsia); Taipei Economic and Cultural Office in Vietnam",
+   "suggestion_reasoning": "A formal protest against another claimant's legislation is a verbal assertion; declarative. The 2 Jan statement is not in the MOFA online archive; CNA on GlobalSecurity (402 to scripts), excerpt read through a web fetch. [confidence: medium]",
+   "date_end": "2013-01-03",
+   "new_dyads": "RV",
+   "excerpt": "Taiwan has voiced strong concern and protest over a new maritime law enacted by Vietnam",
+   "fldDaG8ZsjVVmdNQt": "2026-11-20T23:13:31.000Z",
+   "flags": [
+    "Excerpt not checked",
+    "Source unreachable"
+   ],
+   "location_name": "Paracel and Spratly Islands",
+   "run": [
+    "TW-2010-2015"
+   ],
+   "machine_note": "Source page could not be fetched (HTTP 402); excerpt not checked.\n\n[Excerpt re-check 2026-11-24] Confirmed on https://www.globalsecurity.org/military/library/news/2013/01/mil-130103-cna01.htm.",
+   "reviewer": "Angelo",
+   "sources": "Taiwan protests Vietnam law that claims South China Sea islands — Central News Agency (via GlobalSecurity.org) 2013-01-03\nhttps://www.globalsecurity.org/military/library/news/2013/01/mil-130103-cna01.htm",
+   "pull_request": 84,
+   "new_issues": [
+    "politics",
+    "administrative"
+   ],
+   "suggested_type": "declarative",
+   "location_precision": "unknown",
+   "fldWsFH4vyPE1xjxg": "2026-12-01T14:54:18.000Z",
+   "new_type": "declarative",
+   "event_id": "ev-75ac7d755d",
+   "run_id": "TW-2010-2015",
+   "note": "continuation of ev-b6f5fd32e7 ",
+   "suggested_dyads": [
+    "RV"
+   ],
+   "summary": "The Foreign Ministry issued a statement of strong concern and protest on 2 January over Vietnam's Law of the Sea, in force from 1 January 2013, which claims the Paracel and Spratly islands, instructed its office in Hanoi to convey the position, and its spokesman Steve Hsia restated the protest on 3 January.",
+   "dataset_status": "In review",
+   "date_precision": "day",
+   "date_start": "2013-01-02",
+   "presort": "continuation of ev-b6f5fd32e7 (a candidate, provisional) — Provisional continuation of ev-b6f5fd32e7 (2012 protest at Vietnam's Law of the Sea, undecided): the same protest of the same law as it entered into force. [claude-code/opus]",
+   "decision": "reject",
+   "fldxtFtzSLOFoALEB": "✓",
+   "suggested_issues": [
+    "politics",
+    "administrative"
+   ],
+   "suggested_domains": [
+    "diplomatic"
+   ],
+   "claimant": "TW",
+   "new_domains": [
+    "diplomatic"
+   ]
+  },
+  {
+   "airtable_id": "rectc44SkdQdZLWiO",
+   "archived_on": "2026-12-01",
+   "actors": "Coast Guard Administration (Nansha Command)",
+   "lat": 10.375,
+   "suggestion_reasoning": "A live-fire drill on a disputed feature is a unilateral show of force; demonstrative, routine (semi-annual) but the first with the new heavy weapons fired. CNA on GlobalSecurity (402 to scripts); excerpt read through a web fetch; day not given. [confidence: medium]",
+   "date_end": "2013-04-30",
+   "new_dyads": "RA",
+   "excerpt": "conducted a live-fire drill earlier this month",
+   "fldDaG8ZsjVVmdNQt": "2026-11-20T23:15:56.000Z",
+   "flags": [
+    "Excerpt not checked",
+    "Source unreachable",
+    "Date approximate"
+   ],
+   "location_name": "Taiping Island, Spratly Islands",
+   "run": [
+    "TW-2010-2015"
+   ],
+   "machine_note": "Source page could not be fetched (HTTP 402); excerpt not checked. Source's wording for the place: “Taiping Island (Itu Aba), Spratly Islands”.\n\n[Excerpt re-check 2026-11-24] Confirmed on https://www.globalsecurity.org/wmd/library/news/taiwan/2013/taiwan-130422-cna01.htm.",
+   "reviewer": "Angelo",
+   "sources": "Taiwan holds live-fire drill in Spratlys: official — Central News Agency (via GlobalSecurity.org) 2013-04-22\nhttps://www.globalsecurity.org/wmd/library/news/taiwan/2013/taiwan-130422-cna01.htm",
+   "pull_request": 84,
+   "new_issues": [
+    "military"
+   ],
+   "suggested_type": "demonstrative",
+   "location_precision": "feature",
+   "subregion": "5 Spratly NW",
+   "fldWsFH4vyPE1xjxg": "2026-12-01T14:54:26.000Z",
+   "new_type": "demonstrative",
+   "event_id": "ev-7aea854a45",
+   "run_id": "TW-2010-2015",
+   "new_subregions": [
+    "5 Spratly NW"
+   ],
+   "note": "continuation of ev-2e0be83229 ",
+   "suggested_dyads": [
+    "RA"
+   ],
+   "summary": "Coast Guard personnel on Taiping Island held a live-fire drill in mid-April 2013, using the 40mm anti-aircraft guns and 120mm mortars deployed the previous August, as part of safeguarding sovereignty; CGA Minister Wang Jinn-wang confirmed it to the legislature on 22 April and said such drills are held every six months.",
+   "dataset_status": "In review",
+   "date_precision": "month",
+   "date_start": "2013-04-01",
+   "presort": "continuation of ev-2e0be83229 (a candidate, provisional) — Provisional continuation of ev-2e0be83229 (Sept 2012 drill with the new weapons, undecided): the routine semi-annual live-fire drill with the same weapons. [claude-code/opus]",
+   "decision": "reject",
+   "lon": 114.36667,
+   "fldxtFtzSLOFoALEB": "✓",
+   "suggested_issues": [
+    "military"
+   ],
+   "suggested_domains": [
+    "physical"
+   ],
+   "claimant": "TW",
+   "new_domains": [
+    "physical"
+   ]
+  },
+  {
+   "airtable_id": "recmTV3bB8YrV4Ee0",
+   "archived_on": "2026-12-01",
+   "actors": "Ministry of Foreign Affairs",
+   "lat": 11.05222,
+   "suggestion_reasoning": "A protest against another claimant's construction on an occupied feature is a verbal assertion; declarative. Primary MOFA press release. [confidence: high]",
+   "date_end": "2012-03-31",
+   "new_dyads": "RP",
+   "excerpt": "針對菲律賓將於南沙群島之中業島興建碼頭並宣稱有權在主權範圍內修建設施事",
+   "fldDaG8ZsjVVmdNQt": "2026-11-20T23:12:33.000Z",
+   "location_name": "Thitu Island",
+   "run": [
+    "TW-2010-2015"
+   ],
+   "machine_note": "Source's wording for the place: “Thitu Island (Zhongye Island, Pag-asa)”.",
+   "reviewer": "Angelo",
+   "sources": "中華民國外交部針對菲律賓將於南沙群島之中業島興建碼頭事，嚴正重申我一貫南海主張及立場 — Ministry of Foreign Affairs, ROC (Taiwan) 2012-03-31\nhttps://www.mofa.gov.tw/News_Content.aspx?n=96&s=71687",
+   "pull_request": 84,
+   "new_issues": [
+    "politics"
+   ],
+   "suggested_type": "declarative",
+   "location_precision": "feature",
+   "subregion": "5 Spratly NW",
+   "fldWsFH4vyPE1xjxg": "2026-12-01T14:40:11.000Z",
+   "new_type": "declarative",
+   "event_id": "ev-7f8d618049",
+   "run_id": "TW-2010-2015",
+   "new_subregions": [
+    "5 Spratly NW"
+   ],
+   "note": "continuation of ev-c654b3584b",
+   "suggested_dyads": [
+    "RP"
+   ],
+   "summary": "Responding to Philippine plans to build a wharf on Thitu (Zhongye) Island, the Foreign Ministry reasserted that Thitu is one of the ROC's Spratly Islands and that the ROC does not recognise any other state's claim or occupation.",
+   "dataset_status": "In review",
+   "date_precision": "day",
+   "date_start": "2012-03-31",
+   "presort": "continuation of ev-c654b3584b (a candidate, provisional) — Provisional continuation of ev-c654b3584b (2011 protest to Manila, undecided): the same non-recognition protest of a Philippine act, at Thitu. [claude-code/opus]",
+   "decision": "reject",
+   "lon": 114.28333,
+   "fldxtFtzSLOFoALEB": "✓",
+   "suggested_issues": [
+    "politics"
+   ],
+   "suggested_domains": [
+    "diplomatic"
+   ],
+   "claimant": "TW",
+   "new_domains": [
+    "diplomatic"
+   ]
+  },
+  {
+   "airtable_id": "rec7f83CYXqRdzReG",
+   "archived_on": "2026-12-01",
+   "actors": "Office of the President (President Ma Ying-jeou)",
+   "suggestion_reasoning": "A presidential sovereignty restatement packaged with a peace proposal is a verbal assertion; declarative, mixed with conciliatory content a coder may discount. Primary Presidential Office transcript. [confidence: high]",
+   "date_end": "2015-05-26",
+   "new_dyads": "RA",
+   "excerpt": "But to peacefully resolve disputes in the South China Sea, the ROC government is proposing the South China Sea Peace Initiative.",
+   "fldDaG8ZsjVVmdNQt": "2026-11-20T23:17:17.000Z",
+   "location_name": "South China Sea",
+   "run": [
+    "TW-2010-2015"
+   ],
+   "machine_note": "Sub-regions suggested: 4 Central-East (Macclesfield Bank).",
+   "reviewer": "Angelo",
+   "sources": "President Ma's remarks at opening ceremony of “2015 ILA-ASIL Asia-Pacific Research Forum” — Office of the President, ROC (Taiwan) 2015-05-26\nhttps://english.president.gov.tw/NEWS/4643",
+   "pull_request": 84,
+   "new_issues": [
+    "politics"
+   ],
+   "suggested_type": "declarative",
+   "location_precision": "feature",
+   "subregion": "4 Central-East",
+   "fldWsFH4vyPE1xjxg": "2026-12-01T15:00:37.000Z",
+   "new_type": "declarative",
+   "event_id": "ev-83465fba0d",
+   "run_id": "TW-2010-2015",
+   "new_subregions": [
+    "4 Central-East"
+   ],
+   "note": "continuation of ev-2a461639dd",
+   "suggested_dyads": [
+    "RA"
+   ],
+   "summary": "Opening the ILA-ASIL Asia-Pacific Research Forum in Taipei, President Ma Ying-jeou restated that the Spratly, Paracel, Macclesfield Bank and Pratas islands and their waters are inherent ROC territory and proposed the South China Sea Peace Initiative, asking that the ROC be included in regional mechanisms and that sovereignty disputes be shelved for joint resource development.",
+   "dataset_status": "In review",
+   "date_precision": "day",
+   "date_start": "2015-05-26",
+   "presort": "continuation of ev-2a461639dd (a candidate, provisional) — Provisional continuation of ev-2a461639dd (2014 reassertion, undecided): the same four-group restatement, delivered by the president with a largely conciliatory peace initiative. [claude-code/opus]",
+   "decision": "reject",
+   "fldxtFtzSLOFoALEB": "✓",
+   "suggested_issues": [
+    "politics"
+   ],
+   "suggested_domains": [
+    "diplomatic"
+   ],
+   "claimant": "TW",
+   "new_domains": [
+    "diplomatic"
+   ]
+  },
+  {
+   "airtable_id": "recjOAvZBSSEFkqjn",
+   "archived_on": "2026-12-01",
+   "actors": "National Security Council (Hu Wei-jen); Ministry of the Interior (Lee Hong-yuan); Coast Guard Administration (Wang Jinn-wang)",
+   "lat": 10.375,
+   "suggestion_reasoning": "A visit by the most senior officials of Ma's term with a flag-raising on a second, unoccupied feature is a show of presence; demonstrative, wider in scope (Zhongzhou). CNA on GlobalSecurity (402 to scripts); excerpt read through a web fetch. [confidence: high]",
+   "date_end": "2012-08-31",
+   "new_dyads": "RA",
+   "excerpt": "including National Security Council Secretary-General Hu Wei-chen,",
+   "fldDaG8ZsjVVmdNQt": "2026-11-20T23:13:31.000Z",
+   "flags": [
+    "Excerpt not checked",
+    "Source unreachable"
+   ],
+   "location_name": "Taiping Island and Ban Than Reef, Spratly Islands",
+   "run": [
+    "TW-2010-2015"
+   ],
+   "machine_note": "Source page could not be fetched (HTTP 402); excerpt not checked. Source's wording for the place: “Taiping Island (Itu Aba) and Zhongzhou Reef (Sand Cay), Spratly Islands”.\n\n[Excerpt re-check 2026-11-24] Confirmed on https://www.globalsecurity.org/wmd/library/news/taiwan/2012/taiwan-120831-cna01.htm.",
+   "reviewer": "Angelo",
+   "sources": "Senior Taiwan officials visit Taiping Island to assert sovereignty — Central News Agency (via GlobalSecurity.org) 2012-08-31\nhttps://www.globalsecurity.org/wmd/library/news/taiwan/2012/taiwan-120831-cna01.htm",
+   "pull_request": 84,
+   "new_issues": [
+    "politics",
+    "administrative"
+   ],
+   "suggested_type": "demonstrative",
+   "location_precision": "feature",
+   "subregion": "5 Spratly NW",
+   "fldWsFH4vyPE1xjxg": "2026-12-01T14:51:17.000Z",
+   "new_type": "demonstrative",
+   "event_id": "ev-854e396905",
+   "run_id": "TW-2010-2015",
+   "new_subregions": [
+    "5 Spratly NW"
+   ],
+   "suggested_dyads": [
+    "RA"
+   ],
+   "summary": "National Security Council Secretary-General Hu Wei-jen, Interior Minister Lee Hong-yuan and CGA Minister Wang Jinn-wang visited Taiping Island on the president's behalf and landed on nearby Zhongzhou Reef to raise the ROC flag, the first such flag-raising there in Ma's presidency.",
+   "dataset_status": "In review",
+   "date_precision": "day",
+   "date_start": "2012-08-31",
+   "presort": "new move (scope) — Senior officials landing on Zhongzhou Reef to raise the flag extends presence beyond Taiping. The 2011 record has no official visit and nothing at Zhongzhou; the last flag-raising there was 2003 (ev-e479824bd4), so it is new again. (group TW2012-visits) [claude-code/opus]",
+   "decision": "new_move",
+   "new_criterion": "scope",
+   "lon": 114.36667,
+   "fldxtFtzSLOFoALEB": "✓",
+   "suggested_issues": [
+    "politics",
+    "administrative"
+   ],
+   "suggested_domains": [
+    "physical"
+   ],
+   "claimant": "TW",
+   "new_domains": [
+    "physical"
+   ]
+  },
+  {
+   "airtable_id": "recVTsaX31ZNMULXM",
+   "archived_on": "2026-12-01",
+   "actors": "Ministry of Foreign Affairs",
+   "lat": 9.65,
+   "suggestion_reasoning": "A protest against another claimant's naval activity at a specific feature is a verbal assertion; declarative. Primary MOFA press release. [confidence: high]",
+   "date_end": "2013-05-25",
+   "new_dyads": "RP",
+   "excerpt": "中華民國外交部關切並抗議菲律賓邇來派遣軍艦前往我南沙群島仁愛暗沙的非法作為",
+   "fldDaG8ZsjVVmdNQt": "2026-11-20T23:15:56.000Z",
+   "location_name": "Second Thomas Shoal, Spratly Islands",
+   "run": [
+    "TW-2010-2015"
+   ],
+   "machine_note": "Source's wording for the place: “Second Thomas Shoal (Ren'ai Shoal), Spratly Islands”.",
+   "reviewer": "Angelo",
+   "sources": "中華民國外交部關切並抗議菲律賓邇來派遣軍艦前往我南沙群島仁愛暗沙的非法作為，並重申嚴正立場 — Ministry of Foreign Affairs, ROC (Taiwan) 2013-05-25\nhttps://www.mofa.gov.tw/News_Content.aspx?n=96&s=70692",
+   "pull_request": 84,
+   "new_issues": [
+    "military",
+    "politics"
+   ],
+   "suggested_type": "declarative",
+   "location_precision": "feature",
+   "subregion": "6 Spratly NE",
+   "fldWsFH4vyPE1xjxg": "2026-12-01T14:58:20.000Z",
+   "new_type": "declarative",
+   "event_id": "ev-857caefe60",
+   "run_id": "TW-2010-2015",
+   "new_subregions": [
+    "6 Spratly NE"
+   ],
+   "note": "continuation of ev-7f8d618049",
+   "suggested_dyads": [
+    "RP"
+   ],
+   "summary": "The Foreign Ministry expressed concern and protested the Philippines' recent dispatch of naval vessels to Second Thomas Shoal (Ren'ai Shoal), declaring any claim or occupation of the feature illegal and unrecognised.",
+   "dataset_status": "In review",
+   "date_precision": "day",
+   "date_start": "2013-05-25",
+   "presort": "continuation of ev-7f8d618049 (a candidate, provisional) — Provisional continuation of ev-7f8d618049 (2012 protest of a Philippine act at Thitu, undecided): the same non-recognition protest, at Second Thomas Shoal. [claude-code/opus]",
+   "decision": "reject",
+   "lon": 115.85,
+   "fldxtFtzSLOFoALEB": "✓",
+   "suggested_issues": [
+    "military",
+    "politics"
+   ],
+   "suggested_domains": [
+    "diplomatic"
+   ],
+   "claimant": "TW",
+   "new_domains": [
+    "diplomatic"
+   ]
+  },
+  {
+   "airtable_id": "recMrPZ4QW55moIMh",
+   "archived_on": "2026-12-01",
+   "actors": "Ministry of Foreign Affairs",
+   "lat": 16,
+   "suggestion_reasoning": "A formal sovereignty statement with non-recognition of rival claims is a verbal assertion; declarative. MOFA's 7 Jun 2011 release counts it as the first of four such statements since July 2010, the start of a run. Primary MOFA press release. [confidence: high]",
+   "date_end": "2010-07-29",
+   "new_dyads": "RA",
+   "excerpt": "任何國家無論以任何理由或方式予以主張或佔據，中華民國政府一概不予承認。",
+   "fldDaG8ZsjVVmdNQt": "2026-11-20T23:09:55.000Z",
+   "location_name": "South China Sea (Spratly, Paracel, Macclesfield Bank, Pratas)",
+   "run": [
+    "TW-2010-2015"
+   ],
+   "reviewer": "Angelo",
+   "sources": "中華民國外交部重申南海議題立場 — Ministry of Foreign Affairs, ROC (Taiwan) 2010-07-29\nhttps://www.mofa.gov.tw/News_Content.aspx?n=96&s=72053",
+   "pull_request": 84,
+   "new_issues": [
+    "politics"
+   ],
+   "suggested_type": "declarative",
+   "location_precision": "feature",
+   "subregion": "4 Central-East",
+   "fldWsFH4vyPE1xjxg": "2026-12-01T14:34:17.000Z",
+   "new_type": "declarative",
+   "event_id": "ev-8e3fb7bfff",
+   "run_id": "TW-2010-2015",
+   "new_subregions": [
+    "4 Central-East"
+   ],
+   "note": "continuation of ev-a0fbce106d ",
+   "suggested_dyads": [
+    "RA"
+   ],
+   "summary": "After US Secretary of State Clinton's remarks on the South China Sea at the ASEAN Regional Forum in Hanoi, the Foreign Ministry issued a statement reasserting ROC sovereignty over the Spratly, Paracel, Macclesfield Bank and Pratas islands and their waters, refusing to recognise any other state's claim or occupation, and calling on neighbouring states to avoid unilateral measures.",
+   "dataset_status": "In review",
+   "date_precision": "day",
+   "date_start": "2010-07-29",
+   "presort": "continuation of ev-a0fbce106d (a candidate, provisional) — Provisional continuation of ev-a0fbce106d (2009 MOFA reassertion with non-recognition, undecided TW-2000s candidate): the same press-release method, now prompted by Clinton's ARF remarks. [claude-code/opus]",
+   "decision": "reject",
+   "lon": 114.5,
+   "fldxtFtzSLOFoALEB": "✓",
+   "suggested_issues": [
+    "politics"
+   ],
+   "suggested_domains": [
+    "diplomatic"
+   ],
+   "claimant": "TW",
+   "new_domains": [
+    "diplomatic"
+   ]
+  },
+  {
+   "airtable_id": "recvLGwCBUVbtkvmC",
+   "archived_on": "2026-12-01",
+   "actors": "Ministry of Foreign Affairs",
+   "lat": 10.375,
+   "suggestion_reasoning": "A rebuttal defending a military deployment against another claimant's protest is a verbal assertion; declarative. Primary MOFA press release. [confidence: high]",
+   "date_end": "2012-08-10",
+   "new_dyads": "RV",
+   "excerpt": "我國在該島上進行之相關活動及措施，均屬合法作為，不致引起區域情勢緊張。",
+   "fldDaG8ZsjVVmdNQt": "2026-11-20T23:12:33.000Z",
+   "location_name": "Taiping Island, Spratly Islands",
+   "run": [
+    "TW-2010-2015"
+   ],
+   "machine_note": "Source's wording for the place: “Taiping Island (Itu Aba), Spratly Islands”.",
+   "reviewer": "Angelo",
+   "sources": "針對外界報導，越南頃再指稱我國加強太平島軍事部署係侵犯越南主權，致區域局勢緊張，要求我停止該等活動事，外交部再次嚴正重申太平島屬中華民國固有領土，主權不容置疑 — Ministry of Foreign Affairs, ROC (Taiwan) 2012-08-10\nhttps://www.mofa.gov.tw/News_Content.aspx?n=96&s=70570",
+   "pull_request": 84,
+   "new_issues": [
+    "politics",
+    "military"
+   ],
+   "suggested_type": "declarative",
+   "location_precision": "feature",
+   "subregion": "5 Spratly NW",
+   "fldWsFH4vyPE1xjxg": "2026-12-01T14:46:59.000Z",
+   "new_type": "declarative",
+   "event_id": "ev-955a59ae22",
+   "run_id": "TW-2010-2015",
+   "new_subregions": [
+    "5 Spratly NW"
+   ],
+   "suggested_dyads": [
+    "RV"
+   ],
+   "summary": "After Vietnam said the ROC's strengthened military deployment on Taiping violated Vietnamese sovereignty and demanded it stop, the Foreign Ministry reasserted sovereignty and declared the ROC's activities on the island lawful.",
+   "dataset_status": "In review",
+   "date_precision": "day",
+   "date_start": "2012-08-10",
+   "merge_into_candidate": "ev-98e9928fc9",
+   "presort": "same move as ev-98e9928fc9 — MOFA's defence of the strengthened deployment against Vietnam's protest goes with the weapons move ev-98e9928fc9. (group TW2012-weapons) [claude-code/opus]",
+   "decision": "merge",
+   "lon": 114.36667,
+   "fldxtFtzSLOFoALEB": "✓",
+   "suggested_issues": [
+    "politics",
+    "military"
+   ],
+   "suggested_domains": [
+    "diplomatic"
+   ],
+   "claimant": "TW",
+   "new_domains": [
+    "diplomatic"
+   ]
+  },
+  {
+   "airtable_id": "recckCoXUXEW5XPWI",
+   "archived_on": "2026-12-01",
+   "actors": "Ministry of Foreign Affairs",
+   "lat": 10.375,
+   "suggestion_reasoning": "A rebuttal of another claimant's protest is a verbal assertion; declarative. Primary MOFA press release. [confidence: high]",
+   "date_end": "2012-05-10",
+   "new_dyads": "RV",
+   "excerpt": "中華民國外交部嚴正重申太平島屬中華民國固有領土，主權不容置疑",
+   "fldDaG8ZsjVVmdNQt": "2026-11-20T23:12:33.000Z",
+   "location_name": "Taiping Island, Spratly Islands",
+   "run": [
+    "TW-2010-2015"
+   ],
+   "machine_note": "Source's wording for the place: “Taiping Island (Itu Aba), Spratly Islands”.",
+   "reviewer": "Angelo",
+   "sources": "針對越南外交部指稱我國官員訪問太平島係侵犯越南主權事，中華民國外交部嚴正重申太平島屬中華民國固有領土，主權不容置疑 — Ministry of Foreign Affairs, ROC (Taiwan) 2012-05-10\nhttps://www.mofa.gov.tw/News_Content.aspx?n=96&s=73363",
+   "pull_request": 84,
+   "new_issues": [
+    "politics"
+   ],
+   "suggested_type": "declarative",
+   "location_precision": "feature",
+   "subregion": "5 Spratly NW",
+   "fldWsFH4vyPE1xjxg": "2026-12-01T14:41:43.000Z",
+   "new_type": "declarative",
+   "event_id": "ev-982261d4f9",
+   "run_id": "TW-2010-2015",
+   "new_subregions": [
+    "5 Spratly NW"
+   ],
+   "suggested_dyads": [
+    "RV"
+   ],
+   "summary": "After Vietnam's foreign ministry said the visit of ROC officials to Taiping Island violated Vietnamese sovereignty, the Foreign Ministry declared Taiping inherent ROC territory, called Vietnam's statement contrary to fact and restated its sovereignty over the four island groups.",
+   "dataset_status": "In review",
+   "date_precision": "day",
+   "date_start": "2012-05-10",
+   "merge_into_candidate": "ev-854e396905",
+   "presort": "same move as ev-854e396905 — MOFA's rebuttal of Vietnam's protest of the April Taiping visit (ev-6d00c3c9a7) goes with that visit's move. Alone it would be a continuation of ev-4865771a27. (group TW2012-visits) [claude-code/opus]",
+   "decision": "merge",
+   "lon": 114.36667,
+   "fldxtFtzSLOFoALEB": "✓",
+   "suggested_issues": [
+    "politics"
+   ],
+   "suggested_domains": [
+    "diplomatic"
+   ],
+   "claimant": "TW",
+   "new_domains": [
+    "diplomatic"
+   ]
+  },
+  {
+   "airtable_id": "rec51ztPwpdpWq5m4",
+   "archived_on": "2026-12-01",
+   "actors": "Ministry of National Defense; Coast Guard Administration",
+   "lat": 10.375,
+   "suggestion_reasoning": "Upgrading weapons on a disputed outpost is a unilateral military build-up without confrontation; demonstrative, new in kind (heavier weapons than the CGA had held). Vietnam protested in early August (see MOFA 10 Aug). CNA on GlobalSecurity (402 to scripts); excerpt read through a web fetch. [confidence: medium]",
+   "date_end": "2012-07-24",
+   "new_dyads": "RA",
+   "excerpt": "is standing ready to deploy mortars and anti-aircraft guns on Taiping Island",
+   "fldDaG8ZsjVVmdNQt": "2026-11-20T23:12:33.000Z",
+   "flags": [
+    "Excerpt not checked",
+    "Source unreachable"
+   ],
+   "location_name": "Taiping Island, Spratly Islands",
+   "run": [
+    "TW-2010-2015"
+   ],
+   "machine_note": "Source page could not be fetched (HTTP 402); excerpt not checked. Source's wording for the place: “Taiping Island (Itu Aba), Spratly Islands”.\n\n[Excerpt re-check 2026-11-24] Confirmed on https://focustaiwan.tw/politics/201207240042.",
+   "reviewer": "Angelo",
+   "sources": "Taiwan reinforces military deployment in South China Sea — Central News Agency (via GlobalSecurity.org) 2012-07-24\nhttps://www.globalsecurity.org/wmd/library/news/taiwan/2012/taiwan-120724-cna01.htm\n\nFurther sources added manually: \n\nhttps://www.taipeitimes.com/News/taiwan/archives/2012/08/21/2003540824\nhttps://www.chinatimes.com/realtimenews/20130422004511-260407?chdtv",
+   "pull_request": 84,
+   "new_issues": [
+    "military"
+   ],
+   "suggested_type": "demonstrative",
+   "location_precision": "feature",
+   "subregion": "5 Spratly NW",
+   "fldWsFH4vyPE1xjxg": "2026-12-01T14:45:33.000Z",
+   "new_type": "demonstrative",
+   "event_id": "ev-98e9928fc9",
+   "run_id": "TW-2010-2015",
+   "new_subregions": [
+    "5 Spratly NW"
+   ],
+   "note": "The weapons were shipped, so not just a statement. Merge any further event that mentions this shipment into this event",
+   "suggested_dyads": [
+    "RA"
+   ],
+   "summary": "The Ministry of National Defense announced it was ready to deploy 120mm mortars and 40mm anti-aircraft guns to Taiping Island to strengthen the coast guard garrison; the weapons were shipped in August 2012.",
+   "dataset_status": "In review",
+   "date_precision": "day",
+   "date_start": "2012-07-24",
+   "presort": "new move (novelty) — Deploying 120mm mortars and 40mm AA guns to Taiping is heavier armament than the garrison had held; against the 2011 marine rotation (ev-0f2946457c), this is a new capability rather than more of the same. (group TW2012-weapons) [claude-code/opus]",
+   "decision": "new_move",
+   "new_criterion": "novelty",
+   "lon": 114.36667,
+   "fldxtFtzSLOFoALEB": "✓",
+   "suggested_issues": [
+    "military"
+   ],
+   "suggested_domains": [
+    "physical"
+   ],
+   "claimant": "TW",
+   "new_domains": [
+    "physical"
+   ]
+  },
+  {
+   "airtable_id": "recSvaeEs0TtwicbD",
+   "archived_on": "2026-12-01",
+   "actors": "Ministry of Economic Affairs (Bureau of Mines, Bureau of Energy); CPC Corp, Taiwan",
+   "lat": 10.375,
+   "suggestion_reasoning": "An official announcement of planned state resource exploration in disputed waters is a verbal assertion of resource rights; declarative (the survey itself is the Oct 2013 event). Reported by the Taipei Times on 28 Dec and AFP on 29 Dec ('yesterday'); the announcement's exact day is not stated, so month precision. AFP via The Peninsula, read through a web fetch. [confidence: medium]",
+   "date_end": "2012-12-31",
+   "new_dyads": "RA",
+   "excerpt": "Taiwan plans to start exploring for oil and gas in the South China Sea from next year,\n\nTaiwan will launch oil exploration efforts in waters off Itu Aba Island",
+   "fldDaG8ZsjVVmdNQt": "2026-11-20T23:13:31.000Z",
+   "flags": [
+    "Date approximate"
+   ],
+   "location_name": "Waters around Taiping Island",
+   "run": [
+    "TW-2010-2015"
+   ],
+   "machine_note": "Source's wording for the place: “Waters around Taiping Island (Itu Aba)”.",
+   "reviewer": "Angelo",
+   "sources": "Taiwan plans oil, gas exploration in South China Sea — The Peninsula (AFP) 2012-12-29\nhttps://thepeninsulaqatar.com/article/29/12/2012/taiwan-plans-oil-gas-exploration-in-south-china-sea\nOil exploration planned off Itu Aba — Taipei Times 2012-12-28\nhttps://www.taipeitimes.com/News/front/archives/2012/12/28/2003551168",
+   "pull_request": 84,
+   "new_issues": [
+    "energy"
+   ],
+   "suggested_type": "declarative",
+   "location_precision": "feature",
+   "subregion": "5 Spratly NW",
+   "fldWsFH4vyPE1xjxg": "2026-12-01T14:51:49.000Z",
+   "new_type": "declarative",
+   "event_id": "ev-99ce375ffd",
+   "run_id": "TW-2010-2015",
+   "new_subregions": [
+    "5 Spratly NW"
+   ],
+   "note": "On the one hand, an announcement is a declarative move; on the other hand, nothing has happened yet. Decided to reject and accept the move if it materialises in 2013 forward",
+   "suggested_dyads": [
+    "RA"
+   ],
+   "summary": "Officials of the Ministry of Economic Affairs said the Bureau of Mines and state-run CPC Corp would begin exploring for oil and gas in the sea around Taiping Island in 2013, with a monthly budget of NT$17 million.",
+   "dataset_status": "In review",
+   "date_precision": "month",
+   "date_start": "2012-12-01",
+   "presort": "new move (novelty) — The first official announcement of state oil and gas exploration around Taiping is a new energy-rights method, with nothing comparable in 2011. It is only a plan, carried out in Oct 2013 (ev-6a967f69cc), so a coder may reject it and code the survey instead. [claude-code/opus]",
+   "decision": "new_move",
+   "new_criterion": "novelty",
+   "lon": 114.36667,
+   "fldxtFtzSLOFoALEB": "✓",
+   "suggested_issues": [
+    "energy"
+   ],
+   "suggested_domains": [
+    "domestic"
+   ],
+   "claimant": "TW",
+   "new_domains": [
+    "domestic"
+   ]
+  },
+  {
+   "airtable_id": "recAgjDIVKacNs6Wy",
+   "archived_on": "2026-12-01",
+   "actors": "Ministry of the Interior (Minister Chen Wei-zen); Coast Guard Administration (Minister Wang Chung-yi)",
+   "lat": 10.375,
+   "suggestion_reasoning": "A ministerial visit opening new port and navigation infrastructure on a disputed feature is unilateral construction and administration; demonstrative. CNA via eyeontaiwan.com (curl-readable); Ma's 28 Jan 2016 remarks give the wharf dimensions. [confidence: high]",
+   "date_end": "2015-12-12",
+   "new_dyads": "RA",
+   "excerpt": "Saturday over the opening of a renovated wharf and a newly constructed lighthouse on Taiping Island",
+   "fldDaG8ZsjVVmdNQt": "2026-11-20T23:17:17.000Z",
+   "location_name": "Taiping Island, Spratly Islands",
+   "run": [
+    "TW-2010-2015"
+   ],
+   "machine_note": "Source's wording for the place: “Taiping Island (Itu Aba), Spratly Islands”.",
+   "reviewer": "Angelo",
+   "sources": "Wharf, lighthouse on Taiping Island inaugurated — Eye On Taiwan (CNA) 2015-12-12\nhttps://www.eyeontaiwan.com/wharf-lighthouse-on-taiping-island-inaugurated",
+   "pull_request": 84,
+   "new_issues": [
+    "administrative",
+    "military"
+   ],
+   "suggested_type": "demonstrative",
+   "location_precision": "feature",
+   "subregion": "5 Spratly NW",
+   "fldWsFH4vyPE1xjxg": "2026-12-01T15:01:29.000Z",
+   "new_type": "demonstrative",
+   "event_id": "ev-a72d90aae9",
+   "run_id": "TW-2010-2015",
+   "new_subregions": [
+    "5 Spratly NW"
+   ],
+   "note": "continuation of ev-0679358160 ",
+   "suggested_dyads": [
+    "RA"
+   ],
+   "summary": "Interior Minister Chen Wei-zen and CGA Minister Wang Chung-yi flew to Taiping Island and presided over the opening of the rebuilt wharf (318m, able to take 3,000-tonne ships) and a new lighthouse on the 69th anniversary of the island's recovery from Japan.",
+   "dataset_status": "In review",
+   "date_precision": "day",
+   "date_start": "2015-12-12",
+   "presort": "continuation of ev-0679358160 (a candidate, provisional) — Provisional continuation of ev-0679358160 (2013 start of the wharf works, undecided): the ministerial opening completes that project. A coder may count the new lighthouse, or the 3,000-tonne berth coming into use, as a novelty. [claude-code/opus]",
+   "decision": "reject",
+   "lon": 114.36667,
+   "fldxtFtzSLOFoALEB": "✓",
+   "suggested_issues": [
+    "administrative",
+    "military"
+   ],
+   "suggested_domains": [
+    "physical",
+    "domestic"
+   ],
+   "claimant": "TW",
+   "new_domains": [
+    "physical",
+    "domestic"
+   ]
+  },
+  {
+   "airtable_id": "recKDWbo6xZa49oLu",
+   "archived_on": "2026-12-01",
+   "actors": "ROC Navy (friendship fleet)",
+   "lat": 10.375,
+   "suggestion_reasoning": "A naval port call at a disputed feature is a show of presence; demonstrative, low salience. Date is 'Wednesday' in a Taipei Times report of Monday 2 May 2011, i.e. 27 April. Taipei Times mirror (taiwantt.org.tw). [confidence: medium]",
+   "date_end": "2011-04-27",
+   "new_dyads": "RA",
+   "excerpt": "Also yesterday, the ministry said the navy’s friendship fleet, which is on its",
+   "fldDaG8ZsjVVmdNQt": "2026-11-20T23:09:55.000Z",
+   "location_name": "Taiping Island, Spratly Islands",
+   "run": [
+    "TW-2010-2015"
+   ],
+   "machine_note": "Source's wording for the place: “Taiping Island (Itu Aba), Spratly Islands”.",
+   "reviewer": "Angelo",
+   "sources": "CGA rejects Taiping plan: report — Taipei Times (taiwantt.org.tw mirror) 2011-05-02\nhttps://taiwantt.org.tw/taipeitimes/2011/05/20110502-04.htm",
+   "pull_request": 84,
+   "new_issues": [
+    "military"
+   ],
+   "suggested_type": "demonstrative",
+   "location_precision": "feature",
+   "subregion": "5 Spratly NW",
+   "fldWsFH4vyPE1xjxg": "2026-12-01T14:36:01.000Z",
+   "new_type": "demonstrative",
+   "event_id": "ev-a9d197499b",
+   "run_id": "TW-2010-2015",
+   "new_subregions": [
+    "5 Spratly NW"
+   ],
+   "note": "Routine yearly visit: continuation of previous events",
+   "suggested_dyads": [
+    "RA"
+   ],
+   "summary": "The navy's annual midshipmen 'friendship fleet' stopped at Taiping Island while sailing to the South China Sea, and fleet officers disembarked to meet the Coast Guard garrison, a move local media read as highlighting ROC sovereignty.",
+   "dataset_status": "In review",
+   "date_precision": "day",
+   "date_start": "2011-04-27",
+   "presort": "unclear — The annual midshipmen fleet's call at Taiping is a routine yearly voyage, but there is no 2010 candidate for it. Settle by whether the 2010 fleet called at Taiping (then continuation, likely reject); it falls on the same day as the marines' return (ev-0f2946457c). [claude-code/opus]",
+   "decision": "reject",
+   "lon": 114.36667,
+   "fldxtFtzSLOFoALEB": "✓",
+   "suggested_issues": [
+    "military"
+   ],
+   "suggested_domains": [
+    "physical"
+   ],
+   "claimant": "TW",
+   "new_domains": [
+    "physical"
+   ]
+  },
+  {
+   "airtable_id": "recXql5EPjVDPsSVn",
+   "archived_on": "2026-12-01",
+   "actors": "Ministry of Foreign Affairs",
+   "lat": 11.3333,
+   "suggestion_reasoning": "A statement naming a specific feature against two rival claimants is a verbal assertion; declarative, new in naming Reed Bank. Primary MOFA press release. [confidence: high]",
+   "date_end": "2011-05-24",
+   "new_dyads": "RV RP",
+   "excerpt": "查禮樂灘（Reed Bank）為南沙群島島礁之一",
+   "fldDaG8ZsjVVmdNQt": "2026-11-20T23:09:55.000Z",
+   "location_name": "Reed Bank; Paracel and Spratly Islands",
+   "run": [
+    "TW-2010-2015"
+   ],
+   "reviewer": "Angelo",
+   "sources": "外交部重申中華民國對南沙群島、西沙群島、中沙群島、東沙群島及其周遭水域擁有主權，並呼籲各方協商對話、和平解決南海爭端。 — Ministry of Foreign Affairs, ROC (Taiwan) 2011-05-24\nhttps://www.mofa.gov.tw/News_Content.aspx?n=96&s=68691",
+   "pull_request": 84,
+   "new_issues": [
+    "politics",
+    "energy"
+   ],
+   "suggested_type": "declarative",
+   "location_precision": "feature",
+   "subregion": "6 Spratly NE",
+   "fldWsFH4vyPE1xjxg": "2026-12-01T14:37:28.000Z",
+   "new_type": "declarative",
+   "event_id": "ev-ad09884963",
+   "run_id": "TW-2010-2015",
+   "new_subregions": [
+    "6 Spratly NE"
+   ],
+   "note": "continuation of ev-8e3fb7bfff",
+   "suggested_dyads": [
+    "RV",
+    "RP"
+   ],
+   "summary": "After Vietnam's foreign ministry (19 May) called the Paracels and Spratlys Vietnamese and the Philippine presidential palace (23 May) said Reed Bank belonged to Palawan, the Foreign Ministry declared Reed Bank part of the ROC's Spratly Islands and reasserted sovereignty over the four island groups.",
+   "dataset_status": "In review",
+   "date_precision": "day",
+   "date_start": "2011-05-24",
+   "presort": "continuation of ev-8e3fb7bfff (a candidate, provisional) — Provisional continuation of ev-8e3fb7bfff: the same statement method. Naming Reed Bank answers a new rival claim rather than changing the method, though a coder might read the feature-specific claim as new. [claude-code/opus]",
+   "decision": "reject",
+   "lon": 116.833,
+   "fldxtFtzSLOFoALEB": "✓",
+   "suggested_issues": [
+    "politics",
+    "energy"
+   ],
+   "suggested_domains": [
+    "diplomatic"
+   ],
+   "claimant": "TW",
+   "new_domains": [
+    "diplomatic"
+   ]
+  },
+  {
+   "airtable_id": "reccEMsdudSNmMAwV",
+   "archived_on": "2026-12-01",
+   "actors": "Ministry of Foreign Affairs",
+   "suggestion_reasoning": "A protest statement against other claimants' legislation and administrative acts is a verbal assertion; declarative. The release does not name the states; the link to Vietnam's law and Sansha is context. Primary MOFA press release. [confidence: high]",
+   "date_end": "2012-06-22",
+   "new_dyads": "RV RC",
+   "excerpt": "近來南海周邊國家就南海諸島礁及其鄰近水域採取不當舉措，中華民國外交部表達嚴正關切與抗議",
+   "fldDaG8ZsjVVmdNQt": "2026-11-20T23:12:33.000Z",
+   "location_name": "Pratas, Spratly, Macclesfield Bank and Paracel Islands",
+   "run": [
+    "TW-2010-2015"
+   ],
+   "machine_note": "Sub-regions suggested: 4 Central-East (Macclesfield Bank).",
+   "reviewer": "Angelo",
+   "sources": "外交部重申中華民國對東沙、南沙、中沙及西沙群島及其周遭水域擁有主權 — Ministry of Foreign Affairs, ROC (Taiwan) 2012-06-22\nhttps://www.mofa.gov.tw/News_Content.aspx?n=96&s=73030",
+   "pull_request": 84,
+   "new_issues": [
+    "politics",
+    "administrative"
+   ],
+   "suggested_type": "declarative",
+   "location_precision": "unknown",
+   "subregion": "4 Central-East",
+   "fldWsFH4vyPE1xjxg": "2026-12-01T14:42:14.000Z",
+   "new_type": "declarative",
+   "event_id": "ev-b6f5fd32e7",
+   "run_id": "TW-2010-2015",
+   "new_subregions": [
+    "4 Central-East"
+   ],
+   "note": "continuation of ev-4865771a27",
+   "suggested_dyads": [
+    "RV",
+    "RC"
+   ],
+   "summary": "After Vietnam's National Assembly passed its Law of the Sea (21 June) and China announced Sansha City, the Foreign Ministry expressed serious concern and protest at 'improper measures' by South China Sea neighbours and reasserted ROC sovereignty over the four island groups.",
+   "dataset_status": "In review",
+   "date_precision": "day",
+   "date_start": "2012-06-22",
+   "presort": "continuation of ev-4865771a27 (a candidate, provisional) — Provisional continuation of ev-4865771a27 (2011 rebuttal of Vietnam's UN note, undecided): the same protest at rival legislation, now Vietnam's Law of the Sea and Sansha. [claude-code/opus]",
+   "decision": "reject",
+   "fldxtFtzSLOFoALEB": "✓",
+   "suggested_issues": [
+    "politics",
+    "administrative"
+   ],
+   "suggested_domains": [
+    "diplomatic"
+   ],
+   "claimant": "TW",
+   "new_domains": [
+    "diplomatic"
+   ]
+  },
+  {
+   "airtable_id": "recvLsFU7HTRWCV3F",
+   "archived_on": "2026-12-01",
+   "actors": "Ministry of Foreign Affairs (Minister David Lin, Vice Minister Shih Ding); ROC representative in Manila",
+   "suggestion_reasoning": "A formal protest over an incident in claimed overlapping EEZ waters is a verbal assertion; declarative. The site lies off the Luzon Strait rather than inside the South China Sea proper; included because MOFA ties the dispute to the Taiwan-Philippine overlapping waters (see Gaps). Primary MOFA press releases (9 and 10 May). [confidence: medium]",
+   "date_end": "2013-05-10",
+   "new_dyads": "RP",
+   "excerpt": "中華民國政府對於菲律賓公務船在我鵝鑄鼻東南方164海浬附近水域槍擊我國籍漁船「廣大興28號」\n\n以解決兩國漁民在臺菲重疊海域長以來的漁務纠紛",
+   "fldDaG8ZsjVVmdNQt": "2026-11-20T23:15:56.000Z",
+   "location_name": "164 nm south-east of Eluanbi (Taiwan-Philippines overlapping waters, near the Balintang Channel)",
+   "run": [
+    "TW-2010-2015"
+   ],
+   "reviewer": "Angelo",
+   "sources": "外交部強烈抗議及謴責菲律賓公務船槍擊我漁船 — Ministry of Foreign Affairs, ROC (Taiwan) 2013-05-09\nhttps://www.mofa.gov.tw/News_Content.aspx?n=96&s=68593\n外交部部長林永樂召開記者會表達對菲律賓公務船槍擊我國籍漁船事件之強烈抗議與謴責 — Ministry of Foreign Affairs, ROC (Taiwan) 2013-05-10\nhttps://www.mofa.gov.tw/News_Content.aspx?n=96&s=68961",
+   "pull_request": 84,
+   "new_issues": [
+    "fisheries"
+   ],
+   "suggested_type": "declarative",
+   "location_precision": "feature",
+   "fldWsFH4vyPE1xjxg": "2026-12-01T14:55:53.000Z",
+   "new_type": "declarative",
+   "event_id": "ev-c438679bee",
+   "run_id": "TW-2010-2015",
+   "note": "Outside disputed SCS waters",
+   "suggested_dyads": [
+    "RP"
+   ],
+   "summary": "After a Philippine Bureau of Fisheries vessel shot dead fisherman Hung Shih-cheng on the Guang Da Xing No. 28 on 9 May, the ROC envoy in Manila protested that night and on 10 May Vice Foreign Minister Shih Ding summoned the Philippine representative, demanding an apology, punishment and compensation and proposing a fisheries agreement for the overlapping waters; Foreign Minister David Lin protested publicly the same day.",
+   "dataset_status": "In review",
+   "date_precision": "day",
+   "date_start": "2013-05-09",
+   "presort": "unclear — The shooting site, 164 nm SE of Eluanbi near the Balintang Channel, is likely outside the South China Sea (coding guide D(4)), which settles it as a reject. If the coder holds the overlapping waters in scope, it goes with the sanctions ev-6d3714edcb as one coercive move. [claude-code/opus]",
+   "decision": "reject",
+   "fldxtFtzSLOFoALEB": "✓",
+   "suggested_issues": [
+    "fisheries"
+   ],
+   "suggested_domains": [
+    "diplomatic"
+   ],
+   "claimant": "TW",
+   "new_domains": [
+    "diplomatic"
+   ]
+  },
+  {
+   "airtable_id": "reciCpa6H30tBQmAn",
+   "archived_on": "2026-12-01",
+   "actors": "Ministry of Foreign Affairs (Vice Minister Shen Ssu-tsun)",
+   "suggestion_reasoning": "Summoning another claimant's envoys to protest is a formal diplomatic protest; declarative. Primary MOFA press release. [confidence: high]",
+   "date_end": "2011-04-18",
+   "new_dyads": "RP",
+   "excerpt": "並表示對任何侵犯我主權的作法均嚴正表達抗議",
+   "fldDaG8ZsjVVmdNQt": "2026-11-20T23:09:55.000Z",
+   "location_name": "South China Sea",
+   "run": [
+    "TW-2010-2015"
+   ],
+   "reviewer": "Angelo",
+   "sources": "外交部常務次長沈斯淳就南海問題約晤「馬尼拉經濟文化辦事處」主席培瑞茲及菲國駐華代表白熙禮 — Ministry of Foreign Affairs, ROC (Taiwan) 2011-04-18\nhttps://www.mofa.gov.tw/News_Content.aspx?n=96&s=68518",
+   "pull_request": 84,
+   "new_issues": [
+    "politics"
+   ],
+   "suggested_type": "declarative",
+   "location_precision": "feature",
+   "fldWsFH4vyPE1xjxg": "2026-12-01T14:35:11.000Z",
+   "new_type": "declarative",
+   "event_id": "ev-c654b3584b",
+   "run_id": "TW-2010-2015",
+   "note": "continuation of ev-8e3fb7bfff ",
+   "suggested_dyads": [
+    "RP"
+   ],
+   "summary": "Vice Foreign Minister Shen Ssu-tsun summoned MECO chairman Amadeo Perez and Philippine representative Antonio Basilio, restated the ROC's South China Sea position, protested any act infringing ROC sovereignty, handed over a document asserting sovereignty over the four island groups and urged Manila not to take unilateral measures.",
+   "dataset_status": "In review",
+   "date_precision": "day",
+   "date_start": "2011-04-18",
+   "presort": "continuation of ev-8e3fb7bfff (a candidate, provisional) — Provisional continuation of ev-8e3fb7bfff: summoning the Philippine envoys is a firmer form of the same declarative protest. Summonses were used in 2009 (ev-4bd978830b) but not in 2010, so a coder may treat it as new again. [claude-code/opus]",
+   "decision": "reject",
+   "fldxtFtzSLOFoALEB": "✓",
+   "suggested_issues": [
+    "politics"
+   ],
+   "suggested_domains": [
+    "diplomatic"
+   ],
+   "claimant": "TW",
+   "new_domains": [
+    "diplomatic"
+   ]
+  },
+  {
+   "airtable_id": "recJNhQsNz9B1qvRu",
+   "archived_on": "2026-12-01",
+   "actors": "Ministry of Foreign Affairs",
+   "lat": 11.3333,
+   "suggestion_reasoning": "A statement declaring another claimant's resource licensing illegal is a verbal assertion; declarative, energy issue. Primary MOFA press release. [confidence: high]",
+   "date_end": "2012-03-12",
+   "new_dyads": "RP",
+   "excerpt": "菲律賓邇來持續在我固有領土及水域中探勘及開發油氣，係屬違法無效",
+   "fldDaG8ZsjVVmdNQt": "2026-11-20T23:12:33.000Z",
+   "location_name": "Reed Bank; waters off north-west Palawan (Areas 3 and 4)",
+   "run": [
+    "TW-2010-2015"
+   ],
+   "reviewer": "Angelo",
+   "sources": "中華民國外交部針對菲律賓邇來持續在我固有領土及水域中探勘及開發油氣事，嚴正重申我一貫南海主張及立場 — Ministry of Foreign Affairs, ROC (Taiwan) 2012-03-12\nhttps://www.mofa.gov.tw/News_Content.aspx?n=96&s=72978",
+   "pull_request": 84,
+   "new_issues": [
+    "energy",
+    "politics"
+   ],
+   "suggested_type": "declarative",
+   "location_precision": "feature",
+   "subregion": "6 Spratly NE",
+   "fldWsFH4vyPE1xjxg": "2026-12-01T14:39:34.000Z",
+   "new_type": "declarative",
+   "event_id": "ev-c672b8e297",
+   "run_id": "TW-2010-2015",
+   "new_subregions": [
+    "6 Spratly NE"
+   ],
+   "note": "continuation of ev-ad09884963",
+   "suggested_dyads": [
+    "RP"
+   ],
+   "summary": "Responding to Philippine plans to open oil and gas Areas 3 and 4 off north-west Palawan and Reed Bank to bidding, the Foreign Ministry declared Philippine exploration and development in ROC territory and waters illegal and void and restated that Reed Bank is part of the ROC's Spratly Islands, noting seven releases on the South China Sea since early 2011.",
+   "dataset_status": "In review",
+   "date_precision": "day",
+   "date_start": "2012-03-12",
+   "presort": "continuation of ev-ad09884963 (a candidate, provisional) — Provisional continuation of ev-ad09884963 (2011 statement naming Reed Bank, undecided): the same declarative claim to Reed Bank, now calling Philippine licensing void. [claude-code/opus]",
+   "decision": "reject",
+   "lon": 116.833,
+   "fldxtFtzSLOFoALEB": "✓",
+   "suggested_issues": [
+    "energy",
+    "politics"
+   ],
+   "suggested_domains": [
+    "diplomatic"
+   ],
+   "claimant": "TW",
+   "new_domains": [
+    "diplomatic"
+   ]
+  },
+  {
+   "airtable_id": "rectQV5pGtiNkQo2b",
+   "archived_on": "2026-12-01",
+   "actors": "Coast Guard Administration",
+   "lat": 10.375,
+   "suggestion_reasoning": "Building permanent civil infrastructure on a disputed feature is unilateral construction; demonstrative, low salience. Taipei Times (Tue 16 Dec, 'Sunday') read through a web fetch. [confidence: low]",
+   "date_end": "2014-12-14",
+   "new_dyads": "RA",
+   "excerpt": "The government on Sunday launched the second phase of a solar power system on Itu Aba Island (Taiping Island, 太平島),",
+   "fldDaG8ZsjVVmdNQt": "2026-11-20T23:17:17.000Z",
+   "flags": [
+    "Excerpt not checked",
+    "Source unreachable",
+    "Low confidence"
+   ],
+   "location_name": "Taiping Island, Spratly Islands",
+   "run": [
+    "TW-2010-2015"
+   ],
+   "machine_note": "Source page could not be fetched (HTTP 403); excerpt not checked. Source's wording for the place: “Taiping Island (Itu Aba), Spratly Islands”.",
+   "reviewer": "Angelo",
+   "sources": "Itu Aba launches second phase solar power system — Taipei Times 2014-12-16\nhttps://www.taipeitimes.com/News/taiwan/archives/2014/12/16/2003606867",
+   "pull_request": 84,
+   "new_issues": [
+    "administrative"
+   ],
+   "suggested_type": "demonstrative",
+   "location_precision": "feature",
+   "subregion": "5 Spratly NW",
+   "fldWsFH4vyPE1xjxg": "2026-12-01T15:00:30.000Z",
+   "new_type": "demonstrative",
+   "event_id": "ev-e3d82ff463",
+   "run_id": "TW-2010-2015",
+   "new_subregions": [
+    "5 Spratly NW"
+   ],
+   "note": "continuation of ev-0679358160",
+   "suggested_dyads": [
+    "RA"
+   ],
+   "summary": "The government launched the second phase of a solar power system on Taiping Island, run by the Coast Guard Administration, as part of turning the island into a 'low-carbon island'; with the first phase (2011) it supplies about 16 percent of the island's electricity.",
+   "dataset_status": "In review",
+   "date_precision": "day",
+   "date_start": "2014-12-14",
+   "presort": "continuation of ev-0679358160 (a candidate, provisional) — Provisional continuation of ev-0679358160 (2013 start of Taiping infrastructure works, undecided): phase 2 of a 2011 solar plant is civil infrastructure at the same level. [claude-code/opus]",
+   "decision": "reject",
+   "lon": 114.36667,
+   "fldxtFtzSLOFoALEB": "✓",
+   "suggested_issues": [
+    "administrative"
+   ],
+   "suggested_domains": [
+    "physical"
+   ],
+   "claimant": "TW",
+   "new_domains": [
+    "physical"
+   ]
+  },
+  {
+   "airtable_id": "recMxsHUZzI2gfKwN",
+   "archived_on": "2026-12-01",
+   "actors": "Ministry of Foreign Affairs",
+   "lat": 15.18333,
+   "suggestion_reasoning": "A sovereignty statement on a feature in active dispute between two other claimants is a verbal assertion; declarative, new in naming Scarborough. Primary MOFA press release. [confidence: high]",
+   "date_end": "2012-04-20",
+   "new_dyads": "RP RC",
+   "excerpt": "黃岩島為中沙群島島礁之一",
+   "fldDaG8ZsjVVmdNQt": "2026-11-20T23:12:33.000Z",
+   "location_name": "Scarborough Shoal",
+   "run": [
+    "TW-2010-2015"
+   ],
+   "machine_note": "Source's wording for the place: “Scarborough Shoal (Huangyan Island)”.",
+   "reviewer": "Angelo",
+   "sources": "中華民國外交部嚴正重申中沙群島所屬黃岩島及其週遭水域為我國固有領土及水域 — Ministry of Foreign Affairs, ROC (Taiwan) 2012-04-20\nhttps://www.mofa.gov.tw/News_Content.aspx?n=96&s=70683",
+   "pull_request": 84,
+   "new_issues": [
+    "politics"
+   ],
+   "suggested_type": "declarative",
+   "location_precision": "feature",
+   "subregion": "4 Central-East",
+   "fldWsFH4vyPE1xjxg": "2026-12-01T14:40:18.000Z",
+   "new_type": "declarative",
+   "event_id": "ev-e83bb31c2c",
+   "run_id": "TW-2010-2015",
+   "new_subregions": [
+    "4 Central-East"
+   ],
+   "note": "continuation of ev-f36a46585d ",
+   "suggested_dyads": [
+    "RP",
+    "RC"
+   ],
+   "summary": "During the China-Philippines standoff at Scarborough Shoal, the Foreign Ministry declared that Huangyan Island belongs to the ROC's Macclesfield Bank group (Zhongsha) and that the ROC recognises no other claim or occupation.",
+   "dataset_status": "In review",
+   "date_precision": "day",
+   "date_start": "2012-04-20",
+   "presort": "continuation of ev-f36a46585d (a candidate, provisional) — Provisional continuation of ev-f36a46585d (2011 reassertion amid China-Philippine incidents, undecided): the same statement method, prompted by the Scarborough standoff. [claude-code/opus]",
+   "decision": "reject",
+   "lon": 117.76667,
+   "fldxtFtzSLOFoALEB": "✓",
+   "suggested_issues": [
+    "politics"
+   ],
+   "suggested_domains": [
+    "diplomatic"
+   ],
+   "claimant": "TW",
+   "new_domains": [
+    "diplomatic"
+   ]
+  },
+  {
+   "airtable_id": "rect5pmreo1haH0pK",
+   "archived_on": "2026-12-01",
+   "actors": "Ministry of the Interior (Minister Jiang Yi-huah); Marine National Park Headquarters",
+   "suggestion_reasoning": "A minister's visit to open park administration facilities on a disputed feature, with a sovereignty statement, is unilateral administration; demonstrative. Taipei Times (28 Jul, 'yesterday') read through a web fetch; the Control Yuan report PDF gives 27 July in its table of official visits but 21 July in its island narrative, so a coder should note the discrepancy. [confidence: medium]",
+   "date_end": "2010-07-27",
+   "new_dyads": "RC",
+   "excerpt": "After declaring the Dongsha Islands (東沙群島, known as the Pratas Islands in English) and the atolls around them\n\n(１５)內政部部長於 99 年 7 月 27 日前往東沙島主",
+   "fldDaG8ZsjVVmdNQt": "2026-11-20T23:09:55.000Z",
+   "flags": [
+    "Excerpt not checked",
+    "Source unreachable"
+   ],
+   "location_name": "Pratas Island",
+   "run": [
+    "TW-2010-2015"
+   ],
+   "machine_note": "Source page could not be fetched (HTTP 403); excerpt not checked. Source's wording for the place: “Dongsha Island (Pratas)”.\n\n[Excerpt re-check 2026-11-24] Confirmed on https://www.taipeitimes.com/News/taiwan/archives/2010/07/28/2003478982.",
+   "reviewer": "Angelo",
+   "sources": "Dongsha marine park headquarters unveiled — Taipei Times 2010-07-28\nhttps://www.taipeitimes.com/News/taiwan/archives/2010/07/28/2003478982\n監察院調查報告（節略版）：南海諸群島主權與太平島護土任務案 — Control Yuan, ROC\nhttps://cybsbox.cy.gov.tw/CYBSBoxSSL/edoc/download/38766",
+   "pull_request": 84,
+   "new_issues": [
+    "administrative",
+    "politics"
+   ],
+   "suggested_type": "demonstrative",
+   "location_precision": "unknown",
+   "fldWsFH4vyPE1xjxg": "2026-12-01T14:33:07.000Z",
+   "new_type": "demonstrative",
+   "event_id": "ev-eb81a454a3",
+   "run_id": "TW-2010-2015",
+   "note": "The finalisation of an already recorded assertive move",
+   "suggested_dyads": [
+    "RC"
+   ],
+   "summary": "Interior Minister Jiang Yi-huah presided over the opening of the Dongsha Atoll National Park management station on Dongsha Island, saying the park showed ROC sovereignty over the Dongsha Islands and reasserting that the South China Sea islands and surrounding waters are ROC territory.",
+   "dataset_status": "In review",
+   "date_precision": "day",
+   "date_start": "2010-07-27",
+   "presort": "unclear — Opens the management station of the Dongsha park created in 2007 (ev-0f7c4ec784); the 2009 record (TW-2000s) has no Pratas act. Settle by whether the coder treats it as part of the 2007 park move still ongoing (then likely reject) or as new administration on the island. [claude-code/opus]",
+   "decision": "reject",
+   "fldxtFtzSLOFoALEB": "✓",
+   "suggested_issues": [
+    "administrative",
+    "politics"
+   ],
+   "suggested_domains": [
+    "domestic",
+    "physical"
+   ],
+   "claimant": "TW",
+   "new_domains": [
+    "domestic",
+    "physical"
+   ]
+  },
+  {
+   "airtable_id": "recwpze44B8XdKDWf",
+   "archived_on": "2026-12-01",
+   "actors": "Legislative Yuan (cross-party delegation led by Mark Chen)",
+   "suggestion_reasoning": "A legislative visit to a disputed feature to assert sovereignty is a show of presence; demonstrative, low salience (Pratas is contested only by the PRC). Taipei Times mirror ('yesterday' in the 11 May issue). [confidence: medium]",
+   "date_end": "2012-05-10",
+   "new_dyads": "RC",
+   "excerpt": "Seven legislators from across the political spectrum flew to the Dongsha Islands",
+   "fldDaG8ZsjVVmdNQt": "2026-11-20T23:12:33.000Z",
+   "location_name": "Pratas Islands",
+   "run": [
+    "TW-2010-2015"
+   ],
+   "machine_note": "Source's wording for the place: “Dongsha Islands (Pratas)”.",
+   "reviewer": "Angelo",
+   "sources": "Cross-party group makes visit to Dongsha Islands — Taipei Times (taiwantt.org.tw mirror) 2012-05-11\nhttps://taiwantt.org.tw/taipeitimes/2012/05/20120511-01.htm",
+   "pull_request": 84,
+   "new_issues": [
+    "politics"
+   ],
+   "suggested_type": "demonstrative",
+   "location_precision": "unknown",
+   "fldWsFH4vyPE1xjxg": "2026-12-01T14:41:55.000Z",
+   "new_type": "demonstrative",
+   "event_id": "ev-ec9049d621",
+   "run_id": "TW-2010-2015",
+   "suggested_dyads": [
+    "RC"
+   ],
+   "summary": "Seven legislators from the KMT, DPP and PFP, led by Foreign and National Defense Committee co-convener Mark Chen, flew to the Dongsha Islands to reassert Taiwan's claim amid South China Sea tensions and to visit the coast guard garrison.",
+   "dataset_status": "In review",
+   "date_precision": "day",
+   "date_start": "2012-05-10",
+   "merge_into_candidate": "ev-854e396905",
+   "presort": "same move as ev-854e396905 — The cross-party legislators' sovereignty visit to Dongsha belongs to the same 2012 run of official visits as ev-854e396905; Pratas alone would be low salience. (group TW2012-visits) [claude-code/opus]",
+   "decision": "merge",
+   "fldxtFtzSLOFoALEB": "✓",
+   "suggested_issues": [
+    "politics"
+   ],
+   "suggested_domains": [
+    "physical",
+    "domestic"
+   ],
+   "claimant": "TW",
+   "new_domains": [
+    "physical",
+    "domestic"
+   ]
+  },
+  {
+   "airtable_id": "reck6lIDD15gYW6zw",
+   "archived_on": "2026-12-01",
+   "actors": "Ministry of Foreign Affairs",
+   "lat": 10.375,
+   "suggestion_reasoning": "A formal rejection of an international tribunal's rulings is a legal-verbal assertion; declarative. Primary MOFA press release (an English version is News_Content.aspx?n=1329&s=32669). [confidence: high]",
+   "date_end": "2015-10-31",
+   "new_dyads": "RP",
+   "excerpt": "故本案與中華民國完全無涉，中華民國政府對其相關判斷既不承認，亦不接受",
+   "fldDaG8ZsjVVmdNQt": "2026-11-20T23:17:17.000Z",
+   "location_name": "South China Sea; Taiping Island",
+   "run": [
+    "TW-2010-2015"
+   ],
+   "machine_note": "Source's wording for the place: “South China Sea; Taiping Island (Itu Aba)”.",
+   "reviewer": "Angelo",
+   "sources": "中華民國政府重申對南海議題之立場 — Ministry of Foreign Affairs, ROC (Taiwan) 2015-10-31\nhttps://www.mofa.gov.tw/News_Content.aspx?n=96&s=73836",
+   "pull_request": 84,
+   "new_issues": [
+    "politics"
+   ],
+   "suggested_type": "declarative",
+   "location_precision": "feature",
+   "subregion": "5 Spratly NW",
+   "fldWsFH4vyPE1xjxg": "2026-12-01T15:01:20.000Z",
+   "new_type": "declarative",
+   "event_id": "ev-f25e15d566",
+   "run_id": "TW-2010-2015",
+   "new_subregions": [
+    "5 Spratly NW"
+   ],
+   "suggested_dyads": [
+    "RP"
+   ],
+   "summary": "After the tribunal's 29 October 2015 award on jurisdiction in the Philippines v. China arbitration, the Foreign Ministry reasserted ROC sovereignty and Taiping's island status and declared that, as the ROC was neither invited nor consulted, it neither recognised nor accepted the tribunal's rulings.",
+   "dataset_status": "In review",
+   "date_precision": "day",
+   "date_start": "2015-10-31",
+   "merge_into_candidate": "ev-3b554e2e9b",
+   "presort": "same move as ev-3b554e2e9b — The rejection of the tribunal's jurisdiction award is the same arbitration-focused legal assertion as ev-3b554e2e9b. (group TW2015-arbitration) [claude-code/opus]",
+   "decision": "merge",
+   "lon": 114.36667,
+   "fldxtFtzSLOFoALEB": "✓",
+   "suggested_issues": [
+    "politics"
+   ],
+   "suggested_domains": [
+    "diplomatic"
+   ],
+   "claimant": "TW",
+   "new_domains": [
+    "diplomatic"
+   ]
+  },
+  {
+   "airtable_id": "recpbL0UUgiKaD6QV",
+   "archived_on": "2026-12-01",
+   "actors": "Ministry of Foreign Affairs",
+   "suggestion_reasoning": "A formal sovereignty statement is a verbal assertion; declarative, the fifth statement since July 2010 (a 7 Jun 2011 MOFA release defending the government's record counted four). Primary MOFA press release. [confidence: high]",
+   "date_end": "2011-06-10",
+   "new_dyads": "RA",
+   "excerpt": "針對南海週遭國家邇來將屬於我國的西沙群島及南沙群島宣稱為其領土事",
+   "fldDaG8ZsjVVmdNQt": "2026-11-20T23:09:55.000Z",
+   "location_name": "Paracel and Spratly Islands",
+   "run": [
+    "TW-2010-2015"
+   ],
+   "machine_note": "Sub-regions suggested: 4 Central-East (Macclesfield Bank).",
+   "reviewer": "Angelo",
+   "sources": "中華民國外交部茲再次重申南沙群島、西沙群島、中沙群島、東沙群島及其周遭水域為我固有領土及水域，其主權屬於中華民國，不容質疑。 — Ministry of Foreign Affairs, ROC (Taiwan) 2011-06-10\nhttps://www.mofa.gov.tw/News_Content.aspx?n=96&s=72985",
+   "pull_request": 84,
+   "new_issues": [
+    "politics"
+   ],
+   "suggested_type": "declarative",
+   "location_precision": "unknown",
+   "subregion": "4 Central-East",
+   "fldWsFH4vyPE1xjxg": "2026-12-01T14:37:37.000Z",
+   "new_type": "declarative",
+   "event_id": "ev-f36a46585d",
+   "run_id": "TW-2010-2015",
+   "new_subregions": [
+    "4 Central-East"
+   ],
+   "note": "continuation of ev-8e3fb7bfff ",
+   "suggested_dyads": [
+    "RA"
+   ],
+   "summary": "Amid the June 2011 China-Vietnam and China-Philippines incidents, the Foreign Ministry again declared that the Spratly, Paracel, Macclesfield Bank and Pratas islands and their waters are inherent ROC territory, responding to neighbouring states that had recently claimed the Paracels and Spratlys.",
+   "dataset_status": "In review",
+   "date_precision": "day",
+   "date_start": "2011-06-10",
+   "presort": "continuation of ev-8e3fb7bfff (a candidate, provisional) — Provisional continuation of ev-8e3fb7bfff: another reassertion of the four-group claim, prompted by the June 2011 incidents; the same method. [claude-code/opus]",
+   "decision": "reject",
+   "fldxtFtzSLOFoALEB": "✓",
+   "suggested_issues": [
+    "politics"
+   ],
+   "suggested_domains": [
+    "diplomatic"
+   ],
+   "claimant": "TW",
+   "new_domains": [
+    "diplomatic"
+   ]
+  }
+ ]
+}
