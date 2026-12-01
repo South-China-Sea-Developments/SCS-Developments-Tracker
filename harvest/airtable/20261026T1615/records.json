@@ -3,6 +3,62 @@
  "exported_on": "2026-12-01",
  "records": [
   {
+   "airtable_id": "recH8Iu2mKSbK1FFQ",
+   "archived_on": "2026-12-01",
+   "actors": "China Coast Guard; mainland Chinese research and fishing vessels",
+   "suggestion_reasoning": "Chinese Coast Guard presence around Taiwan-held Pratas is a unilateral patrol in a disputed area, but the document reports it only second-hand through Taiwan's statement, gives no dates for the Chinese activity, and does not separate the Pratas vessels from those near Taiwan's main island. [confidence: low]",
+   "date_end": "2026-10-18",
+   "new_dyads": "CR",
+   "excerpt": "Authorities in Taiwan said yesterday that they had driven away 16 mainland Chinese Coast Guard, research and fishing vessels in coordinated operations around Taiwan’s main island and Pratas, also known as the Dongsha Islands.",
+   "fldDaG8ZsjVVmdNQt": "2026-11-24T02:33:07.000Z",
+   "flags": [
+    "Date approximate",
+    "Low confidence"
+   ],
+   "location_name": "Pratas Islands",
+   "run": [
+    "20261026T1615"
+   ],
+   "machine_note": "Source's wording for the place: “Pratas (Dongsha Islands)”.",
+   "reviewer": "Angelo",
+   "sources": "Foreign Ministry Spokesperson Mao Ning’s Regular Press Conference on October 19, 2026_Ministry of Foreign Affairs of the People's Republic of China — China MFA spokesperson regular press conferences\nhttps://www.fmprc.gov.cn/eng/xw/fyrbt/lxjzh/202610/t20261019_12042922.html",
+   "pull_request": 24,
+   "new_issues": [
+    "administrative",
+    "fisheries"
+   ],
+   "suggested_type": "demonstrative",
+   "location_precision": "unknown",
+   "fldWsFH4vyPE1xjxg": "2026-12-01T16:34:21.000Z",
+   "new_type": "demonstrative",
+   "event_id": "ev-314e2d1cf4",
+   "run_id": "20261026T1615",
+   "note": "continuation of ev-0d5d9e0be5",
+   "same_year_moves": "CN202601 [demonstrative, through 2026]: AMTI found CCG vessels accumulated 933 ship-days around Scarborough Shoal from 1 January to 30 June 2026, close to the 1,099 for all of 2025, averaging 156 a…\nCN202602 [coercive, through 2026]: During a Philippine Coast Guard aerial patrol over Scarborough Shoal reported on 23 February 2026, three China Coast Guard vessels and a PLA Navy warship…\nCN202603 [demonstrative, through 2026]: The Chinese research vessel Xiang Yang Hong 33 was seen deploying a service boat toward Iroquois Reef in the Philippine EEZ, which the PCG called unauthorised…\nCN202604 [demonstrative, through 2026]: China placed a movable floating platform at Scarborough Shoal, first detected by satellite on 25 May 2026 near the southeast entrance and moved inside the…\nCN202605 [coercive, through 2026]: China Coast Guard personnel in boats tried to approach and possibly board the grounded BRP Sierra Madre at Second Thomas Shoal; one struck a Philippine Navy…\nCN202606 [declarative, through 2026]: China issued 16-article management measures for the Huangyan Dao National Nature Reserve, jointly by the Ministry of Natural Resources, the National Forestry…\nCN202607 [coercive, through 2026]: China Coast Guard vessel CCG-21585 rammed the BFAR vessel BRP Datu Magat Salamat, which was delivering fuel subsidies to Filipino fishermen inside the…",
+   "suggested_dyads": [
+    "CR"
+   ],
+   "summary": "According to Taiwanese authorities, China Coast Guard, research and fishing vessels operated around Pratas (Dongsha Islands) and Taiwan's main island before being driven away in Taiwanese operations announced on 18 October 2026.",
+   "dataset_status": "In review",
+   "date_precision": "month",
+   "date_start": "2026-10-01",
+   "presort": "continuation of ev-0d5d9e0be5 (a candidate, provisional) — Same act/practice already in run CN-2021-2026 as ev-0d5d9e0be5: CCG patrols and incursions around Pratas through 2026 (also the 18 October episode inside TW's ev-85fc7d190b); second-hand, undated report adds no new method or area. [claude-code/opus]",
+   "previous_year_moves": "CN202501 [demonstrative, through 2026]: AMTI's AIS analysis found CCG patrols at six key locations totalled 2,183 ship-days in 2025 (from 1,939); ship-days at Scarborough more than doubled to 1,099…\nCN202502 [demonstrative, through 2025]: The China Coast Guard's largest cutter, CCG 5901 ('The Monster'), was detected 54 nautical miles off Capones Island, Zambales on 4 January 2025 and, with…\nCN202503 [demonstrative, through 2025]: China Coast Guard personnel landed on Sandy Cay (Tiexian Jiao) near Philippine-held Thitu Island to 'enforce maritime management and exercise sovereign…\nCN202504 [coercive, through 2025]: China Coast Guard vessel 21559 fired water cannon at and twice sideswiped the BFAR research vessel BRP Datu Sanday at Sandy Cay, damaging its port bow and…\nCN202505 [demonstrative, through 2025]: The State Council approved the Ministry of Natural Resources' request to establish a Huangyan Dao national nature reserve, instructing authorities to…\nCN202506 [coercive, through 2025]: A PLA Navy warship broadcast by radio that it would hold live-fire exercises in waters some 90 nautical miles off Zambales, forcing Philippine Coast Guard…\nCN202507 [demonstrative, through 2025]: China began major dredging and land reclamation at Antelope Reef in the Paracels in October 2025 (after mid-October, per satellite imagery); by March 2026 AMTI…\nCN202404 [coercive, through 2025]: Two People's Liberation Army Air Force aircraft dropped flares in the path of a Philippine Air Force NC-212i patrol aircraft over Scarborough Shoal; Manila…\nCN202405 [coercive, through 2025]: China Coast Guard ships collided with and rammed the Philippine Coast Guard vessels BRP Cape Engaño and BRP Bagacay near Sabina Shoal while they were en route…",
+   "decision": "reject",
+   "fldxtFtzSLOFoALEB": "✓",
+   "suggested_issues": [
+    "administrative",
+    "fisheries"
+   ],
+   "suggested_domains": [
+    "physical"
+   ],
+   "claimant": "CN",
+   "new_domains": [
+    "physical"
+   ]
+  },
+  {
    "airtable_id": "rectcuo4dwzDBohLp",
    "archived_on": "2026-11-24",
    "actors": "Philippine Department of Foreign Affairs; Chinese ambassador to the Philippines",
