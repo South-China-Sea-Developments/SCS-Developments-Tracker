@@ -130,6 +130,8 @@ def test_apply_takes_edits_keeps_and_skips(data):
     assert rereview.render("move", m, "subregions") == "2"
     e = {x["event_id"]: x for x in table(data, "events")}
     assert e[rejected["event_id"]]["status"] == "rejected"          # kept
+    assert e[rejected["event_id"]]["review_note"].endswith("[re-review 2026-12-01: kept decision 'rejected'; my call stands]")
+    assert e[rejected["event_id"]]["reviewer"] == "Angelo"
     assert e[last["event_id"]]["status"] == "accepted"              # skipped
 
 
