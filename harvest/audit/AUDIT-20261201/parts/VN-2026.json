@@ -1,0 +1,24 @@
+[
+ {
+  "kind": "event",
+  "id": "ev-5b43100745",
+  "field": "place",
+  "current": "Grierson, Petley, South and Landsdowne Reefs (Spratly Islands / Spratly Islands) |  |  | subregion | 8",
+  "proposed": "Grierson, Petley, South and Landsdowne Reefs, Spratly Islands |  |  | subregion | 5",
+  "reasoning": "Guide §J: event placement is \"a lookup — coordinates over a feature name over an extractor's guess\". The event names four reefs and nothing else, and the project's own gazetteer puts every one of them in sub-region 5 (Spratly NW): Grierson Reef (alias of Sin Cowe East Island, Union Banks), Petley Reef (Tizard Bank), South Reef (North Danger Reef) and Lansdowne/Landsdowne Reef (Union Banks). Sub-region 8 looks like the default given to a generic Vietnamese 'Spratly Islands' place; none of the four reefs is in the south-west polygon. The proposal also drops the doubled '(Spratly Islands / Spratly Islands)' left by the place translation; the substantive change is 8 -> 5. The decision (rejected, continuation of the 2025 build-out, VN202501 already open through 2026) is unaffected; I agree with it.",
+  "evidence": "AMTI, 8 May 2026: \"three harbors are taking shape at Grierson Reef, Petley Reef, and South Reef\", with a further likely harbour begun at Landsdowne Reef (https://amti.csis.org/keeping-score-vietnams-spratly-island-overhaul-continues/, opened). data/reference/gazetteer.csv: sin-cowe-east-island (alias Grierson Reef) 9.905, 114.562, subregion 5; petley-reef 10.412, 114.570, subregion 5; south-reef 11.392, 114.298, subregion 5; lansdowne-reef (alias Landsdowne Reef) 9.780, 114.370, subregion 5. A point-in-polygon test of those coordinates against data/reference/mavd_subregions.geojson returns Location_Number 5 for all four.",
+  "chubb": "None comparable as a coding practice; the MAVD polygon text for sub-region 5 says it \"contains the Thitu Reefs, Tizard Bank and Union Reefs\", which is where these reefs lie.",
+  "confidence": "high"
+ },
+ {
+  "kind": "event",
+  "id": "ev-0b4811f8e6",
+  "field": "summary",
+  "current": "On 28 August 2026 Vietnam's MFA spokesperson Phạm Thu Hằng responded to a reporter's question with a statement on China's illegal reclamation and construction activities at Antelope Reef and Duncan Island in the Paracel Islands, which Vietnam describes as its own.",
+  "proposed": "On 28 August 2026 Vietnam's MFA spokesperson Phạm Thu Hằng responded to a reporter's question with a statement on China's illegal reclamation and construction activities at Antelope Reef (đá Hải Sâm) and Yagong Island (đảo Ba Ba) in the Paracel Islands, which Vietnam describes as its own.",
+  "reasoning": "Guide §L: \"write it from the sources\". The source names đảo Ba Ba, which is Yagong Island, not Duncan Island (Duncan is Quang Hòa). The record's place field already notes the slip ('given as Duncan Island') but the summary still states the wrong island as fact. A factual correction only: the decision (rejected; the same 28 August statement as ev-cfb8519228, itself rejected as routine) stands and I agree with it.",
+  "evidence": "Record excerpt (MFA teaser, vi): \"tại đá Hải Sâm và đảo Ba Ba thuộc quần đảo Hoàng Sa\" (the MFA page itself could not be opened with WebFetch: URL too long for the proxy). Same statement in VietnamPlus, 28 Aug 2026: \"Hai Sam (Antelope) reef, and Ba Ba island\" (https://en.vietnamplus.vn/vietnam-resolutely-opposes-lodges-serious-diplomatic-representation-over-illegal-reclamation-construction-activities-in-hoang-sa-post351006.vnp, opened). data/reference/gazetteer.csv: yagong-island, name_vi 'Ba Ba (đảo)'; data/reference/place_translations.csv glosses Duncan as 'Quang Hoa (Duncan)'.",
+  "chubb": "none comparable",
+  "confidence": "high"
+ }
+]

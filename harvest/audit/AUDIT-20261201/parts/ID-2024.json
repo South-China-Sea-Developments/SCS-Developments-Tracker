@@ -1,0 +1,24 @@
+[
+ {
+  "kind": "move",
+  "id": "ID202402",
+  "field": "withdraw",
+  "current": "accepted",
+  "proposed": "withdraw",
+  "reasoning": "ID202402 is the same act as ID202401, not a second intensification. Its only event, ev-df9a43cbc2, is a headline-only harvest (a Google News item from the Polri news site, 27 Oct 2024). The article behind the headline reports the 25 October 2024 expulsion of CCG 5402 by KN Pulau Dana-323 with KRI Sutedi Senoputra-378 and KRI Bontang during Pertamina's Arwana 3D survey: the third expulsion already described in ID202401 and in its event ev-172c2ceb83. Guide II.F: \"One move per intensification\"; I.4: do not inflate a year \"by splitting one intensification into several moves\". The decisions are also inconsistent with each other: the twin headline ev-c92a77c9df (ANTARA, 26 Oct, the same expulsion) was rejected on 30 Nov as \"continuation of ev-172c2ceb83\", while this one, decided a day later, formed a move. Withdrawing rejects ev-df9a43cbc2 with the move and loses nothing: ev-172c2ceb83 carries the acts and already cites the ANTARA original. (Left standing, the event would be a duplicate of ev-172c2ceb83 dated 2024-10-25, and the move's issue coding, administrative, contradicts ID202401's for the same act.)",
+  "evidence": "Polri news site, 27 Oct 2024 (https://inp.polri.go.id/artikel/bakamla-expels-chinese-coast-guard-vessel-from-north-natuna-sea): Bakamla \"once again expelled\" CCG-5402 on Friday [25 Oct]; KN Pulau Dana-323 shadowed it, KRI Sutedi Senaputra-378 and KRI Bontang-907 assisted; the incursions disrupted the PT Pertamina East Natuna survey by MV Geo Coral. ANTARA, 26 Oct 2024 (https://en.antaranews.com/news/331441/indonesia-again-expels-china-coast-guard-ship-from-natuna-sea): same incident, same ships, same spokesman (Capt. Yuhanes Antara). The event's own Google News link could not be opened (URL too long for the fetch proxy); I opened the article it points to.",
+  "chubb": "Chubb codes an episode of several incidents as one case: CN201405 (HYSY-981, May-July 2014) and VN201401 are one coercive move each; CN201106 is \"Two Sino-Vietnamese cable-cutting incidents\" in one move; CN201503 is \"three coercive actions against Vietnamese ships\" in one move.",
+  "confidence": "high"
+ },
+ {
+  "kind": "move",
+  "id": "ID202401",
+  "field": "issues",
+  "current": "military, energy",
+  "proposed": "administrative, energy",
+  "reasoning": "Guide II.H: military is \"obtaining an advantage in the event of armed conflict\"; administrative is \"the state's civilian administrative capacities over the area\"; and \"Don't tick military for a coast-guard patrol unless it bears on a military advantage.\" The act is the civilian maritime security agency enforcing jurisdiction on the continental shelf to keep a state oil company's survey running; Bakamla's stated ground was sovereign rights to explore and exploit under UNCLOS. Two Navy ships assisted (one a tanker that kept its distance, per AMTI), but nothing in the sources bears on an advantage in armed conflict; ticking military here types the issue by the actor. Adding administrative is the firmer half of this proposal; dropping military is the weaker half, since Chubb did tick military for some acts by warships (see below). ID202402, the same act, was coded administrative.",
+  "evidence": "ANTARA, 24 Oct 2024 (https://en.antaranews.com/news/331069/china-coast-guard-ship-again-expelled-from-north-natuna-sea): Bakamla ship, assisted by KRI Sutedi Senoputra-378, expelled CCG 5402 so that it \"cannot disrupt the survey activities of MV Geo Coral\". ANTARA, 26 Oct 2024 (https://en.antaranews.com/news/331441/indonesia-again-expels-china-coast-guard-ship-from-natuna-sea): Bakamla cites UNCLOS and Indonesia's sovereign rights to explore and exploit the shelf. AMTI, 28 Oct 2024 (https://amti.csis.org/seismic-strife-china-and-indonesia-clash-over-natuna-survey/): the Bakamla ship does the shadowing; KRI Bontang operates at a distance; what is new is the fast public release of photos and video.",
+  "chubb": "Closest cases carry no military issue: CN201405 (HYSY-981, a survey implemented by a large escort fleet using coercion) is administrative + energy; VN201401 (Vietnamese law-enforcement ships against the rig) energy; CN201104 (CMS ships confront Philippine survey vessels) energy; CN201404 (resupply blocked) administrative; CN201503 (warship crews point guns at Vietnamese ships) administrative. Chubb ticks military for navy-to-navy encounters (CN201305 Cowpens, CN200906 Impeccable) and once for a frigate's warning shots at fishing boats (CN201103).",
+  "confidence": "medium"
+ }
+]

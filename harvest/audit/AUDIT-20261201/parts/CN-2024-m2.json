@@ -1,0 +1,57 @@
+[
+ {
+  "kind": "move",
+  "id": "CN202408",
+  "field": "type",
+  "current": "declarative",
+  "proposed": "coercive",
+  "reasoning": "Guide §G and the binding ruling: a law is declarative, but baselines \"that upgrade disputed waters to sovereign territorial seas\" are coercive, because they communicate a threat to those entering. The 10 November 2024 declaration draws territorial-sea baselines around Huangyan Dao (Scarborough Shoal), a feature the Philippines claims, and the China Coast Guard the same day undertook to enforce the law in those 'territorial waters'; the 8 November statement in the same move adds that China 'will firmly respond' to Philippine acts. The move also carries coast-guard and PLA patrols in the waters, so it could not be declarative in any case (physical acts are at a minimum demonstrative, SR99 n. 24). The move takes the highest type met: coercive.",
+  "evidence": "\"released a statement on the baselines of the territorial sea adjacent to Huangyan Dao\" https://www.mfa.gov.cn/eng/xw/fyrbt/lxjzh/202411/t20241111_11524574.html ; \"continuously strengthen patrols and law enforcement in territorial waters off China's Huangyan Dao\" (excerpt) https://english.news.cn/20241110/01612f70de2e461aa614c36021078c6a/c.html ; \"China will firmly respond to any infringement or provocative actions taken by the Philippine side\" https://www.fmprc.gov.cn/eng/zy/gb/202411/t20241108_11523786.html",
+  "chubb": "Chubb's International Security article names baselines upgrading disputed waters to territorial seas as his example of administrative coercion. In the comparison set PH200901 (Philippine baselines law, 2009) is declarative, but that law classed Scarborough and the KIG as a regime of islands and drew no baselines around them; CN201206 (Sansha) and CN201209 (Hainan rules) are declarative administrative changes without baselines.",
+  "confidence": "high"
+ },
+ {
+  "kind": "move",
+  "id": "CN202408",
+  "field": "domains",
+  "current": "domestic, diplomatic",
+  "proposed": "domestic, diplomatic, physical",
+  "reasoning": "Physical domain is \"real-world actions undertaken in the geography that is subject to the dispute\" (SR99 p. 20). Two of the move's four accepted events are such actions at Scarborough Shoal: the coast guard's intensified law-enforcement patrols through November (ev-6181c34bfc) and the PLA Southern Theater Command's naval and air combat-readiness patrol of 13 November (ev-e42c0f52d1). The move's flags should cover its events.",
+  "evidence": "\"intensified law enforcement patrols in the territorial waters off Huangyan Dao and surrounding area\" https://english.news.cn/20241130/39210eb7afc34c5f881b54b50273559f/c.html ; \"conducted combat readiness patrols over the territorial waters and airspace of China's Huangyan Dao\" https://www.globaltimes.cn/page/202411/1323024.shtml",
+  "chubb": "Chubb's statute-only cases (PH200901, VN201202, CN201209) are domestic only because they carry no act at sea; his moves with acts at the feature (CN201103, CN201305) are physical.",
+  "confidence": "high"
+ },
+ {
+  "kind": "move",
+  "id": "CN202408",
+  "field": "issues",
+  "current": "administrative",
+  "proposed": "military, administrative",
+  "reasoning": "Issues are non-exclusive and military means \"obtaining an advantage in the event of armed conflict\" (SR99 p. 20). The move includes a PLA Southern Theater Command naval and air combat-readiness patrol over the shoal's waters and airspace (ev-e42c0f52d1), which the source presents as one of the actions taken in response to the Philippine acts. If the maintainer would rather keep the move to the baselines and their enforcement, the alternative is to take that event out of the move, not to leave the flag off.",
+  "evidence": "\"conducted combat readiness patrols over the territorial waters and airspace of China's Huangyan Dao\" ; \"China has taken a series of actions in response to the Philippines' introduction\" https://www.globaltimes.cn/page/202411/1323024.shtml",
+  "chubb": "Chubb ticks military for PLA acts at a feature (CN201103, PLA frigate at Jackson Atoll: military) and administrative for laws (PH200901, VN201202); none comparable combines the two.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "move",
+  "id": "CN202301",
+  "field": "description",
+  "current": "China Coast Guard ship 5205 twice directed a military-grade laser at the Philippine Coast Guard ship BRP Malapascua, supporting a resupply mission to Second Thomas Shoal, causing temporary blindness to crew on the bridge, and made dangerous manoeuvres; the Foreign Ministry said on 15 February that the ship had used a hand-held laser speed detector and green-light pointer after the Philippine vessel intruded without permission.",
+  "proposed": "Through 2023 the China Coast Guard, with maritime militia vessels, stepped up its interference with Philippine resupply missions and coast guard patrols at Second Thomas Shoal by new means: on 6 February CCG 5205 twice directed a military-grade laser at the Philippine Coast Guard ship BRP Malapascua, the first such use against a Philippine ship; close interceptions and blocking followed on 23 April and 30 June, water cannon on 5 August, 10 November and 10 December, and collisions with resupply boats on 22 October and 10 December. The Foreign Ministry and the coast guard called each a lawful enforcement measure against vessels that had intruded without permission, and demanded that the Philippines tow away BRP Sierra Madre.",
+  "reasoning": "Checklist item 11: the description is written from the sources \"with the intensification named\". The current text is the summary of one event (the 6 February laser) of nine accepted into the move, which run to 10 December and include water cannon, collisions and a ramming. As it stands the move, with ongoing_through 2024, reads as if laser use continued into 2024; what continued is the interference with resupply at the shoal. The type, criterion (novelty: new methods) and duration are right for the series, not for the laser alone.",
+  "evidence": "\"directed a military-grade laser light\" https://www.benarnews.org/english/news/philippine/china-coast-guard-laser-02132023001800.html ; \"blocked the Philippine ships carrying illegal building materials\" https://www.rfa.org/english/news/southchinasea/water-cannons-08062023115053.html ; \"was rammed by the Chinese coast guard ship CCG 21556\" https://www.benarnews.org/english/news/philippine/southchinasea-ramming-12102023091909.html",
+  "chubb": "Chubb's descriptions of serial moves name the pattern, not one incident (CN200701 'Regular rights protection patrols begin, and then expand in scope'; CN201305 adds the 2014 passes to the Cowpens case).",
+  "confidence": "medium"
+ },
+ {
+  "kind": "event",
+  "id": "ev-8ef41aeb60",
+  "field": "place",
+  "current": "about 2 km east of Second Thomas Shoal | 9.65000 | 115.85000 | feature | 6",
+  "proposed": "about 13.5 nm east-northeast of Second Thomas Shoal | 9.65000 | 115.85000 | feature | 6",
+  "reasoning": "Place is taken from the source. The source gives the coast guard collision as 13.5 nautical miles east-northeast of BRP Sierra Madre and then mis-converts it to 1.9 km (13.5 nm is about 25 km); the militia vessel's bump was 6.4 nm (11.9 km) north-east. The record kept the mis-converted figure as 'about 2 km east'. Coordinates, precision and sub-region stay as they are (no coordinates are given in the source, and none should be invented).",
+  "evidence": "\"13.5 nautical miles (NM) or 1.9 kilometers east northeast of the BRP Sierra Madre\" ; \"approximately 6.4 NM (11.9 km) northeast of Ayungin\" https://asianews.network/chinese-ship-collides-with-philippine-resupply-boat",
+  "chubb": "none comparable",
+  "confidence": "medium"
+ }
+]

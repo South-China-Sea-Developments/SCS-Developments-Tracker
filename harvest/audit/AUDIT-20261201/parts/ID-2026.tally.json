@@ -1,0 +1,17 @@
+{
+ "records_reviewed": 9,
+ "moves": 0,
+ "events": 9,
+ "findings_by_field": {
+  "decision": 3
+ },
+ "sources_unreachable": [
+  "https://news.google.com/rss/articles/CBMiugFBVV95cUxNWGozd1pKMVFIYWNoMDM4QlRlbWEzbVVYN3V5eTZxLXhlV1F3STdic2JLWTZkLVprOHBWbVZIcDEzVVlvY3NjYWIyelF1aE5RbE5GRndLbjhhVUZ5Z1BNSXoxbXhDbWdWWUdrSEJQUFBxbU1tOVZlRzlJbjlNOWFuN0t2STk4cm1QZU1OWXRFRHh3blA5ZzRCTy03blNyQk93VXpWNWh1Mm9IY2ZmMHpPMkFIdXFpbVpqSGfSAboBQVVfeXFMT2h4MGJYUDdyOGU4SkNFOUJ0UkF5SHZ3SlBfclBPaW11MnNiVWRyUWhDMUgzRThHNkFLU2lhbW82eEs1U0dPZkYyNWgzd2FNbEh0aF9EU3FQWUxmc1dlN1VGbUdWbjBWT3JXRDJiUzNqNWozUGp6d0NJR3hfeFc5SzNKNFlacmU1TGJhNzA3NjZQc1JnWExOdW02RmtzQmxyNm5GNHh5RDNkNzRidEVjZUhBTjU1S1A0Q0Jn?oc=5&hl=en-US&gl=US&ceid=US:en",
+  "https://scmp.com/week-asia/politics/article/3361419/indonesia-restarts-south-china-sea-gas-project-beijing-opposed",
+  "https://radar-faktual.id/berita/tni-al-pantau-ketat-tiga-kapal-perang-china-di-laut-natuna",
+  "https://www.indomaritim.com/2026/11/08/natuna-jalur-laut-strategis-dan-ujian-otonomi-indonesia-di-tengah-rivalitas-kekuatan-global/",
+  "https://wartakepri.co.id/2026/10/11/bupati-anambas-ikuti-rakor-laut-natuna-utara-pemerintah-perkuat-koordinasi-jaga-kedaulatan/",
+  "https://suluhkepri.com/bupati-aneng-ikuti-rakor-situasi-laut-natuna-utara-kedaulatan-dan-keamanan-maritim-jadi-perhatian/"
+ ],
+ "notes": "Three findings, one argument: the 2026 energy acts (Arwana III licensed in May, Tuna development restarted in June, Natuna D-Alpha awarded in September) were rejected as continuations of a 2025 seismic survey; by Chubb's practice with Philippine and Vietnamese licensing they are a new move, one move for the three. The lead (Tuna) is medium confidence, the two licences low. If the maintainer keeps the continuation reading, ID202401's ongoing_through should then read 2026: the queue did not extend it because the notes name the rejected event ev-8af5e8fd2b. Agreed without finding: ev-a2bab04f8c (a second report of the Tuna restart; headline only, its Google News link too long for the fetch proxy and the SCMP page failing, judged from the headline and other reports of the same story). ev-b96e98c70b and ev-e346d69a81 (naval monitoring of Chinese ships): both sources refused by the fetch tool, judged from the excerpts; monitoring without expulsion is standing practice (the like chain is ev-6a6c38585b back to ID202001, not the 2024 expulsions their notes point to), and ev-e346d69a81's details match the January 2023 episode, so its date is doubtful; rejected either way. ev-900b09e464 (coordination meeting restating the rejection of historic claims): both sources refused, judged from the excerpts; routine declarative. ev-dd0e7657bd: ANTARA confirms one patrol that found nothing. ev-7cfc76ed97: ANTARA says the ten vessels are 'currently under construction' and the Batam pier is being upgraded, so the note's 'not implementation yet' understates it, but nothing has yet been deployed to the disputed waters and Batam lies outside them; the rejection holds. Place: the Tuna block may lie north of 6 N, in sub-region 9 rather than 10 (ID202101 puts it about 140 nm north of Natuna Besar); I found no reliable coordinates, so no place finding. Sub-region 10 for the North Natuna Sea follows the project's areas table and Chubb's CN201304."
+}

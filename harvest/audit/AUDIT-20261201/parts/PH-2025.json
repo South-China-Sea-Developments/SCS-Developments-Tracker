@@ -1,0 +1,112 @@
+[
+  {
+    "kind": "move",
+    "id": "PH202501",
+    "field": "issues",
+    "current": "military",
+    "proposed": "administrative",
+    "reasoning": "The guide (II.H) says: \"Don't tick military for a coast-guard patrol unless it bears on a military advantage.\" Every actor here is a coast guard: PCG cutters challenging China Coast Guard cutters inside the EEZ, by radio warnings that the Chinese ships were there unlawfully and by blocking. The PCG's own stated purpose is law enforcement and jurisdiction, which is the administrative issue, \"the state's civilian administrative capacities over the area\" (SR99 p. 20). Nothing in either source bears on an advantage in armed conflict; no navy unit of either side takes part. The compiler's suggestion of military was carried into the move unchanged. Type, domain, sub-region and dyad I would leave as they are.",
+    "evidence": "Philippine Star, 13 Jan 2025: the PCG \"continuously broadcast radio warnings\"; Tarriela: the manoeuvres show the PCG's resolve \"to uphold the rule of law in the West Philippine Sea\"; the push of CCG 3304 to 97 nm is presented as asserting sovereignty. https://philstar.com/headlines/2025/01/13/2413802/pcg-enters-eighth-day-confronting-ccg-vessels . GMA News, 30 Jan 2025: CCG 3304 moved from 85-90 nm to \"100-105 NM from the Zambales coast\". https://gmanetwork.com/news/topstories/nation/934685/brp-teresa-magbanua-pushes-chinese-ship-away-from-zambales-coast/story",
+    "chubb": "Chubb's coercive cases carried out by civilian maritime agencies are coded administrative (with the resource at stake), never military: CN200702 (CMS special operations including ramming: administrative, energy), CN200802 (expulsions of fishers: administrative, fisheries), CN201004 and CN201304 (FLEC ships force release of fishers: administrative, fisheries). Military appears in the comparison set where navies act: CN201103 (PLA frigate warning shots), CN201305 (PLAN ship and USS Cowpens), VN200301 (Vietnamese navy impeding a survey ship: administrative and military).",
+    "confidence": "medium"
+  },
+  {
+    "kind": "move",
+    "id": "PH202501",
+    "field": "description",
+    "current": "The Philippine Coast Guard deployed BRP Teresa Magbanua and other vessels to challenge China Coast Guard ships, including the 'monster' cutter CCG 5901, loitering off Zambales; by 13 January the PCG had been confronting them for eight days and said Teresa Magbanua had pushed CCG 3304 out to 97 and later about 100-105 nautical miles from the coast.",
+    "proposed": "The Philippine Coast Guard deployed BRP Teresa Magbanua and other vessels to challenge China Coast Guard ships, including the 'monster' cutter CCG 5901, loitering off Zambales from 4 January; on 11 January the PCG said it was in its eighth day of confronting them, broadcasting continuous radio warnings and placing Teresa Magbanua alongside CCG 5901 to block its advance, and said the ship had pushed CCG 3304 out to 97 and, by 30 January, about 100-105 nautical miles from the coast.",
+    "reasoning": "The start date was counted back from an 'eighth day' taken to be 13 January, the article's publication date. The article reports a statement made two days earlier: Tarriela spoke \"on Saturday\", which was 11 January (13 January 2025 was a Monday). Eight days ending on 11 January begin on 4 January, the day the same article's photo caption puts CCG 5901 off Capones Island. So \"by 13 January ... for eight days\" should read 11 January. The description also leaves out the two acts the coercive type rests on. The guide (II.G) makes a patrol coercive when it involves \"radio warnings to leave, shadowing with intent, blocking\"; the article reports both the radio warnings and the blocking of CCG 5901, and a re-coder given only the present text has just the word 'pushed' to go on. The proposed text corrects the date and names those acts; nothing else is changed.",
+    "evidence": "Philippine Star, 13 Jan 2025: \"PCG spokesman Commodore Jay Tarriela said on Saturday\"; the crew held station close to CCG 5901's starboard side, \"effectively blocking its attempts to advance\"; the PCG \"continuously broadcast radio warnings\". https://philstar.com/headlines/2025/01/13/2413802/pcg-enters-eighth-day-confronting-ccg-vessels . GMA News (statement of Thursday 30 Jan): CCG 3304 moved to \"100-105 NM from the Zambales coast\". https://gmanetwork.com/news/topstories/nation/934685/brp-teresa-magbanua-pushes-chinese-ship-away-from-zambales-coast/story",
+    "chubb": "VN200301 is the like case: the Vietnamese navy sent ships to monitor a Chinese survey ship constantly, impeding it, and Chubb coded it coercive on that impeding. CN201501, radio challenges to aircraft with no blocking, he coded demonstrative; so the blocking is what the description needs to show.",
+    "confidence": "high"
+  },
+  {
+    "kind": "event",
+    "id": "ev-7c7bd93042",
+    "field": "date",
+    "current": "2025-01-06 | 2025-01-30 | day",
+    "proposed": "2025-01-04 | 2025-01-30 | day",
+    "reasoning": "The start date was counted back from an 'eighth day' taken to be 13 January, the article's publication date. The article reports a statement made two days earlier: Tarriela spoke \"on Saturday\", which was 11 January (13 January 2025 was a Monday). Eight days ending on 11 January begin on 4 January, the day the same article's photo caption puts CCG 5901 off Capones Island. The compiler's own note says the start was \"counted back from 'eighth day' on 13 January\", so the two-day slip is in the count, not in the source. The end date (the 30 January statement on CCG 3304) stands.",
+    "evidence": "Philippine Star, dated Monday 13 Jan 2025: \"PCG spokesman Commodore Jay Tarriela said on Saturday\" that the PCG had entered its eighth day; photo caption places CCG 5901 off Capones Island, Zambales, on 4 January. https://philstar.com/headlines/2025/01/13/2413802/pcg-enters-eighth-day-confronting-ccg-vessels . A Manila Bulletin headline of 4 Jan 2025, seen in search results and not opened, reads \"China's 'monster ship' detected near Zambales - PCG\": https://mb.com.ph/2025/1/4/china-s-monster-ship-detected-near-zambales-pcg",
+    "chubb": "none comparable",
+    "confidence": "high"
+  },
+  {
+    "kind": "event",
+    "id": "ev-7c7bd93042",
+    "field": "summary",
+    "current": "The Philippine Coast Guard deployed BRP Teresa Magbanua and other vessels to challenge China Coast Guard ships, including the 'monster' cutter CCG 5901, loitering off Zambales; by 13 January the PCG had been confronting them for eight days and said Teresa Magbanua had pushed CCG 3304 out to 97 and later about 100-105 nautical miles from the coast.",
+    "proposed": "The Philippine Coast Guard deployed BRP Teresa Magbanua and other vessels to challenge China Coast Guard ships, including the 'monster' cutter CCG 5901, loitering off Zambales from 4 January; on 11 January the PCG said it was in its eighth day of confronting them, broadcasting continuous radio warnings and placing Teresa Magbanua alongside CCG 5901 to block its advance, and said the ship had pushed CCG 3304 out to 97 and, by 30 January, about 100-105 nautical miles from the coast.",
+    "reasoning": "Same correction as to the move's description, which repeats this summary word for word. The eighth day was Saturday 11 January, not 13 January, and the operation began on 4 January; the summary also omits the radio warnings and the blocking of CCG 5901, the acts that make the event coercive under the guide (II.G: \"radio warnings to leave, shadowing with intent, blocking\").",
+    "evidence": "Philippine Star, 13 Jan 2025: Tarriela \"said on Saturday\"; \"effectively blocking its attempts to advance\"; \"continuously broadcast radio warnings\". https://philstar.com/headlines/2025/01/13/2413802/pcg-enters-eighth-day-confronting-ccg-vessels . GMA News, 30 Jan 2025: \"100-105 NM from the Zambales coast\". https://gmanetwork.com/news/topstories/nation/934685/brp-teresa-magbanua-pushes-chinese-ship-away-from-zambales-coast/story",
+    "chubb": "none comparable",
+    "confidence": "high"
+  },
+  {
+    "kind": "move",
+    "id": "PH202502",
+    "field": "dyads",
+    "current": "PC",
+    "proposed": "PC PV PR",
+    "reasoning": "The guide (II.I) has a feature-specific act implicate every claimant to the feature, and warns: \"Don't code only the state named in the headline when the act touches several claims.\" Landing teams and raising the flag on the Pag-asa Cays is an act of sovereignty over the feature itself, and Sandy Cay is claimed by Vietnam and Taiwan as well as China (the move's own second-event source says so). The guide adds R where an act concretely touches the ROC's claim, which a landing on a feature Taipei claims does. PC alone records the occasion (a Chinese landing) rather than the claims the act bears on. Against: Chubb kept PC for acts aimed at Chinese objects (PH200303, removal of PRC markers), and the project's earlier Thitu-area moves (PH201703, PH201803) are also PC, so this is a project-wide habit rather than a slip in this one move.",
+    "evidence": "Daily Tribune, 22 May 2025 (source of ev-94a5a42c4d): the cay lies about 1.5 nm north-west of Thitu, and the article notes that Vietnam and Taiwan assert their own claims over Sandy Cay. https://tribune.net.ph/2025/05/22/chinese-ships-sideswipe-phl-vessels-at-sandy-cay . Philippine Star, 28 Apr 2025: four teams from the Navy, Coast Guard and PNP Maritime Group went to Cays 1, 2 and 3; the caption has them \"raise the Philippine flag on one of the cays\". https://www.philstar.com/headlines/2025/04/28/2438993/philippines-denies-china-claim-seizing-sandy-cays",
+    "chubb": "Chubb coded Philippine physical acts on Thitu and its neighbours PC PV PR: PH200103 (civilians settled on Thitu), PH200801 (military chief visits Kalayaan), PH201105 (structures on Flat Island), PH201106 (politicians' visit to Thitu), PH201203 (school on Thitu). 22 of his Philippine cases carry exactly PC PV PR. He used PC alone for Scarborough, Reed Bank and Second Thomas Shoal, and for PH200303.",
+    "confidence": "medium"
+  },
+  {
+    "kind": "event",
+    "id": "ev-94a5a42c4d",
+    "field": "decision",
+    "current": "accepted",
+    "proposed": "reject",
+    "reasoning": "PH202502 is a novelty move: security-force teams landing and raising the flag in answer to the Chinese landing. This event is a different practice, and not a new one. A BFAR research trip to the Pag-asa cays was made in March 2024, and the set already holds a BFAR patrol to the same cays in October 2024 (ev-982a727a73), which was rejected. The source itself calls the May 2025 trip routine. By the guide (II.E) a practice present in the previous year is an event, \"not a move\", and belongs under a continuation reject; accepting it here while its 2024 twin was rejected treats like cases differently. What was new on 21 May was Chinese (the first water cannon against BFAR research vessels there), and that is in China's set. I would reject it as a continuation of the 2024 missions (ev-982a727a73 is the like record); no standing move covers them, so the note would name that event. The move stands on ev-da96038f5d alone and none of its coding changes. Against: the trip is further Philippine presence on the same cays weeks after the landing, and the schema drops rejected events from the map.",
+    "evidence": "Daily Tribune, 22 May 2025: the two BFAR vessels were on \"a routine mission with a Filipino scientific team\"; BFAR said the team completed its work at Pag-asa Cays 1, 2 and 3. https://tribune.net.ph/2025/05/22/chinese-ships-sideswipe-phl-vessels-at-sandy-cay . GMA News, 26 Mar 2024: UP and BFAR researchers went to Sandy Cay the week before and \"finished taking coral samples in the area\". https://www.gmanetwork.com/news/topstories/nation/901735/philippine-researchers-hurt-after-china-chopper-hovers-low-over-sandy-cay/story . Tracker record ev-982a727a73 (11 Oct 2024, rejected): BFAR vessels patrolled to the Pag-asa (Sandy) Cays. A Manila Bulletin headline of 24 Jan 2025, seen in search results and not opened, reports a BFAR survey at the cays harassed that month: https://mb.com.ph/2025/1/24/pcg-accuses-china-of-harassing-scientific-survey-at-sandy-cays",
+    "chubb": "Chubb coded surveys as moves only in years when the practice was absent the year before: the appendix (Unit of analysis) counts the 2007, 2010 and 2014 PRC surveys as separate cases because none ran in the year preceding. CN201406 (two hydrographic ships at Reed Bank, 2014) is such a case. A survey repeated from the previous year has no case in his series.",
+    "confidence": "medium"
+  },
+  {
+    "kind": "move",
+    "id": "PH202503",
+    "field": "subregions",
+    "current": "4, 6",
+    "proposed": "4, 5, 6",
+    "reasoning": "The flags do not match the move's events. Three of the four events are at Scarborough Shoal (4) and the fourth, ev-1d1468491c, is in the territorial sea of Thitu, which is sub-region 5 (Spratly NW) by its own coordinates and its own sub-region field; no event under the move lies in 6. The guide (II.J) has the coder tick each sub-region \"the move's acts fall in\", so 5 is missing. That event does belong to the move: its only listed source could not be opened, but GMA's report of the same incident says the three BFAR vessels were anchored there under the KBBM programme. I would keep 6 although no event carries it, because a Kadiwa supply run went to Sabina Shoal on 7 October 2025; that mission is not in the events table and would be worth adding by hand so the flag has a record behind it.",
+    "evidence": "ev-1d1468491c: 'Thitu Island territorial sea', 11.05222, 114.28333, sub-region 5. GMA News, 12 Oct 2025: the BFAR vessels were \"safely anchored\" in Pag-asa's territorial waters under KBBM, there \"to provide protection for Filipino fishermen\". https://www.gmanetwork.com/news/topstories/nation/962142/china-coast-guard-ship-watercannons-rams-pcg-vessel-near-pag-asa/story . USNI News, 8 Oct 2025: Kadiwa resupply on 7 October at \"Scarborough and Sabina shoals\". https://news.usni.org/2025/10/08/philippine-coast-guard-resupplies-fishermen-in-the-south-china-sea-despite-chinese-harassment . The listed source of ev-1d1468491c, https://www.inquirer.net/457638/ph-to-protest-chinas-attack-on-bfar-vessel/ , could not be opened.",
+    "chubb": "CN200903 (fishing convoys with fisheries-enforcement escorts, 2009) carries every sub-region the convoys reached (5 to 10); CN200402 carries 9 and 10 for the far-southern fishing it describes. Chubb flagged where the supported fishing took place, not only where the programme was announced.",
+    "confidence": "high"
+  },
+  {
+    "kind": "move",
+    "id": "PH202503",
+    "field": "dyads",
+    "current": "PC",
+    "proposed": "PC PV PR",
+    "reasoning": "This follows from the sub-region finding. Most of the move is at Scarborough, a bilateral dispute that Chubb codes P/C only. But one accepted event has BFAR vessels stationed in the territorial sea of Thitu to protect Filipino fishing, and Thitu is claimed by Vietnam and Taiwan too. The guide (II.I): a feature-specific act implicates \"the claimants to that feature\". If the Thitu deployment is part of the move, the move bears on those claims as well. Low confidence: the programme's weight is at Scarborough, the confrontation was with China alone, and the project's other Thitu-area moves are coded PC.",
+    "evidence": "GMA News, 12 Oct 2025: three BFAR vessels \"safely anchored\" in Pag-asa (Thitu) Island's territorial waters under the KBBM programme. https://www.gmanetwork.com/news/topstories/nation/962142/china-coast-guard-ship-watercannons-rams-pcg-vessel-near-pag-asa/story . ev-1d1468491c is accepted into PH202503 with sub-region 5.",
+    "chubb": "Chubb coded Philippine acts at Thitu PC PV PR (PH200103, PH201105, PH201203) and Scarborough acts PC (PH200102, PH201201). His wider fishing cases take every claimant in the waters fished: CN200903 is CM CP CV CI.",
+    "confidence": "low"
+  },
+  {
+    "kind": "event",
+    "id": "ev-82422dd7c4",
+    "field": "date",
+    "current": "2025-05-16 | 2025-05-16 | day",
+    "proposed": "2025-05-09 | 2025-05-16 | day",
+    "reasoning": "16 May is the day the Palace press officer described the programme at a briefing, and the article's own date. The act the summary records, the fish carrier buying catch at sea, first took place on 9 May, which the article calls the maiden run. The guide (I.5) has the series date \"behaviour, never decisions\", and here the behaviour is the earlier of the two; the announcement closes the range. The year and the move are unaffected.",
+    "evidence": "Daily Tribune, 16 May 2025: Castro announced the programme at a media briefing; on the 9 May \"maiden run\" M/V Mamalakaya bought 20.3 tons of catch, with 120 fisherfolk and 11 boats benefiting. https://tribune.net.ph/2025/05/16/kadiwa-launched-for-wps-fisherfolk",
+    "chubb": "None directly comparable. CN200002 (higher subsidies for Spratly fishing, with a rise in state-sponsored boats the same year) is dated by year only.",
+    "confidence": "medium"
+  },
+  {
+    "kind": "event",
+    "id": "ev-82422dd7c4",
+    "field": "place",
+    "current": "West Philippine Sea |  |  | feature | ",
+    "proposed": "Scarborough Shoal | 15.18333 | 117.76667 | feature | 4",
+    "reasoning": "The event is placed in the West Philippine Sea at large, with no coordinates and no sub-region, so it falls off the map. The source names one place: the carrier's first deployment was at Bajo de Masinloc. The guide (II.J) makes event placement a lookup, \"coordinates over a feature name over an extractor's guess\", and a feature name is given. The coordinates proposed are the gazetteer's for Scarborough Shoal, as used by the move's other events. Medium confidence because the programme itself is sea-wide and the article does not say how near the shoal the carrier worked.",
+    "evidence": "Daily Tribune, 16 May 2025: the initial deployment of M/V Mamalakaya on 9 May was at Bajo de Masinloc, Zambales; no other fishing ground is named, and Castro said the programme reinforces Philippine presence in the waters of the WPS. https://tribune.net.ph/2025/05/16/kadiwa-launched-for-wps-fisherfolk",
+    "chubb": "none comparable",
+    "confidence": "medium"
+  }
+]

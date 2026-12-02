@@ -1,0 +1,15 @@
+{
+ "records_reviewed": 15,
+ "moves": 2,
+ "events": 13,
+ "findings_by_field": {
+  "type": 1,
+  "domains": 1,
+  "issues": 1,
+  "description": 1,
+  "place": 1
+ },
+ "sources_unreachable": [],
+ "judged_from_excerpt": [],
+ "notes": "All 13 first sources opened (through WebFetch's summariser, so quotes are as it returned them). Readings taken: (1) CN202408's events were kept together as one move (the series of responses to the Philippine Maritime Zones Act) and the move's type and flags raised to cover them, rather than splitting the patrols off. (2) CN202408 ongoing_through is 2024, the move's own year; baselines stay in force until withdrawn (guide §K), so it should run to the last year the series covers. No finding filed because the chunk does not show the series' end year and no reference move runs past 2024; if the series now extends beyond 2024 this value needs moving forward. (3) ev-d3525fac40: the first source (MFA press conference, 11 Nov) confirms only the date and the fact of the baselines statement; the legal basis and the coast guard's same-day undertaking rest on the second source's excerpt, not opened. ev-c3ca206d21: the summons of the ambassador is in the second source only (excerpt). (4) Unsupported by the first source but not a coding matter, so no finding: ev-e42c0f52d1 summary 'such patrols were repeated during the year' (Global Times mentions no other patrol; if PLA combat-readiness patrols at Scarborough did occur earlier in 2024 at the same level, this event is weaker as part of the baselines move); ev-918b628e59 'carrying the chief of the Philippine armed forces' (not in the BenarNews text as returned); ev-011e1600f7 'hitting one supply boat' (RFA as returned says the water cannon was used on the escorting coast guard vessel and the second supply boat could not unload). (5) ev-699350172b: BenarNews puts BRP Malapascua about 10 nm from Second Thomas Shoal at the time; place left as the feature. (6) CN202301 groups laser, water cannon and collisions as one novelty move for the year; taken as one intensification with many events (§F). Chubb's coding of the 2014 Second Thomas blockade is not in the comparison set, so the move's issues (military only) were not tested against it."
+}
