@@ -37,8 +37,11 @@ Test each record:
 - **Chubb's practice**: where Chubb coded a like act differently (comparison set), say which case and how.
 
 Sources: open the first source of each move's events and of each accepted event with WebFetch (no curl, no
-web.archive.org, no mirrors, no web search); if it fails, try the record's next source once; if none opens,
-judge from the excerpt and say so. Never retry a failed URL; skip URLs longer than 250 characters (the
+web.archive.org, no mirrors); if it fails, try the record's next source once; if none opens,
+judge from the excerpt and say so. If WebFetch answers that a URL needs approval or provenance (nobody is
+there to approve), run one WebSearch for that source's exact title (add the publisher), and fetch the URL
+again only if the results list that same URL; at most four such searches per job, the lead events of moves
+first. Never retry a failed URL otherwise; skip URLs longer than 250 characters (the
 fetcher refuses them). For a rejected event whose note gives a plain reason (off-topic, not about the sea,
 a duplicate or continuation of a named record), the excerpt and note are enough unless something in them
 looks wrong.

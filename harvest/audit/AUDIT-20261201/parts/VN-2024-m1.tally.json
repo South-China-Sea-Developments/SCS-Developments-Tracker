@@ -1,0 +1,25 @@
+{
+ "records_reviewed": 15,
+ "moves": 4,
+ "events": 11,
+ "findings_by_field": {
+  "subregions": 1,
+  "dyads": 3,
+  "ongoing_through": 2,
+  "date": 1,
+  "issues": 2,
+  "place": 2,
+  "domains": 1
+ },
+ "sources_unreachable": [
+  "https://tuoitrenews.vn/news/politics/20240621/vietnam-clarifies-stance-on-philippines-extended-continental-shelf-claim/80551.html",
+  "https://www.un.org/depts/los/clcs_new/submissions_files/vnm95_24/20240918VietNamNVSGCLCSEN.pdf",
+  "https://en.cand.com.vn/politics/vietnams-sovereignty-must-be-respected-foreign-ministrys-spokesperson-i594535"
+ ],
+ "judged_from_excerpt": [
+  "ev-c463d22d3c",
+  "ev-af5f71757f",
+  "ev-4205d0a740"
+ ],
+ "notes": "Readings taken: (1) VN202301 type left coercive although the RFA source reports only following and monitoring (no warning, blocking or interference) and the three ministry statements state no consequence: Chubb coded the nearest Vietnamese cases coercive (VN200301, ships sent to constantly monitor a PRC research ship; VN200904, shadow and harass), and the guide lists shadowing with intent as coercive. Chubb's CN201501 (radio demands to leave, demonstrative) points the other way; the maintainer may want to look once. (2) VN202403 kept separate from VN202401 (a runway is a new kind of capability, not more landfill), though Chubb's CN201403 folded airstrips into the reclamation move. (3) The 20 June statement and Note 136 on the Philippine submission kept in VN202402 as part of one legal exchange, hence the VP proposal rather than a move change. (4) ev-db430aff42's date span (June 2024 to 21 March 2025) left as it matches the report's period. (5) ev-1e821d32ea is dated by the article (2 June 2023); the source does not give the briefing day, which was probably the regular Thursday briefing of 1 June; no finding without a source. ev-4205d0a740's date (10 June) rests on the excerpt alone; the cand.com.vn page is blocked. (6) ev-217cb2b82a's review note 'possible duplicate of ev-db430aff42' is not borne out: two reports on consecutive periods. Outside the chunk: the reference moves VN202302 (South Reef in 5, Central Reef in 8) and VN202201 (Namyit in 5, Pearson and Tennent in 8) tick only sub-region 5 and carry dyads VA alone, where Chubb's reclamation cases carry VC, VC VP or VC VP VM. The gazetteer's Ladd Reef coordinates (8.11667, 111.0) fall in sub-region 9, while the reef's charted position (about 8.67 N, 111.67 E) falls in sub-region 3; worth a check. Beyond the files named in the brief I read, without editing, the sub-region polygons, the gazetteer and Chubb's rows in data/moves.csv, to place features and to find Chubb's like cases (VN200902, VN200905, VN201104, VN200301, VN200904) missing from the comparison set."
+}

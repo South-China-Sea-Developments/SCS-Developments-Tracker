@@ -1,0 +1,42 @@
+{
+ "records_reviewed": 30,
+ "moves": 0,
+ "events": 30,
+ "findings_by_field": {
+  "decision": 2
+ },
+ "sources_unreachable": [
+  "https://www.taiwannews.com.tw/en/news/5689576"
+ ],
+ "judged_from_excerpt": [
+  "ev-4738608463",
+  "ev-74d1adf77e",
+  "ev-9b8589bb53",
+  "ev-1a81345e02",
+  "ev-ba790b15fc",
+  "ev-d37df882ef",
+  "ev-7f094b7119",
+  "ev-e023041889",
+  "ev-8a50700e2d",
+  "ev-a99057f3c7",
+  "ev-2213797d37",
+  "ev-ab91707076",
+  "ev-1b864d2f9e",
+  "ev-b129d4941e",
+  "ev-5003c43e9f",
+  "ev-09071a3f12",
+  "ev-0fd48ae162",
+  "ev-b4cd83ea06",
+  "ev-f97a9559f5",
+  "ev-13fc5ba4db",
+  "ev-eccd148c48",
+  "ev-8d70265315",
+  "ev-8bca16eb68",
+  "ev-3d4dd88865",
+  "ev-48f059fefa",
+  "ev-8649852916",
+  "ev-f41ed3da70",
+  "ev-3c8b98780d"
+ ],
+ "notes": "All 30 are rejected TW events, 2020-2024; 28 judged from excerpt, note and reference moves as the brief allows; three sources tried, two opened (RFA for ev-0ecea7b65c, Taipei Times for ev-2482d8ceca), Taiwan News failed. Reading taken: the notes name events, not moves, as continuation targets, so I looked up the five out-of-chunk targets in data/events.csv (read only) to see where each chain ends. Chains: (a) Taiping live fire 2020-2024 runs back through 2019, 2018, 2017 to ev-0416376333 (TW201606, 2016); agreed, routine quarterly firing is a continuation. Only the first link is a move's event, so TW201606's ongoing_through is not carried forward by the later links; worth checking it reads 2024. (b) Pratas live fire runs back to ev-7ea1b1a5e7 (2019, rejected, 'Precedents found'); agreed. ev-4738608463 (Pratas 2024) names ev-0fd48ae162, a Taiping 2022 notice, where the like 2023 Pratas record is ev-8a50700e2d; the decision is unaffected. (c) MOFA statements: ev-1a81345e02 and ev-7f094b7119 (2024) -> ev-ab91707076 (2023) -> ev-f97a9559f5 (2022) -> ev-c00bfcbcbb, and ev-09071a3f12, ev-8bca16eb68 (2022) -> ev-c00bfcbcbb directly; ev-2213797d37, ev-b129d4941e (2023) -> ev-8bca16eb68. ev-c00bfcbcbb is an event of TW202101 (defence officials on the outposts' armament, issue military). Rejecting these routine sovereignty reaffirmations is right, but the target is the wrong kind of move: the 2022 foreign-ministry rebuttals appear to be what set TW202101.ongoing_through to 2022, which then rests on statements, not on evidence that the reinforcement continued. The like earlier practice is TW201901 (MOFA statement over Thitu), to which ev-3c8b98780d (2020) is correctly pointed. Outside this chunk: TW202101.ongoing_through and its basis. (d) ev-0ecea7b65c -> ev-1cbd802dd7 (TW202301): see finding; if it is reconsidered, TW202301.ongoing_through = 2024 loses the event that carried it. Not raised as findings: 2022 saw the first Philippine protest of the Taiping firing and the first formal MOFA rebuttals to Manila (June) and Hanoi (December); I read these as reactions the state would have given in any earlier year (guide E counterfactual), so no move. Places: the five Pratas firing records (ev-4738608463, ev-8a50700e2d, ev-b4cd83ea06, ev-2482d8ceca, ev-8649852916) carry no coordinates and precision 'unknown' although the feature is named; no sub-region is correct for Pratas. ev-1a81345e02 has precision 'feature' with no coordinates for a general statement. Neither changes a rejected record's coding. Reference moves outside the chunk: TW202001, TW202102 and TW202301 are Pratas moves coded sub-region 4, while guide D and J say Pratas lies outside the ten polygons and takes no sub-region. ev-0ecea7b65c summary says ten legislators (nine KMT, one TPP); RFA two days before reported twenty registered, and the source for the final count (Taiwan News) did not open, so the count is unverified. ev-09071a3f12 and ev-13fc5ba4db both carry the 29 June 2022 reply to Manila; both rejected, so no double count."
+}

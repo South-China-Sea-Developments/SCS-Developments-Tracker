@@ -1,0 +1,134 @@
+[
+ {
+  "kind": "move",
+  "id": "VN202401",
+  "field": "subregions",
+  "current": "8",
+  "proposed": "5, 8",
+  "reasoning": "Guide §J: \"Tick each of the ten sub-regions the move's acts fall in.\" The move's two events name Discovery Great Reef, South Reef (North Danger) and Namyit Island beside Barque Canada and Pearson; the project gazetteer puts the first three in Spratly NW (5) and the last two in Spratly SW (8). Only 8 is ticked. Ladd Reef (second event) is left out of the proposal: the gazetteer's coordinates for it fall in 9, its charted position in 3, so its zone needs the maintainer's eye.",
+  "evidence": "AMTI June 2024: new landfill at \"Discovery Great Reef\" 102 acres, South Reef 52, Namyit 41. https://amti.csis.org/hanoi-in-high-gear-vietnams-spratly-expansion-accelerates/ ; AMTI March 2025: \"118 acres at Discovery Great Reef ... 121 acres on South Reef\". https://amti.csis.org/scaling-up-vietnams-islands-and-harbors-continue-to-grow/",
+  "chubb": "VN201501 (stepped-up Spratly reclamation, incl. Discovery Great and Barque Canada) is coded sub-regions 5 and 8; VN200905 likewise 5 and 8.",
+  "confidence": "high"
+ },
+ {
+  "kind": "move",
+  "id": "VN202401",
+  "field": "dyads",
+  "current": "VC VA",
+  "proposed": "VC VP",
+  "reasoning": "Guide §I: A is for \"implications for states at large\" (airspace rules, exercises in unspecified waters); an act at Spratly outposts implicates the other claimants to those features. Landfill at named Vietnamese-held reefs bears on China and the Philippines, not on states in general. (Barque Canada is also in Malaysia's claim; VM would follow VN200905 but no source in the record says so.)",
+  "evidence": "AMTI: Vietnam created \"692 new acres\" across 10 Spratly features. https://amti.csis.org/hanoi-in-high-gear-vietnams-spratly-expansion-accelerates/ ; AMTI March 2025: China's spokesperson protested the Barque Canada airstrip in February 2025. https://amti.csis.org/scaling-up-vietnams-islands-and-harbors-continue-to-grow/",
+  "chubb": "Chubb never used A for Vietnamese reclamation: VN201104 (reclamation stepped up) VC VP; VN200905 VC VP VM; VN201501 VC. China's own Spratly outposts: \"coded as (P) and (V)\" (appendix).",
+  "confidence": "medium"
+ },
+ {
+  "kind": "move",
+  "id": "VN202401",
+  "field": "ongoing_through",
+  "current": "2024",
+  "proposed": "2025",
+  "reasoning": "Guide §K: estimate the last year the behaviour continued. The move's own event runs to 21 March 2025, and AMTI's report of that date shows landfill continuing at a comparable pace and moving to new areas in early 2025, with no diminishment.",
+  "evidence": "AMTI March 2025: \"Since AMTI's last update in June 2024, Vietnam has created 641 new acres\"; Vietnam is \"moving on to dredge in new areas\". https://amti.csis.org/scaling-up-vietnams-islands-and-harbors-continue-to-grow/",
+  "chubb": "CN201403 (2014 Spratly reclamation) runs through 2015 although CN201504 codes a further intensification in 2015.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "event",
+  "id": "ev-217cb2b82a",
+  "field": "date",
+  "current": "2024-06-07 | 2024-06-07 | day",
+  "proposed": "2023-11-01 | 2024-05-31 | month",
+  "reasoning": "The date is the publication day of AMTI's report, at day precision, for landfill done over about six months (November 2023 to the May 2024 imagery). Its sister event ev-db430aff42 is dated by the period its report covers, at month precision; this one should be dated the same way. If the validator needs the start inside the move's year, 2024-01-01 at month precision is the fallback.",
+  "evidence": "AMTI, 7 June 2024: 692 acres created \"since November 2023\"; Barque Canada \"nearly doubling over the last six months\". https://amti.csis.org/hanoi-in-high-gear-vietnams-spratly-expansion-accelerates/",
+  "chubb": "none comparable",
+  "confidence": "low"
+ },
+ {
+  "kind": "move",
+  "id": "VN202403",
+  "field": "dyads",
+  "current": "VC VA",
+  "proposed": "VC VP",
+  "reasoning": "Guide §I: A is for \"implications for states at large\"; an act at Spratly outposts implicates the other claimants to them. A runway on Barque Canada Reef bears on the claimants to that reef (China, the Philippines; Malaysia also claims it, so VM is arguable), not on states in general.",
+  "evidence": "AMTI: Vietnam \"has begun laying down a runway on Barque Canada Reef\". https://amti.csis.org/how-many-runways-is-vietnam-building-in-the-spratly-islands/ ; AMTI March 2025: China's foreign ministry protested the airstrip in February 2025. https://amti.csis.org/scaling-up-vietnams-islands-and-harbors-continue-to-grow/",
+  "chubb": "VN201104 (Spratly reclamation and infrastructure) VC VP; VN200905 VC VP VM; VN201501 (reclamation enabling a runway extension) VC. None carries A.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "move",
+  "id": "VN202403",
+  "field": "ongoing_through",
+  "current": "2024",
+  "proposed": "2025",
+  "reasoning": "Guide §K: don't leave ongoing_through at the move's year for a structure \"plainly still in force\". The runway begun in October 2024 was standing, and protested by China, in early 2025.",
+  "evidence": "AMTI, 21 March 2025: a \"new 8,000-foot runway at Barque Canada Reef\" built last fall; \"additional runways remain possible\". https://amti.csis.org/scaling-up-vietnams-islands-and-harbors-continue-to-grow/",
+  "chubb": "CN201403 (reclamation including airstrips, 2014) is carried through 2015; structures \"remain in place until abolished or abandoned\".",
+  "confidence": "medium"
+ },
+ {
+  "kind": "move",
+  "id": "VN202403",
+  "field": "issues",
+  "current": "military",
+  "proposed": "military, administrative",
+  "reasoning": "Guide §H: tick every issue that applies; administrative is \"the state's civilian administrative capacities over the area\". Building a runway and enclosing areas on occupied reefs enlarges the outposts as well as their military use; the sister move VN202401 (the landfill the runway sits on) carries both.",
+  "evidence": "AMTI: area prepared for paving \"approximately 8,000 feet long\"; Pearson \"expanded to 8,200 feet\"; berms on six features. https://amti.csis.org/how-many-runways-is-vietnam-building-in-the-spratly-islands/",
+  "chubb": "Every like construction case carries administrative: CN201403 (reclamation \"including airstrips\") administrative + military; CN201504 the same; VN201501 (reclamation enabling a runway extension) administrative only.",
+  "confidence": "low"
+ },
+ {
+  "kind": "move",
+  "id": "VN202402",
+  "field": "dyads",
+  "current": "VA VC",
+  "proposed": "VA VC VP",
+  "reasoning": "Guide §I: write \"every state whose claim the act impinges on\". Two of the move's four events are addressed to the Philippines: the 20 June statement on Manila's West Palawan submission and Note Verbale 136/CH-2024 rejecting part of it and asking the CLCS not to consider it. VA VC alone follows Chubb's 2009 case but leaves the Philippine dyad out. (If the maintainer prefers the move to be the submission alone, the alternative is to take those two events out.)",
+  "evidence": "Note 136/CH-2024: Viet Nam \"resolutely rejects and cannot accept the claim\" by the Philippines; asks the CLCS to \"refrain from considering the Submission\". https://www.un.org/depts/los/clcs_new/submissions_files/phl1/20240717VnmNvUn001E.pdf",
+  "chubb": "VN200902 (the 2009 CLCS submissions) is coded VC VA; it carried no note against a Philippine filing.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "move",
+  "id": "VN202402",
+  "field": "issues",
+  "current": "administrative, energy",
+  "proposed": "administrative, politics",
+  "reasoning": "Guide §H: politics is \"the views and actions of domestic and international audiences toward the dispute\". A submission and notes verbales lodged with a UN body are legal positioning before an international audience; no source of the move speaks of oil, gas or seabed resources. Chubb coded the same act in 2009 administrative and politics, without energy.",
+  "evidence": "VGP: submission \"is without prejudice to maritime delimitation\"; Viet Nam \"reaffirms its sovereignty over the Hoang Sa (Paracel) Islands\". https://en.baochinhphu.vn/statement-on-viet-nams-submission-on-limits-of-extended-continental-shelf-of-central-area-of-east-sea-111240718160048112.htm",
+  "chubb": "VN200902 (joint submission with Malaysia and partial submission, May 2009): declarative, diplomatic, issues administrative + politics. VN201403 (Statement of Interest to the PCA) is the same kind of legal filing.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "event",
+  "id": "ev-c463d22d3c",
+  "field": "place",
+  "current": "South China Sea (West Palawan region); Paracel Islands and Spratly Islands |  |  | subregion | 2",
+  "proposed": "South China Sea (West Palawan region); Paracel Islands and Spratly Islands |  |  | unknown | ",
+  "reasoning": "Guide §J: a declarative act about the claim in general may have no sub-region. The statement answers the Philippines' West Palawan shelf submission and restates sovereignty over both archipelagos; nothing in it is about the Paracels in particular, and sub-region 2 is not among its move's sub-regions (3). The like event in the chunk, ev-a158e22b05 (the note on the same Philippine submission), carries no sub-region. Judged from the excerpt: the source did not open.",
+  "evidence": "Tuoi Tre excerpt: Vietnam \"reserves all rights and interests\" and \"is ready to negotiate with the Philippines\". https://tuoitrenews.vn/news/politics/20240621/vietnam-clarifies-stance-on-philippines-extended-continental-shelf-claim/80551.html",
+  "chubb": "none comparable",
+  "confidence": "medium"
+ },
+ {
+  "kind": "event",
+  "id": "ev-af5f71757f",
+  "field": "place",
+  "current": "Paracel Islands and Spratly Islands; East Sea |  |  | subregion | 2",
+  "proposed": "Central South China Sea, beyond 200 nm (VNM-C submission area); Paracel Islands and Spratly Islands |  |  | subregion | 3",
+  "reasoning": "Guide §J: the sub-region is where the act bears. The note defends Vietnam's central-area shelf submission against China's objection; that submission (ev-5f77c68ada) and the move are placed in sub-region 3. Sub-region 2 reflects only the first-named archipelago in a general restatement of sovereignty and is not among the move's sub-regions. Judged from the excerpt and summary: the UN PDF did not open.",
+  "evidence": "Excerpt: Viet Nam \"resolutely rejects and cannot accept China's Note Verbale in its entirety\". https://www.un.org/depts/los/clcs_new/submissions_files/vnm95_24/20240918VietNamNVSGCLCSEN.pdf ; Note 136 dates the Central Area submission 17 July 2024. https://www.un.org/depts/los/clcs_new/submissions_files/phl1/20240717VnmNvUn001E.pdf",
+  "chubb": "VN200902 places the 2009 shelf submissions in the shelf areas claimed (3, 8, 9), not at the archipelagos.",
+  "confidence": "low"
+ },
+ {
+  "kind": "move",
+  "id": "VN202301",
+  "field": "domains",
+  "current": "physical",
+  "proposed": "diplomatic, physical",
+  "reasoning": "Guide §H: tick every domain that applies; diplomatic is \"statements and behaviors directed toward international audiences\" made outside the disputed area. Three of the move's four events are Foreign Ministry statements in Hanoi demanding that China withdraw the Xiang Yang Hong 10 group; only the shadowing by KN 414 and KN 475 is physical.",
+  "evidence": "VGP, 25 May 2023: \"Viet Nam demands that China withdraw its research vessel Xiang Yang Hong 10\". https://en.baochinhphu.vn/viet-nam-demands-china-withdraw-vessels-from-its-waters-111230526142917353.htm ; VGP, 2 June: \"immediately stop the trespassing activities\". https://en.baochinhphu.vn/viet-nam-always-keeps-close-watch-on-developments-in-east-sea-111230602110653027.htm",
+  "chubb": "PH201404 (resupply run with journalists aboard) is coded diplomatic + physical. The coercive type stands on Chubb's VN200301 (navy ships sent \"to constantly monitor\" a PRC research ship) and VN200904 (\"shadow and harrass\"), both coercive.",
+  "confidence": "medium"
+ }
+]
