@@ -1,0 +1,24 @@
+[
+ {
+  "kind": "event",
+  "id": "ev-7af16173a4",
+  "field": "decision",
+  "current": "rejected",
+  "proposed": "reconsider",
+  "reasoning": "The note 'Not issued yet' fits the 1 June article (future tense) but not the record as a whole: its second source dates the summons of China's ambassador to 3 June 2021, and a later report counts the October summons as the second of the year. So the act took place. A summons is a diplomatic declaration (declarative: a claim with no threat of punishment). The 2020 reference moves show UN notes and routine protest notes only, no summons, so it is 'a new method of advancing the claim' against the previous year: a new declarative move for MY 2021 (diplomatic; politics, military; dyad MC; sub-region 10; novelty), which ev-e050461164 would join. Alternative the maintainer may prefer: accept into MY202101 as the diplomatic side of the same incident. Medium because I could not check outside the reference set whether an ambassador was summoned in 2020.",
+  "evidence": "Record's Hansard excerpt (not opened, CSV): 'pertama pada 3 Jun 2021 apabila 16 buah pesawat' https://downloads-hansard.parlimen.gov.my/dewanrakyat/dr_2022-03-07.csv ; 'the second time this year the government has summoned Beijing's envoy' https://malaysianow.com/news/2021/10/05/wisma-putra-summons-chinese-envoy-to-protest-south-china-sea-incursion ; 1 June article, future tense only: 'will issue a diplomatic note of protest against the intrusion' https://www.benarnews.org/english/news/malaysian/my-ch-planes-06012021135102.html",
+  "chubb": "No summons case in the comparison set; nearest is PH201401 (Aquino's 1938 remark, 'rhetorical escalation'), coded declarative, diplomatic, politics, as a move of its own.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "event",
+  "id": "ev-e050461164",
+  "field": "decision",
+  "current": "rejected",
+  "proposed": "reconsider",
+  "reasoning": "Rejected only by the cascade rule, 'Rejected with ev-7af16173a4', never on its merits, and the lead's reason (not issued yet) does not apply here: the ambassador was summoned on 4 October 2021 and the protest delivered. It is a state act, non-cooperative, about Malaysia's EEZ off Sabah and Sarawak, and declarative (a protest without a threat). If ev-7af16173a4 is reconsidered it joins that new 2021 declarative move (two summonses in one year against none shown for 2020); if the lead stays rejected, this one still deserves its own decision as the first issued summons of the year in the record.",
+  "evidence": "'Chinese ambassador ... was summoned' late Monday, 4 October; 'the second time this year the government has summoned Beijing's envoy' https://malaysianow.com/news/2021/10/05/wisma-putra-summons-chinese-envoy-to-protest-south-china-sea-incursion ; record excerpt (first source did not open): 'called in the Ambassador of the People's Republic of China to convey Malaysia's position and protest'",
+  "chubb": "No summons case in the comparison set; PH201401 (rhetorical escalation) is declarative, diplomatic, politics.",
+  "confidence": "medium"
+ }
+]

@@ -1,17 +1,26 @@
-# AUDIT-20261201 — progress (work in progress, not yet filed)
+# AUDIT-20261201 — progress (work in progress)
 
 Review is paced in small sittings to limit model allowance (maintainer's instruction, 2026-12-02): one
-reviewer at a time, about five jobs a sitting, then stop and report.
+reviewer at a time, five jobs a sitting, then stop and report. After each sitting the new findings are
+appended to `findings.json`, their rows to `batches.json` (append-only: a batch already sent never
+changes), and the rows are sent to the Re-review table at once (maintainer's instruction, 2026-12-02);
+`pushed.txt` is the number (0-based, as in `batches.json[K]`) of the last batch sent.
 
 - Work list: 1,737 records (323 project moves, 532 accepted events, 882 rejected or merged events) in 190
   claimant-year packets (`docs/audit-kit/make_packets.py`).
-- Reviewed so far: 329 records; 72 findings ({'high': 20, 'medium': 44, 'low': 8}), every one accepted by
-  `python -m pipeline.rereview rows`. Raw findings and tallies per job: `parts/`.
-- Whole packets done under the first (full-size) brief: CN-2026, ID-2024, ID-2025, ID-2026, MY-2025, MY-2026, PH-2026, TW-2025, TW-2026, VN-2026, CN-2025, PH-2025. CN-2025 and PH-2025 were stopped
-  after writing their findings and before their tallies: their unreachable sources are not recorded.
-- Jobs done under the lean brief: VN-2025-a, VN-2025-r1, CN-2024-m1, CN-2024-m2, CN-2024-r1.
-- Jobs left: 80 (1408 records), in the order of `kit/chunks.json`;
-  next: MY-2024-m1, MY-2024-r1, PH-2024-m1, PH-2024-m2, PH-2024-r1, TW-2024-m1.
+- Reviewed so far: 434 records; 105 findings ({'high': 29, 'low': 14, 'medium': 62}; by field {'decision': 15, 'issues': 14, 'dyads': 11, 'ongoing_through': 10, 'type': 9, 'description': 9, 'place': 8, 'subregions': 8, 'summary': 7, 'date': 5, 'withdraw': 3, 'domains': 3, 'intensification_criterion': 2, 'move': 1}),
+  every one accepted by `python -m pipeline.rereview rows`. Raw findings and tallies per job: `parts/`.
+- Rows in the Re-review table: 105 (batches 0–11), compared field by field with `batches.json`
+  after sending (`kit/verify_rows.py`).
+- Whole packets done under the first (full-size) brief: CN-2026, ID-2024, ID-2025, ID-2026, MY-2025, MY-2026,
+  PH-2026, TW-2025, TW-2026, VN-2026, CN-2025, PH-2025. CN-2025 and PH-2025 were stopped after writing their
+  findings and before their tallies: their unreachable sources are not recorded.
+- Jobs done under the lean brief: VN-2025-a, VN-2025-r1, CN-2024-m1, CN-2024-m2, CN-2024-r1, MY-2024-m1, MY-2024-r1, PH-2024-m1, PH-2024-m2, PH-2024-r1. The `-r` jobs done before
+  2026-12-02 12:40 (VN-2025-r1, CN-2024-r1, MY-2024-r1, PH-2024-r1) and the `-m` jobs before it did not have the
+  same years' other project moves in their reference list (two reviewers looked them up in `data/moves.csv`);
+  the planner now adds them.
+- Jobs left: 75 (1303 records), in the order of `kit/chunks.json`;
+  next: TW-2024-m1, TW-2024-r1, VN-2024-m1, BN-2023-m1, CN-2023-m1, ID-2023-m1.
 
 ## To resume in a fresh session
 1. Rebuild the packets: `python docs/audit-kit/make_packets.py`, then `python harvest/audit/AUDIT-20261201/kit/plan_jobs.py`
@@ -22,5 +31,6 @@ reviewer at a time, about five jobs a sitting, then stop and report.
 3. Give each remaining job to one reviewer with `kit/reviewer-lean.md` (placed at
    `/tmp/audit/reviewer-lean.md`, with the rules extract it names at `/tmp/audit/rules.md`: the guide's
    §I.3 and §II.D–K and checklist).
-4. When every job is done: merge `parts/` into `findings.json`, run `rereview rows`, write
+4. After each sitting: `python harvest/audit/AUDIT-20261201/kit/file_parts.py`, send the new batches, check
+   them with `kit/verify_rows.py`, update `pushed.txt`. When every job is done: write
    `docs/notes/audit-AUDIT-20261201.md`, open the pull request, push the first rows (audit prompt §3–5).

@@ -1,0 +1,17 @@
+{
+ "records_reviewed": 15,
+ "moves": 6,
+ "events": 9,
+ "findings_by_field": {
+  "subregions": 2,
+  "dyads": 3,
+  "ongoing_through": 2,
+  "issues": 3,
+  "type": 1,
+  "date": 1,
+  "place": 1
+ },
+ "sources_unreachable": [],
+ "judged_from_excerpt": [],
+ "notes": "All nine first sources opened (WebFetch returns a model's digest of each page, not its text, so the short quotes in evidence are as relayed by the fetcher); the BenarNews second source of ev-d7ddd30870 was opened as well because the move's description rests on it. Sub-regions checked by point-in-polygon against data/reference/mavd_subregions.geojson with approximate feature coordinates from memory for Nanshan, Flat, Irving, Loaita and Whitsun (not from the project gazetteer). Chubb's Philippine rows in data/moves.csv were read (read-only) for dyad, type and duration practice beyond the comparison set. Two ongoing_through findings (PH202301, PH202305) and the Vietnamese protest cited for PH202303's dyads rest partly on the reviewer's background knowledge, not on a source in the records; each says so. Readings taken, no finding: (1) PH202407 type: an appropriation with no works begun reads as a law (declarative) under rule G, but Chubb coded orders and plans to extend the Thitu airstrip as demonstrative (PH199301, PH199003, PH201103), so the present demonstrative coding was left; Chubb ticked physical on those rows where this move ticks domestic only. Philstar adds that procurement for the runway extension was under way by July 2024. (2) PH202303 type: Vice Adm. Coyme's 'serious repercussions' was tied to forwarding evidence to the NTF-WPS for diplomatic action, with no consequence spelled out; read as short of a threat of punishment, so demonstrative was left. The record's review trail does not show whether this was weighed. (3) ev-4763c5e6e2 (April 2023 patrol): RFA reports the PCG made numerous radio challenges to Chinese militia vessels and sent rigid-hull boats to disperse them at Sabina Shoal, Pag-asa and Julian Felipe Reef; the summary omits this. Left in declarative PH202301 for its publicity element, following Chubb's VN201402, on the reading that radio challenges by PCG patrols were not new in 2023; if they were, the patrol would be a separate physical move (demonstrative or coercive) and the event would need reconsidering. The patrol also passed through sub-region 5 (Pag-asa, Julian Felipe), not only 6. Neither source of that event gives the 18 to 24 April dates; they were not checked. (4) PH202302: the first source shows the protest itself was routine (195 protests to 2022) and does not mention the summons, so the novelty rests wholly on the President summoning the ambassador (second source); the maintainer's note says he was on the fence, and the move was left. (5) PH202303 ongoing_through 2023 left, since nothing in the sources shows whether the buoys stayed after May 2023; rule K would carry them forward if they did. Like PH202201 (2022 buoys, through 2022). (6) PH202305's description covers only the coast guard station, not the Romualdez visit it also holds; PH202304's 'later vowed to remove any future barriers' is closer in the source to Ano saying the government would 'take all appropriate actions'. Outside the chunk: PH202201, PH202204 and other reference moves on Kalayaan features also carry PC alone, so the dyad point may run across the project's Philippine rows; PH202201's buoys were at Lawak (sub-region 6) and its posts on Likas, Lawak and Parola, while it ticks 5 only."
+}

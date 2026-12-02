@@ -56,6 +56,12 @@ for mode, MAX in (("m", MAXM), ("r", MAXR)):
                 cs = [x for x in cs if set(x["type"]) & types] if types else cs[:3]
                 for r in cs[:10]:
                     if r["move_id"] not in seen and len(comp) < (14 if mode == "m" else 8): seen.add(r["move_id"]); comp.append(r)
+            own = {o["move_id"] for _, kind, o in items if kind == "move"}
+            for k in packs:   # the same years' project moves that are not this job's own records
+                for m in meta[k]["project_moves"]:
+                    if m["move_id"] not in own and m["move_id"] not in seen:
+                        seen.add(m["move_id"])
+                        ref.append({a: b for a, b in m.items() if a not in ("events", "current_values")} | {"n_events": len(m["events"])})
             n = sum(1 + len(o["events"]) if kind == "move" else 1 for _, kind, o in items)
             doc = {"chunk": cid, "mode": "moves and accepted events" if mode == "m" else "rejected and merged events",
                    "claimant_years": packs, "records_count": n,

@@ -1,0 +1,38 @@
+{
+ "records_reviewed": 30,
+ "moves": 0,
+ "events": 30,
+ "findings_by_field": {
+  "decision": 1
+ },
+ "sources_unreachable": [],
+ "judged_from_excerpt": [
+  "ev-fd1af4d167",
+  "ev-83587a8101",
+  "ev-8248358e3a",
+  "ev-60784fe1e7",
+  "ev-82e85e9b0a",
+  "ev-1cd8479194",
+  "ev-ba9381ca21",
+  "ev-6a434fc79f",
+  "ev-e7cfd012d4",
+  "ev-62a5d3ed0e",
+  "ev-1d5d5eeab4",
+  "ev-8cba222931",
+  "ev-7035b2c092",
+  "ev-2ffa23e276",
+  "ev-18c7dc86d6",
+  "ev-88dbdd8d22",
+  "ev-6bc11d5416",
+  "ev-2f8f1c1272",
+  "ev-fc1116c4a9",
+  "ev-8ac630d777",
+  "ev-6bfcf43d04",
+  "ev-89ad2543cf",
+  "ev-9f0bf4af9a",
+  "ev-e9b4e96577",
+  "ev-914415132b",
+  "ev-c8bc460a1a"
+ ],
+ "notes": "All 30 records are rejected events (18 of 2024, 12 of 2023); 4 sources opened (ev-9e154a744a, ev-33741bdfea, ev-045c476a64, ev-982a727a73), all reachable; the rest judged from excerpt and note as the brief allows. Readings taken: (1) a 'continuation of ev-…' note naming a rejected event was followed down its chain in data/events.csv (read only) to the move it ends at; (2) ev-9e154a744a (Marcos's 'response and countermeasure package', 28 Mar 2024) left rejected: the source states no content, date or consequence, so it is not a threat of punishment under the binding ruling, and the concrete act of that week is already PH202402 (EO 57); (3) ev-045c476a64 (DFA demand to remove structures, 16 Nov 2023) left rejected: no threat attached and the source does not show the demand to be new. Observations outside the chunk or changing no coding: (a) PH202203 (escorted resupply of BRP Sierra Madre) has ongoing_through 2023, but four 2024 resupply events here (ev-83587a8101 of 5 Mar with PCG escort, ev-8248358e3a, ev-1cd8479194, ev-1d5d5eeab4) were rejected as 'continuation of ev-6bfcf43d04', a rejected 2023 event that itself continues ev-0ee4464342 = PH202203; because the notes name an event and not the move, the duration was not carried forward: PH202203 ongoing_through looks like it should be 2024. (b) ev-982a727a73 (BFAR routine patrol to Pag-asa Cay 4, 11 Oct 2024): reject is right (the source calls it a 'routine maritime patrol'), but its note 'Continuation of ev-ea3d2cff34' points at PH202407, the budget act signed 30 Dec 2024, which is later than the patrol and a different kind of act; the note's target is wrong, the decision is not. (c) The chunk's reference_moves list holds only PH 2023 and 2022 moves; data/moves.csv has PH202401 to PH202407, which the chunk builder left out for the 2024 records. (d) Chains checked: ev-a4f87b3704 = PH202307 (ongoing 2024, consistent with ev-82e85e9b0a and ev-ba9381ca21); ev-7c598eff68 = PH202204 (ongoing 2023, consistent with ev-fc1116c4a9); protest chain ev-914415132b > ev-764b15db1f > ev-d644783f0f not followed further (PH202302 is ongoing through 2024 in any case). (e) Protest counts give no frequency move: 60 in 2024 by 5 Dec against 193 since July 2022, so about the same yearly rate. (f) Several rejected statements carry location_precision 'feature' with no coordinates ('West Philippine Sea', 'South China Sea', 'Western Command, Puerto Princesa'); no effect while rejected."
+}

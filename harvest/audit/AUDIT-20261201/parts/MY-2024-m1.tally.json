@@ -1,0 +1,23 @@
+{
+ "records_reviewed": 15,
+ "moves": 7,
+ "events": 8,
+ "findings_by_field": {
+  "move": 1,
+  "place": 2,
+  "issues": 1,
+  "domains": 1,
+  "type": 1,
+  "ongoing_through": 1,
+  "summary": 1,
+  "description": 1
+ },
+ "sources_unreachable": [
+  "https://downloads-hansard.parlimen.gov.my/dewanrakyat/dr_2023-04-04.csv",
+  "https://downloads-hansard.parlimen.gov.my/dewanrakyat/dr_2022-08-04.csv"
+ ],
+ "judged_from_excerpt": [
+  "ev-a49b1d526f"
+ ],
+ "notes": "Sources were read through the fetcher's rendering, not verbatim pages. Both Hansard CSV files come back as binary; ev-fe0373e68e was checked on its second source (Al Jazeera), which confirms the date and the statement but not the names of the Chinese leaders or the 'open to negotiation' clause; ev-a49b1d526f has no other source and was judged from its excerpt. Readings taken: (1) MY202401 agreed as coded (declarative protest, no stated consequence, MV, novelty); its ongoing_through 2025 not tested, no 2025 source in the chunk. (2) MY202201 kept declarative on the reading that the deposited base points lie on the Sarawak, Sabah and peninsular coasts and so do not 'upgrade disputed waters'; the coordinate list (second source) was not opened, and a base point on a disputed Spratly feature would make it coercive under Chubb's baselines rule. (3) The merge finding moves the Jerun event into MY202403 and leaves MY202402 empty; no separate withdraw finding was filed for MY202402, to avoid reading as 'reject the event'. (4) Scope as criterion for the 2024 first-gas moves left as the maintainer decided it, but DayakDaily's caption records Timi (SK318) first gas on 22 August 2023, so a new Sarawak field coming on stream is not unseen in the previous year, and MY-2023 has no Timi record: a gap in the reference year, outside this chunk. (5) AMTI's October 2024 article reports 15 new exploratory wells off Sarawak announced for 2024 and expanded exploration: this supports MY202301 ongoing through 2024, and there is no MY-2024 exploration record. (6) The Star's text as fetched names no partners, while the Jerun summary says 'with partners Shell and Petronas'; not verified, no coding consequence. (7) MY202302's description omits its second event (the 4 April 2023 statement). Wider pattern (one read of the ongoing_through column of data/moves.csv, to set the proposed year): no project move runs past its year plus one, so rule K's 'still in force' case is applied nowhere; I filed it only for MY202201, where a source shows the act standing. The same question arises for MY202202 (the trust fund) and for the producing platforms of MY202402 and MY202403, not filed for lack of a later-year source in the chunk."
+}

@@ -1,0 +1,145 @@
+[
+ {
+  "kind": "move",
+  "id": "PH202407",
+  "field": "subregions",
+  "current": "5",
+  "proposed": "5, 6",
+  "reasoning": "Rule J: tick each sub-region the move's acts fall in. The move funds works on two features: Thitu lies in polygon 5 (Spratly NW), but Nanshan (Lawak, about 10.73N 115.80E) falls in polygon 6 (Spratly NE) of data/reference/mavd_subregions.geojson. Both events carry Thitu's coordinates for the pair, which hides the second feature; the Lawak port is also what makes the move a scope intensification.",
+  "evidence": "Philstar: P1.08 billion sheltered port on Lawak (Nanshan) Island, beside the Pag-asa airport and port https://philstar.com/bansa/2025/01/06/2412278/2-philippine-occupied-features-spratlys-get-p3-billion-airport-ports ; GMA: Brawner named Thitu (Pag-asa) and Nanshan (Lawak) https://www.gmanetwork.com/news/topstories/nation/894193/ph-to-develop-occupied-islands-in-west-ph-sea-brawner/story",
+  "chubb": "PH197001 (occupation of Nanshan) is placed by Chubb in Spratly NE; the comparison set's PH201406 ticks 5, 6, 8 for acts spread over several features.",
+  "confidence": "high"
+ },
+ {
+  "kind": "move",
+  "id": "PH202407",
+  "field": "dyads",
+  "current": "PC",
+  "proposed": "PC PV PR",
+  "reasoning": "Rule I: a feature-specific act implicates every claimant to that feature; do not code only the state in the headline. Thitu and Nanshan are claimed by China, Vietnam and Taiwan, and Chubb's own Philippine rows about building on Thitu are coded against all three.",
+  "evidence": "Philstar: airport expansion and sheltered port on Pag-asa, sheltered port on Lawak https://philstar.com/bansa/2025/01/06/2412278/2-philippine-occupied-features-spratlys-get-p3-billion-airport-ports ; GMA lists Vietnam and Taiwan among the claimants https://www.gmanetwork.com/news/topstories/nation/894193/ph-to-develop-occupied-islands-in-west-ph-sea-brawner/story",
+  "chubb": "Chubb's Philippine rows on Kalayaan features carry PC PV PR: PH199301 (Ramos orders Thitu airstrip extension), PH197803 (airstrip on Pag-asa), PH201106 (politicians visit Thitu), PH201203 (school on Thitu), PH197001 (Nanshan), PH197701 (Flat Island). PC alone is his coding for Scarborough and Second Thomas (PH201402).",
+  "confidence": "high"
+ },
+ {
+  "kind": "move",
+  "id": "PH202303",
+  "field": "subregions",
+  "current": "5",
+  "proposed": "5, 6",
+  "reasoning": "Rule J: tick each sub-region the acts fall in. Four of the five buoys (Balagtas/Irving, Kota/Loaita, Panata/Lankiam, Julian Felipe/Whitsun) fall in polygon 5, but Patag (Flat Island, about 10.82N 115.82E) falls in polygon 6 (Spratly NE) of the sub-region file. The event's single coordinate pair is Panata's.",
+  "evidence": "Philstar: buoys at Patag Island, Balagtas Reef, Kota Island, Panata Island and Julian Felipe Reef https://www.philstar.com/headlines/2023/05/14/2266287/coast-guard-adds-buoys-five-critical-areas-wps",
+  "chubb": "PH197701 (Flat Island/Patag) sits in Chubb's Spratly NE; none in the comparison set closer.",
+  "confidence": "high"
+ },
+ {
+  "kind": "move",
+  "id": "PH202303",
+  "field": "dyads",
+  "current": "PC",
+  "proposed": "PC PV PR",
+  "reasoning": "Rule I: write every state whose claim the act impinges on. Sovereignty-marking buoys at five Kalayaan features, one of them Whitsun Reef in the Union Banks where Vietnam holds outposts, touch Vietnam's and Taiwan's claims as well as China's. Reviewer's recollection, not in the record's sources: Vietnam's foreign ministry objected publicly to these buoys on 18 May 2023.",
+  "evidence": "Philstar: Tarriela said the buoys signify 'the country's sovereign rights and jurisdiction' https://www.philstar.com/headlines/2023/05/14/2266287/coast-guard-adds-buoys-five-critical-areas-wps ; BenarNews notes Vietnam, Malaysia, Brunei and Taiwan have overlapping claims https://www.benarnews.org/english/news/philippine/buoys-warning-05152023115109.html",
+  "chubb": "Chubb's Philippine rows on Kalayaan features carry PC PV PR: PH199301 (Ramos orders Thitu airstrip extension), PH197803 (airstrip on Pag-asa), PH201106 (politicians visit Thitu), PH201203 (school on Thitu), PH197001 (Nanshan), PH197701 (Flat Island). PC alone is his coding for Scarborough and Second Thomas (PH201402).",
+  "confidence": "medium"
+ },
+ {
+  "kind": "move",
+  "id": "PH202305",
+  "field": "dyads",
+  "current": "PC",
+  "proposed": "PC PV PR",
+  "reasoning": "Rule I: a feature-specific act implicates the claimants to that feature. A coast guard station on Thitu and a congressional visit there with a pledge for an airport and naval port are acts on a feature claimed by China, Vietnam and Taiwan; Chubb codes exactly these kinds of acts on Thitu against all three.",
+  "evidence": "Reuters: station built on 'the contested island of Thitu', claims conflict among 'several regional nations' https://archives.lincolndailynews.com/2023/Dec/01/NEWS/news_q.shtml ; Philstar: Romualdez visited Pag-asa, P3 billion for airport and port https://philstar.com/headlines/2023/10/07/2301788/romualdez-visits-pag-asa-eyes-p3-billion-airport-port",
+  "chubb": "Chubb's Philippine rows on Kalayaan features carry PC PV PR: PH199301 (Ramos orders Thitu airstrip extension), PH197803 (airstrip on Pag-asa), PH201106 (politicians visit Thitu), PH201203 (school on Thitu), PH197001 (Nanshan), PH197701 (Flat Island). PC alone is his coding for Scarborough and Second Thomas (PH201402).",
+  "confidence": "high"
+ },
+ {
+  "kind": "move",
+  "id": "PH202305",
+  "field": "ongoing_through",
+  "current": "2023",
+  "proposed": "2025",
+  "reasoning": "Rule K: do not leave ongoing_through at the move's year for a structure plainly still in force; such things 'remain in place until abolished or abandoned'. The move is a permanent three-storey monitoring station opened on 1 December 2023; nothing suggests it was closed, and PH202407 records the same build-up of Pag-asa continuing. 2025 matches the latest year used on PH202407; carry it to the series' last year if that is later. No source in the record covers 2024 onward: this rests on the rule's presumption and the reviewer's background knowledge.",
+  "evidence": "Reuters: new three-storey station with radar, AIS, satellite communication and coastal cameras https://archives.lincolndailynews.com/2023/Dec/01/NEWS/news_q.shtml ; GMA, January 2024: 'The development of our facilities is continuous' https://www.gmanetwork.com/news/topstories/nation/894193/ph-to-develop-occupied-islands-in-west-ph-sea-brawner/story",
+  "chubb": "Chubb runs Philippine structures on Thitu to the end of his series: PH197803 (airstrip), PH199301 (airstrip extension) and PH201203 (school) are all ongoing through 2015.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "move",
+  "id": "PH202301",
+  "field": "ongoing_through",
+  "current": "2023",
+  "proposed": "2025",
+  "reasoning": "Rule K: estimate the last year the behaviour continued. The move is a standing coast guard strategy of releasing video and photographs of Chinese actions, not a single release; its own second event (April 2023, journalists embarked) already shows it running as a programme. Reviewer's background knowledge, not in the record's sources: the coast guard kept publishing footage of incidents through 2024 and 2025 (for example the March and June 2024 Second Thomas incidents). If the maintainer wants a sourced year only, 2024 is the cautious value.",
+  "evidence": "AP: the coast guard 'has launched a strategy of publicizing aggressive actions by China' https://www.militarytimes.com/flashpoints/china/2023/03/08/philippines-launches-strategy-of-publicizing-chinese-actions/?nb=1 ; RFA: a small group of Filipino journalists was aboard the April patrol https://www.rfa.org/english/news/southchinasea/chinese-vessels-04282023103446.html",
+  "chubb": "PH201406 (Philippines publishes photos of Chinese island building, 2014) is carried by Chubb as ongoing through 2016.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "move",
+  "id": "PH202301",
+  "field": "issues",
+  "current": "military, politics",
+  "proposed": "politics",
+  "reasoning": "Rule H: military means an advantage in armed conflict; politics is 'the views and actions of domestic and international audiences'. Publicising Chinese conduct is aimed at opinion and gives no military advantage; that the laser incident happened on a resupply run does not make the publicity a military act.",
+  "evidence": "AP: Tarriela said releasing unedited video and photographs shapes public opinion on facts, puts Beijing in the spotlight https://www.militarytimes.com/flashpoints/china/2023/03/08/philippines-launches-strategy-of-publicizing-chinese-actions/?nb=1",
+  "chubb": "VN201402 (Vietnam's 2014 public opinion campaign, journalists taken aboard law enforcement ships): politics only. PH201406 (Philippines publishes photos): administrative, politics. Neither ticks military.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "move",
+  "id": "PH202302",
+  "field": "issues",
+  "current": "military",
+  "proposed": "military, politics",
+  "reasoning": "Rule H: tick every issue that applies. A protest plus a presidential summons of the ambassador is a signal to international and domestic audiences about the dispute, which is the politics issue; the summons is also what makes the move new, since the protest itself was routine. Military can stay because the object was a resupply run to a garrison.",
+  "evidence": "GMA: 195 protests sent as of 2022 and eight already in 2023, this one framed as the latest https://www.gmanetwork.com/news/topstories/nation/860737/philippines-protests-china-use-of-military-grade-laser-against-coast-guard-vessel/story/ ; AP: Marcos summoned China's ambassador in Manila https://www.militarytimes.com/flashpoints/china/2023/03/08/philippines-launches-strategy-of-publicizing-chinese-actions/?nb=1",
+  "chubb": "Chubb's diplomatic declaratives in the comparison set all tick politics: PH201401 (Aquino's 1938 remark), VN201402, VN201403, PH201406.",
+  "confidence": "low"
+ },
+ {
+  "kind": "move",
+  "id": "PH202304",
+  "field": "issues",
+  "current": "military, fisheries",
+  "proposed": "administrative, fisheries",
+  "reasoning": "Rule H: don't tick military for a coast guard act unless it bears on a military advantage; administrative is 'the state's civilian administrative capacities over the area'. The operation was deliberately civilian, clearing what was called a navigation hazard so that fishers could reach the shoal; no navy unit took part.",
+  "evidence": "Philstar: Remulla stressed the PCG, 'a civilian entity', would carry it out; barrier kept Filipino fishers out https://www.philstar.com/headlines/2023/09/26/2299095/pcg-cuts-through-china-sea-barrier",
+  "chubb": "Chubb's rows for Philippine removal of Chinese markers tick administrative (PH199503, PH200303; PH199303 by the navy, also administrative only); military appears only where the navy fired warning shots (PH199704).",
+  "confidence": "medium"
+ },
+ {
+  "kind": "move",
+  "id": "PH202304",
+  "field": "type",
+  "current": "coercive",
+  "proposed": "demonstrative",
+  "reasoning": "Raised mainly for Chubb's practice; it could go either way. Coercive is 'the threat or use of punishment against an adversary'. Cutting the barrier undid a Chinese installation without threatening or punishing anyone, and no Chinese vessel or person was touched; Chubb coded the Philippines removing Chinese markers and structures from disputed features as demonstrative three times. Against: the guide lists 'physical interference with foreign activities' as coercive, and the barrier, unlike a marker, was an active Chinese enforcement measure with coast guard ships on scene, which is the reading behind the present coding.",
+  "evidence": "Philstar: a PCG diver cut the rope with a knife; others lifted what appeared an anchor https://www.philstar.com/headlines/2023/09/26/2299095/pcg-cuts-through-china-sea-barrier",
+  "chubb": "PH199303 (navy removes PRC markers at Mischief Reef and elsewhere), PH199503 (destroys Chinese markers at Jackson Atoll, Half Moon and Sabina) and PH200303 (removes PRC markers) are demonstrative; PH199704 (slabs blasted and buoys pulled up at Sabina, together with warning shots at a fishing vessel) is coercive.",
+  "confidence": "low"
+ },
+ {
+  "kind": "event",
+  "id": "ev-d7ddd30870",
+  "field": "date",
+  "current": "2023-05-10 | 2023-05-13 | day",
+  "proposed": "2023-05-10 | 2023-05-12 | day",
+  "reasoning": "The record's second source gives the installation as 10 to 12 May, and the first dates the last buoy (Julian Felipe Reef) to 12 May; nothing places any installation on 13 May.",
+  "evidence": "BenarNews: buoys installed May 10 to 12, aerial survey found them in place https://www.benarnews.org/english/news/philippine/buoys-warning-05152023115109.html ; Philstar caption: buoy installed off Julian Felipe Reef on May 12, 2023 https://www.philstar.com/headlines/2023/05/14/2266287/coast-guard-adds-buoys-five-critical-areas-wps",
+  "chubb": "none comparable",
+  "confidence": "high"
+ },
+ {
+  "kind": "event",
+  "id": "ev-5a6384242e",
+  "field": "place",
+  "current": "Thitu Island, Kalayaan, Palawan |  |  | subregion | 5",
+  "proposed": "Thitu Island | 11.05222 | 114.28333 | feature | 5",
+  "reasoning": "Rule J: placement is a lookup, coordinates over a feature name. The visit took place on Pag-asa (Thitu) itself, a named feature; the same move's other event and both PH202407 events already carry Thitu's gazetteer coordinates at feature precision. The municipality suffix in the name seems to have defeated the lookup.",
+  "evidence": "GMA: Romualdez led House leaders who 'visited Pag-asa island in Palawan on Thursday' https://www.gmanetwork.com/news/topstories/nation/884315/speaker-romualdez-house-leaders-visit-pag-asa-island-promise-aid-to-fisherfolk/story ; Philstar: he visited the remote town with congressmen and AFP officers https://philstar.com/headlines/2023/10/07/2301788/romualdez-visits-pag-asa-eyes-p3-billion-airport-port",
+  "chubb": "none comparable",
+  "confidence": "high"
+ }
+]
