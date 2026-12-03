@@ -561,8 +561,13 @@ def decisions_from_records(records: list[dict], reviewer: str = "", field_ids: d
             reviewers.add(f["reviewer"].strip())
         if action == "merge":
             into_move = (f.get("merge_into_move") or "").strip()
-            if f.get("merge_into_candidate"):
-                d["move_of_event"] = f["merge_into_candidate"].strip()
+            into_cand = (f.get("merge_into_candidate") or "").strip()
+            if into_cand and not into_cand.startswith("ev-"):
+                # a move id typed into "Merge into candidate" (the maintainer's usual way, 2026-12-01): the
+                # merge is into that move, as if it were in "Merge into move"
+                d["move_id"] = into_cand
+            elif into_cand:
+                d["move_of_event"] = into_cand
             elif into_move.startswith("ev-"):
                 # an event id typed into "Merge into move" (twice on 2026-11-24): it names a candidate, so
                 # the merge is into that candidate's move, and a rejected lead rejects it (queue.py)
@@ -701,6 +706,7 @@ def held_back(records: list[dict], events: list[dict], field_ids: dict[str, str]
     for r, x in zip(records, f):
         lead = (x.get("merge_into_candidate") or "").strip()
         into = (x.get("merge_into_move") or "").strip()
+        lead = lead if lead.startswith("ev-") else ""       # a move id there is a merge into a move: nothing to wait for
         lead = lead or (into if into.startswith("ev-") else "")
         if x.get("decision") == "merge" and lead and decided.get(lead) not in ("new_move", "reject") \
                 and status.get(lead) not in ("rejected", "accepted"):

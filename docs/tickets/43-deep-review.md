@@ -78,3 +78,9 @@ treats them as binding.
   events); `reviewer.md` is each reviewer's brief, on Fable, about 30 records a job, six at a time, newest
   years first. A pilot on Vietnam 2026 (17 rejected events) gave one finding (a sub-region, 8 → 5) and ran
   into the account's Fable limit; the run starts afresh from new packets when he says so.
+
+**2026-12-02.** Sources: the audit proposes additional sources as `source` findings on events, both for the
+passages its other findings rely on and, on the maintainer's instruction, one or two relevant and
+authoritative sources for every accepted event that rests on a single source (294 of 532 on 2026-12-02).
+Each is a Re-review row; taken, it becomes a row of `data/sources.csv` (`pipeline/rereview.py`, field `source`;
+criteria in `docs/audit-prompt.md` §2).

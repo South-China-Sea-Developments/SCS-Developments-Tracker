@@ -165,8 +165,20 @@ With a token, `clear --run <run_id>` deletes a whole run's rows but archives not
 per record and field, with *Current*, *Proposed*, *Reasoning*, *Evidence* (source passages) and *Chubb
 comparison*. Answer *Decision*: **keep** (the current coding stands), **take** (the proposal) or **edit**
 (your own value in *Your value*, written as *Current* is: a type name, comma-separated flags, sub-region
-numbers, `name | lat | lon | precision | subregion` for a place, `start | end | precision` for a date).
-*Your note* is optional and goes into the record's review note.
+numbers, `name | lat | lon | precision | subregion` for a place, `start | end | precision` for a date,
+`url | title | publisher | pub_date | language | excerpt` for a source).
+A **source** row (field `source`, since 2026-12-02) proposes an additional source for an accepted or merged
+event: *Current* lists the URLs it already cites, *Proposed* the new one with its excerpt. **Take** adds it to
+`data/sources.csv` (the site then cites it), **edit** adds your corrected version, **keep** adds nothing.
+An event may get several source rows, one per URL.
+*Your note* is optional and goes into the record's review note; with **keep** on an event it restates the reason
+for the coding that stands ("keep the rejection, but for this reason"), appended to the event's review note
+as `[re-review <date>: kept <field> '<value>'; <note>]` (a move has no note column: there the note stays in the
+report and the archived export).
+
+**Merge targets.** A merge names its target in *Merge into candidate* or *Merge into move*, and either column
+takes either kind of id: an event id (`ev-…`) merges into that candidate's move, and a move id (`CN202603`) into
+that move. Only a merge into a candidate whose decision is still pending waits for a later sitting.
 
 `python -m pipeline.rereview rows` builds the rows from an audit's findings; `python -m pipeline.rereview
 apply --from <export.json>` applies the decided rows to `data/`, archives them under

@@ -666,6 +666,20 @@ def test_an_event_id_in_merge_into_move_is_read_as_a_merge_into_that_candidate()
     assert item["move_id"] == "CN201602" and "move_of_event" not in item
 
 
+def test_a_move_id_in_merge_into_candidate_is_read_as_a_merge_into_that_move():
+    """2026-12-01: the maintainer names the target move in "Merge into candidate"; five merges were held."""
+    ids = airtable.load_config()["field_ids"]
+    rec = {"id": "recA", "cellValuesByFieldId": {ids["event_id"]: "ev-aaa", ids["decision"]: {"name": "merge"},
+                                                 ids["merge_into_candidate"]: "CN202603 "}}
+    d = airtable.decisions_from_records([rec], field_ids=ids)
+    item = (d["decisions"] if isinstance(d, dict) else d)[0]
+    assert item["move_id"] == "CN202603" and "move_of_event" not in item
+    rec["cellValuesByFieldId"][ids["merge_into_candidate"]] = "ev-bbb"
+    d = airtable.decisions_from_records([rec], field_ids=ids)
+    item = (d["decisions"] if isinstance(d, dict) else d)[0]
+    assert item["move_of_event"] == "ev-bbb" and "move_id" not in item
+
+
 # ---------------------------------------------------------------------------
 # 2026-11-25: one sitting, one branch, one pull request
 
@@ -673,9 +687,10 @@ def test_held_back_keeps_only_merges_whose_lead_is_still_undecided():
     rec = lambda eid, dec, lead="": {"id": "rec" + eid[-4:], "fields": {"event_id": eid, "decision": dec, "merge_into_candidate": lead}}
     exported = [rec("ev-a", "new_move"), rec("ev-b", "merge", "ev-a"), rec("ev-c", "merge", "ev-z"),
                 rec("ev-d", "merge", "ev-r "), rec("ev-e", "merge", "ev-x"), rec("ev-f", "reject")]
+    exported.append(rec("ev-g", "merge", "CN202603"))        # a move id: a merge into that move, never held
     events = [{"event_id": "ev-r", "status": "rejected"}, {"event_id": "ev-x", "status": "candidate"}]
     keep, held = airtable.held_back(exported, events, {})
-    assert [r["fields"]["event_id"] for r in keep] == ["ev-a", "ev-b", "ev-d", "ev-f"]
+    assert [r["fields"]["event_id"] for r in keep] == ["ev-a", "ev-b", "ev-d", "ev-f", "ev-g"]
     assert {h["event_id"]: h["lead_state"] for h in held} == {"ev-c": "not found", "ev-e": "candidate"}
 
 
