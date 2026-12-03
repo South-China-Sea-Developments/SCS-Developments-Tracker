@@ -176,3 +176,58 @@ def test_archive_files_the_sitting(data, tmp_path):
     recs = json.loads((out / "records.json").read_text())["records"]
     assert recs[0]["finding"] == f"A:{two['move_id']}:dyads" and recs[0]["decision"] == "keep"
     assert (out / "applied-2026-12-01.json").exists()
+
+
+# ---------------------------------------------------------------------------
+# 2026-12-02: the audit may propose additional authoritative sources for an event
+
+def _accepted_harvested(d):
+    srcs = table(d, "sources")
+    n = collections.Counter(s["event_id"] for s in srcs)
+    e = next(e for e in table(d, "events") if e["extractor"] and e["status"] == "accepted" and n[e["event_id"]] == 1)
+    return e, srcs
+
+
+def _src(url, excerpt="The coast guard said the vessel was driven away."):
+    return f"{url} | Coast guard drives away vessel | Reuters | 2024-03-18 | en | {excerpt}"
+
+
+def test_a_source_finding_adds_new_rows_to_sources_and_notes_the_event(data):
+    e, srcs = _accepted_harvested(data)
+    cur = rereview.render("event", e, "source", srcs)
+    assert cur and " ; " not in cur                                         # the one source it has
+    findings = [finding("event", e["event_id"], "source", cur, _src("https://www.reuters.com/a")),
+                finding("event", e["event_id"], "source", cur, _src("https://www.reuters.com/b", "A second account | with a bar"))]
+    batches, errors = rereview.rows_for_findings(findings, "A", data, IDS)
+    assert not errors and len([r for b in batches for r in b]) == 2         # two sources for one event: both kept
+    ids = {r["fields"][IDS["finding"]] for b in batches for r in b}
+    assert len(ids) == 2 and all(":source:" in i for i in ids)
+    rep = rereview.apply_decisions(exported(batches, {(e["event_id"], "source"): ("take", "", "a wire agency")}),
+                                   data, "2026-12-02", IDS, "Angelo")
+    assert len(rep["applied"]) == 2 and not rep["skipped"] and len(rep["clear"]) == 2
+    new = [s for s in table(data, "sources") if s["event_id"] == e["event_id"]]
+    assert [s["source_id"][-3:] for s in new] == ["S01", "S02", "S03"]
+    assert new[1]["url"] == "https://www.reuters.com/a" and new[1]["publisher"] == "Reuters" and new[1]["accessed_date"] == "2026-12-02"
+    assert new[2]["excerpt"] == "A second account | with a bar"            # the excerpt may hold the separator
+    ev = {x["event_id"]: x for x in table(data, "events")}[e["event_id"]]
+    assert "[re-review 2026-12-02: source added https://www.reuters.com/a; a wire agency]" in ev["review_note"]
+    errs = validate.validate(data, ROOT / "data/raw/mats-1.02/MATS_1-02_all_cases.xlsx",
+                             ROOT / "data/raw/mavd-arcgis-2023/All_Actions7.csv")
+    assert errs == [], errs[:5]
+
+
+def test_a_source_finding_is_refused_for_a_rejected_event_a_repeated_url_or_a_malformed_value(data):
+    e, srcs = _accepted_harvested(data)
+    cur = rereview.render("event", e, "source", srcs)
+    rejected = next(x for x in table(data, "events") if x["extractor"] and x["status"] == "rejected")
+    findings = [
+        finding("event", e["event_id"], "source", cur, _src(cur)),                                  # already cited
+        finding("event", e["event_id"], "source", cur, "https://x.org | t | p | 2024 | en"),          # 5 parts
+        finding("event", e["event_id"], "source", cur, "ftp://x.org | t | p | 2024 | en | x"),        # not http(s)
+        finding("event", e["event_id"], "source", cur, "https://x.org | t | p | 18 March | en | x"),  # bad date
+        finding("event", e["event_id"], "source", cur, "https://x.org | t | p | 2024 | English | x"), # bad language
+        finding("event", rejected["event_id"], "source", rereview.render("event", rejected, "source", srcs), _src("https://x.org/r")),
+    ]
+    batches, errors = rereview.rows_for_findings(findings, "A", data, IDS)
+    assert not [r for b in batches for r in b] and len(errors) == 6
+    assert any("already cites" in x for x in errors) and any("only to accepted or merged" in x for x in errors)

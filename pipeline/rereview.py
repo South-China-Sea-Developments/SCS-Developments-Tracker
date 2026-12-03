@@ -37,6 +37,11 @@ Your value):
          date            "date_start | date_end | date_precision" (date_end may be empty)
          place           "location_name | lat | lon | location_precision | subregion"
          summary         free text
+         source          an additional source for an accepted or merged event (2026-12-02): current is the
+                         event's source URLs, " ; "-separated; proposed "url | title | publisher | pub_date |
+                         language | excerpt" (pub_date YYYY, YYYY-MM or YYYY-MM-DD or empty; language a code
+                         such as en, vi, zh-Hant; the excerpt quoted verbatim). Taken, it becomes a new row of
+                         sources.csv. Several per event are allowed, one per URL.
 """
 from __future__ import annotations
 
@@ -68,7 +73,8 @@ def _plain(v):
 
 MOVE_FIELDS = ["type", "domains", "issues", "subregions", "dyads", "intensification_criterion",
                "ongoing_through", "description", "withdraw"]
-EVENT_FIELDS = ["decision", "move", "date", "place", "summary"]
+EVENT_FIELDS = ["decision", "move", "date", "place", "summary", "source"]
+SOURCE_STATUSES = ("accepted", "merged")      # the events whose sources the site shows
 FIELDS = {"move": MOVE_FIELDS, "event": EVENT_FIELDS}
 CONFIDENCE = ["high", "medium", "low"]
 DECISIONS = ["undecided", "keep", "take", "edit"]
@@ -110,8 +116,12 @@ def _subs(row: dict) -> str:
     return ", ".join(str(i + 1) for i, n in enumerate(schema.SUBREGION_FLAGS) if row.get(n) == "1")
 
 
-def render(kind: str, row: dict, field: str) -> str:
-    """The record's current value of `field`, written as findings write it."""
+def source_urls(eid: str, sources: list[dict] | None) -> list[str]:
+    return [x["url"].strip() for x in (sources or []) if x["event_id"] == eid and x.get("url", "").strip()]
+
+
+def render(kind: str, row: dict, field: str, sources: list[dict] | None = None) -> str:
+    """The record's current value of `field`, written as findings write it. `source` needs the sources table."""
     if kind == "move":
         if field == "type":
             return _flags(row, schema.TYPE_FLAGS)
@@ -132,6 +142,8 @@ def render(kind: str, row: dict, field: str) -> str:
         return SEP.join([row.get("date_start", ""), row.get("date_end", ""), row.get("date_precision", "")])
     if field == "place":
         return SEP.join(row.get(c, "") for c in ("location_name", "lat", "lon", "location_precision", "subregion"))
+    if field == "source":
+        return " ; ".join(source_urls(row.get("event_id", ""), sources))
     return row.get(field, "")
 
 
@@ -241,16 +253,50 @@ def parse(kind: str, field: str, value: str, moves: dict[str, dict], row: dict) 
             if not v:
                 raise FindingError("an empty summary")
             return {"summary": v}
+        if field == "source":
+            parts = [x.strip() for x in str(value or "").split("|", 5)]
+            if len(parts) != 6:
+                raise FindingError(f"a source needs 6 parts, 'url | title | publisher | pub_date | language | excerpt', got {len(parts)}")
+            url, title, publisher, pub_date, language, excerpt = parts
+            if not re.fullmatch(r"https?://\S+", url):
+                raise FindingError(f"not a URL: {url!r}")
+            if not title or not publisher:
+                raise FindingError("a source needs a title and a publisher")
+            if pub_date and not re.fullmatch(r"\d{4}(-\d{2}(-\d{2})?)?", pub_date):
+                raise FindingError(f"pub_date must be YYYY, YYYY-MM or YYYY-MM-DD, got {pub_date!r}")
+            if not re.fullmatch(r"[a-z]{2,3}(-[A-Za-z]{2,8})?", language):
+                raise FindingError(f"language must be a code such as en, vi or zh-Hant, got {language!r}")
+            if not excerpt:
+                raise FindingError("a source needs the excerpt that supports the record, quoted verbatim")
+            return {"__source__": {"url": url, "title": title, "publisher": publisher, "pub_date": pub_date,
+                                   "language": language, "excerpt": excerpt}}
     raise FindingError(f"{kind} field {field!r} is not one a finding may address")
 
 
 # ---------------------------------------------------------------------------
 # findings -> Airtable rows
 
-def _records(data_dir: Path) -> tuple[dict, dict]:
+def _records(data_dir: Path) -> tuple[dict, dict, list[dict]]:
     moves = {m["move_id"]: m for m in read_table("moves", data_dir)}
     events = {e["event_id"]: e for e in read_table("events", data_dir)}
-    return moves, events
+    return moves, events, read_table("sources", data_dir)
+
+
+def _check_source(row: dict, change: dict, sources: list[dict]) -> None:
+    """A new source must go to an event the site shows, and must not repeat one the event already cites."""
+    if row.get("status") not in SOURCE_STATUSES:
+        raise FindingError(f"{row['event_id']} is {row.get('status')!r}: sources are added only to accepted or merged events")
+    url = change["__source__"]["url"]
+    if url.rstrip("/") in {u.rstrip("/") for u in source_urls(row["event_id"], sources)}:
+        raise FindingError(f"{row['event_id']} already cites {url}")
+
+
+def _new_source_id(eid: str, sources: list[dict]) -> str:
+    used = {x["source_id"] for x in sources}
+    n = 1
+    while f"{eid}-S{n:02d}" in used:
+        n += 1
+    return f"{eid}-S{n:02d}"
 
 
 def eligible(kind: str, rid: str, moves: dict, events: dict) -> dict:
@@ -272,16 +318,18 @@ def eligible(kind: str, rid: str, moves: dict, events: dict) -> dict:
     raise FindingError(f"kind must be 'move' or 'event', got {kind!r}")
 
 
-def check_finding(f: dict, moves: dict, events: dict) -> dict:
+def check_finding(f: dict, moves: dict, events: dict, sources: list[dict] | None = None) -> dict:
     """One finding, checked against the data; returns it normalised. Raises FindingError."""
     kind, rid, field = (f.get("kind") or "").strip(), (f.get("id") or "").strip(), (f.get("field") or "").strip()
     row = eligible(kind, rid, moves, events)
     if field not in FIELDS[kind]:
         raise FindingError(f"{kind} field {field!r} is not one of {', '.join(FIELDS[kind])}")
-    now = render(kind, row, field)
+    now = render(kind, row, field, sources)
     if _norm(f.get("current")) != _norm(now):
         raise FindingError(f"{rid} {field}: the finding says the current value is {f.get('current')!r}, the data says {now!r}")
-    parse(kind, field, f.get("proposed", ""), moves, row)
+    change = parse(kind, field, f.get("proposed", ""), moves, row)
+    if field == "source":
+        _check_source(row, change, sources or [])
     if _norm(f.get("proposed")) == _norm(now):
         raise FindingError(f"{rid} {field}: the proposal repeats the current value")
     if not _norm(f.get("reasoning")):
@@ -296,7 +344,16 @@ def check_finding(f: dict, moves: dict, events: dict) -> dict:
             "claimant": row.get("claimant", ""), "year": year}
 
 
+def _key(f: dict) -> tuple:
+    """One finding per record and field; a source finding per record and URL."""
+    url = f["proposed"].split("|", 1)[0].strip() if f["field"] == "source" else ""
+    return (f["kind"], f["id"], f["field"], url)
+
+
 def finding_id(audit: str, f: dict) -> str:
+    if f["field"] == "source":
+        import hashlib
+        return f"{audit}:{f['id']}:source:{hashlib.sha1(_key(f)[3].encode()).hexdigest()[:8]}"
     return f"{audit}:{f['id']}:{f['field']}"
 
 
@@ -304,19 +361,19 @@ def rows_for_findings(findings: list[dict], audit: str, data_dir: Path, field_id
                       batch: int = 10, max_bytes: int = 26000) -> tuple[list[list[dict]], list[str]]:
     """Airtable records for the findings, in batches; and the list of findings refused, with why.
     Two findings on one record's field are refused both: the maintainer answers one question at a time."""
-    moves, events = _records(data_dir)
+    moves, events, sources = _records(data_dir)
     ok, errors = [], []
     seen: dict[tuple, int] = {}
     for i, f in enumerate(findings):
         try:
-            c = check_finding(f, moves, events)
+            c = check_finding(f, moves, events, sources)
         except FindingError as e:
             errors.append(f"finding {i + 1}: {e}")
             continue
-        key = (c["kind"], c["id"], c["field"])
+        key = _key(c)
         if key in seen:
             errors.append(f"finding {i + 1}: a second finding on {c['id']} {c['field']} (the first is finding {seen[key] + 1}); merge them")
-            ok = [x for x in ok if (x["kind"], x["id"], x["field"]) != key]
+            ok = [x for x in ok if _key(x) != key]
             continue
         seen[key] = i
         ok.append(c)
@@ -356,6 +413,7 @@ def apply_decisions(exported: list[dict], data_dir: Path, today: str, field_ids:
     value does not parse, or when rejecting an event would leave its move without events (take the move's
     withdraw finding for that). Kept and applied rows are cleared."""
     moves_l, events_l = read_table("moves", data_dir), read_table("events", data_dir)
+    sources_l = read_table("sources", data_dir)
     moves = {m["move_id"]: m for m in moves_l}
     events = {e["event_id"]: e for e in events_l}
     report = {"applied": [], "kept": [], "skipped": [], "clear": [], "undecided": 0}
@@ -394,14 +452,27 @@ def apply_decisions(exported: list[dict], data_dir: Path, today: str, field_ids:
             row = eligible(kind, rid, moves, events)
             if field not in FIELDS.get(kind, []):
                 raise FindingError(f"field {field!r} is not one a finding may address")
-            now = render(kind, row, field)
-            if _norm(now) != _norm(r.get("current")):
+            now = render(kind, row, field, sources_l)
+            # a source is added, not overwritten: another source taken in this sitting changes the event's
+            # list, so the check is that this URL is new, not that the list is as it was
+            if field != "source" and _norm(now) != _norm(r.get("current")):
                 raise FindingError(f"changed since the finding: it was {r.get('current')!r}, it is now {now!r}")
             change = parse(kind, field, value, moves, row)
+            if field == "source":
+                _check_source(row, change, sources_l)
         except FindingError as e:
             report["skipped"].append(f"{label}: {e}")
             continue
         old = now
+        if "__source__" in change:
+            src = change["__source__"]
+            sources_l.append({"source_id": _new_source_id(rid, sources_l), "event_id": rid, **src,
+                              "accessed_date": today, "archive_url": ""})
+            row["reviewer"] = reviewer or row.get("reviewer", "")
+            _note(row, f"[re-review {today}: source added {src['url']}" + (f"; {note}" if note else "") + "]")
+            report["applied"].append(f"{label}: source added {src['url']} ({dec})")
+            report["clear"].append(rec_id)
+            continue
         if kind == "move" and "__withdraw__" in change:
             for e in events_l:
                 if e["move_id"] == rid and e["status"] == "accepted":
@@ -426,6 +497,7 @@ def apply_decisions(exported: list[dict], data_dir: Path, today: str, field_ids:
         report["clear"].append(rec_id)
     write_table("moves", moves_l, data_dir)
     write_table("events", events_l, data_dir)
+    write_table("sources", sources_l, data_dir)
     return report
 
 
