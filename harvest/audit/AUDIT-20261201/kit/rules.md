@@ -287,3 +287,14 @@ arrangement that is plainly still in force — those "remain in place until abol
 12. Does the claimant-year count look like a count of changes, not of headlines?
 
 If an answer is "I don't know", the candidate stays a candidate, and the gap goes in the register.
+
+
+## Audit: sources (docs/audit-prompt.md §2, since 2026-12-02)
+An audit also proposes additional sources, as `source` findings on events (a taken one becomes a row of
+`data/sources.csv`): (1) whenever a finding relies on a source the record does not cite, and (2) one or two
+relevant and authoritative sources for every accepted or merged event that rests on a single source.
+Authoritative: official texts (governments, ministries, coast guards, navies, courts), national or
+international news agencies and newspapers of record, peer-reviewed work, established research institutes.
+Not: Wikipedia, blogs, forums, social media, aggregators, headline-only pages, press-release mirrors. The
+page must have been read; its excerpt is verbatim and shows the act. Never for a rejected event, never a
+source the event already cites. The reviewer brief (`reviewer-lean.md`, "Sources") gives the form.

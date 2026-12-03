@@ -22,6 +22,22 @@ changes), and the rows are sent to the Re-review table at once (maintainer's ins
 - Jobs left: 70 (1213 records), in the order of `kit/chunks.json`;
   next: ID-2023-m1, ID-2023-r1, PH-2023-m1, PH-2023-r1, VN-2023-m1, VN-2023-r1.
 
+## Sources (requirement added 2026-12-03, #197)
+- `main` is merged into this branch, so `pipeline/rereview.py` takes `source` findings. The brief
+  (`kit/reviewer-lean.md`, "Sources") and the rules extract (`kit/rules.md`) carry the new step from the
+  next job on: a `source` finding whenever a finding relies on a source the record does not cite, and one
+  or two authoritative sources for every accepted or merged event resting on one source. Each event's
+  current source list is now in its `current_values.source`.
+- The data has not changed since the packets were built (checked against `main` at #197), and the
+  regenerated jobs hold exactly the records they held before.
+- Remaining jobs: 213 single-source accepted events in the 56 `-m` jobs (about four per job).
+- Catch-up, after the remaining jobs (scope in `kit/catch-up-scope.json`): (a) the 82 single-source accepted
+  or merged events among the records already reviewed get the same search; (b) the 53 URLs (30 records) in
+  the existing findings' evidence that the record does not cite become `source` findings, each only after
+  the page is read and the excerpt confirmed verbatim. Filed as new batches (append-only) and counted apart
+  from the coding findings, here and in the final note.
+- Source findings so far: 0.
+
 ## To resume in a fresh session
 1. Rebuild the packets: `python docs/audit-kit/make_packets.py`, then `python harvest/audit/AUDIT-20261201/kit/plan_jobs.py`
    (adds each record's rendered current values), then `python harvest/audit/AUDIT-20261201/kit/plan_chunks2.py` with

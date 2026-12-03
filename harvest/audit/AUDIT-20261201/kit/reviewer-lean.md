@@ -5,7 +5,8 @@ take the most reasonable reading of anything ambiguous, note it in your tally, c
 maintainer decides every finding later. Never edit anything under `/home/claude/scs-developments-tracker`
 or `/home/claude/refs` (no `data/`, no git); never copy Chubb's article or report anywhere. English.
 Work economically, this job has a small budget: read only what is named here, never re-read a file, and
-keep to about a dozen tool calls in all. Read rules.md and your chunk in one step (two Read calls in the
+keep to about a dozen tool calls for the review, plus the source search (searches sent together, then
+fetches sent together). Read rules.md and your chunk in one step (two Read calls in the
 same message), then send every WebFetch you need together in one message (parallel calls), not one by one.
 
 ## Read first (once)
@@ -58,18 +59,49 @@ Write a finding **only where you would code the record differently**, one per re
 - Event fields: `decision` (current = the status; proposed `reject`, `accept into MOVE_ID`, or
   `reconsider` when it would need a new move, described in the reasoning), `move` (another existing
   move_id), `date` (`start | end | precision`), `place` (`name | lat | lon | precision | subregion`),
-  `summary`.
+  `summary`, `source` (an additional source: see Sources below).
 - `current`: copy it from the record's `current_values` (for `description` or `summary`, the record's own
   text). `proposed` in the same form.
 - `reasoning`: the rule (a quote under 15 words, or a paraphrase) and how the sources meet it. `evidence`:
   the passages relied on, each under 15 words, with URLs. `chubb`: the comparable cases and their coding,
   or "none comparable". No finding for style, wording, or anything that changes nothing in the coding.
 
+## Sources (since 2026-12-02; docs/audit-prompt.md §2)
+Two cases call for a `source` finding on an event (taken, it adds a row to `data/sources.csv`):
+1. A finding of yours relies on a passage from a source the record does not cite: add that source to the
+   event it supports (for a move-level finding, to the move's event the passage is about).
+2. An accepted or merged event that rests on **one source only** (its `current_values.source` holds one
+   URL): search (WebSearch, then WebFetch to read the page) for **one or two** further sources that report
+   the same act, and propose each that is relevant and authoritative. Do this even when you agree with
+   every coding of the record. Send the searches for all such events together in one message, then the
+   fetches together in one message.
+Authoritative: an official text of a government, ministry, coast guard, navy or court (a claimant's own
+statement included, as evidence of what it did or said); a national or international news agency or
+newspaper of record (Reuters, AP, AFP, Kyodo, Yonhap, CNA, PNA, Bernama, Antara, VNA, Xinhua and the like,
+the Philippine Daily Inquirer, The Straits Times, Taipei Times and the like); peer-reviewed work; or an
+established research institute (AMTI/CSIS, ISEAS, IISS, Lowy and the like). Not authoritative: Wikipedia,
+blogs, forums, social media posts, aggregators and headline-only pages (Google News stubs), press-release
+mirrors, or any page that does not itself describe the act.
+You must have read the page with WebFetch: the excerpt is quoted verbatim from it, in its own language,
+and shows the act (who, what, where, when) the record codes; a page that adds nothing beyond the existing
+source is not proposed. Never propose a source for a rejected event, nor one the record already cites.
+If no authoritative second source turns up, propose nothing and list the event in the tally.
+Form: `{"kind": "event", "id": EVENT_ID, "field": "source", "current": <the event's current_values.source,
+exactly>, "proposed": "url | title | publisher | pub_date | language | excerpt", "reasoning": <why it is
+authoritative and what it adds>, "evidence": <the passage and its URL>, "chubb": "", "confidence": ...}`.
+pub_date is YYYY, YYYY-MM or YYYY-MM-DD (or empty); language a code (en, vi, zh-Hant, id, ms, tl). No `|`
+inside the title or the excerpt. Several `source` findings on one event are allowed, one per URL.
+Keep the excerpt under 15 words: the shortest verbatim passage that shows the act. In `evidence`, give
+the URL and "see excerpt" rather than quoting the page a second time.
+
 ## Output (for chunk `<ID>`, the file's name without .json)
 - `/tmp/audit/findings/<ID>.json`: a JSON list of findings (`[]` when you agree with everything).
 - `/tmp/audit/findings/<ID>.tally.json`: `{"records_reviewed": N, "moves": N, "events": N,
-  "findings_by_field": {...}, "sources_unreachable": [urls], "judged_from_excerpt": [ids], "notes": "..."}`.
+  "findings_by_field": {...}, "sources_unreachable": [urls], "judged_from_excerpt": [ids],
+  "single_source_searched": [ids], "sources_proposed": {event_id: [urls]}, "left_single_source": [ids],
+  "notes": "..."}`.
   Put observations about records outside your chunk, and readings you took, in `notes`.
 - If the findings list is not empty, check it and fix what it refuses:
   `cd /home/claude/scs-developments-tracker && python -m pipeline.rereview rows --findings /tmp/audit/findings/<ID>.json --audit AUDIT-20261201 --out /tmp/audit/check/<ID>.json`
-Final answer: at most three lines — records reviewed, findings by field, sources unreachable (a count).
+Final answer: at most three lines — records reviewed, findings by field, sources unreachable (a count),
+single-source events searched and sources proposed.
