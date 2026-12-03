@@ -1542,8 +1542,8 @@ def test_site_search(browser, dist_full):
     problems.clear()   # leaving the pair page cuts its map's tile requests short: not a problem of the search
     page.locator("#search-open").click()
     page.locator("#search-q").type("zzzz")
-    page.wait_for_function("document.getElementById('search-status').textContent.length > 0")
-    assert "Nothing matches" in page.locator("#search-status").inner_text()
+    # the index loads afresh on this page: wait for the answer, not for "Loading the index…" (a slow CI runner, 2026-12-03)
+    page.wait_for_function("document.getElementById('search-status').textContent.indexOf('Nothing matches') >= 0", timeout=20000)
     page.keyboard.press("Escape"); page.keyboard.press("Escape")
     assert page.locator("#site-search").is_hidden() and page.evaluate("document.activeElement.id") == "search-open"
     assert problems == [], problems
