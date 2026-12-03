@@ -39,3 +39,9 @@ The maintainer chose options 1 and 4 of the banner mock-ups on 2026-11-22, with 
   supplied is the same image) gives way to a vector drawing, `web/static/img/masthead.svg`: option M1's
   reef atoll, island, contour rings and dashed lines on option M3's shelf, deep blue shoaling to lagoon.
   Sharp at any size; the curtain keeps the photo.
+
+## Curtain removed (2026-12-03, maintainer)
+
+The home page's opening curtain is gone at the maintainer's request: a first visit opens straight on the
+menu and the map. The banner artwork (`web/static/img/banner.jpg`) stays in the repository; nothing on the
+site uses it now. The inner pages' banner strip is unchanged.

@@ -78,12 +78,10 @@ def test_bundle_is_self_contained_and_relative(dist):
     assert not re.search(r"https?://", (dist / "assets/charts.js").read_text(encoding="utf-8").replace("http://www.w3.org/2000/svg", ""))
 
 
-def _open(browser, dist, page_name, viewport=(1280, 900), curtain=False):
+def _open(browser, dist, page_name, viewport=(1280, 900)):
     """Any page, offline: the basemap host is answered by the same stubs as on the map page, since
     the home page carries the map too."""
     ctx = browser.new_context(viewport={"width": viewport[0], "height": viewport[1]})
-    if not curtain:   # the home page's opening curtain shows once per reader: these tests are returning readers
-        ctx.add_init_script("try { localStorage.setItem('scs-curtain-seen', '1'); } catch (e) {}")
     page = ctx.new_page()
     problems = []
     page.on("console", lambda m: problems.append(("console", m.type, m.text)) if m.type in ("error", "warning") and not HEADLESS_NOISE.search(m.text) else None)
@@ -469,7 +467,6 @@ def _open_map(browser, dist, viewport=(1280, 900)):
     """The map page with the basemap answered locally: the TileJSON names a stub tile URL that
     returns no content, as do fonts and sprites. The test is offline except for those stubs."""
     ctx = browser.new_context(viewport={"width": viewport[0], "height": viewport[1]})
-    ctx.add_init_script("try { localStorage.setItem('scs-curtain-seen', '1'); } catch (e) {}")
     page = ctx.new_page()
     problems = []
     page.on("console", lambda m: problems.append(("console", m.type, m.text)) if m.type in ("error", "warning") and not HEADLESS_NOISE.search(m.text) else None)
@@ -872,24 +869,6 @@ def test_the_masthead_and_the_thin_menu_band(browser, dist):
     page.close()
 
 
-def test_the_home_page_opens_with_a_curtain_once(browser, dist):
-    page, problems = _open(browser, dist, "index.html", (1440, 900), curtain=True)
-    assert page.evaluate("!document.getElementById('curtain').hidden")
-    # it fills the screen with the logo and the title in view
-    box = page.evaluate("(() => { const r = document.querySelector('#curtain img').getBoundingClientRect(); return [r.left, r.top, r.width, r.height]; })()")
-    left, top, width, height = box
-    assert left + 0.008 * width >= -1 and left + 0.75 * width <= 1441, box
-    assert height >= 0.85 * 900, box
-    page.wait_for_timeout(2900)
-    assert page.evaluate("document.getElementById('curtain').hidden"), "it lifts by itself"
-    page.reload()
-    page.wait_for_timeout(400)
-    assert page.evaluate("document.getElementById('curtain').hidden"), "and not again for the same reader"
-    assert problems == []
-    page.close()
-
-
-
 def test_the_scroll_zoom_carries_on_after_a_manual_zoom(browser, dist):
     """Ticket 30: zooming by hand first moves the base the scroll works from; the effect is kept."""
     page, problems = _open(browser, dist, "index.html", (1440, 900))
@@ -1000,7 +979,7 @@ def test_cite_download_and_embed_a_view(browser, dist):
     page.goto((dist / "index.html").resolve().as_uri() + "?embed=1#y2014-vn")
     page.wait_for_timeout(1000)
     assert page.locator(".site-head").is_hidden() and page.locator("#amap-explore").is_hidden()
-    assert page.locator("#amap-embed-credit").is_visible() and page.locator("#curtain").is_hidden()
+    assert page.locator("#amap-embed-credit").is_visible()
     page.close()
 
 
@@ -1466,6 +1445,17 @@ AXE = Path(__file__).parent / "vendor/axe-core/axe.min.js"
 A11Y_PAGES = ["index.html", "map.html", "trends.html", "cases.html", "features.html", "whats-new.html", "methodology.html",
               "downloads.html", "between-claimants.html", "between-claimants/china-philippines.html",
               "cases/CN201201.html", "features/scarborough-shoal.html"]
+
+
+def test_the_home_page_opens_straight_on_the_map(browser, dist):
+    """The opening curtain of ticket 30 is gone (2026-12-03, the maintainer's request): a first visit
+    shows the menu and the map at once, with nothing laid over them."""
+    page, problems = _open(browser, dist, "index.html", (1440, 900))
+    assert page.locator("#curtain").count() == 0
+    assert page.locator(".navband").is_visible() and page.locator("#amap").is_visible()
+    assert page.evaluate("getComputedStyle(document.documentElement).overflow") != "hidden"
+    assert problems == [], problems
+    page.close()
 
 
 @pytest.mark.parametrize("viewport", [(1280, 900), (390, 800)], ids=["desktop", "phone"])
