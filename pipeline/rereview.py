@@ -3,7 +3,8 @@
 An audit (a long unattended session, docs/audit-prompt.md) reads every record the maintainer decided and
 writes a *finding* wherever it would code the record differently: one record, one field, the current value,
 the value it proposes, and why. Findings go to the base's Re-review table, one row each; the maintainer
-answers each with keep (the current coding stands), take (the proposal) or edit (his own value), and a
+answers each with keep (the current coding stands; on an event, a note restates its reason), take (the
+proposal) or edit (his own value), and a
 sitting applies the answers to data/. Nothing changes without his answer (ADR 0003).
 
 Scope. Only the project's own records: the moves coded by the project (coded_by = project) and the
@@ -373,6 +374,14 @@ def apply_decisions(exported: list[dict], data_dir: Path, today: str, field_ids:
             continue
         note = _norm(r.get("your_note"))
         if dec == "keep":
+            # a kept event with a note: the coding stands and the note restates the reason, appended to the
+            # event's review note (2026-12-02: "keep the rejection, adapt the reason"). A move has no note
+            # column; its note stays in the report and the archived export.
+            if note and r.get("kind") == "event":
+                row = next((e for e in events_l if e["event_id"] == r.get("record")), None)
+                if row is not None:
+                    _note(row, f"[re-review {today}: kept {r.get('field', '')} {_norm(r.get('current'))!r}; {note}]")
+                    row["reviewer"] = reviewer or row.get("reviewer", "")
             report["kept"].append(f"{label}: kept {r.get('current', '')!r}" + (f" ({note})" if note else ""))
             report["clear"].append(rec_id)
             continue
