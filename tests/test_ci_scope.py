@@ -30,5 +30,7 @@ def test_everything_else_gets_the_full_suite():
 
 
 def test_the_sites_imports_are_read_from_python():
+    import pipeline.airtable, pipeline.ci_scope  # noqa: F401  loaded here, yet not the site's (CI, 2026-12-03)
     mods = site_modules()
+    assert "pipeline.ci_scope" not in mods
     assert "pipeline.schema" in mods and "pipeline.airtable" not in mods

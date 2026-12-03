@@ -31,9 +31,12 @@ PIPELINE = re.compile(r"^(pipeline/\w+\.py|tests/test_\w+\.py)$")
 
 
 def site_modules() -> set[str]:
-    """The pipeline modules the site's build imports, directly or not."""
-    import web.build  # noqa: F401
-    return {m for m in sys.modules if m == "pipeline" or m.startswith("pipeline.")}
+    """The pipeline modules the site's build imports, directly or not. Asked of a fresh Python, since
+    this one may have loaded other pipeline modules already (a test session, or this script itself)."""
+    code = "import sys, web.build; print('\\n'.join(m for m in sys.modules if m == 'pipeline' or m.startswith('pipeline.')))"
+    out = subprocess.run([sys.executable, "-c", code], capture_output=True, text=True, check=True,
+                         cwd=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))).stdout
+    return set(out.split())
 
 
 def scope(changed: list[str], imported_by_site: set[str]) -> str:
