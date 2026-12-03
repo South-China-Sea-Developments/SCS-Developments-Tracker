@@ -1,7 +1,9 @@
 # AUDIT-20261201 — progress (work in progress)
 
 Review is paced in small sittings to limit model allowance (maintainer's instruction, 2026-12-02): one
-reviewer at a time, five jobs a sitting, then stop and report. After each sitting the new findings are
+reviewer at a time, five jobs a sitting, then stop and report. A sitting runs only when the maintainer asks for it in a
+live session (instruction of 2026-12-03): never schedule one, so the account's weekly tasks keep their
+allowance. After each sitting the new findings are
 appended to `findings.json`, their rows to `batches.json` (append-only: a batch already sent never
 changes), and the rows are sent to the Re-review table at once (maintainer's instruction, 2026-12-02);
 `pushed.txt` is the number (0-based, as in `batches.json[K]`) of the last batch sent.
