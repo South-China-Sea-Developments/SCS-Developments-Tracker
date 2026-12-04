@@ -85,3 +85,10 @@ Definitions only. Terms are added as they are resolved; nothing here is a to-do 
 **MATS** — Maritime Assertiveness Time Series, Chubb's dataset. Version 1.02 is the raw input to this project.
 
 **MAVD** — Maritime Assertiveness Visualization Dashboard, NBR's public ArcGIS front end for MATS (v1.2, February 2023).
+
+**Coding round** — The re-check of every record by the interns with the maintainer (ADR 0006), batch by batch. A *batch* is one claimant over one decade. Each record is *checked* by one coder, who sees the current coding and proposes changes only where they disagree, or is in the *blind sample* (about a fifth), coded by every coder from the sources alone. A *coding* is one coder's answer for one record.
+
+**Adjudication** — The maintainer's answer where a coder differs from the current coding: *keep* it, *take* a coder's value, or *edit* it. Only adjudicated changes reach the data; a change to Chubb's record is filed as a note, never applied.
+
+**Reliability** — How far coders working blind agree on a field, measured by Krippendorff's alpha over the blind sample (1 is perfect agreement, 0 what chance would give).
+

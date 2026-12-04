@@ -64,6 +64,7 @@ python -m pipeline.release latest  # the newest release tag; `assets --out DIR` 
 | `.claude/skills/harvest-extract/` | The skill that answers a run's extraction prompts (used by the weekly run on the subscription route and in sessions). |
 | `web/` | The public site: build script, templates, stylesheet, chart and map scripts, vendored font, MapLibre and basemap style. Output in `web/dist/` (not committed). |
 | `pipeline/linkcheck.py`, `.github/workflows/linkcheck.yml` | The monthly source link check: on the 3rd of each month every link the site shows (the sources of accepted events) is asked whether it still opens; one issue labelled `link-check` lists those that no longer do, with a Wayback Machine copy where one exists, and closes itself in a month with none. |
+| `pipeline/coding.py`, `docs/coding-round-guide.md` | The coding round (ADR 0006): three interns re-check every record batch by batch, a fifth of it blind; the maintainer adjudicates in Airtable; the blind sample gives Krippendorff's alpha per field (`docs/reports/reliability.md`). The steps are in `docs/airtable-workbench.md`. |
 | `pipeline/ci_scope.py` | Which tests a pull request needs, from its changed files: data and docs only, the site only, pipeline modules the site does not import, or the full suite (always on main). |
 | `tests/vendor/axe-core/` | Deque's axe-core (MPL-2.0), vendored for the site's accessibility test; never shipped with the site. |
 

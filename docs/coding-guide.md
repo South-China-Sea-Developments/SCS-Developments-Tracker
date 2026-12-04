@@ -177,10 +177,9 @@ relevant historical developments … The aim in this process was to cast the net
 leaving analysis and verification to the second stage" [App, *Stage 1*]. Including unconfirmed items
 "allow[s] time for evidence to emerge that could confirm or refute candidate cases" [App, *Limitations*].
 The timeline is also the context you will need in step E to judge what the state would have done before.
-**Here.** The events table *is* the master timeline [Project, CONTEXT "Master timeline"]. Three inlets
-feed it: the weekly harvester (`pipeline/harvest`, the registered feeds in `pipeline/sources.json`), the
-backfill compilers working from the archive list and `harvest/manual/BRIEF.md`, and the weekly run's
-`Sidelines` table for things seen that are not events. Every candidate carries a verbatim excerpt the
+**Here.** The events table *is* the master timeline [Project, CONTEXT "Master timeline"]. Two inlets
+feed it: the weekly harvester (`pipeline/harvest`, the registered feeds in `pipeline/sources.json`) and the
+backfill compilers working from the archive list and `harvest/manual/BRIEF.md`. Every candidate carries a verbatim excerpt the
 importer re-fetches and checks; `pipeline.harvest archives` lists the historical sources per claimant.
 The register of what no agent could compile is `docs/notes/backfill-gaps.md`.
 **Don't.** Don't filter at collection time by "is this a move?" — that is Stage 2. Don't collect without a

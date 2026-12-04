@@ -15,8 +15,11 @@ Base `appK9OckCTV15vQwx`, interface "Review queue" `pbdWq70PPQffUrIye`
 | `Candidates` | `tbl1jZACWLq6FXPOq` | Timeline / Working | One record per candidate event of a review pull request: the review page's context, the coder's decision columns, and (ticket 20) `flags`, `dataset_status`, `run`, `added_on`, `decided_on`. `pipeline/airtable.py` owns its schema. |
 | `Runs` | `tblLK3YqY7mDL2QqW` | Run Log | One row per harvest or backfill run: date, type (Weekly harvest / Backfill / Manual / Catch-up), scope, verdict, documents, candidates, possible duplicates, failures, excerpts verified / unchecked / not found, review PR, extractor, unreachable sources, what to look at. `to_decide`, `decided` and `progress` are counted from the linked candidates; `archived_on` and `archive` (ticket 22) say when the run's reviewed rows left the base and where their record is. |
 | `Sources` | `tblRxHeawvsBiAUfC` | Sources | A read-only mirror of `pipeline/sources.json`: feeds and lists the weekly harvest reads, archives the backfill agents are pointed to; access, status, reachability, how to use, quirks. Edit the file, not the table. Emptied on 2026-11-18 to stay under the free plan's 1,000-record cap; the registry's canonical copy is `pipeline/sources.json`, and the mirror can be re-pushed when space allows. |
-| `Sidelines` | `tblUs0ZmP4x8ShWKZ` | Informal | Things seen while harvesting that do not merit a candidate (remarks, routine repeats, acts by non-claimants, cooperative steps). Tick `promote` to have the next import draft a candidate from the row. |
-| `Notes` | `tblis1hiTU3E4hwPx` | Narratives | Free text across candidates: themes, precedents, cross-references to moves in the dataset, questions for Andrew Chubb; linked to candidates. |
+| `Codings` | `tblyiY7dn1ROAKXzv` | — | The coding round (ADR 0006): one row per record and coder. See *The coding round* below. |
+| `Adjudication` | `tbl7bp97rTkgLL3bd` | — | The coding round: one row per record and field where a coder differs from the current coding, answered by the maintainer. |
+
+The `Sidelines` and `Notes` tables (the TPD sheet's Informal and Narratives tabs) were never used and were
+deleted on 2026-12-04, with their pages.
 
 ### Candidates: the face of the table (ticket 21)
 
@@ -74,8 +77,7 @@ group of the record page.
 | Hand-off | `pag9pJv7XMw68WrlV` | Hand-off | Decided candidates only; tabs *Waiting to be pulled · New moves · Merges · Duplicates and rejects · In the dataset*. The maintainer runs `pull` + `queue decide` for a run when its "Waiting to be pulled" tab is complete. |
 | Run log | `pagshxM5iwYzEXtyp` | Run Log | Runs, newest first; tabs *Still open · Weekly harvests · Backfill chunks · Problems*. |
 | Sources | `pagzvT7KzOaT8tLTf` | Sources | Tabs *Feeds and lists · Archives · Blocked or needs work · Open archives*. |
-| Sidelines | `pagbx7NwTbhWCq5aV` | Informal | Tab *To promote*. |
-| Notes | `pag4t1Whn9zE5CQCa` | Narratives | Tabs *Mine · From the runs*. |
+| Adjudication | `paghgve91Dq12jIMt` | — | The coding round's disagreements, one at a time; tabs *To decide · Decided*. |
 | Candidate Detail | `pagZA6SQiPZBSV4uM` | — | The record page the others open; now also shows flags, the run, the dataset status, when the decision was made, and the notes that cite the candidate. |
 
 Month tabs: the TPD sheet creates a tab per month; here the Queue's *Added this month* tab and the
@@ -205,8 +207,48 @@ the answers in step A4 and proposes new episodes in step C9. The validator check
 (`python -m pipeline.episodes check`): every event known and accepted, by one of the two claimants, and in
 one confirmed episode at most.
 
+## The coding round (ADR 0006)
+
+Three interns and the maintainer re-check every record, batch by batch (a claimant over a decade). Each
+record is *checked* by one intern, or, for a sample of about a fifth, coded *blind* by all three. The code
+is `pipeline/coding.py`; the field ids are in `pipeline/airtable.json` under `coding`.
+
+**Where each person works.** Each intern has an interface of their own, `Coding: Intern 1`
+(`pbdOtrL4wvO8FXSTZ`), `Coding: Intern 2` (`pbdYmk17OzWvaExFU`) and `Coding: Intern 3`
+(`pbd7ZjaM3TFZJPBux`), each with one page, *My rows*, whose record filter holds only that intern's rows
+(Airtable never sends the others to the page). The maintainer shares each interface with one intern as
+**interface-only** access: they see neither the base nor one another's rows, and they do not count
+against the free plan's 5 editors. The maintainer answers on the *Adjudication* page of "Review queue".
+To use the interns' names: rename the options of `Codings.Coder` and the matching `take …` options of
+`Adjudication.Decision`, and the `coders` list in `pipeline/airtable.json`, to the same names.
+
+**A batch, step by step** (in a session, with the connector):
+
+1. Room: count the base's records as the weekly run does (part C1 of the scheduled prompt). `python -m
+   pipeline.coding batch --claimant VN --decade 1990` chooses the records and says how many rows they
+   need; make it only if they fit, and commit `harvest/coding/<batch>/batch.json`.
+2. `python -m pipeline.coding rows --batch VN-1990s --out rows.json`; create each call's rows in
+   `Codings` (`create_records_for_table`, 10 a call).
+3. The interns work through their pages and tick Done on every row.
+4. Export the batch's rows (`list_records_for_table` on `Codings`, every field of `coding.codings`) to
+   `export.json`, then `python -m pipeline.coding pull --batch VN-1990s --from export.json --out adj.json`:
+   it refuses until every row is Done; it files the codings in `harvest/coding/<batch>/codings/`, writes
+   the Adjudication rows to `adj.json` and the Codings rows to clear to `clear-codings.json`. Create the
+   Adjudication rows, delete the Codings rows, and rewrite the reliability report (`python -m
+   pipeline.coding reliability`).
+5. The maintainer answers on the *Adjudication* page.
+6. Export the batch's Adjudication rows and `python -m pipeline.coding apply --batch VN-1990s --from
+   export.json`: the answers are applied to `data/` (Chubb's records: filed in `chubb-notes.json`
+   instead), filed in `harvest/coding/<batch>/`, and the decided rows listed in `clear.json` for deletion.
+   Validate, open the pull request, merge once CI passes, then delete the rows.
+
+**Dry run, 2026-12-04.** A batch `TEST-MY-1970s` (`--prefix TEST-`, 10 of its 19 rows) was pushed,
+filled as three interns, exported, pulled and answered on a scratch copy of the data: the two planted
+disagreements reached Adjudication and nothing else, and the answers applied cleanly. Its 10 Codings and
+2 Adjudication rows were left in the base for the maintainer to see; they are deleted once he has.
+
 ## Not done
 
 The `dataset_status` transitions after *In review* are not automated (the sync has no token to run
-with); `Sidelines` rows are not yet promoted by the import; the `Sources` mirror is refreshed by
+with); the `Sources` mirror is refreshed by
 hand when `pipeline/sources.json` changes.
