@@ -1,6 +1,6 @@
 {
  "run_id": "GAPS-20261124",
- "exported_on": "2026-12-01",
+ "exported_on": "2026-12-04",
  "records": [
   {
    "airtable_id": "recIAeiJ3j4KXimaV",
@@ -848,6 +848,64 @@
    ]
   },
   {
+   "airtable_id": "recflCmMWfcYoQcb3",
+   "archived_on": "2026-12-04",
+   "actors": "Philippine Coast Guard; Bureau of Fisheries and Aquatic Resources (BRP Datu Bankaw)",
+   "lat": 15.18333,
+   "suggestion_reasoning": "A state patrol supporting Filipino fishers at a Chinese-controlled shoal; demonstrative. Currently folded into the 25 September barrier cutting; the day is inferred from 'Friday' in an article of Sunday 24 September. [confidence: medium]",
+   "date_end": "2023-09-22",
+   "new_dyads": "PC",
+   "excerpt": "There were over 50 Filipino fishing boats in the area at the time of the maritime patrol mission of PCG and BFAR.",
+   "fldDaG8ZsjVVmdNQt": "2026-11-24T20:34:40.000Z",
+   "location_name": "Scarborough Shoal",
+   "run": [
+    "GAPS-20261124"
+   ],
+   "machine_note": "Source's wording for the place: “Bajo de Masinloc (Scarborough Shoal)”.",
+   "reviewer": "Angelo",
+   "sources": "PCG: China's floating barrier bars Filipino fishers from Bajo de Masinloc — Philstar.com 2023-09-24\nhttps://www.philstar.com/headlines/2023/09/24/2298691/pcg-chinas-floating-barrier-bars-filipino-fishers-bajo-de-masinloc",
+   "pull_request": 144,
+   "new_issues": [
+    "fisheries",
+    "administrative"
+   ],
+   "suggested_type": "demonstrative",
+   "location_precision": "feature",
+   "subregion": "4 Central-East",
+   "fldWsFH4vyPE1xjxg": "2026-12-01T16:13:14.000Z",
+   "new_type": "demonstrative",
+   "event_id": "ev-46b228ca2c",
+   "run_id": "GAPS-20261124",
+   "new_subregions": [
+    "4 Central-East"
+   ],
+   "same_year_moves": "PH202301 [declarative, through 2023]: The Philippine Coast Guard made public, with video, a 6 February incident in which a China Coast Guard ship aimed a military-grade laser at BRP Malapascua on a…\nPH202302 [declarative, through 2023]: The DFA lodged a diplomatic protest condemning the shadowing, harassment, dangerous manoeuvres, military-grade laser and illegal radio challenges by CCG vessel…\nPH202303 [demonstrative, through 2023]: The PCG's Task Force Kaligtasan sa Karagatan installed five navigational buoys near Patag Island, Balagtas Reef, Kota Island, Panata Island and Julian Felipe…\nPH202304 [coercive, through 2023]: On President Marcos's instruction relayed through the NTF-WPS, the Philippine Coast Guard carried out a 'special operation' to remove the roughly 300-metre…\nPH202305 [demonstrative, through 2023]: The Philippines inaugurated a new three-storey coast guard station on Pag-asa (Thitu) Island equipped with radar, automatic identification and other systems to…\nPH202306 [demonstrative, through 2023]: Three BFAR vessels (Datu Tamblot, Datu Sanday, Datu Bankaw) went to Bajo de Masinloc to distribute grocery packs and fuel subsidies to more than 30 Filipino…\nPH202307 [declarative, through 2024]: After China Coast Guard water cannon and a collision disrupted a resupply mission to Ayungin Shoal on 10 December (with AFP chief Brawner aboard) and the BFAR…",
+   "suggested_dyads": [
+    "PC"
+   ],
+   "summary": "A PCG and BFAR maritime patrol aboard BRP Datu Bankaw, which gave food and fuel subsidies to more than 50 Filipino fishing boats at Bajo de Masinloc, found a 300-metre floating barrier across the southern part of the shoal, which the PCG publicised on 24 September.",
+   "dataset_status": "In review",
+   "date_precision": "day",
+   "date_start": "2023-09-22",
+   "merge_into_candidate": "PH202304",
+   "presort": "unclear — Merge into PH202304: the PCG–BFAR patrol that found and publicised the floating barrier is the first step of the removal operation coded as PH202304; the coder may prefer PH202306 for the subsidy run. [claude-code/opus]",
+   "previous_year_moves": "PH202201 [demonstrative, through 2022]: The Philippine Coast Guard installed five navigational buoys near four Philippine-held features in the Kalayaan Island Group between 10 and 17 May 2022, a move…\nPH202202 [declarative, through 2022]: Outgoing Foreign Secretary Locsin announced that talks with China on joint oil and gas exploration in the Philippine EEZ had been terminated, saying the…\nPH202203 [demonstrative, through 2023]: AFP Western Command conducted a reprovisioning mission to the BRP Sierra Madre at Ayungin Shoal with the supply boat MV Unaiza Mae 2 escorted, for the first…\nPH202204 [declarative, through 2023]: The Philippine Senate adopted a resolution expressing its 'disgust' at the situation in the West Philippine Sea, after Senator Francis Tolentino showed footage…\nPH202101 [demonstrative, through 2022]: Defense Secretary Lorenzana announced an increased presence of Philippine Navy and Philippine Coast Guard ships to conduct sovereignty patrols and protect…",
+   "decision": "merge",
+   "lon": 117.76667,
+   "fldxtFtzSLOFoALEB": "✓",
+   "suggested_issues": [
+    "fisheries",
+    "administrative"
+   ],
+   "suggested_domains": [
+    "physical"
+   ],
+   "claimant": "PH",
+   "new_domains": [
+    "physical"
+   ]
+  },
+  {
    "airtable_id": "recnHdVCvmoIf0wgf",
    "archived_on": "2026-12-01",
    "actors": "China Coast Guard; Chinese research vessels; PLA Navy (three unnamed warships)",
@@ -1014,6 +1072,62 @@
    "claimant": "VN",
    "new_domains": [
     "physical"
+   ]
+  },
+  {
+   "airtable_id": "recgkrfD719PE1tK0",
+   "archived_on": "2026-12-04",
+   "actors": "Permanent Mission of China to the UN (Geng Shuang)",
+   "lat": 15.18333,
+   "suggestion_reasoning": "A formal international deposit of baselines around a disputed feature, following the 10 November 2024 declaration; declarative. [confidence: high]",
+   "date_end": "2024-12-02",
+   "new_dyads": "CP",
+   "excerpt": "A Chinese envoy on Monday deposited to the United Nations (UN) the Statement on the Baselines",
+   "fldDaG8ZsjVVmdNQt": "2026-11-24T20:31:32.000Z",
+   "location_name": "Scarborough Shoal",
+   "run": [
+    "GAPS-20261124"
+   ],
+   "machine_note": "Source's wording for the place: “Huangyan Dao (Scarborough Shoal)”.",
+   "reviewer": "Angelo",
+   "sources": "China deposits to UN the statement on Baselines of Territorial Sea Adjacent to Huangyan Dao and Chart — People's Daily Online 2024-12-03\nhttps://en.people.cn/n3/2024/1203/c90000-20249441.html",
+   "pull_request": 144,
+   "new_issues": [
+    "administrative"
+   ],
+   "suggested_type": "declarative",
+   "location_precision": "feature",
+   "subregion": "4 Central-East",
+   "fldWsFH4vyPE1xjxg": "2026-12-01T16:17:06.000Z",
+   "new_type": "declarative",
+   "event_id": "ev-6978330d80",
+   "run_id": "GAPS-20261124",
+   "new_subregions": [
+    "4 Central-East"
+   ],
+   "same_year_moves": "CN202401 [demonstrative, through 2024]: AMTI's AIS analysis found the China Coast Guard patrolled key South China Sea locations daily in 2024, totalling 1,939 ship-days (up from 1,652 in 2023), with…\nCN202402 [declarative, through 2024]: The China Coast Guard issued on 15 May 2024 its Provisions on Administrative Law Enforcement Procedures (CCG Order No. 3), in force from 15 June, allowing it…\nCN202403 [coercive, through 2024]: China Coast Guard personnel armed with blades and machetes boarded Philippine Navy boats on a resupply mission to the BRP Sierra Madre, pointed weapons at the…\nCN202404 [coercive, through 2025]: Two People's Liberation Army Air Force aircraft dropped flares in the path of a Philippine Air Force NC-212i patrol aircraft over Scarborough Shoal; Manila…\nCN202405 [coercive, through 2025]: China Coast Guard ships collided with and rammed the Philippine Coast Guard vessels BRP Cape Engaño and BRP Bagacay near Sabina Shoal while they were en route…\nCN202406 [force, through 2024]: Chinese law-enforcement personnel boarded a Vietnamese fishing boat from Quang Ngai in the Paracel Islands, beat the crew with iron bars, seriously injuring at…\nCN202407 [coercive, through 2024]: China Coast Guard ship 5402 entered Indonesia's EEZ in the North Natuna Sea three times and disrupted the Arwana 3D seismic survey being run by PT Pertamina…\nCN202408 [declarative, through 2024]: The Chinese government declared the baselines of the territorial sea adjacent to Huangyan Dao under its 1992 Territorial Sea Law, in response to the Philippine…",
+   "suggested_dyads": [
+    "CP"
+   ],
+   "summary": "China's deputy permanent representative to the UN, Geng Shuang, deposited with the UN Legal Counsel the Statement on the Baselines of the Territorial Sea Adjacent to Huangyan Dao and its chart.",
+   "dataset_status": "In review",
+   "date_precision": "day",
+   "date_start": "2024-12-02",
+   "merge_into_candidate": "CN202408",
+   "presort": "unclear — Merge into CN202408: depositing the Huangyan Dao baselines and chart with the UN is the formal filing of the baselines China declared in November 2024 (CN202408), the same act rather than a new one; no pre-sort disposition names a merge into an existing move. [claude-code/opus]",
+   "previous_year_moves": "CN202301 [coercive, through 2024]: China Coast Guard ship 5205 twice directed a military-grade laser at the Philippine Coast Guard ship BRP Malapascua, supporting a resupply mission to Second…\nCN202302 [coercive, through 2023]: China Coast Guard cutter CCG 5901, the world's largest coast guard vessel, arrived at Luconia Shoals on 17 February 2023 and shadowed Petronas's construction…\nCN202303 [demonstrative, through 2023]: The Chinese state research ship Xiang Yang Hong 10, escorted by coast guard and fishing vessels, operated in Vietnam's exclusive economic zone from 7 May 2023…\nCN202304 [demonstrative, through 2023]: Satellite images showed that China built a roughly 600-metre airstrip on Triton Island, its westernmost outpost in the Paracels, between 12 July and 15 August…\nCN202305 [coercive, through 2024]: Philippine Coast Guard and fisheries personnel found on 22 September 2023 a floating barrier about 300 metres long across the entrance to Scarborough Shoal,…\nCN202306 [coercive, through 2023]: PLA Navy ship 621 shadowed the Philippine Navy's BRP Benguet on a resupply mission near Thitu Island on 13 October 2023 and tried to cross its bow at about 320…\nCN202202 [demonstrative, through 2023]: From autumn 2022 China Coast Guard vessels patrolling Vanguard Bank began making regular passes through Vietnamese oil and gas concessions in the Nam Con Son…",
+   "decision": "merge",
+   "lon": 117.76667,
+   "fldxtFtzSLOFoALEB": "✓",
+   "suggested_issues": [
+    "administrative"
+   ],
+   "suggested_domains": [
+    "diplomatic"
+   ],
+   "claimant": "CN",
+   "new_domains": [
+    "diplomatic"
    ]
   },
   {
@@ -2192,6 +2306,67 @@
    ]
   },
   {
+   "airtable_id": "rec2o24nZF5M1trkL",
+   "archived_on": "2026-12-04",
+   "actors": "China Coast Guard (CCG 5403)",
+   "possible_duplicate_of": "ev-c0d57c1d4f",
+   "suggestion_reasoning": "A CCG patrol close to the Sarawak coast and to a Petronas gas field is a unilateral jurisdictional presence without reported confrontation, hence demonstrative; the closeness (50 nm) may matter as wider scope. Dates rest on 'over the past week' in a 3 Feb 2025 report, so the start date is approximate. [confidence: medium]",
+   "date_end": "2025-02-03",
+   "new_dyads": "CM",
+   "excerpt": "has ventured alarmingly close—within just 50 nautical miles—of Sarawak",
+   "fldDaG8ZsjVVmdNQt": "2026-11-24T20:31:32.000Z",
+   "flags": [
+    "Possible duplicate"
+   ],
+   "location_name": "off Sarawak, near the Kasawari gas development (Block SK316)",
+   "run": [
+    "GAPS-20261124"
+   ],
+   "machine_note": "Possible duplicate of ev-c0d57c1d4f.",
+   "reviewer": "Angelo",
+   "sources": "Chinese Coast Guard Ship Spotted Just 50 Nautical Miles from Sarawak's Coast – Observer — Defence Security Asia 2025-02-03\nhttps://defencesecurityasia.com/en/chinese-coast-guard-ship-spotted-just-50-nautical-miles-from-sarawaks-coast-observer/",
+   "pull_request": 144,
+   "new_issues": [
+    "energy",
+    "administrative"
+   ],
+   "suggested_type": "demonstrative",
+   "location_precision": "feature",
+   "subregion": "10 Far South",
+   "fldWsFH4vyPE1xjxg": "2026-12-01T16:18:28.000Z",
+   "new_type": "demonstrative",
+   "event_id": "ev-afeff529de",
+   "run_id": "GAPS-20261124",
+   "new_subregions": [
+    "10 Far South"
+   ],
+   "same_year_moves": "CN202501 [demonstrative, through 2026]: AMTI's AIS analysis found CCG patrols at six key locations totalled 2,183 ship-days in 2025 (from 1,939); ship-days at Scarborough more than doubled to 1,099…\nCN202502 [demonstrative, through 2025]: The China Coast Guard's largest cutter, CCG 5901 ('The Monster'), was detected 54 nautical miles off Capones Island, Zambales on 4 January 2025 and, with…\nCN202503 [demonstrative, through 2025]: China Coast Guard personnel landed on Sandy Cay (Tiexian Jiao) near Philippine-held Thitu Island to 'enforce maritime management and exercise sovereign…\nCN202504 [coercive, through 2025]: China Coast Guard vessel 21559 fired water cannon at and twice sideswiped the BFAR research vessel BRP Datu Sanday at Sandy Cay, damaging its port bow and…\nCN202505 [demonstrative, through 2025]: The State Council approved the Ministry of Natural Resources' request to establish a Huangyan Dao national nature reserve, instructing authorities to…\nCN202506 [coercive, through 2025]: A PLA Navy warship broadcast by radio that it would hold live-fire exercises in waters some 90 nautical miles off Zambales, forcing Philippine Coast Guard…\nCN202507 [demonstrative, through 2025]: China began major dredging and land reclamation at Antelope Reef in the Paracels in October 2025 (after mid-October, per satellite imagery); by March 2026 AMTI…",
+   "suggested_dyads": [
+    "CM"
+   ],
+   "duplicate_of": "ev-c0d57c1d4f",
+   "summary": "In the week before 3 February 2025 the China Coast Guard vessel CCG 5403 patrolled inside Malaysia's EEZ to within about 50 nautical miles of Sarawak's coast, reportedly near the Kasawari gas project, according to ship-tracking cited by SeaLight's Ray Powell.",
+   "dataset_status": "In review",
+   "date_precision": "day",
+   "date_start": "2025-01-27",
+   "merge_into_candidate": "CN202501",
+   "presort": "unclear — Merge into CN202501: CCG 5403 near Kasawari is one of the patrols in Malaysia's EEZ that the 2025 AIS move counts (the southwestern patrol's 261 days, CN202501). It is not a duplicate of ev-c0d57c1d4f, which is CCG 5901 off Zambales. [claude-code/opus]",
+   "previous_year_moves": "CN202401 [demonstrative, through 2024]: AMTI's AIS analysis found the China Coast Guard patrolled key South China Sea locations daily in 2024, totalling 1,939 ship-days (up from 1,652 in 2023), with…\nCN202402 [declarative, through 2024]: The China Coast Guard issued on 15 May 2024 its Provisions on Administrative Law Enforcement Procedures (CCG Order No. 3), in force from 15 June, allowing it…\nCN202403 [coercive, through 2024]: China Coast Guard personnel armed with blades and machetes boarded Philippine Navy boats on a resupply mission to the BRP Sierra Madre, pointed weapons at the…\nCN202404 [coercive, through 2025]: Two People's Liberation Army Air Force aircraft dropped flares in the path of a Philippine Air Force NC-212i patrol aircraft over Scarborough Shoal; Manila…\nCN202405 [coercive, through 2025]: China Coast Guard ships collided with and rammed the Philippine Coast Guard vessels BRP Cape Engaño and BRP Bagacay near Sabina Shoal while they were en route…\nCN202406 [force, through 2024]: Chinese law-enforcement personnel boarded a Vietnamese fishing boat from Quang Ngai in the Paracel Islands, beat the crew with iron bars, seriously injuring at…\nCN202407 [coercive, through 2024]: China Coast Guard ship 5402 entered Indonesia's EEZ in the North Natuna Sea three times and disrupted the Arwana 3D seismic survey being run by PT Pertamina…\nCN202408 [declarative, through 2024]: The Chinese government declared the baselines of the territorial sea adjacent to Huangyan Dao under its 1992 Territorial Sea Law, in response to the Philippine…\nCN202301 [coercive, through 2024]: China Coast Guard ship 5205 twice directed a military-grade laser at the Philippine Coast Guard ship BRP Malapascua, supporting a resupply mission to Second…\nCN202305 [coercive, through 2024]: Philippine Coast Guard and fisheries personnel found on 22 September 2023 a floating barrier about 300 metres long across the entrance to Scarborough Shoal,…",
+   "decision": "merge",
+   "fldxtFtzSLOFoALEB": "✓",
+   "suggested_issues": [
+    "energy",
+    "administrative"
+   ],
+   "suggested_domains": [
+    "physical"
+   ],
+   "claimant": "CN",
+   "new_domains": [
+    "physical"
+   ]
+  },
+  {
    "airtable_id": "recU5TwdPAqcwdqyy",
    "archived_on": "2026-11-27",
    "actors": "SapuraOMV Upstream; Petronas; Shell",
@@ -2970,6 +3145,61 @@
    "new_domains": [
     "physical"
    ]
+  },
+  {
+   "airtable_id": "recfluIhY50ee3bKD",
+   "archived_on": "2026-12-04",
+   "actors": "President Ma Ying-jeou",
+   "lat": 10.375,
+   "suggestion_reasoning": "Presidential commitment to infrastructure on a disputed feature, a precursor to the Nov 2013 works already in the set; declarative. The page gives '23日' and its URL and timestamp place it in May 2013; no primary text found. [confidence: medium]",
+   "date_end": "2013-05-23",
+   "new_dyads": "RA",
+   "excerpt": "第一步是先修建码头，让运补船能够顺利上岸",
+   "fldDaG8ZsjVVmdNQt": "2026-11-24T20:30:17.000Z",
+   "location_name": "Taiping Island, Spratly Islands",
+   "run": [
+    "GAPS-20261124"
+   ],
+   "reviewer": "Angelo",
+   "sources": "马英九谈南海局势：不须调陆战队驻守太平岛 — Huanqiu (Global Times) 2013-05-24\nhttps://taiwan.huanqiu.com/news/2013-05/3967464.html",
+   "pull_request": 144,
+   "new_issues": [
+    "military",
+    "administrative"
+   ],
+   "suggested_type": "declarative",
+   "location_precision": "feature",
+   "subregion": "5 Spratly NW",
+   "fldWsFH4vyPE1xjxg": "2026-12-04T19:17:43.000Z",
+   "new_type": "declarative",
+   "event_id": "ev-ede1f26e03",
+   "run_id": "GAPS-20261124",
+   "new_subregions": [
+    "5 Spratly NW"
+   ],
+   "suggested_dyads": [
+    "RA"
+   ],
+   "summary": "President Ma Ying-jeou said on 23 May 2013 that the first step on Taiping Island was to build a pier so that supply ships could land, and that repair of the airfield, already under way, was something that must be done, while saying marines need not be redeployed to the island.",
+   "dataset_status": "In review",
+   "date_precision": "day",
+   "date_start": "2013-05-23",
+   "presort": "unclear — Merge with ev-0679358160 (TW-2010-2015, the 2013 Taiping transport upgrade): Ma announcing the Taiping pier and the airfield repair is the declaration of that same project; on its own a presidential statement of plans. [claude-code/opus]",
+   "decision": "merge",
+   "lon": 114.36667,
+   "fldxtFtzSLOFoALEB": "✓",
+   "suggested_issues": [
+    "military",
+    "administrative"
+   ],
+   "suggested_domains": [
+    "domestic"
+   ],
+   "claimant": "TW",
+   "new_domains": [
+    "domestic"
+   ],
+   "merge_into_candidate": "TW201302"
   },
   {
    "airtable_id": "rec5IUksdk5rOwPds",

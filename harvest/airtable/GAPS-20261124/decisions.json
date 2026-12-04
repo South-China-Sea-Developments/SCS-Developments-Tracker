@@ -1,277 +1,28 @@
 {
  "decisions": [
   {
-   "event_id": "ev-09071a3f12",
-   "action": "reject",
-   "note": "continuation of ev-c00bfcbcbb"
-  },
-  {
-   "event_id": "ev-1306db1859",
-   "action": "reject",
-   "note": "continuation of CN202407"
-  },
-  {
-   "event_id": "ev-1e98c06e44",
-   "action": "reject",
-   "note": "continuation of CN202404"
-  },
-  {
-   "event_id": "ev-1f4bc23b24",
-   "action": "reject",
-   "note": "continuation of CN202305"
-  },
-  {
-   "event_id": "ev-2c3d1b1e17",
-   "action": "reject",
-   "note": "continuation of PH202203"
-  },
-  {
-   "event_id": "ev-3985de2603",
-   "action": "reject",
-   "note": "continuation of CN202404"
-  },
-  {
-   "event_id": "ev-3af38b38bf",
-   "action": "reject",
-   "note": "Not an assertive move"
-  },
-  {
-   "event_id": "ev-5038acad0c",
-   "action": "new_move",
-   "note": "",
-   "new_move": {
-    "type": "demonstrative",
-    "intensification_criterion": "novelty",
-    "year": "",
-    "ongoing_through": "",
-    "dyads": [
-     "CI"
-    ],
-    "domains": [
-     "physical"
-    ],
-    "issues": [
-     "military",
-     "administrative"
-    ],
-    "subregions": [
-     "10"
-    ],
-    "description": ""
-   }
-  },
-  {
-   "event_id": "ev-515e8e3480",
+   "event_id": "ev-46b228ca2c",
    "action": "merge",
    "note": "",
-   "move_of_event": "ev-e4a7d5de65"
+   "move_id": "PH202304"
   },
   {
-   "event_id": "ev-75657b8e01",
-   "action": "reject",
-   "note": "Not an assertive move"
-  },
-  {
-   "event_id": "ev-79741218f2",
-   "action": "reject",
-   "note": "Routine statement"
-  },
-  {
-   "event_id": "ev-82c162f97a",
-   "action": "reject",
-   "note": "continuation of ev-aecd64893a"
-  },
-  {
-   "event_id": "ev-88dbdd8d22",
-   "action": "reject",
-   "note": "continuation of PH202302"
-  },
-  {
-   "event_id": "ev-8db7aac8ea",
-   "action": "reject",
-   "note": "continuation of CN202407"
-  },
-  {
-   "event_id": "ev-8df0d6b3a5",
-   "action": "reject",
-   "note": "continuation of ev-857caefe60"
-  },
-  {
-   "event_id": "ev-92b326ec43",
-   "action": "reject",
-   "note": "continuation of CN202407"
-  },
-  {
-   "event_id": "ev-9b5675da21",
-   "action": "reject",
-   "note": "Quick internet search showed clear precedents"
-  },
-  {
-   "event_id": "ev-a7cbb22494",
-   "action": "reject",
-   "note": "continuation of CN201703"
-  },
-  {
-   "event_id": "ev-b0add85e7f",
-   "action": "reject",
-   "note": "continuation of CN201703"
-  },
-  {
-   "event_id": "ev-b31cb64a99",
-   "action": "reject",
-   "note": "continuation of CN201504"
-  },
-  {
-   "event_id": "ev-b323dc161d",
-   "action": "new_move",
-   "note": "",
-   "new_move": {
-    "type": "demonstrative",
-    "intensification_criterion": "novelty",
-    "year": "",
-    "ongoing_through": "",
-    "dyads": [
-     "CP"
-    ],
-    "domains": [
-     "physical"
-    ],
-    "issues": [
-     "military",
-     "administrative"
-    ],
-    "subregions": [
-     "5"
-    ],
-    "description": ""
-   }
-  },
-  {
-   "event_id": "ev-b769b65700",
-   "action": "new_move",
-   "note": "",
-   "new_move": {
-    "type": "demonstrative",
-    "intensification_criterion": "novelty",
-    "year": "",
-    "ongoing_through": "",
-    "dyads": [
-     "RV"
-    ],
-    "domains": [
-     "physical",
-     "diplomatic"
-    ],
-    "issues": [
-     "administrative",
-     "politics"
-    ],
-    "subregions": [
-     "5"
-    ],
-    "description": ""
-   }
-  },
-  {
-   "event_id": "ev-b9679ec288",
-   "action": "new_move",
-   "note": "Some evidence of smaller shops, but nothing of this size",
-   "new_move": {
-    "type": "demonstrative",
-    "intensification_criterion": "novelty",
-    "year": "",
-    "ongoing_through": "",
-    "dyads": [
-     "CV"
-    ],
-    "domains": [
-     "domestic",
-     "physical"
-    ],
-    "issues": [
-     "administrative"
-    ],
-    "subregions": [
-     "2"
-    ],
-    "description": ""
-   }
-  },
-  {
-   "event_id": "ev-c92724dbf0",
+   "event_id": "ev-6978330d80",
    "action": "merge",
    "note": "",
-   "move_of_event": "ev-fd91811923"
+   "move_id": "CN202408"
   },
   {
-   "event_id": "ev-d6b68b4411",
-   "action": "reject",
-   "note": "continuation of ev-4598fcf4bc"
-  },
-  {
-   "event_id": "ev-e4a7d5de65",
-   "action": "reject",
-   "note": "Quick internet search showed precedents (e.g., https://maritime-executive.com/article/vietnam-protests-illegal-activities-of-chinese-reef-survey-vessel)"
-  },
-  {
-   "event_id": "ev-ee53a86746",
-   "action": "reject",
-   "note": "Not an assertive move"
-  },
-  {
-   "event_id": "ev-f234a089d9",
-   "action": "new_move",
-   "note": "",
-   "new_move": {
-    "type": "coercive",
-    "intensification_criterion": "novelty",
-    "year": "",
-    "ongoing_through": "",
-    "dyads": [
-     "RV"
-    ],
-    "domains": [
-     "physical",
-     "diplomatic"
-    ],
-    "issues": [
-     "military"
-    ],
-    "subregions": [
-     "5"
-    ],
-    "description": ""
-   }
-  },
-  {
-   "event_id": "ev-f5ef230e38",
+   "event_id": "ev-afeff529de",
    "action": "merge",
    "note": "",
-   "move_of_event": "ev-8666c321f6"
+   "move_id": "CN202501"
   },
   {
-   "event_id": "ev-fd91811923",
-   "action": "new_move",
+   "event_id": "ev-ede1f26e03",
+   "action": "merge",
    "note": "",
-   "new_move": {
-    "type": "demonstrative",
-    "intensification_criterion": "novelty",
-    "year": "",
-    "ongoing_through": "",
-    "dyads": [
-     "CV"
-    ],
-    "domains": [
-     "physical"
-    ],
-    "issues": [
-     "military"
-    ],
-    "subregions": [
-     "2"
-    ],
-    "description": ""
-   }
+   "move_id": "TW201302"
   }
  ],
  "reviewer": "Angelo"
