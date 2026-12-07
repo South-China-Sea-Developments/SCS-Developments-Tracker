@@ -1,78 +1,25 @@
 {
  "decisions": [
   {
-   "event_id": "ev-5a42498ef4",
+   "event_id": "ev-3e082ddd3f",
    "action": "reject",
-   "note": "Too vague, not enough evidence"
+   "note": "continuation of PH202501"
   },
   {
-   "event_id": "ev-5d54548991",
+   "event_id": "ev-80d08318c0",
+   "action": "merge",
+   "note": "",
+   "move_id": "CN202603"
+  },
+  {
+   "event_id": "ev-a6d10833ee",
    "action": "reject",
    "note": "continuation of CN202501"
   },
   {
-   "event_id": "ev-5ece197219",
+   "event_id": "ev-e95a68b645",
    "action": "reject",
-   "note": "Too vague and most likely routine behaviour"
-  },
-  {
-   "event_id": "ev-70316b5919",
-   "action": "reject",
-   "note": "Rejected because routine behaviour as stated for CN202603"
-  },
-  {
-   "event_id": "ev-92c58b77c0",
-   "action": "reject",
-   "note": "Arguably not in disputed SCS waters + there are precedents of similar behaviour in 2025"
-  },
-  {
-   "event_id": "ev-c120cfd2e3",
-   "action": "reject",
-   "note": "Online searches showed that there was indeed an incursion, which Malaysia condemned, but its responses were not particularly assertive."
-  },
-  {
-   "event_id": "ev-df9a43cbc2",
-   "action": "new_move",
-   "note": "",
-   "new_move": {
-    "type": "coercive",
-    "intensification_criterion": "novelty",
-    "year": "",
-    "ongoing_through": "",
-    "dyads": [
-     "IC"
-    ],
-    "domains": [
-     "physical"
-    ],
-    "issues": [
-     "administrative"
-    ],
-    "subregions": [
-     "10"
-    ],
-    "description": ""
-   }
-  },
-  {
-   "event_id": "ev-ea7b43a238",
-   "action": "reject",
-   "note": "continuation of PH202501"
-  },
-  {
-   "event_id": "ev-f2f950902c",
-   "action": "reject",
-   "note": "continuation of PH202501"
-  },
-  {
-   "event_id": "ev-f57bfceaab",
-   "action": "reject",
-   "note": "Not a new assertive measure"
-  },
-  {
-   "event_id": "ev-fcf836d562",
-   "action": "reject",
-   "note": "Repeated practice in 2025"
+   "note": "continuation of CN202501"
   }
  ],
  "reviewer": "Angelo"

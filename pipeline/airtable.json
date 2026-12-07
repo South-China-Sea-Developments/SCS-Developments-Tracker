@@ -5,7 +5,7 @@
  "table_id": "tbl1jZACWLq6FXPOq",
  "reviewer": "Angelo",
  "runs_table_id": "tblLK3YqY7mDL2QqW",
- "other_tables": {"Sources": "tblRxHeawvsBiAUfC", "Sidelines": "tblUs0ZmP4x8ShWKZ", "Notes": "tblis1hiTU3E4hwPx", "Re-review": "tblR8Lb34BDuu6KjF", "Episodes": "tblgnx0ydOXJsJskT"},
+ "other_tables": {"Sources": "tblRxHeawvsBiAUfC", "Re-review": "tblR8Lb34BDuu6KjF", "Codings": "tblyiY7dn1ROAKXzv", "Adjudication": "tbl7bp97rTkgLL3bd"},
  "interface": "https://airtable.com/appK9OckCTV15vQwx/pbdWq70PPQffUrIye",
  "episodes": {
   "table": "Episodes", "table_id": "tblgnx0ydOXJsJskT",
@@ -40,5 +40,33 @@
   "new_description": "fldBie4Fc6HAAXjwn", "edit_date_start": "fldFck9Mn9kZRhrGR", "edit_date_end": "fldaI4osvE07jWkRl", "edit_date_precision": "fldp89ehUfWeWFLvW",
   "edit_location_name": "fldjupaFzgOxtmBWN", "edit_subregion": "fld8AnSioFINvcQ9M", "edit_lat": "fldgNCFJJ8QyAhqVh", "edit_lon": "fld4maiTYK141tNTc",
   "edit_actors": "fldzZZnBjPbkp9GUU", "edit_summary": "fldGJjT4ketPGSek4", "note": "fldZgCssshr9rdGRM", "reviewer": "fldOXKyfJUPqLiC73"
+ },
+ "coding": {
+  "coders": ["Intern 1", "Intern 2", "Intern 3"],
+  "interfaces": {"Intern 1": "pbdOtrL4wvO8FXSTZ", "Intern 2": "pbdYmk17OzWvaExFU", "Intern 3": "pbd7ZjaM3TFZJPBux"},
+  "pages": {"Intern 1": "pagylhQUa8OcEtX8w", "Intern 2": "pag9BVlbp75lQYuVc", "Intern 3": "pagMitoVpCvd0RYzC", "Adjudication": "paghgve91Dq12jIMt"},
+  "codings": {
+   "table": "Codings", "table_id": "tblyiY7dn1ROAKXzv",
+   "field_ids": {
+   "row": "fldr7zHeBMFUhDzSR", "batch": "fldJuU8cFX4HhVXLq", "coder": "fldiYCsNqWcST6EJr", "mode": "fldlQxHit0HFCPwr8",
+   "kind": "fldiUvtobTvzlKYxc", "record": "fldMhkjP84YNxHB5U", "claimant": "fldP97FGdhHqzIaqY", "year": "fldvLZWoTw1uu0xZy",
+   "what": "fldeAZnDN8aQQrRfM", "current": "fldg200AKblEaByJ2", "evidence": "fldwNszNF8Z8HPTjX", "include": "fld4rJFZXu36ugF1l",
+   "move": "fldVQR4NFnUF7pAhf", "date_start": "fldU39AJXHiU1PBjP", "date_end": "fldPXdU5SKVAT9CSZ", "date_precision": "fldGhYd91WPuoRpNq",
+   "subregion": "fld6VWuiKphrRLPiv", "place": "fldVpkeB1ztCv0lfK", "summary": "fldd7mfMeBy6FOUbg", "source": "fldKiOpvaXtpYakUF",
+   "type": "fldnJyV1xt5046k4n", "domains": "fldR6rizfdU6A8swU", "issues": "fldRb5nMeM20veump", "subregions": "fldAYqzKcDMXfNK9d",
+   "dyads": "fldGpKfZ1K882DMPx", "criterion": "fldKmYXxEsA72QEwO", "ongoing_through": "fldgTL6XGcZ4KfGPq", "description": "fldzbLIdeFVpH88sL",
+   "confidence": "fldayIU4qrlm6V9jB", "reasoning": "fldKxt55oR5teaW1r", "note": "fldD7qHO2OeqLI4x9", "all_correct": "fldsV6rM83M17VQA8",
+   "done": "fldNRoEYXeTKExo7d"
+   }
+  },
+  "adjudication": {
+   "table": "Adjudication", "table_id": "tbl7bp97rTkgLL3bd",
+   "field_ids": {
+   "item": "fldt2jVIGi5WpJZId", "decision": "fldKCK913TXr0O79R", "record": "fldOUxrCmtF7F6ROC", "field": "fldXl6MUlqwHceRGx",
+   "current": "fldAqKsXsl9BNlru0", "proposals": "fldIJNbHujDSNAGXo", "agree": "fldkVXvw9nX6AUKys", "reasoning": "fld1Fgiry2GPOONDN",
+   "your_value": "fldbmYVRQ9pTYKXRe", "your_note": "fldjzYnfJBQhbpVnm", "benchmark": "fldOdgWR6IDY6ZKN9", "kind": "fldYL6AZ2CAyKRkP1",
+   "claimant": "fldYEnaElAQjCK3cP", "year": "fldyg6EN8nPnSGau9", "batch": "fldrVry4THCI5B23X"
+   }
+  }
  }
 }

@@ -29,8 +29,8 @@ Usage:
 
 The workbench around the queue (ticket 20, after the maintainer's TPD Updates sheet): besides
 `Candidates`, the base has `Runs` (one row per harvest or backfill run, the run log), `Sources` (a
-read-only mirror of pipeline/sources.json), `Sidelines` (things seen that do not merit a candidate)
-and `Notes` (free text across candidates). Candidates carry `flags` (what the machine noticed; the
+read-only mirror of pipeline/sources.json), `Re-review` (ticket 43) and the coding round's `Codings` and
+`Adjudication` (ADR 0006, pipeline/coding.py). Candidates carry `flags` (what the machine noticed; the
 reviewer may edit them, so a refresh leaves them alone), `dataset_status` (where the candidate
 stands after the decision; refreshed by the sync, never typed) and `run` (a link to its Runs row).
 The REST client writes the Candidates table only; the other tables are filled through the
