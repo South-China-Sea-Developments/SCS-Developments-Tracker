@@ -15,20 +15,20 @@ changes), and the rows are sent to the Re-review table at once (maintainer's ins
 
 - Work list: 1,737 records (323 project moves, 532 accepted events, 882 rejected or merged events) in 190
   claimant-year packets (`docs/audit-kit/make_packets.py`).
-- Reviewed so far: 844 records; 270 findings: 234 on the coding and 36 proposed sources
-  ({'high': 53, 'low': 39, 'medium': 178}; by field {'ongoing_through': 59, 'source': 36, 'decision': 28, 'dyads': 26, 'issues': 22, 'subregions': 20, 'place': 17, 'description': 14, 'type': 12, 'date': 9, 'domains': 9, 'summary': 8, 'withdraw': 6, 'intensification_criterion': 3, 'move': 1}),
+- Reviewed so far: 948 records; 299 findings: 251 on the coding and 48 proposed sources
+  ({'high': 62, 'low': 40, 'medium': 197}; by field {'ongoing_through': 62, 'source': 48, 'decision': 29, 'dyads': 28, 'subregions': 24, 'issues': 22, 'place': 19, 'type': 14, 'description': 14, 'domains': 12, 'date': 9, 'summary': 8, 'withdraw': 6, 'intensification_criterion': 3, 'move': 1}),
   every one accepted by `python -m pipeline.rereview rows`. Raw findings and tallies per job: `parts/`.
-- Rows in the Re-review table: 270 (batches 0–30), compared field by field with `batches.json`
+- Rows in the Re-review table: 299 (batches 0–33), compared field by field with `batches.json`
   after sending (`kit/verify_rows.py`).
 - Whole packets done under the first (full-size) brief: CN-2026, ID-2024, ID-2025, ID-2026, MY-2025, MY-2026,
   PH-2026, TW-2025, TW-2026, VN-2026, CN-2025, PH-2025. CN-2025 and PH-2025 were stopped after writing their
   findings and before their tallies: their unreachable sources are not recorded.
-- Jobs done under the lean brief: VN-2025-a, VN-2025-r1, CN-2024-m1, CN-2024-m2, CN-2024-r1, MY-2024-m1, MY-2024-r1, PH-2024-m1, PH-2024-m2, PH-2024-r1, TW-2024-m1, TW-2024-r1, VN-2024-m1, BN-2023-m1, CN-2023-m1, ID-2023-m1, ID-2023-r1, PH-2023-m1, PH-2023-r1, VN-2023-m1, VN-2023-r1, CN-2022-m1, CN-2022-r1, CN-2021-m1, MY-2021-m1, PH-2021-m1, VN-2021-r1, BN-2020-r1, MY-2020-r1, PH-2020-r1. The `-r` jobs done before
+- Jobs done under the lean brief: VN-2025-a, VN-2025-r1, CN-2024-m1, CN-2024-m2, CN-2024-r1, MY-2024-m1, MY-2024-r1, PH-2024-m1, PH-2024-m2, PH-2024-r1, TW-2024-m1, TW-2024-r1, VN-2024-m1, BN-2023-m1, CN-2023-m1, ID-2023-m1, ID-2023-r1, PH-2023-m1, PH-2023-r1, VN-2023-m1, VN-2023-r1, CN-2022-m1, CN-2022-r1, CN-2021-m1, MY-2021-m1, PH-2021-m1, VN-2021-r1, BN-2020-r1, MY-2020-r1, PH-2020-r1, TW-2020-r1, CN-2019-m1, CN-2019-r1, ID-2019-m1, MY-2019-m1. The `-r` jobs done before
   2026-12-02 12:40 (VN-2025-r1, CN-2024-r1, MY-2024-r1, PH-2024-r1) and the `-m` jobs before it did not have the
   same years' other project moves in their reference list (two reviewers looked them up in `data/moves.csv`);
   the planner now adds them.
-- Jobs left: 55 (893 records), in the order of `kit/chunks.json`;
-  next: TW-2020-r1, CN-2019-m1, CN-2019-r1, ID-2019-m1, MY-2019-m1, PH-2019-m1.
+- Jobs left: 50 (789 records), in the order of `kit/chunks.json`;
+  next: PH-2019-m1, VN-2019-m1, VN-2019-m2, VN-2019-r1, CN-2018-m1, PH-2018-m1.
 
 ## Sources (requirement added 2026-12-03, #197)
 - `main` is merged into this branch, so `pipeline/rereview.py` takes `source` findings. The brief
@@ -49,6 +49,12 @@ changes), and the rows are sent to the Re-review table at once (maintainer's ins
 - Not filed (the checker takes no empty sub-region list), for the maintainer: MY201901 sub-regions "7, 8, 10"
   would be none (Ops Naga ran off Pahang, Terengganu and Kelantan); TW202001, TW202102, TW202301 sub-region 4
   would be none (Pratas lies in no polygon). Details in the jobs' tally notes.
+- Natuna and Pratas (raised with the maintainer 2026-12-07): the guide (§D) gives events in the Natuna waters
+  and at Pratas no sub-region, but the validator and the checker require one on every move, so reviewers
+  cannot propose it. Cases so far: TW202001, TW202102, TW202301 (Pratas); MY201901 (off the Peninsula);
+  ID201801 (Natuna Besar). Against the polygons, the North Natuna Sea west of about 108°E lies in no polygon;
+  polygon 10 starts near 108.5°E (5-6°N) and polygon 9 above 6°N there. The six Tuna-block findings of
+  ID-2023-m1 (10 → 9) rest on an assumed longitude east of 108.5°E and are doubtful.
 
 ## Systemic: continuation chains did not extend moves (found and fixed 2026-12-07)
 Half the reviewers' tallies noted it. A rejected event noted "continuation of ev-X" extended a move's

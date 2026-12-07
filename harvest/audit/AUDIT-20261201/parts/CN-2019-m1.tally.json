@@ -1,0 +1,51 @@
+{
+ "records_reviewed": 15,
+ "moves": 7,
+ "events": 8,
+ "findings_by_field": {
+  "subregions": 3,
+  "dyads": 2,
+  "type": 1,
+  "source": 9
+ },
+ "sources_unreachable": [
+  "https://www.un.org/depts/los/clcs_new/submissions_files/submission_mys_12_12_2019.html",
+  "https://www.un.org/depts/los/clcs_new/submissions_files/mys85_2019/CML_14_2019_E.pdf",
+  "https://www.npr.org/sections/thetwo-way/2018/04/10/601075294/beijing-reportedly-installs-communications-jamming-equipment-in-south-china-sea"
+ ],
+ "judged_from_excerpt": [
+  "ev-d73044394d",
+  "CN201904"
+ ],
+ "single_source_searched": [
+  "ev-059eac796e",
+  "ev-2b5458f8ed",
+  "ev-ca24d171e0",
+  "ev-21d0f5dbec",
+  "ev-0c6bdb5f9b"
+ ],
+ "sources_proposed": {
+  "ev-059eac796e": [
+   "https://www.iseas.edu.sg/media/commentaries/chinas-ballistic-missile-tests-in-the-south-china-sea-stoke-sinous-tensions-by-ian-storey/",
+   "https://www.lowyinstitute.org/the-interpreter/first-salvo-missile-tests-mark-intensified-us-china-competition"
+  ],
+  "ev-2b5458f8ed": [
+   "https://www.rfa.org/english/news/china/indonesia-natuna-12302019160748.html",
+   "https://www.thejakartapost.com/news/2019/12/31/indonesia-issues-protest-to-beijing-over-chinese-vessel-trespassing-in-natuna"
+  ],
+  "ev-ca24d171e0": [
+   "https://globalnation.inquirer.net/166924/china-warships-planes-sighted-ph-claimed-reefs-since-2017"
+  ],
+  "ev-21d0f5dbec": [
+   "https://www.philstar.com/headlines/2018/04/10/1804610/netflix",
+   "https://amti.csis.org/accounting-chinas-deployments-spratly-islands/"
+  ],
+  "ev-0c6bdb5f9b": [
+   "https://www.philstar.com/headlines/2018/06/01/1820599/chinese-forces-harass-philippine-navy-ship-alejano",
+   "https://newsinfo.inquirer.net/995974/ph-forces-harassed-anew-in-ayungin-shoal-says-lawmaker/amp"
+  ]
+ },
+ "left_single_source": [],
+ "reviewer_model": "claude-fable-5-2",
+ "notes": "Three record URLs (missilethreat.csis.org and the two e.vnexpress.net pages) first answered 'provenance required' and opened after a search listed them; two title searches used. CN201904: the UN index page failed and the note is an image-only PDF, so judged from the excerpt; its subregions 2-10 (whole claim) sit oddly beside the single dyad CM: either the note is a general restatement (then Chubb's rule for Spratly-wide claims would add CP CV) or a reply to Malaysia only (then narrower or no sub-regions); not filed because the note could not be read. CN201903: ISEAS reports two closed areas, north of the Paracels and north of the Spratlys, so sub-region 2 may apply beside 3; no coordinates seen, not filed. The CSIS page says the NOTAM and firing fell on 30 June-1 July with tests expected to end 3 July, consistent with the record. CN201905: type finding rests on the absence of any reported confrontation in December 2019; if the maintainer reads the escort itself as shielding the fleet from Indonesian enforcement, coercive stands. Natuna EEZ waters north of the islands (about 5-6N 109E) do fall in polygon 10, so the sub-region is right. ev-625213d311 carries sub-region 8 only though it names reefs in 5, 6 and 8 (single-valued field; covered by the move finding). ev-21d0f5dbec's review note 'Possible duplicate of ev-ca24d171e0' is mistaken (jammers, not aircraft) but changes no coding; CN201802's description does not mention the jammers. CN201801: the description's Y-8 landing at Subi in March 'to evacuate a fisherman' was not found in AMTI as summarised (AMTI has the April 2016 Fiery Cross evacuation); worth a check. An Inquirer page (globalnation.inquirer.net/166839, 'China military again lands plane on PH reef', 2018-05-11) also reports the act but no verbatim excerpt was obtained, so not proposed. CN201803: sources report no blocking or radio warning on 11 May beyond the close hovering and, in the Philippine Star of 1 June, that the ships 'tried to stop' the navy ship; coercive kept. All five single-source events got at least one proposal."
+}

@@ -65,6 +65,8 @@ Write a finding **only where you would code the record differently**, one per re
 - `reasoning`: the rule (a quote under 15 words, or a paraphrase) and how the sources meet it. `evidence`:
   the passages relied on, each under 15 words, with URLs. `chubb`: the comparable cases and their coding,
   or "none comparable". No finding for style, wording, or anything that changes nothing in the coding.
+- `ongoing_through` findings that only follow a chain of continuation notes were filed separately (job
+  `chain-sweep`): propose one only where the sources themselves show the move running later.
 
 ## Sources (since 2026-12-02; docs/audit-prompt.md §2)
 Two cases call for a `source` finding on an event (taken, it adds a row to `data/sources.csv`):
