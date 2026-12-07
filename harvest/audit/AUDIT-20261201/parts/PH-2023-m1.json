@@ -1,0 +1,189 @@
+[
+ {
+  "kind": "move",
+  "id": "PH202306",
+  "field": "withdraw",
+  "current": "accepted",
+  "proposed": "withdraw",
+  "reasoning": "Rule E: a continuation is not a move; do not form a move because an incident was dramatic. The task force itself called the BFAR supply run a regular mission, and earlier BFAR missions to the shoal had met only radio challenges or shadowing: what was new on 9 December was China's water cannon (China's act), not a Philippine method. The demand that the Chinese vessels leave carries no threat and repeats the stance taken over the barrier in September (PH202304). If the maintainer holds that BFAR supply missions to the shoal began only in 2023, the move should instead be dated to their start with this as one event.",
+  "evidence": "Inquirer: 'regular humanitarian and support mission' https://globalnation.inquirer.net/224038/bfar-vessels-come-under-china-water-cannon-attack ; Philstar: 'We firmly insist that these Chinese vessels leave Bajo de Masinloc immediately' https://www.philstar.com/headlines/2023/12/10/2317732/ntf-wps-beijing-remove-your-vessels",
+  "chubb": "CN201303 (constant presence at Second Thomas) is a move for a new practice; Chubb codes no move for a routine mission that the other side obstructs.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "event",
+  "id": "ev-803a411e06",
+  "field": "source",
+  "current": "https://www.philstar.com/headlines/2023/12/10/2317732/ntf-wps-beijing-remove-your-vessels",
+  "proposed": "https://globalnation.inquirer.net/224038/bfar-vessels-come-under-china-water-cannon-attack | BFAR vessels come under China water cannon attack | Philippine Daily Inquirer | 2023-12-10 | en | Datu Tamblot were on a “regular humanitarian and support mission”",
+  "reasoning": "Newspaper of record; second source for a single-source event, and the passage the withdraw finding on PH202306 relies on: it reports that the mission was a regular one and that earlier BFAR missions met only radio challenges or shadowing. [Coordinator check 2026-12-07: page re-read; dated 10 December 2023; excerpt confirmed on the page.]",
+  "evidence": "https://globalnation.inquirer.net/224038/bfar-vessels-come-under-china-water-cannon-attack : see excerpt",
+  "chubb": "",
+  "confidence": "medium"
+ },
+ {
+  "kind": "move",
+  "id": "PH202307",
+  "field": "subregions",
+  "current": "6",
+  "proposed": "4, 6",
+  "reasoning": "Rule J: tick each sub-region the move's acts fall in. The statement and the protests answer both the Ayungin incident (6) and the BFAR incident at Bajo de Masinloc (4), which the event's own place names; Marcos spoke of operating 'anywhere in the West Philippine Sea'.",
+  "evidence": "Philstar: 'legitimate right or legal basis to operate anywhere in the West Philippine Sea' https://www.philstar.com/headlines/2023/12/12/2318190/only-philippines-has-legitimate-right-over-west-philippine-sea-marcos",
+  "chubb": "PH201401 (Aquino's rhetorical escalation) carries every sub-region of the Philippine claim, 4-8.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "move",
+  "id": "PH202307",
+  "field": "issues",
+  "current": "military, fisheries",
+  "proposed": "military, fisheries, politics",
+  "reasoning": "Rule H: politics is 'the views and actions of domestic and international audiences toward the dispute'. A head-of-state statement on social media, a protest, a summons and a floated expulsion of the ambassador are addressed to those audiences first; military and fisheries only name the incidents answered.",
+  "evidence": "Philstar: Marcos's statement posted on his social media late Sunday; DFA summoned the ambassador (same URL as the record's first source)",
+  "chubb": "Every diplomatic declarative in the comparison set carries politics: PH201401, PH201301, PH201406, VN201402, VN201403.",
+  "confidence": "low"
+ },
+ {
+  "kind": "move",
+  "id": "PH202201",
+  "field": "subregions",
+  "current": "5",
+  "proposed": "5, 6",
+  "reasoning": "Rule J: tick each sub-region the acts fall in. One of the four features, Lawak (Nanshan, about 10.73N 115.80E), lies in the Spratly NE polygon (6) of mavd_subregions.geojson; Likas, Parola and Pag-asa lie in 5. A buoy and a command-observation post were placed at Lawak.",
+  "evidence": "Inquirer: buoys near Lawak (Nanshan), Likas (West York), Parola (Northeast Cay) and Pag-asa (Thitu) https://newsinfo.inquirer.net/1599044/ph-coast-guard-installs-buoys-in-kalayaan-island-group",
+  "chubb": "VN201501 and CN201504 (construction at several Spratly features) tick every sub-region built in.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "move",
+  "id": "PH202201",
+  "field": "ongoing_through",
+  "current": "2022",
+  "proposed": "2023",
+  "reasoning": "Rule K: do not leave ongoing_through at the move's year for a structure plainly still in place. The buoys and posts stayed, and the coast guard laid five more buoys in May 2023 (PH202303, coded as a widening in scope of this practice), so the 2022 practice continued at least through 2023.",
+  "evidence": "PH202303 description (reference moves): five more buoys in 2023, 'sovereign rights and jurisdiction'; Inquirer https://newsinfo.inquirer.net/1599044/ph-coast-guard-installs-buoys-in-kalayaan-island-group",
+  "chubb": "CN201504 (island building) runs to 2020; CN201501 to 2017. VN201501 (reclamation) is left at its year.",
+  "confidence": "low"
+ },
+ {
+  "kind": "event",
+  "id": "ev-3673591fd6",
+  "field": "source",
+  "current": "https://interaksyon.philstar.com/?p=220398",
+  "proposed": "https://globalnation.inquirer.net/?p=204766 | PH ends talks for joint oil, gas search with China in WPS | Philippine Daily Inquirer | 2022-06-24 | en | oil and gas discussions are terminated completely. Nothing is pending; everything is over",
+  "reasoning": "Newspaper of record; second source for a single-source event. Adds that the talks were ended on President Duterte's instruction and names the areas concerned (Service Contracts 72 and 75 off Palawan).",
+  "evidence": "https://globalnation.inquirer.net/?p=204766 : see excerpt",
+  "chubb": "",
+  "confidence": "high"
+ },
+ {
+  "kind": "event",
+  "id": "ev-3673591fd6",
+  "field": "source",
+  "current": "https://interaksyon.philstar.com/?p=220398",
+  "proposed": "https://legacy.doe.gov.ph/node/22166 | DOE Statement on the Announcement of the Termination of Joint Oil and Gas Negotiations with China | Department of Energy (Philippines) |  | en | the termination of joint oil and gas negotiations with China",
+  "reasoning": "Official text of a Philippine department confirming the announcement by the outgoing Foreign Affairs Secretary and dating it to Thursday 23 June. The page gave no date of its own, and the excerpt is the wording of its heading: check before taking. [Coordinator check 2026-12-07: page re-read; it carries no date (it refers to the announcement of 23 June); the excerpt now quotes the body instead of the heading.]",
+  "evidence": "https://legacy.doe.gov.ph/node/22166 : see excerpt",
+  "chubb": "",
+  "confidence": "low"
+ },
+ {
+  "kind": "move",
+  "id": "PH202203",
+  "field": "description",
+  "current": "AFP Western Command conducted a reprovisioning mission to the BRP Sierra Madre at Ayungin Shoal with the supply boat MV Unaiza Mae 2 escorted, for the first time, by the PCG's new multi-role response vessel BRP Teresa Magbanua and BRP Malapascua; China's set records Chinese obstruction of the mission.",
+  "proposed": "AFP Western Command conducted a reprovisioning mission to the BRP Sierra Madre at Ayungin Shoal on 2 August 2022 with the supply boat MV Unaiza Mae 2 escorted by the PCG's newest multi-role response vessel BRP Teresa Magbanua and by BRP Malapascua; WESCOM said the boat entered the shoal, unloaded and left without untoward incident.",
+  "reasoning": "Checklist 11: the description is written from the sources. The cited WESCOM text does not say the coast guard escort was a first (it calls Teresa Magbanua the PCG's newest MRRV) and reports no Chinese obstruction; GMA's report of the same mission says it passed without untoward incident. The novelty criterion then rests on the first use of the new 97-metre vessel as escort, which no source read here states as a first: the maintainer may want to confirm it.",
+  "evidence": "Maritime Review: 'on 2-August-2022' https://maritimereview.ph/successful-reprovisioning-mission-to-brp-sierra-madre/ ; GMA: 'exit the shoal without any untoward incident' https://gmanetwork.com/news/topstories/nation/840462/wescom-successfully-replenishes-supplies-materials-to-brp-sierra-madre-in-ayungin-shoal/story",
+  "chubb": "PH201402 (Second Thomas called a permanent installation) is the nearest Chubb case; none comparable for an escorted resupply.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "event",
+  "id": "ev-0ee4464342",
+  "field": "summary",
+  "current": "AFP Western Command conducted a reprovisioning mission to the BRP Sierra Madre at Ayungin Shoal with the supply boat MV Unaiza Mae 2 escorted, for the first time, by the PCG's new multi-role response vessel BRP Teresa Magbanua and BRP Malapascua; China's set records Chinese obstruction of the mission.",
+  "proposed": "AFP Western Command conducted a reprovisioning mission to the BRP Sierra Madre at Ayungin Shoal on 2 August 2022 with the supply boat MV Unaiza Mae 2 escorted by the PCG's newest multi-role response vessel BRP Teresa Magbanua and by BRP Malapascua; WESCOM said the boat entered the shoal, unloaded and left without untoward incident.",
+  "reasoning": "Checklist 11: the description is written from the sources. The cited WESCOM text does not say the coast guard escort was a first (it calls Teresa Magbanua the PCG's newest MRRV) and reports no Chinese obstruction; GMA's report of the same mission says it passed without untoward incident. The novelty criterion then rests on the first use of the new 97-metre vessel as escort, which no source read here states as a first: the maintainer may want to confirm it. The event's summary carries the same text as the move.",
+  "evidence": "Maritime Review: 'on 2-August-2022' https://maritimereview.ph/successful-reprovisioning-mission-to-brp-sierra-madre/ ; GMA: 'exit the shoal without any untoward incident' https://gmanetwork.com/news/topstories/nation/840462/wescom-successfully-replenishes-supplies-materials-to-brp-sierra-madre-in-ayungin-shoal/story",
+  "chubb": "none comparable",
+  "confidence": "medium"
+ },
+ {
+  "kind": "event",
+  "id": "ev-0ee4464342",
+  "field": "source",
+  "current": "https://maritimereview.ph/successful-reprovisioning-mission-to-brp-sierra-madre/",
+  "proposed": "https://gmanetwork.com/news/topstories/nation/840462/wescom-successfully-replenishes-supplies-materials-to-brp-sierra-madre-in-ayungin-shoal/story | WesCom successfully replenishes supplies, materials to BRP Sierra Madre in Ayungin Shoal | GMA News Online | 2022-08-04 | en | freely unload its cargo, and exit the shoal without any untoward incident",
+  "reasoning": "National news outlet reporting WESCOM's account two days after the mission; second source for a single-source event, and the passage the description finding relies on (no incident on 2 August). The title is taken from the URL: check its exact form. [Coordinator check 2026-12-07: headline, date (4 August 2022) and excerpt confirmed on the page.]",
+  "evidence": "https://gmanetwork.com/news/topstories/nation/840462/wescom-successfully-replenishes-supplies-materials-to-brp-sierra-madre-in-ayungin-shoal/story : see excerpt",
+  "chubb": "",
+  "confidence": "medium"
+ },
+ {
+  "kind": "event",
+  "id": "ev-7c598eff68",
+  "field": "source",
+  "current": "https://gmanetwork.com/news/topstories/nation/854502/senate-reso-expresses-disgust-over-china-coast-guard-incident-at-pag-asa-island/story",
+  "proposed": "https://mb.com.ph/2022/12/14/senate-adopts-reso-denouncing-chinas-continued-harassment-in-ph-maritime-territory/ | Senate adopts reso denouncing China's continued harassment in PH maritime territory | Manila Bulletin | 2022-12-14 | en | The Senate approved on Wednesday, December 14 a resolution expressing the sense",
+  "reasoning": "National broadsheet; second source for a single-source event. Adds the resolution's object (continuous harassment and intimidation tactics in the West Philippine Sea) and that Senator Tolentino introduced it.",
+  "evidence": "https://mb.com.ph/2022/12/14/senate-adopts-reso-denouncing-chinas-continued-harassment-in-ph-maritime-territory/ : see excerpt",
+  "chubb": "",
+  "confidence": "medium"
+ },
+ {
+  "kind": "move",
+  "id": "PH202101",
+  "field": "subregions",
+  "current": "5",
+  "proposed": "4, 5, 6",
+  "reasoning": "Rule J: tick each sub-region the move's acts fall in. The move's three events are placed at Julian Felipe Reef and Pag-asa (5), Scarborough Shoal (4) and Sabina Shoal (6); only 5 is ticked.",
+  "evidence": "Event rows: ev-338be3760f sub-region 4, ev-7af60969da sub-region 6; AMTI: patrols reached Second Thomas, Sabina and Scarborough https://amti.csis.org/philippine-south-china-sea-patrols-are-way-up/",
+  "chubb": "CN200701 (rights protection patrols) carries every area patrolled.",
+  "confidence": "high"
+ },
+ {
+  "kind": "move",
+  "id": "PH202101",
+  "field": "description",
+  "current": "Defense Secretary Lorenzana announced an increased presence of Philippine Navy and Philippine Coast Guard ships to conduct sovereignty patrols and protect fishermen in the West Philippine Sea, reiterating the demand for the immediate withdrawal of Chinese vessels from Julian Felipe Reef.",
+  "proposed": "From late March 2021, after Chinese vessels massed at Julian Felipe Reef, Defense Secretary Lorenzana announced an increased presence of Philippine Navy and Coast Guard ships on sovereignty patrols; eight PCG and BFAR ships exercised near Scarborough Shoal and Pag-asa from 24 April, and BRP Cabra challenged Chinese militia vessels at Sabina Shoal on 27 and 29 April, which then left. AMTI tracked 13 government vessels making 57 visits to contested features between 1 March and 25 May 2021, against 3 vessels and 7 visits in the ten months before.",
+  "reasoning": "Rule E: do not call a frequency increase a move without a number or a stated comparison; checklist 11: the intensification named. The description gives only the announcement, though the move carries the exercises and the Sabina patrols, and it has no figure; AMTI supplies the comparison.",
+  "evidence": "AMTI: '13 Philippine law enforcement or military vessels paying a total of 57 visits' ; '3 vessels were tracked making 7 total visits' https://amti.csis.org/philippine-south-china-sea-patrols-are-way-up/",
+  "chubb": "CN200701 ('Regular rights protection patrols begin, and then expand in scope') describes the pattern, not one statement.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "event",
+  "id": "ev-5df9214d75",
+  "field": "source",
+  "current": "https://www.philstar.com/headlines/2021/03/28/2087585/lorenzana-more-ships-sent-patrol-west-philippine-sea/amp/",
+  "proposed": "https://amti.csis.org/philippine-south-china-sea-patrols-are-way-up/ | Philippine South China Sea Patrols Are Way Up | Asia Maritime Transparency Initiative (CSIS) | 2021-05-26 | en | 13 Philippine law enforcement or military vessels paying a total of 57 visits",
+  "reasoning": "Established research institute; second source for a single-source event. It shows from vessel tracking that the announced increase took place and gives the two numbers the frequency criterion needs; the description finding on PH202101 relies on it.",
+  "evidence": "https://amti.csis.org/philippine-south-china-sea-patrols-are-way-up/ : see excerpt",
+  "chubb": "",
+  "confidence": "high"
+ },
+ {
+  "kind": "event",
+  "id": "ev-338be3760f",
+  "field": "source",
+  "current": "https://www.philstar.com/nation/2021/04/26/2093755/pcg-bfar-hold-maritime-exercises-west-philippine-sea",
+  "proposed": "https://www.gmanetwork.com/news/news/nation/785059/coast-guard-bfar-conduct-exercises-in-west-philippine-sea/story/ | Coast guard, BFAR conduct exercises in West Philippine Sea | GMA News Online | 2021-04-25 | en | around eight capital ships were used for maritime exercises in the Bajo de Masinloc",
+  "reasoning": "National news outlet, published the day after the start; second source for a single-source event, confirming the eight ships, the two agencies and the two places.",
+  "evidence": "https://www.gmanetwork.com/news/news/nation/785059/coast-guard-bfar-conduct-exercises-in-west-philippine-sea/story/ : see excerpt",
+  "chubb": "",
+  "confidence": "high"
+ },
+ {
+  "kind": "event",
+  "id": "ev-7af60969da",
+  "field": "source",
+  "current": "https://www.gmanetwork.com/news/news/nation/786249/esperon-chinese-militia-vessels-at-sabina-shoal-disperse-after-pcg-bfar-challenge/story/",
+  "proposed": "https://www.philstar.com/headlines/2021/05/05/2096037/headlines | Chinese militia vessels at Sabina Shoal disperse after challenge by coast guard — Esperon | Philstar.com | 2021-05-05 | en | the CMMs vessels dispersed and left the shoal after being challenged by BRP Cabra",
+  "reasoning": "Newspaper of record; second source for a single-source event. Adds the wording of the radio challenge ('You are within Philippine exclusive economic zone') and that the vessels left after about 20 minutes.",
+  "evidence": "https://www.philstar.com/headlines/2021/05/05/2096037/headlines : see excerpt",
+  "chubb": "",
+  "confidence": "high"
+ }
+]

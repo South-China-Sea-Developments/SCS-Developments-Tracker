@@ -10,35 +10,20 @@ changes), and the rows are sent to the Re-review table at once (maintainer's ins
 
 - Work list: 1,737 records (323 project moves, 532 accepted events, 882 rejected or merged events) in 190
   claimant-year packets (`docs/audit-kit/make_packets.py`).
-- Reviewed so far: 524 records; 141 findings ({'high': 31, 'low': 24, 'medium': 86}; by field {'issues': 20, 'dyads': 19, 'decision': 18, 'ongoing_through': 15, 'description': 11, 'place': 10, 'type': 10, 'subregions': 10, 'summary': 7, 'date': 7, 'domains': 6, 'withdraw': 5, 'intensification_criterion': 2, 'move': 1}),
+- Reviewed so far: 632 records; 195 findings: 176 on the coding and 19 proposed sources
+  ({'high': 44, 'low': 33, 'medium': 118}; by field {'decision': 23, 'dyads': 23, 'issues': 21, 'subregions': 19, 'ongoing_through': 19, 'source': 19, 'place': 14, 'description': 13, 'type': 11, 'summary': 8, 'date': 8, 'domains': 8, 'withdraw': 6, 'intensification_criterion': 2, 'move': 1}),
   every one accepted by `python -m pipeline.rereview rows`. Raw findings and tallies per job: `parts/`.
-- Rows in the Re-review table: 141 (batches 0–15), compared field by field with `batches.json`
+- Rows in the Re-review table: 195 (batches 0–21), compared field by field with `batches.json`
   after sending (`kit/verify_rows.py`).
 - Whole packets done under the first (full-size) brief: CN-2026, ID-2024, ID-2025, ID-2026, MY-2025, MY-2026,
   PH-2026, TW-2025, TW-2026, VN-2026, CN-2025, PH-2025. CN-2025 and PH-2025 were stopped after writing their
   findings and before their tallies: their unreachable sources are not recorded.
-- Jobs done under the lean brief: VN-2025-a, VN-2025-r1, CN-2024-m1, CN-2024-m2, CN-2024-r1, MY-2024-m1, MY-2024-r1, PH-2024-m1, PH-2024-m2, PH-2024-r1, TW-2024-m1, TW-2024-r1, VN-2024-m1, BN-2023-m1, CN-2023-m1. The `-r` jobs done before
+- Jobs done under the lean brief: VN-2025-a, VN-2025-r1, CN-2024-m1, CN-2024-m2, CN-2024-r1, MY-2024-m1, MY-2024-r1, PH-2024-m1, PH-2024-m2, PH-2024-r1, TW-2024-m1, TW-2024-r1, VN-2024-m1, BN-2023-m1, CN-2023-m1, ID-2023-m1, ID-2023-r1, PH-2023-m1, PH-2023-r1, VN-2023-m1. The `-r` jobs done before
   2026-12-02 12:40 (VN-2025-r1, CN-2024-r1, MY-2024-r1, PH-2024-r1) and the `-m` jobs before it did not have the
   same years' other project moves in their reference list (two reviewers looked them up in `data/moves.csv`);
   the planner now adds them.
-- Jobs left: 70 (1213 records), in the order of `kit/chunks.json`;
-  next: ID-2023-m1, ID-2023-r1, PH-2023-m1, PH-2023-r1, VN-2023-m1, VN-2023-r1.
-
-## Sources (requirement added 2026-12-03, #197)
-- `main` is merged into this branch, so `pipeline/rereview.py` takes `source` findings. The brief
-  (`kit/reviewer-lean.md`, "Sources") and the rules extract (`kit/rules.md`) carry the new step from the
-  next job on: a `source` finding whenever a finding relies on a source the record does not cite, and one
-  or two authoritative sources for every accepted or merged event resting on one source. Each event's
-  current source list is now in its `current_values.source`.
-- The data has not changed since the packets were built (checked against `main` at #197), and the
-  regenerated jobs hold exactly the records they held before.
-- Remaining jobs: 213 single-source accepted events in the 56 `-m` jobs (about four per job).
-- Catch-up, after the remaining jobs (scope in `kit/catch-up-scope.json`): (a) the 82 single-source accepted
-  or merged events among the records already reviewed get the same search; (b) the 53 URLs (30 records) in
-  the existing findings' evidence that the record does not cite become `source` findings, each only after
-  the page is read and the excerpt confirmed verbatim. Filed as new batches (append-only) and counted apart
-  from the coding findings, here and in the final note.
-- Source findings so far: 0.
+- Jobs left: 65 (1105 records), in the order of `kit/chunks.json`;
+  next: VN-2023-r1, CN-2022-m1, CN-2022-r1, CN-2021-m1, MY-2021-m1, PH-2021-m1.
 
 ## To resume in a fresh session
 1. Rebuild the packets: `python docs/audit-kit/make_packets.py`, then `python harvest/audit/AUDIT-20261201/kit/plan_jobs.py`

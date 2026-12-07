@@ -1,0 +1,189 @@
+[
+ {
+  "kind": "move",
+  "id": "VN202302",
+  "field": "subregions",
+  "current": "5",
+  "proposed": "5, 8",
+  "reasoning": "Sub-regions are ticked where the move's acts fall (guide J). South Reef (11.39N 114.30E) lies in 5, but Central Reef (Central London Reef, 8.94N 112.35E) lies in 8; the move's two other events (Barque Canada, Pearson, Tennent) are also placed in 8.",
+  "evidence": "AMTI: 'began dredging at two additional features: South Reef and Central Reef' (https://amti.csis.org/vietnam-ramps-up-spratly-island-dredging/); data/reference/gazetteer.csv and mavd_subregions.geojson (point-in-polygon on Location_Number)",
+  "chubb": "VN201501 (Spratly reclamation at several outposts) carries 5 and 8.",
+  "confidence": "high"
+ },
+ {
+  "kind": "move",
+  "id": "VN202302",
+  "field": "dyads",
+  "current": "VA",
+  "proposed": "VC",
+  "reasoning": "A is for acts with implications for states at large (airspace rules, exercises in unspecified waters). Reclamation at named Spratly outposts is feature-specific and bears on the rival claimants; Chubb's own row for Vietnam's reclamation is VC. (The appendix's outpost rule, mirrored, would also give VP; VC keeps to Chubb's row.)",
+  "evidence": "AMTI: 'the largest Vietnamese-occupied feature in the South China Sea' (https://amti.csis.org/vietnam-ramps-up-spratly-island-dredging/)",
+  "chubb": "VN201501 (2015 stepped-up land reclamation in the Spratlys): VC. CN201403/CN201504 (PRC island building): CP CV CU, not CA.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "event",
+  "id": "ev-4bbbd60711",
+  "field": "decision",
+  "current": "accepted",
+  "proposed": "reject",
+  "reasoning": "Continuation of VN202201. The move's intensification is scope: dredging at two further features in October 2023. This event is further landfill and harbour work at features already under reclamation in 2021-2022, at no higher overall pace (330 acres after 420), and 'a continuation ... belongs to the earlier move's Ongoing through' (guide E, F). It also overlaps the other event of the same kind in this move (same features, same months).",
+  "evidence": "RFA: Barque Canada grew from 58 to 76 acres by 18 April 2023 (https://www.rfa.org/english/news/southchinasea/vietnam-reclamation-04192023043241.html)",
+  "chubb": "CN201403 (2014 island building) runs on through 2015 as ongoing; only the further intensification is the new move CN201504.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "event",
+  "id": "ev-4c57ab1b2e",
+  "field": "decision",
+  "current": "accepted",
+  "proposed": "reject",
+  "reasoning": "Continuation of VN202201. The move's intensification is scope: dredging at two further features in October 2023. This event is further landfill and harbour work at features already under reclamation in 2021-2022, at no higher overall pace (330 acres after 420), and 'a continuation ... belongs to the earlier move's Ongoing through' (guide E, F). It also overlaps the other event of the same kind in this move (same features, same months).",
+  "evidence": "AMTI: 'another 330 acres' since December 2022, against 'roughly 420 acres' in 2022 (https://amti.csis.org/vietnam-ramps-up-spratly-island-dredging/; https://amti.csis.org/vietnams-major-spratly-expansion/)",
+  "chubb": "CN201403 (2014 island building) runs on through 2015 as ongoing; only the further intensification is the new move CN201504.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "move",
+  "id": "VN202201",
+  "field": "ongoing_through",
+  "current": "2022",
+  "proposed": "2023",
+  "reasoning": "Duration rule (guide K): the 2022 reclamation at Barque Canada, Pearson, Namyit, Sand Cay and Tennent continued through 2023 at a comparable pace, so the move did not end in 2022. Later years were not in this chunk and may extend it further.",
+  "evidence": "AMTI: 'Vietnam has created another 330 acres of land' (https://amti.csis.org/vietnam-ramps-up-spratly-island-dredging/); RFA: 58 to 76 acres at Barque Canada by April 2023 (https://www.rfa.org/english/news/southchinasea/vietnam-reclamation-04192023043241.html)",
+  "chubb": "CN201403 (2014 reclamation) is ongoing through 2015 although CN201504 codes a further intensification in 2015.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "move",
+  "id": "VN202201",
+  "field": "subregions",
+  "current": "5",
+  "proposed": "3, 5, 8",
+  "reasoning": "Sub-regions are ticked where the acts fall (guide J). Three of the four events are placed in 8 (Barque Canada, Cornwallis South, Alison); Namyit and Sand Cay are in 5; Ladd Reef, by the corrected gazetteer position (8.67N 111.68E), falls in 3.",
+  "evidence": "AMTI: 'Cornwallis South Reef and Ladd Reef in November, and Alison Reef in December' (https://amti.csis.org/vietnams-major-spratly-expansion/); data/reference/gazetteer.csv and mavd_subregions.geojson (point-in-polygon on Location_Number); gazetteer_extra.csv ladd-reef",
+  "chubb": "VN201501: 5 and 8.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "move",
+  "id": "VN202201",
+  "field": "dyads",
+  "current": "VA",
+  "proposed": "VC",
+  "reasoning": "A is for implications for states at large; reclamation at named Spratly outposts bears on the rival claimants. Chubb's row for the like Vietnamese act is VC (the mirrored outpost rule would also give VP).",
+  "evidence": "AMTI: 'expanded dredging and landfill work at several of its outposts in the Spratly Islands' (https://amti.csis.org/vietnams-major-spratly-expansion/)",
+  "chubb": "VN201501: VC. CN201403/CN201504: CP CV CU.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "move",
+  "id": "VN202101",
+  "field": "ongoing_through",
+  "current": "2021",
+  "proposed": "2022",
+  "reasoning": "Duration rule (guide K): the work begun in late 2021 at Pearson, Namyit, Sand Cay, Tennent and Barque Canada continued through 2022 (land still being added by mid-2022, then expanded).",
+  "evidence": "AMTI: 'As of June 2022, 10 new acres of land had been dredged' (https://amti.csis.org/castles-made-of-sand-vietnams-spratly-upgrades/); 'has expanded significantly since AMTI last documented it' (https://amti.csis.org/vietnams-major-spratly-expansion/)",
+  "chubb": "CN201403 is ongoing through 2015 alongside the 2015 intensification CN201504.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "move",
+  "id": "VN202101",
+  "field": "subregions",
+  "current": "8",
+  "proposed": "5, 8",
+  "reasoning": "Sub-regions are ticked where the acts fall (guide J). Pearson, Barque Canada and Tennent are in 8, but Namyit Island (10.18N 114.36E) and Sand Cay (10.37N 114.48E), two of the three features of the lead event, are in 5.",
+  "evidence": "AMTI: 'at three features: Pearson Reef, Namyit Island, and Sand Cay' (https://amti.csis.org/castles-made-of-sand-vietnams-spratly-upgrades/); data/reference/gazetteer.csv and mavd_subregions.geojson (point-in-polygon on Location_Number)",
+  "chubb": "VN201501: 5 and 8.",
+  "confidence": "high"
+ },
+ {
+  "kind": "move",
+  "id": "VN202101",
+  "field": "dyads",
+  "current": "VA",
+  "proposed": "VC",
+  "reasoning": "A is for implications for states at large; reclamation at named Spratly outposts bears on the rival claimants. Chubb's row for the like Vietnamese act is VC (the mirrored outpost rule would also give VP).",
+  "evidence": "AMTI: 'new dredging and landfill work at three features' (https://amti.csis.org/castles-made-of-sand-vietnams-spratly-upgrades/)",
+  "chubb": "VN201501: VC. CN201403/CN201504: CP CV CU.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "move",
+  "id": "VN202001",
+  "field": "subregions",
+  "current": "2",
+  "proposed": "2, 3, 4, 5, 6, 7, 8, 9",
+  "reasoning": "The notes assert sovereignty over both the Paracels and the Spratlys and reject China's sea-wide historic-rights and 'four sha' claims; coding only the Paracels (2) leaves out the Spratlys and the wider maritime claim.",
+  "evidence": "AMTI: 'each high-tide feature in the Hoang Sa [Paracel] Islands and the Truong Sa [Spratly] Islands' (https://amti.csis.org/vietnams-note-verbale-on-the-south-china-sea/)",
+  "chubb": "VN201403 (Statement of Interest restating the claim to the Spratlys and Paracels and refuting the nine-dash line): 2, 3, 4, 5, 6, 7, 8, 9.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "move",
+  "id": "VN202001",
+  "field": "dyads",
+  "current": "VC VM",
+  "proposed": "VC VM VP",
+  "reasoning": "Dyads take every state whose claim the act impinges on. The move's second event records notes 24/HC-2020 and 25/HC-2020 as answering the notes of Malaysia and the Philippines; if so the Philippines belongs in the dyads. Low confidence: the two pages opened do not name the addressees (Hanoi Times gives only the date and purpose; the UN page lists two communications of 10 April 2020), and the UN PDFs were not opened.",
+  "evidence": "Hanoi Times: note 22 protested China 'for rejecting the diplomatic notes by both Malaysia and the Philippines' (https://hanoitimes.vn/related-parties-in-south-china-sea-must-follow-rules-based-system-hanoi-says-311848.html); UN DOALOS: 'Communication dated 10 April 2020' (https://www.un.org/Depts/los/clcs_new/submissions_files/submission_mys_12_12_2019.html)",
+  "chubb": "none comparable",
+  "confidence": "low"
+ },
+ {
+  "kind": "event",
+  "id": "ev-4bbbd60711",
+  "field": "source",
+  "current": "https://www.rfa.org/english/news/southchinasea/vietnam-reclamation-04192023043241.html",
+  "proposed": "https://amti.csis.org/vietnam-ramps-up-spratly-island-dredging/ | Vietnam Ramps Up Spratly Island Dredging | CSIS Asia Maritime Transparency Initiative | 2023-11-15 | en | over 210 acres of new land have been created at Barque Canada",
+  "reasoning": "Established research institute; its own imagery review confirms the 2023 growth of Barque Canada Reef that RFA measured in April and gives the year's totals.",
+  "evidence": "https://amti.csis.org/vietnam-ramps-up-spratly-island-dredging/ (see excerpt)",
+  "chubb": "",
+  "confidence": "medium"
+ },
+ {
+  "kind": "event",
+  "id": "ev-4c57ab1b2e",
+  "field": "source",
+  "current": "https://amti.csis.org/vietnam-ramps-up-spratly-island-dredging/",
+  "proposed": "https://www.rfa.org/english/news/southchinasea/vietnam-reef-11062023032009.html | Vietnam rapidly builds up South China Sea reef | Radio Free Asia | 2023-11-06 | en | expanding its reclaimed area more than four times in less than a year",
+  "reasoning": "RFA's own measurement, made before AMTI's report, of Barque Canada Reef's 2023 growth (247 acres in early November against 58 at the end of 2022): an independent confirmation of the event's main feature.",
+  "evidence": "https://www.rfa.org/english/news/southchinasea/vietnam-reef-11062023032009.html (see excerpt)",
+  "chubb": "",
+  "confidence": "medium"
+ },
+ {
+  "kind": "event",
+  "id": "ev-3b1c74a5c2",
+  "field": "source",
+  "current": "https://amti.csis.org/vietnams-major-spratly-expansion/",
+  "proposed": "https://thestar.com.my/aseanplus/aseanplus-news/2022/12/15/vietnam-in-big-push-to-expand-south-china-sea-outposts-us-think-tank | Vietnam in big push to expand South China Sea outposts: US think tank | Reuters (carried by The Star) | 2022-12-15 | en | outposts at Namyit Island, Pearson Reef and Sand Cay were undergoing major expansions",
+  "reasoning": "News-agency report of the 2022 expansion; it rests on AMTI's findings and adds that Vietnam's Washington embassy gave no comment, so its added value is modest.",
+  "evidence": "https://thestar.com.my/aseanplus/aseanplus-news/2022/12/15/vietnam-in-big-push-to-expand-south-china-sea-outposts-us-think-tank (see excerpt)",
+  "chubb": "",
+  "confidence": "low"
+ },
+ {
+  "kind": "event",
+  "id": "ev-8529060eb8",
+  "field": "source",
+  "current": "https://amti.csis.org/castles-made-of-sand-vietnams-spratly-upgrades/",
+  "proposed": "https://www.rfa.org/english/news/vietnam/pearson-reef-vietnam-10222021200048.html | Vietnam land-filling on disputed reef in Spratlys, imagery shows | Radio Free Asia | 2021-10-22 | en | new construction and land-filling on a remote reef",
+  "reasoning": "Contemporaneous and independent of AMTI: RFA's own reading of Planet Labs imagery of Pearson Reef in October 2021, five months before AMTI's report, fixing the start of the work.",
+  "evidence": "https://www.rfa.org/english/news/vietnam/pearson-reef-vietnam-10222021200048.html (see excerpt)",
+  "chubb": "",
+  "confidence": "high"
+ },
+ {
+  "kind": "event",
+  "id": "ev-8529060eb8",
+  "field": "source",
+  "current": "https://amti.csis.org/castles-made-of-sand-vietnams-spratly-upgrades/",
+  "proposed": "https://www.rfa.org/english/news/vietnam/southchinasea-construction-11152021143032.html | Vietnam construction continues at 3 South China Sea features, imagery shows | Radio Free Asia | 2021-11-15 | en | carrying out construction on three islands in the South China Sea",
+  "reasoning": "Contemporaneous and independent of AMTI: dated imagery (30 October to 15 November 2021) of harbour works at Pearson Reef, Namyit Island and Sand Cay, the event's three features.",
+  "evidence": "https://www.rfa.org/english/news/vietnam/southchinasea-construction-11152021143032.html (see excerpt)",
+  "chubb": "",
+  "confidence": "high"
+ }
+]

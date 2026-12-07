@@ -8,7 +8,9 @@ recs = 238 + sum(c['records'] for c in done)
 s = open(f'{A}/PROGRESS.md').read()
 a = s.index('- Reviewed so far:'); b = s.index('- Whole packets done'); c = s.index('- Jobs done under the lean brief:'); d = s.index('## To resume')
 mid = s[c:d]; note = mid[mid.index(' The `-r` jobs done before'):mid.index('- Jobs left:')]
-new = (f"- Reviewed so far: {recs} records; {len(F)} findings ({dict(conf)}; by field {dict(fld.most_common())}),\n"
+nsrc = sum(1 for f in F if f["field"] == "source")
+new = (f"- Reviewed so far: {recs} records; {len(F)} findings: {len(F) - nsrc} on the coding and {nsrc} proposed sources\n"
+       f"  ({dict(conf)}; by field {dict(fld.most_common())}),\n"
        f"  every one accepted by `python -m pipeline.rereview rows`. Raw findings and tallies per job: `parts/`.\n"
        f"- Rows in the Re-review table: {len(F)} (batches 0–{len(B)-1}), compared field by field with `batches.json`\n"
        f"  after sending (`kit/verify_rows.py`).\n")

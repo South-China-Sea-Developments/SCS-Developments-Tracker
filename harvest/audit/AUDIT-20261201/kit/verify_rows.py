@@ -1,9 +1,10 @@
 """Compare the Re-review table (a saved list_records_for_table result) with batches.json, field by field."""
 import json, sys
 exp_file, upto = sys.argv[1], int(sys.argv[2])
+from_k = int(sys.argv[3]) if len(sys.argv) > 3 else 0   # check only batches from_k..upto (earlier rows may be answered or cleared)
 b = json.load(open("harvest/audit/AUDIT-20261201/batches.json", encoding="utf-8"))
 ids = json.load(open("pipeline/airtable.json"))["rereview"]["field_ids"]; FID = ids["finding"]
-want = {r["fields"][FID]: r["fields"] for k in range(upto + 1) for r in b[k]}
+want = {r["fields"][FID]: r["fields"] for k in range(from_k, upto + 1) for r in b[k]}
 got = {}
 dups = []
 for r in json.load(open(exp_file, encoding="utf-8"))["records"]:
@@ -11,7 +12,7 @@ for r in json.load(open(exp_file, encoding="utf-8"))["records"]:
     if f.get(FID) in got: dups.append(f.get(FID))
     got[f.get(FID)] = f
 norm = lambda v: v.replace("\r\n", "\n").strip() if isinstance(v, str) else (str(v) if isinstance(v, (int, float)) else v)
-missing = [k for k in want if k not in got]; extra = [k for k in got if k not in want]; diff = []
+missing = [k for k in want if k not in got]; extra = [k for k in got if k not in want and k.startswith("AUDIT-20261201") and from_k == 0]; diff = []
 for k, w in want.items():
     g = got.get(k)
     if not g: continue

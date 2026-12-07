@@ -8,11 +8,12 @@ load = lambda p, d: json.loads(p.read_text(encoding="utf-8")) if p.exists() else
 filed = load(A / "filed.json", []); findings = load(A / "findings.json", []); batches = load(A / "batches.json", [])
 new_parts = sorted((p for p in F.glob("*.json") if not p.name.endswith(".tally.json") and p.stem not in filed
                     and ((F / f"{p.stem}.tally.json").exists() or p.stem in NO_TALLY_OK)), key=lambda p: (p.stat().st_mtime, p.name))
-have = {(f["kind"], f["id"], f["field"]) for f in findings}
+key = lambda f: (f["kind"], f["id"], f["field"], f["proposed"].split("|", 1)[0].strip() if f["field"] == "source" else "")
+have = {key(f) for f in findings}
 new, dropped = [], []
 for p in new_parts:
     for f in json.loads(p.read_text(encoding="utf-8")):
-        k = (f["kind"], f["id"], f["field"])
+        k = key(f)
         if k in have: dropped.append(f"{p.stem}: {f['id']} {f['field']} (already filed)"); continue
         have.add(k); f = dict(f); f["job"] = p.stem; new.append(f)
     shutil.copy(p, A / "parts" / p.name)

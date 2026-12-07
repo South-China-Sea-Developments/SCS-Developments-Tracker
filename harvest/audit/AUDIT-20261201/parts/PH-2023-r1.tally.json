@@ -1,0 +1,16 @@
+{
+ "records_reviewed": 30,
+ "moves": 0,
+ "events": 30,
+ "findings_by_field": {
+  "decision": 2
+ },
+ "sources_unreachable": [],
+ "judged_from_excerpt": [
+  "all 30 except ev-d644783f0f, ev-23790226e2, ev-6338c1512d (sources opened)"
+ ],
+ "single_source_searched": [],
+ "sources_proposed": {},
+ "left_single_source": [],
+ "notes": "All 30 records are rejected events; none merged, so no single-source search was due. Three sources opened, all reachable (the UN PDF from a stored copy; its own note number was unreadable). Readings taken: (1) one finding on the lead ev-d644783f0f stands for the ten events 'Rejected with' it, listed in its reasoning, rather than eleven findings; (2) the 2022 rejects noted 'continuation of ev-d644783f0f / ev-5f8b40631b / ev-e5e8f3c5b2 / ev-5da81bbe13' name rejected events as continuation targets, which is consistent only while the lead stays rejected; if the lead is taken they become continuations of the new move. (3) ev-2c3d1b1e17: the reject stands (PH navy radio challenges to Chinese warships are seen in 2020, ev-5b45a93de3), but its target PH202203 is the escorted Ayungin resupply while this was a challenge to a PLA Navy ship near Pag-asa; nothing changes since PH202203 already runs through 2023. (4) ev-12a91423b3 (Duterte's rebuke at the ASEAN-China summit, noted 'Reactive statement'): left rejected as a continuation of PH202001 (award invoked, open through 2021); 'reactive' alone is not a ground under the act test. (5) ev-5da81bbe13 (NTF-WPS telling fishermen to ignore China's ban) is a different act from the protests it was to merge into; no 2020 reference was available to test it. Chubb comparison set held only CN201501 and PH202101, neither a protest case."
+}

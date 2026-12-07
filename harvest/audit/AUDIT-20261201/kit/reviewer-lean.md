@@ -89,7 +89,8 @@ If no authoritative second source turns up, propose nothing and list the event i
 Form: `{"kind": "event", "id": EVENT_ID, "field": "source", "current": <the event's current_values.source,
 exactly>, "proposed": "url | title | publisher | pub_date | language | excerpt", "reasoning": <why it is
 authoritative and what it adds>, "evidence": <the passage and its URL>, "chubb": "", "confidence": ...}`.
-pub_date is YYYY, YYYY-MM or YYYY-MM-DD (or empty); language a code (en, vi, zh-Hant, id, ms, tl). No `|`
+pub_date is YYYY, YYYY-MM or YYYY-MM-DD (or empty); language a code (en, vi, zh-Hant, id, ms, tl). Take the
+title and the date from the page itself, never from the URL; if the page shows no date, leave pub_date empty. No `|`
 inside the title or the excerpt. Several `source` findings on one event are allowed, one per URL.
 Keep the excerpt under 15 words: the shortest verbatim passage that shows the act. In `evidence`, give
 the URL and "see excerpt" rather than quoting the page a second time.
