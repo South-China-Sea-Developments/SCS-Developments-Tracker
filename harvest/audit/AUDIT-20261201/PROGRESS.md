@@ -15,10 +15,10 @@ changes), and the rows are sent to the Re-review table at once (maintainer's ins
 
 - Work list: 1,737 records (323 project moves, 532 accepted events, 882 rejected or merged events) in 190
   claimant-year packets (`docs/audit-kit/make_packets.py`).
-- Reviewed so far: 844 records; 234 findings: 198 on the coding and 36 proposed sources
-  ({'high': 53, 'low': 39, 'medium': 142}; by field {'source': 36, 'decision': 28, 'dyads': 26, 'ongoing_through': 23, 'issues': 22, 'subregions': 20, 'place': 17, 'description': 14, 'type': 12, 'date': 9, 'domains': 9, 'summary': 8, 'withdraw': 6, 'intensification_criterion': 3, 'move': 1}),
+- Reviewed so far: 844 records; 270 findings: 234 on the coding and 36 proposed sources
+  ({'high': 53, 'low': 39, 'medium': 178}; by field {'ongoing_through': 59, 'source': 36, 'decision': 28, 'dyads': 26, 'issues': 22, 'subregions': 20, 'place': 17, 'description': 14, 'type': 12, 'date': 9, 'domains': 9, 'summary': 8, 'withdraw': 6, 'intensification_criterion': 3, 'move': 1}),
   every one accepted by `python -m pipeline.rereview rows`. Raw findings and tallies per job: `parts/`.
-- Rows in the Re-review table: 234 (batches 0–26), compared field by field with `batches.json`
+- Rows in the Re-review table: 270 (batches 0–30), compared field by field with `batches.json`
   after sending (`kit/verify_rows.py`).
 - Whole packets done under the first (full-size) brief: CN-2026, ID-2024, ID-2025, ID-2026, MY-2025, MY-2026,
   PH-2026, TW-2025, TW-2026, VN-2026, CN-2025, PH-2025. CN-2025 and PH-2025 were stopped after writing their
@@ -29,14 +29,6 @@ changes), and the rows are sent to the Re-review table at once (maintainer's ins
   the planner now adds them.
 - Jobs left: 55 (893 records), in the order of `kit/chunks.json`;
   next: TW-2020-r1, CN-2019-m1, CN-2019-r1, ID-2019-m1, MY-2019-m1, PH-2019-m1.
-
-## Systemic: continuation chains do not extend moves (found 2026-12-07)
-Half the reviewers' tallies note it. A rejected event noted "continuation of ev-X" extends a move's
-`ongoing_through` only when ev-X itself has a move; when ev-X is a rejected continuation in turn, nothing is
-extended. Following the chains to their move: 534 of 659 continuation notes reach one, and 41 moves (36 the
-project's, 5 Chubb's) end earlier than the continuations reaching them (e.g. CN201904 2021 vs 2026,
-VN200903 2016 vs 2026, ID200402 2005 vs 2018). Raised with the maintainer; not filed as findings pending his
-answer (a mechanical sweep needs no reviewer).
 
 ## To resume in a fresh session
 1. Rebuild the packets: `python docs/audit-kit/make_packets.py`, then `python harvest/audit/AUDIT-20261201/kit/plan_jobs.py`
