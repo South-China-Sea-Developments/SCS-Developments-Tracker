@@ -6,7 +6,7 @@ done = [c for c in ch if os.path.exists(f"{A}/parts/{c['chunk']}.tally.json")]; 
 conf = collections.Counter(f['confidence'] for f in F); fld = collections.Counter(f['field'] for f in F)
 recs = 238 + sum(c['records'] for c in done)
 s = open(f'{A}/PROGRESS.md').read()
-a = s.index('- Reviewed so far:'); b = s.index('- Whole packets done'); c = s.index('- Jobs done under the lean brief:'); d = s.index('## To resume')
+a = s.index('- Reviewed so far:'); b = s.index('- Whole packets done'); c = s.index('- Jobs done under the lean brief:'); d = s.index('\n\n', s.index('- Jobs left:')) + 2   # only the status bullets; later sections are kept
 mid = s[c:d]; note = mid[mid.index(' The `-r` jobs done before'):mid.index('- Jobs left:')]
 nsrc = sum(1 for f in F if f["field"] == "source")
 new = (f"- Reviewed so far: {recs} records; {len(F)} findings: {len(F) - nsrc} on the coding and {nsrc} proposed sources\n"

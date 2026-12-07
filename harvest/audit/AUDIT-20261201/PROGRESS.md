@@ -30,6 +30,37 @@ changes), and the rows are sent to the Re-review table at once (maintainer's ins
 - Jobs left: 55 (893 records), in the order of `kit/chunks.json`;
   next: TW-2020-r1, CN-2019-m1, CN-2019-r1, ID-2019-m1, MY-2019-m1, PH-2019-m1.
 
+## Sources (requirement added 2026-12-03, #197)
+- `main` is merged into this branch, so `pipeline/rereview.py` takes `source` findings. The brief
+  (`kit/reviewer-lean.md`, "Sources") and the rules extract (`kit/rules.md`) carry the new step from the
+  next job on: a `source` finding whenever a finding relies on a source the record does not cite, and one
+  or two authoritative sources for every accepted or merged event resting on one source. Each event's
+  current source list is now in its `current_values.source`.
+- The data has not changed since the packets were built (checked against `main` at #197), and the
+  regenerated jobs hold exactly the records they held before.
+- Remaining jobs: 213 single-source accepted events in the 56 `-m` jobs (about four per job).
+- Catch-up, after the remaining jobs (scope in `kit/catch-up-scope.json`): (a) the 82 single-source accepted
+  or merged events among the records already reviewed get the same search; (b) the 53 URLs (30 records) in
+  the existing findings' evidence that the record does not cite become `source` findings, each only after
+  the page is read and the excerpt confirmed verbatim. Filed as new batches (append-only) and counted apart
+  from the coding findings, here and in the final note.
+- Source findings so far: 36 (19, 11 and 6 in the three sittings of 2026-12-07). Rows answered and applied
+  (#205) are cleared from the Re-review table, so `kit/verify_rows.py` is run on the new batches only.
+- Not filed (the checker takes no empty sub-region list), for the maintainer: MY201901 sub-regions "7, 8, 10"
+  would be none (Ops Naga ran off Pahang, Terengganu and Kelantan); TW202001, TW202102, TW202301 sub-region 4
+  would be none (Pratas lies in no polygon). Details in the jobs' tally notes.
+
+## Systemic: continuation chains did not extend moves (found and fixed 2026-12-07)
+Half the reviewers' tallies noted it. A rejected event noted "continuation of ev-X" extended a move's
+`ongoing_through` only when ev-X itself had a move; when ev-X was a rejected continuation in turn, nothing was
+extended. Following the chains: 534 of 659 continuation notes reach a move, and 41 moves ended earlier than
+the continuations reaching them. On the maintainer's answer (both fixes):
+1. `kit/chain_sweep.py` filed one `ongoing_through` finding for each of the 36 project moves (job
+   `chain-sweep`, mechanical, medium confidence; batches 27-30). The 5 Chubb moves are listed only (ADR 0001):
+   CN201002 2021 → 2022, PH201302 2018 → 2019, PH201406 2016 → 2018, VN199202 2016 → 2024, VN200903 2016 → 2026.
+2. #207 makes the queue follow a chain to its move, so future sittings extend moves themselves (and installs
+   the CI browser for the pipeline scope, which every pipeline-scoped pull request lacked).
+
 ## To resume in a fresh session
 1. Rebuild the packets: `python docs/audit-kit/make_packets.py`, then `python harvest/audit/AUDIT-20261201/kit/plan_jobs.py`
    (adds each record's rendered current values), then `python harvest/audit/AUDIT-20261201/kit/plan_chunks2.py` with
