@@ -1,0 +1,52 @@
+{
+ "applied": [
+  "CN202608 withdraw: 'accepted' -> 'withdraw' (take)",
+  "PH202602 withdraw: 'accepted' -> 'withdraw' (take)",
+  "TW202501 description: \"From February 2025, when China Coast Guard vessels began entering the waters around Dongsha Island, Taiwan's Coast Guard Administration responded to each intrusion by sending patrol vessels to shadow the ships one-to-one, broadcast warnings and push them out of the restricted waters; it counted 33 such incursions in 2025, including two CCG ships chased out on 16 July during the Han Kuang exercise and two expelled on 1 October.\" -> \"From February 2025, as China Coast Guard patrols around Dongsha Island rose from occasional transits (AMTI logged 25 days of CCG and MSA patrols there in 2024, two vessels inside the territorial sea) to regular entries into the restricted waters, Taiwan's Coast Guard Administration responded to each intrusion by sending patrol vessels to shadow the ships one-to-one, broadcast warnings and push them out of the restricted waters; it counted 33 such incursions in 2025, including two CCG ships chased out on 16 July during the Han Kuang exercise and two expelled on 1 October. In the same waters it expelled, boarded, sprayed with water cannon and seized Chinese fishing boats, some of them escorted by the CCG (30 boats driven away in 111 incidents and seven small vessels seized by early May).\" (take)",
+  "PH202601 issues: 'administrative, politics' -> 'politics' (take)",
+  "ev-e0d74e8f0e place: 'Second Thomas Shoal approaches | 9.65000 | 115.85000 | feature | 6' -> 'About 60 nm from Second Thomas Shoal | | | subregion | 6' (take)",
+  "ev-80e8827849 summary: \"From February 2025, when China Coast Guard vessels began entering the waters around Dongsha Island, Taiwan's Coast Guard Administration responded to each intrusion by sending patrol vessels to shadow the ships one-to-one, broadcast warnings and push them out of the restricted waters; it counted 33 such incursions in 2025, including two CCG ships chased out on 16 July during the Han Kuang exercise and two expelled on 1 October.\" -> \"From February 2025, as China Coast Guard patrols around Dongsha Island rose from occasional transits (AMTI logged 25 days of CCG and MSA patrols there in 2024, two vessels inside the territorial sea) to regular entries into the restricted waters, Taiwan's Coast Guard Administration responded to each intrusion by sending patrol vessels to shadow the ships one-to-one, broadcast warnings and push them out of the restricted waters; it counted 33 such incursions in 2025, including two CCG ships chased out on 16 July during the Han Kuang exercise and two expelled on 1 October.\" (take)",
+  "ev-c92724dbf0 decision: 'accepted' -> 'reject' (take)",
+  "TW202501 issues: 'military, administrative' -> 'military, administrative, fisheries' (take)",
+  "ev-84200f2b92 place: 'near Abad Santos Shoal, off Palawan |  |  | feature | ' -> 'About 6 nm NNW of Bombay Shoal, 54 nm off Palawan | 9.43333 | 116.91667 | feature | 6' (take)",
+  "TW202601 domains: 'physical' -> 'diplomatic, physical' (take)",
+  "ev-e240303694 date: '2026-02-01 | 2026-02-23 | month' -> '2026-02-23 | 2026-02-23 | day' (take)",
+  "PH202603 dyads: 'PC' -> 'PC PA' (take)",
+  "ev-0b4811f8e6 summary: \"On 28 August 2026 Vietnam's MFA spokesperson Phạm Thu Hằng responded to a reporter's question with a statement on China's illegal reclamation and construction activities at Antelope Reef and Duncan Island in the Paracel Islands, which Vietnam describes as its own.\" -> \"On 28 August 2026 Vietnam's MFA spokesperson Phạm Thu Hằng responded to a reporter's question with a statement on China's illegal reclamation and construction activities at Antelope Reef (đá Hải Sâm) and Yagong Island (đảo Ba Ba) in the Paracel Islands, which Vietnam describes as its own.\" (take)",
+  "ev-5b43100745 place: 'Grierson, Petley, South and Landsdowne Reefs (Spratly Islands / Spratly Islands) |  |  | subregion | 8' -> 'Grierson, Petley, South and Landsdowne Reefs, Spratly Islands | | | subregion | 5' (take)",
+  "CN202605 description: 'China Coast Guard personnel in boats tried to approach and possibly board the grounded BRP Sierra Madre at Second Thomas Shoal; one struck a Philippine Navy serviceman on the head with a wooden baton, injuring him.' -> \"On 20 July 2026 a boat from China Coast Guard vessel 21560 tried to approach and possibly board the grounded BRP Sierra Madre at Second Thomas Shoal, and one of its crew struck a Philippine Navy serviceman on the head with a wooden baton, injuring him (Philippine Star, 21 July 2026). On 24 September a PLA Navy warship, nine China Coast Guard vessels and five militia ships closed on the rotation-and-resupply boat M/V Lapu-Lapu about 60 nautical miles from the shoal, the warship radioing that it would take 'compulsory measures', and the mission was called off at about 11:08 p.m. (Philippine Star, 26 September 2026). On 8 October CCG 5306 activated its water cannon while shadowing BRP Cabra north of the shoal and held up the evacuation of a sick serviceman from the Sierra Madre for nearly ten hours (Daily Tribune, 9 October 2026). No such acts at the shoal are known for 2025.\" (take)",
+  "ev-c92724dbf0 summary: \"Asked about Vietnam's statement that all foreign activities in the Paracels, including at Antelope Reef and Duncan Island, were illegal and void, Foreign Ministry spokesperson Guo Jiakun said the Xisha Islands are China's inherent territory with no dispute, that construction on its own territory is a matter of sovereignty, and that Vietnam had no right to comment.\" -> \"Asked about Vietnam's statement that all foreign activities in the Paracels, including at Antelope Reef and Yagong (Ba Ba) Island, were illegal and void, Foreign Ministry spokesperson Guo Jiakun said the Xisha Islands are China's inherent territory with no dispute, that construction on its own territory is a matter of sovereignty, and that Vietnam had no right to comment.\" (take)",
+  "PH202601 subregions: '4, 6' -> '4, 5, 6, 7, 8' (take)",
+  "PH202601 type: 'coercive' -> 'declarative' (take)",
+  "CN202603 intensification_criterion: 'novelty' -> 'scope' (take)"
+ ],
+ "kept": [
+  "ev-0d5d9e0be5 decision: kept 'rejected'"
+ ],
+ "skipped": [
+  "ev-a324c22be9 decision: decided 'edit' without a value in Your value"
+ ],
+ "clear": [
+  "rec0fZzD8K1lwkdhF",
+  "recthtuTfv5p6vHMZ",
+  "rec0ej7iailFgP3Eb",
+  "rec0fiChhX2TqB7Cq",
+  "rec2szGmMM6AKX7mN",
+  "rec9f2Zc8pp0NzSes",
+  "rec9yMStWzQaVp2qC",
+  "recDnrdtIflEaNAMV",
+  "recDp0WJWZKOwpoPU",
+  "recEj6LROfPF2p10Q",
+  "recHMmjFoAfjbn2NZ",
+  "recRF1EYi6gqvjKdK",
+  "recab9iXojpm3DNpc",
+  "receG1tg89qTrofk0",
+  "reciwmW5Q8CPM7F5l",
+  "reckH0x6v4KasG9qY",
+  "recm4WzpFazcO11af",
+  "recnvePexmFyQujQc",
+  "recp7SBdWfhf8Bzqs",
+  "recvIaJkOKvQQ4zY6"
+ ],
+ "undecided": 0
+}
