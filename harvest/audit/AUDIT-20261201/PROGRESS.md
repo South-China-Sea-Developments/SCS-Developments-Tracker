@@ -10,20 +10,20 @@ changes), and the rows are sent to the Re-review table at once (maintainer's ins
 
 - Work list: 1,737 records (323 project moves, 532 accepted events, 882 rejected or merged events) in 190
   claimant-year packets (`docs/audit-kit/make_packets.py`).
-- Reviewed so far: 632 records; 195 findings: 176 on the coding and 19 proposed sources
-  ({'high': 44, 'low': 33, 'medium': 118}; by field {'decision': 23, 'dyads': 23, 'issues': 21, 'subregions': 19, 'ongoing_through': 19, 'source': 19, 'place': 14, 'description': 13, 'type': 11, 'summary': 8, 'date': 8, 'domains': 8, 'withdraw': 6, 'intensification_criterion': 2, 'move': 1}),
+- Reviewed so far: 740 records; 222 findings: 192 on the coding and 30 proposed sources
+  ({'high': 51, 'low': 36, 'medium': 135}; by field {'source': 30, 'dyads': 26, 'decision': 24, 'ongoing_through': 22, 'issues': 21, 'subregions': 20, 'place': 17, 'description': 14, 'type': 12, 'date': 9, 'domains': 9, 'summary': 8, 'withdraw': 6, 'intensification_criterion': 3, 'move': 1}),
   every one accepted by `python -m pipeline.rereview rows`. Raw findings and tallies per job: `parts/`.
-- Rows in the Re-review table: 195 (batches 0–21), compared field by field with `batches.json`
+- Rows in the Re-review table: 222 (batches 0–24), compared field by field with `batches.json`
   after sending (`kit/verify_rows.py`).
 - Whole packets done under the first (full-size) brief: CN-2026, ID-2024, ID-2025, ID-2026, MY-2025, MY-2026,
   PH-2026, TW-2025, TW-2026, VN-2026, CN-2025, PH-2025. CN-2025 and PH-2025 were stopped after writing their
   findings and before their tallies: their unreachable sources are not recorded.
-- Jobs done under the lean brief: VN-2025-a, VN-2025-r1, CN-2024-m1, CN-2024-m2, CN-2024-r1, MY-2024-m1, MY-2024-r1, PH-2024-m1, PH-2024-m2, PH-2024-r1, TW-2024-m1, TW-2024-r1, VN-2024-m1, BN-2023-m1, CN-2023-m1, ID-2023-m1, ID-2023-r1, PH-2023-m1, PH-2023-r1, VN-2023-m1. The `-r` jobs done before
+- Jobs done under the lean brief: VN-2025-a, VN-2025-r1, CN-2024-m1, CN-2024-m2, CN-2024-r1, MY-2024-m1, MY-2024-r1, PH-2024-m1, PH-2024-m2, PH-2024-r1, TW-2024-m1, TW-2024-r1, VN-2024-m1, BN-2023-m1, CN-2023-m1, ID-2023-m1, ID-2023-r1, PH-2023-m1, PH-2023-r1, VN-2023-m1, VN-2023-r1, CN-2022-m1, CN-2022-r1, CN-2021-m1, MY-2021-m1. The `-r` jobs done before
   2026-12-02 12:40 (VN-2025-r1, CN-2024-r1, MY-2024-r1, PH-2024-r1) and the `-m` jobs before it did not have the
   same years' other project moves in their reference list (two reviewers looked them up in `data/moves.csv`);
   the planner now adds them.
-- Jobs left: 65 (1105 records), in the order of `kit/chunks.json`;
-  next: VN-2023-r1, CN-2022-m1, CN-2022-r1, CN-2021-m1, MY-2021-m1, PH-2021-m1.
+- Jobs left: 60 (997 records), in the order of `kit/chunks.json`;
+  next: PH-2021-m1, VN-2021-r1, BN-2020-r1, MY-2020-r1, PH-2020-r1, TW-2020-r1.
 
 ## To resume in a fresh session
 1. Rebuild the packets: `python docs/audit-kit/make_packets.py`, then `python harvest/audit/AUDIT-20261201/kit/plan_jobs.py`

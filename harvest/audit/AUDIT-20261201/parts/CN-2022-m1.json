@@ -1,0 +1,134 @@
+[
+ {
+  "kind": "event",
+  "id": "ev-b123c9c360",
+  "field": "date",
+  "current": "2022-09-29 | 2022-10-24 | day",
+  "proposed": "2022-09-22 | 2022-12-16 | day",
+  "reasoning": "The move codes the new passes through the Nam Con Son concessions (scope). 29 September and 24 October come from a photo caption about shadowing at Vanguard Bank; AMTI's table of patrols through Nam Con Son dates the 2022 passes from 22 September (CCG 5304) to 16 December (CCG 5402), continuing in 2023 (already in ongoing_through).",
+  "evidence": "Table 'Recent China Coast Guard Patrols Through Nam Con Son': CCG 5304 Sept 22 ... CCG 5402 Dec 16; caption: 'at Vanguard Bank on September 29 and October 24' (https://amti.csis.org/perilous-prospects-tensions-flare-at-malaysian-vietnamese-oil-and-gas-fields/)",
+  "chubb": "none comparable",
+  "confidence": "medium"
+ },
+ {
+  "kind": "event",
+  "id": "ev-9bdb6b30ce",
+  "field": "source",
+  "current": "https://www.philstar.com/headlines/2022/11/21/2225398/wescom-china-coast-guard-took-debris-philippine-navy-retrieved-pag-asa",
+  "proposed": "https://www.pna.gov.ph/articles/1189341 | DFA stands by PH account on Pag-asa; sends note verbale to China | Philippine News Agency | 2022-11-24 | en | a note verbale was sent to China on Nov. 23",
+  "reasoning": "National news agency. The summary's 'the Philippines sent a note verbale' is not in the cited Philstar article (it says only that the DFA awaited reports); this page supports it and repeats the cutting of the towing line.",
+  "evidence": "https://www.pna.gov.ph/articles/1189341 : see excerpt",
+  "chubb": "",
+  "confidence": "high"
+ },
+ {
+  "kind": "event",
+  "id": "ev-df5f769358",
+  "field": "source",
+  "current": "https://www.benarnews.org/english/news/malaysian/my-ch-planes-06012021135102.html",
+  "proposed": "https://www.aljazeera.com/news/2021/6/2/malaysia-summons-chinese-ambassador-after-aircraft-intrusion | Malaysia protests, summons envoy after China aircraft intrusion | Al Jazeera | 2021-06-02 | en | the military detected 16 Chinese aircraft in its airspace off the Borneo coast",
+  "reasoning": "International news outlet; second report of the 31 May 2021 flight, adding Malaysia's protest and summoning of the ambassador. Event rested on one source.",
+  "evidence": "https://www.aljazeera.com/news/2021/6/2/malaysia-summons-chinese-ambassador-after-aircraft-intrusion : see excerpt",
+  "chubb": "",
+  "confidence": "high"
+ },
+ {
+  "kind": "event",
+  "id": "ev-1373ca0027",
+  "field": "source",
+  "current": "https://amti.csis.org/nervous-energy-china-targets-new-indonesian-malaysian-drilling/",
+  "proposed": "https://www.thejakartapost.com/world/2021/12/01/china-protested-indonesian-drilling-military-exercises | China protested Indonesian drilling, military exercises | The Jakarta Post (Reuters) | 2021-12-01 | en | China told Indonesia to stop drilling for oil and natural gas",
+  "reasoning": "Reuters report carried by a newspaper of record. The coercive type rests on the demand to stop drilling that accompanied the patrol, which the cited AMTI page does not report; this page does, and confirms the coast guard at the rig.",
+  "evidence": "https://www.thejakartapost.com/world/2021/12/01/china-protested-indonesian-drilling-military-exercises : see excerpt",
+  "chubb": "",
+  "confidence": "high"
+ },
+ {
+  "kind": "event",
+  "id": "ev-b6b2580afc",
+  "field": "source",
+  "current": "https://amti.csis.org/nervous-energy-china-targets-new-indonesian-malaysian-drilling/",
+  "proposed": "https://www.rfa.org/english/news/china/indonesia-navy-09152021165543.html | Indonesia Sends Navy Ship to Tail Chinese Survey Ship, Data Show | Radio Free Asia | 2021-09-15 | en | The Haiyang Dizhi has been operating there since late August",
+  "reasoning": "Contemporaneous news report of the survey near the Tuna block and of KRI Bontang tailing the ship. Event rested on one source.",
+  "evidence": "https://www.rfa.org/english/news/china/indonesia-navy-09152021165543.html : see excerpt",
+  "chubb": "",
+  "confidence": "medium"
+ },
+ {
+  "kind": "event",
+  "id": "ev-b6b2580afc",
+  "field": "source",
+  "current": "https://amti.csis.org/nervous-energy-china-targets-new-indonesian-malaysian-drilling/",
+  "proposed": "https://rfa.org/english/news/china/indonesia-southchinasea-10192021150801.html | Indonesia takes cautious stance as China survey ship lingers | Radio Free Asia | 2021-10-19 | en | the Haiyang Dizhi 10 has been operating in the North Natuna Sea",
+  "reasoning": "Adds the late-September break and the return on 5 October, and Jakarta's official stance. Event rested on one source.",
+  "evidence": "https://rfa.org/english/news/china/indonesia-southchinasea-10192021150801.html : see excerpt",
+  "chubb": "",
+  "confidence": "medium"
+ },
+ {
+  "kind": "event",
+  "id": "ev-b6b2580afc",
+  "field": "place",
+  "current": "Indonesian continental shelf near the Tuna block |  |  | feature | 10",
+  "proposed": "Indonesian continental shelf near the Tuna block |  |  | subregion | 10",
+  "reasoning": "A survey over an expanse of shelf with no coordinates is not located to a feature; the sibling event at the same Tuna block is coded 'subregion'. Rule J: don't invent coordinates; many acts take place over an expanse of sea.",
+  "evidence": "'survey path covered the overlap between Indonesia's continental shelf and the nine-dash line' (https://amti.csis.org/nervous-energy-china-targets-new-indonesian-malaysian-drilling/)",
+  "chubb": "none comparable",
+  "confidence": "low"
+ },
+ {
+  "kind": "move",
+  "id": "CN202104",
+  "field": "intensification_criterion",
+  "current": "novelty",
+  "proposed": "scope",
+  "reasoning": "Novelty is 'a new method ... unseen in previous time periods'. Coast guard pressure on a rival's drilling with a survey alongside was China's method in 2020 off Malaysia (CN202002, ongoing 2021); in 2021 it was 'applied over a broader geographic area', Indonesia's Tuna block. Like case CN202201 (same method extended to SC 75) is coded scope.",
+  "evidence": "'CCG 5202 arriving on July 3 to patrol near the rig' (https://amti.csis.org/nervous-energy-china-targets-new-indonesian-malaysian-drilling/); reference moves CN202002, CN202201",
+  "chubb": "Chubb's CN201104 and CN201106 (interference with rivals' surveys, coercive, energy) carry no criterion; none directly comparable on criterion",
+  "confidence": "medium"
+ },
+ {
+  "kind": "move",
+  "id": "CN202102",
+  "field": "dyads",
+  "current": "CP",
+  "proposed": "CP CV",
+  "reasoning": "Dyads take every state whose claim the act impinges on; Chubb's rule for acts at Spratly features is P and V. Whitsun Reef (Sinh Ton Dong / Ba Dau) in Union Banks is claimed by Vietnam, which protested the vessels on 25 March 2021 as a violation of its sovereignty.",
+  "evidence": "https://en.vietnamplus.vn/vietnam-demands-china-end-violation-of-vietnams-sovereignty-in-east-sea/198097.amp : see the source finding on ev-1276f0fc14",
+  "chubb": "Appendix rule: acts in the Spratly outposts implicate P and V; e.g. PH201406 codes sub-regions 5, 6, 8 for Union Banks reporting",
+  "confidence": "medium"
+ },
+ {
+  "kind": "event",
+  "id": "ev-1276f0fc14",
+  "field": "source",
+  "current": "https://www.gmanetwork.com/news/news/nation/780706/china-denies-presence-of-chinese-militia-vessels-in-west-philippine-sea/story ; https://philstar.com/headlines/2021/04/09/2089982/chinese-missile-boats-drive-away-filipino-tv-crew-west-philippine-sea",
+  "proposed": "https://en.vietnamplus.vn/vietnam-demands-china-end-violation-of-vietnams-sovereignty-in-east-sea/198097.amp | Vietnam demands China end violation of Vietnam's sovereignty in East Sea | VietnamPlus (Vietnam News Agency) | 2021-03-25 | en | The operation of Chinese ships within the territorial waters of Sinh Ton Dong island",
+  "reasoning": "National news agency reporting the Foreign Ministry spokesperson's statement; supports adding V to the move's dyads (the vessels' presence impinged on Vietnam's claim too).",
+  "evidence": "https://en.vietnamplus.vn/vietnam-demands-china-end-violation-of-vietnams-sovereignty-in-east-sea/198097.amp : see excerpt",
+  "chubb": "",
+  "confidence": "medium"
+ },
+ {
+  "kind": "move",
+  "id": "CN202101",
+  "field": "ongoing_through",
+  "current": "2021",
+  "proposed": "2026",
+  "reasoning": "Rule K: don't leave ongoing_through at the move's year for a law plainly still in force; such acts 'remain in place until abolished or abandoned'. The Coast Guard Law has been in force since 1 February 2021 and has not been repealed.",
+  "evidence": "'Takes effect February 1, 2021' (https://www.rfa.org/english/news/china/coastguard-law-01222021190658.html)",
+  "chubb": "CN201209 (Hainan board-and-search regulations, 2012, declarative, CA) runs through 2016; CN201206 through 2015",
+  "confidence": "medium"
+ },
+ {
+  "kind": "move",
+  "id": "CN202105",
+  "field": "ongoing_through",
+  "current": "2021",
+  "proposed": "2026",
+  "reasoning": "Rule K: a regulation plainly still in force is not left at its own year. The reporting requirement under the revised Maritime Traffic Safety Law took effect on 1 September 2021 and stands.",
+  "evidence": "'will take effective from September 1' (https://globaltimes.cn/page/202108/1232752.shtml)",
+  "chubb": "CN201209 (2012 regulations) runs through 2016",
+  "confidence": "medium"
+ }
+]

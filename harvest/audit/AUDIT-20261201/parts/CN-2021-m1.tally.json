@@ -1,0 +1,38 @@
+{
+ "records_reviewed": 16,
+ "moves": 7,
+ "events": 9,
+ "findings_by_field": {
+  "type": 1,
+  "subregions": 1,
+  "dyads": 1,
+  "ongoing_through": 1,
+  "domains": 1,
+  "place": 1,
+  "source": 4
+ },
+ "sources_unreachable": [],
+ "judged_from_excerpt": [],
+ "single_source_searched": [
+  "ev-7159daf332",
+  "ev-8015e97f95",
+  "ev-c966892c8f",
+  "ev-d9c1d4c518"
+ ],
+ "sources_proposed": {
+  "ev-7159daf332": [
+   "https://www.rfa.org/english/news/china/malaysia-southchinasea-10182021170545.html"
+  ],
+  "ev-c966892c8f": [
+   "https://www.rfa.org/english/news/china/southchinasea-malaysia-survey-04172020190602.html",
+   "https://abs-cbn.com/overseas/05/16/20/chinese-ship-leaves-malaysian-waters-after-month-long-south-china-sea-standoff"
+  ],
+  "ev-d9c1d4c518": [
+   "https://www.iseas.edu.sg/wp-content/uploads/2019/09/ISEAS_Perspective_2019_69.pdf"
+  ]
+ },
+ "left_single_source": [
+  "ev-8015e97f95"
+ ],
+ "notes": "All nine first sources opened. ev-8015e97f95 left single-source: the DFA statement of 10 April 2021 (dfa.gov.ph, 'Statement on Reports of Chinese Vessels Chasing ABS-CBN Crew in the West Philippine Sea') opened but only says the reports are being investigated and no verbatim passage could be taken; the Taipei Times and HKFP copies of the wire story opened as stored copies showing no title or date, so neither could be proposed under the title-from-the-page rule. The Malaysian MFA protest page (kln.gov.my, found by search for ev-7159daf332) returned only the portal shell, no statement text. Readings taken: CN202003 ongoing_through proposed as 2025, the last year present in data/moves.csv; its sub-regions follow Chubb's practice for CN201206/CN198302 (2-10), with the narrower 2, 4-8 named as an alternative. CN202106 left demonstrative: AMTI reports three passes within 6 nm of the West Capella 'in retaliation' but no harassment of the rig or its supply vessels, unlike 2020 (CN202002, 'continued to harass the rig and its supply vessels'), so the two types are consistent. Observations, no finding: (1) CN202002 has ongoing_through 2021 while CN202106 is a separate 2021 move of like practice (survey ship sent against the West Capella); the two are compatible only if 2021 counts as a scope increase (Sabah's Block K, Bruneian and Philippine EEZs) over a continuing practice; the maintainer may want an ongoing_through note saying which 2021 act carries CN202002 forward. (2) ev-7159daf332 has no sub-region while its move has 7, 10; without coordinates none can be looked up. AMTI places the West Capella in 2021 at Siakap North-Petai, Block K, off Sabah (not Sarawak). (3) ev-d9c1d4c518: the AMTI page shows 'Updated December 13, 2019' with the Luconia section dated July 16, 2019; the recorded excerpt is on the page ('From May 10 to May 27, AIS broadcasts by the Haijing 35111 show that it was heavily patrolling the area around Luconia Breakers'), the review note 'not found verbatim' looks like a spacing artefact. Luconia Breakers lies near 5.0N 112.6E; the recorded 5.9N is the gazetteer point for the Luconia Shoals, same sub-region. (4) CN202107's description gives only the 16 November act; the 8 April chase (ev-8015e97f95) is the earlier event of the move. Philstar's 18 November report recalls a September 2019 blocking of resupply boats, consistent with CN201803 running through 2019 and nothing in 2020, so novelty holds (water cannon; practice new again). (5) Outside the chunk: CN202101 (Coast Guard Law) and CN202105 (MSA reporting rule) are laws still in force with ongoing_through 2021 (rules §K). ev-9f5b352480: the Philstar page gives the protest only as Locsin's tweet 'on Wednesday' (22 April), as the record has it."
+}
