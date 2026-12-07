@@ -172,419 +172,479 @@
   "mode": "m",
   "records": 8,
   "year": 2021,
-  "bytes": 28443
+  "bytes": 28443,
+  "reviewer_model": "claude-fable-5-2"
  },
  {
   "chunk": "VN-2021-r1",
   "mode": "r",
   "records": 30,
   "year": 2021,
-  "bytes": 77930
+  "bytes": 77930,
+  "reviewer_model": "claude-opus-5-5"
  },
  {
   "chunk": "BN-2020-r1",
   "mode": "r",
   "records": 6,
   "year": 2020,
-  "bytes": 19137
+  "bytes": 19137,
+  "reviewer_model": "claude-opus-5-5"
  },
  {
   "chunk": "MY-2020-r1",
   "mode": "r",
   "records": 30,
   "year": 2020,
-  "bytes": 89206
+  "bytes": 89206,
+  "reviewer_model": "claude-opus-5-5"
  },
  {
   "chunk": "PH-2020-r1",
   "mode": "r",
   "records": 30,
   "year": 2020,
-  "bytes": 76482
+  "bytes": 76482,
+  "reviewer_model": "claude-opus-5-5"
  },
  {
   "chunk": "TW-2020-r1",
   "mode": "r",
   "records": 30,
   "year": 2020,
-  "bytes": 77782
+  "bytes": 77782,
+  "reviewer_model": "claude-opus-5-5"
  },
  {
   "chunk": "CN-2019-m1",
   "mode": "m",
   "records": 15,
   "year": 2019,
-  "bytes": 50332
+  "bytes": 50332,
+  "reviewer_model": "claude-fable-5-2"
  },
  {
   "chunk": "CN-2019-r1",
   "mode": "r",
   "records": 30,
   "year": 2019,
-  "bytes": 93101
+  "bytes": 93101,
+  "reviewer_model": "claude-opus-5-5"
  },
  {
   "chunk": "ID-2019-m1",
   "mode": "m",
   "records": 13,
   "year": 2019,
-  "bytes": 42555
+  "bytes": 42555,
+  "reviewer_model": "claude-fable-5-2"
  },
  {
   "chunk": "MY-2019-m1",
   "mode": "m",
   "records": 16,
   "year": 2019,
-  "bytes": 45979
+  "bytes": 45979,
+  "reviewer_model": "claude-fable-5-2"
  },
  {
   "chunk": "PH-2019-m1",
   "mode": "m",
   "records": 15,
   "year": 2019,
-  "bytes": 44556
+  "bytes": 44556,
+  "reviewer_model": "claude-fable-5-2"
  },
  {
   "chunk": "VN-2019-m1",
   "mode": "m",
   "records": 16,
   "year": 2019,
-  "bytes": 43248
+  "bytes": 43248,
+  "reviewer_model": "claude-fable-5-2"
  },
  {
   "chunk": "VN-2019-m2",
   "mode": "m",
   "records": 15,
   "year": 2019,
-  "bytes": 44220
+  "bytes": 44220,
+  "reviewer_model": "claude-fable-5-2"
  },
  {
   "chunk": "VN-2019-r1",
   "mode": "r",
   "records": 30,
   "year": 2019,
-  "bytes": 78141
+  "bytes": 78141,
+  "reviewer_model": "claude-opus-5-5"
  },
  {
   "chunk": "CN-2018-m1",
   "mode": "m",
   "records": 15,
   "year": 2018,
-  "bytes": 51997
+  "bytes": 51997,
+  "reviewer_model": "claude-fable-5-2"
  },
  {
   "chunk": "PH-2018-m1",
   "mode": "m",
   "records": 13,
   "year": 2018,
-  "bytes": 39639
+  "bytes": 39639,
+  "reviewer_model": "claude-fable-5-2"
  },
  {
   "chunk": "PH-2018-r1",
   "mode": "r",
   "records": 20,
   "year": 2018,
-  "bytes": 61146
+  "bytes": 61146,
+  "reviewer_model": "claude-opus-5-5"
  },
  {
   "chunk": "CN-2017-m1",
   "mode": "m",
   "records": 15,
   "year": 2017,
-  "bytes": 55221
+  "bytes": 55221,
+  "reviewer_model": "claude-fable-5-2"
  },
  {
   "chunk": "VN-2017-r1",
   "mode": "r",
   "records": 30,
   "year": 2017,
-  "bytes": 70464
+  "bytes": 70464,
+  "reviewer_model": "claude-opus-5-5"
  },
  {
   "chunk": "CN-2016-m1",
   "mode": "m",
   "records": 15,
   "year": 2016,
-  "bytes": 42694
+  "bytes": 42694,
+  "reviewer_model": "claude-fable-5-2"
  },
  {
   "chunk": "CN-2016-m2",
   "mode": "m",
   "records": 2,
   "year": 2016,
-  "bytes": 19143
+  "bytes": 19143,
+  "reviewer_model": "claude-fable-5-2"
  },
  {
   "chunk": "CN-2016-r1",
   "mode": "r",
   "records": 4,
   "year": 2016,
-  "bytes": 20926
+  "bytes": 20926,
+  "reviewer_model": "claude-opus-5-5"
  },
  {
   "chunk": "ID-2016-m1",
   "mode": "m",
   "records": 16,
   "year": 2016,
-  "bytes": 48168
+  "bytes": 48168,
+  "reviewer_model": "claude-fable-5-2"
  },
  {
   "chunk": "ID-2016-r1",
   "mode": "r",
   "records": 30,
   "year": 2016,
-  "bytes": 81092
+  "bytes": 81092,
+  "reviewer_model": "claude-opus-5-5"
  },
  {
   "chunk": "PH-2016-m1",
   "mode": "m",
   "records": 6,
   "year": 2016,
-  "bytes": 18268
+  "bytes": 18268,
+  "reviewer_model": "claude-fable-5-2"
  },
  {
   "chunk": "TW-2016-m1",
   "mode": "m",
   "records": 12,
   "year": 2016,
-  "bytes": 34574
+  "bytes": 34574,
+  "reviewer_model": "claude-fable-5-2"
  },
  {
   "chunk": "TW-2016-m2",
   "mode": "m",
   "records": 16,
   "year": 2016,
-  "bytes": 45953
+  "bytes": 45953,
+  "reviewer_model": "claude-fable-5-2"
  },
  {
   "chunk": "TW-2016-r1",
   "mode": "r",
   "records": 30,
   "year": 2016,
-  "bytes": 77486
+  "bytes": 77486,
+  "reviewer_model": "claude-opus-5-5"
  },
  {
   "chunk": "VN-2016-m1",
   "mode": "m",
   "records": 2,
   "year": 2016,
-  "bytes": 13166
+  "bytes": 13166,
+  "reviewer_model": "claude-fable-5-2"
  },
  {
   "chunk": "VN-2016-r1",
   "mode": "r",
   "records": 5,
   "year": 2016,
-  "bytes": 16072
+  "bytes": 16072,
+  "reviewer_model": "claude-opus-5-5"
  },
  {
   "chunk": "ID-2015-m1",
   "mode": "m",
   "records": 16,
   "year": 2015,
-  "bytes": 48977
+  "bytes": 48977,
+  "reviewer_model": "claude-fable-5-2"
  },
  {
   "chunk": "ID-2014-m1",
   "mode": "m",
   "records": 14,
   "year": 2014,
-  "bytes": 48033
+  "bytes": 48033,
+  "reviewer_model": "claude-fable-5-2"
  },
  {
   "chunk": "MY-2014-r1",
   "mode": "r",
   "records": 30,
   "year": 2014,
-  "bytes": 80326
+  "bytes": 80326,
+  "reviewer_model": "claude-opus-5-5"
  },
  {
   "chunk": "MY-2013-m1",
   "mode": "m",
   "records": 15,
   "year": 2013,
-  "bytes": 42186
+  "bytes": 42186,
+  "reviewer_model": "claude-fable-5-2"
  },
  {
   "chunk": "TW-2013-m1",
   "mode": "m",
   "records": 15,
   "year": 2013,
-  "bytes": 41988
+  "bytes": 41988,
+  "reviewer_model": "claude-fable-5-2"
  },
  {
   "chunk": "ID-2011-r1",
   "mode": "r",
   "records": 30,
   "year": 2011,
-  "bytes": 84494
+  "bytes": 84494,
+  "reviewer_model": "claude-opus-5-5"
  },
  {
   "chunk": "TW-2011-m1",
   "mode": "m",
   "records": 12,
   "year": 2011,
-  "bytes": 35784
+  "bytes": 35784,
+  "reviewer_model": "claude-fable-5-2"
  },
  {
   "chunk": "TW-2011-r1",
   "mode": "r",
   "records": 30,
   "year": 2011,
-  "bytes": 85605
+  "bytes": 85605,
+  "reviewer_model": "claude-opus-5-5"
  },
  {
   "chunk": "ID-2009-m1",
   "mode": "m",
   "records": 16,
   "year": 2009,
-  "bytes": 45620
+  "bytes": 45620,
+  "reviewer_model": "claude-fable-5-2"
  },
  {
   "chunk": "MY-2008-m1",
   "mode": "m",
   "records": 15,
   "year": 2008,
-  "bytes": 46539
+  "bytes": 46539,
+  "reviewer_model": "claude-fable-5-2"
  },
  {
   "chunk": "TW-2005-m1",
   "mode": "m",
   "records": 14,
   "year": 2005,
-  "bytes": 38983
+  "bytes": 38983,
+  "reviewer_model": "claude-fable-5-2"
  },
  {
   "chunk": "ID-2004-m1",
   "mode": "m",
   "records": 14,
   "year": 2004,
-  "bytes": 42807
+  "bytes": 42807,
+  "reviewer_model": "claude-fable-5-2"
  },
  {
   "chunk": "TW-2003-m1",
   "mode": "m",
   "records": 16,
   "year": 2003,
-  "bytes": 50391
+  "bytes": 50391,
+  "reviewer_model": "claude-fable-5-2"
  },
  {
   "chunk": "MY-1999-m1",
   "mode": "m",
   "records": 16,
   "year": 1999,
-  "bytes": 46904
+  "bytes": 46904,
+  "reviewer_model": "claude-fable-5-2"
  },
  {
   "chunk": "MY-1998-r1",
   "mode": "r",
   "records": 25,
   "year": 1998,
-  "bytes": 80500
+  "bytes": 80500,
+  "reviewer_model": "claude-opus-5-5"
  },
  {
   "chunk": "ID-1997-r1",
   "mode": "r",
   "records": 21,
   "year": 1997,
-  "bytes": 74766
+  "bytes": 74766,
+  "reviewer_model": "claude-opus-5-5"
  },
  {
   "chunk": "ID-1995-m1",
   "mode": "m",
   "records": 16,
   "year": 1995,
-  "bytes": 45404
+  "bytes": 45404,
+  "reviewer_model": "claude-fable-5-2"
  },
  {
   "chunk": "TW-1995-m1",
   "mode": "m",
   "records": 16,
   "year": 1995,
-  "bytes": 54728
+  "bytes": 54728,
+  "reviewer_model": "claude-fable-5-2"
  },
  {
   "chunk": "ID-1993-m1",
   "mode": "m",
   "records": 15,
   "year": 1993,
-  "bytes": 47488
+  "bytes": 47488,
+  "reviewer_model": "claude-fable-5-2"
  },
  {
   "chunk": "TW-1993-r1",
   "mode": "r",
   "records": 15,
   "year": 1993,
-  "bytes": 49868
+  "bytes": 49868,
+  "reviewer_model": "claude-opus-5-5"
  },
  {
   "chunk": "MY-1992-m1",
   "mode": "m",
   "records": 16,
   "year": 1992,
-  "bytes": 52224
+  "bytes": 52224,
+  "reviewer_model": "claude-fable-5-2"
  },
  {
   "chunk": "TW-1992-m1",
   "mode": "m",
   "records": 15,
   "year": 1992,
-  "bytes": 45803
+  "bytes": 45803,
+  "reviewer_model": "claude-fable-5-2"
  },
  {
   "chunk": "TW-1989-m1",
   "mode": "m",
   "records": 15,
   "year": 1989,
-  "bytes": 43782
+  "bytes": 43782,
+  "reviewer_model": "claude-fable-5-2"
  },
  {
   "chunk": "MY-1986-m1",
   "mode": "m",
   "records": 14,
   "year": 1986,
-  "bytes": 44089
+  "bytes": 44089,
+  "reviewer_model": "claude-fable-5-2"
  },
  {
   "chunk": "MY-1980-m1",
   "mode": "m",
   "records": 15,
   "year": 1980,
-  "bytes": 48462
+  "bytes": 48462,
+  "reviewer_model": "claude-fable-5-2"
  },
  {
   "chunk": "TW-1980-m1",
   "mode": "m",
   "records": 14,
   "year": 1980,
-  "bytes": 35909
+  "bytes": 35909,
+  "reviewer_model": "claude-fable-5-2"
  },
  {
   "chunk": "ID-1979-m1",
   "mode": "m",
   "records": 15,
   "year": 1979,
-  "bytes": 44695
+  "bytes": 44695,
+  "reviewer_model": "claude-fable-5-2"
  },
  {
   "chunk": "MY-1977-m1",
   "mode": "m",
   "records": 4,
   "year": 1977,
-  "bytes": 18641
+  "bytes": 18641,
+  "reviewer_model": "claude-fable-5-2"
  },
  {
   "chunk": "ID-1973-m1",
   "mode": "m",
   "records": 4,
   "year": 1973,
-  "bytes": 15660
+  "bytes": 15660,
+  "reviewer_model": "claude-fable-5-2"
  },
  {
   "chunk": "TW-1973-m1",
   "mode": "m",
   "records": 9,
   "year": 1973,
-  "bytes": 28571
+  "bytes": 28571,
+  "reviewer_model": "claude-fable-5-2"
  }
 ]
