@@ -1,0 +1,90 @@
+[
+ {
+  "kind": "move",
+  "id": "CN201601",
+  "field": "subregions",
+  "current": "8",
+  "proposed": "5, 6, 8",
+  "reasoning": "Rule J: tick each sub-region the move's acts fall in. The move's accepted event ev-11cedb20da is the 13 July landings at Mischief Reef and Subi Reef: Mischief (9.91667, 115.53333) tests inside polygon 6 and Subi (gazetteer 10.91330, 114.06200) inside polygon 5 of mavd_subregions.geojson; Fiery Cross tests in 8.",
+  "evidence": "'The two islands they visited are called Mischief Reef and Subi Reef.' https://www.gmanetwork.com/news/topstories/nation/573578/china-makes-civilian-air-landings-at-mischief-reef-subi-reef/story",
+  "chubb": "CN201403 and CN201504 (Spratly island building, airstrips) carry 5, 6, 8 and 5, 6.",
+  "confidence": "high"
+ },
+ {
+  "kind": "move",
+  "id": "CN201601",
+  "field": "description",
+  "current": "The Chinese government flew a civil aircraft to the newly completed airport on Fiery Cross Reef on 2 January 2016 for a test flight, followed by two further civilian test flights on 6 January; the Foreign Ministry said the flights fell completely within China's sovereignty and rejected Vietnamese and Philippine protests.",
+  "proposed": "China brought its three new Spratly runways into use in 2016: civil test flights to Fiery Cross Reef on 2 and 6 January, which the Foreign Ministry said fell completely within China's sovereignty, rejecting Vietnamese and Philippine protests; a military aircraft landing there on 17 April to evacuate three sick workers, the first publicly confirmed military landing; and civilian aircraft landing at the new airports on Mischief Reef and Subi Reef on 13 July, the day after the arbitral award.",
+  "reasoning": "Checklist 11: the description is written from the sources and names the intensification. It covers only the January flights, while the move also holds the 17 April military landing and the 13 July Mischief and Subi landings, which carry its sub-regions 5 and 6.",
+  "evidence": "'An air force plane landed on Fiery Cross reef' https://www.hurriyetdailynews.com/china-lands-first-military-plane-on-disputed-reef-state-media--97959 ; 'Chinese civilian aircraft landed at two new airports' https://www.gmanetwork.com/news/topstories/nation/573578/china-makes-civilian-air-landings-at-mischief-reef-subi-reef/story",
+  "chubb": "none comparable",
+  "confidence": "medium"
+ },
+ {
+  "kind": "move",
+  "id": "CN201604",
+  "field": "description",
+  "current": "On 19 March 2016 a China Coast Guard vessel rammed the detained Chinese trawler Kway Fey 10078 while an Indonesian fisheries patrol ship was towing it off the Natuna Islands, freeing the boat; after Indonesia summoned a Chinese diplomat on 21 March, the Foreign Ministry said the incident took place in traditional Chinese fishing grounds and demanded the release of the eight detained crew.",
+  "proposed": "On 19 March 2016 a China Coast Guard vessel rammed the detained Chinese trawler Kway Fey 10078 while an Indonesian fisheries patrol ship was towing it off the Natuna Islands, freeing the boat; the Foreign Ministry said the incident took place in traditional Chinese fishing grounds and demanded the release of the eight detained crew. After the Indonesian navy detained further Chinese trawlers there on 27 May and 17 June, China lodged representations, sent coast guard vessels to the scene on 17 June, and on 19 June declared that the two countries have overlapping claims to maritime rights and interests in those waters.",
+  "reasoning": "Checklist 11: the description is written from the sources. It stops at March, while the move's events run to 19 June and include a second coast guard deployment and the first statement of overlapping claims with Indonesia.",
+  "evidence": "'immediately deployed coast guard vessels operating nearby' https://www.mfa.gov.cn/eng/xw/fyrbt/fyrbt/202405/t20240530_11349463.html ; 'has lodged solemn representations with the Indonesian side' https://www.fmprc.gov.cn/nanhai/eng/fyrbt_1/201605/t20160530_8525430.htm",
+  "chubb": "none comparable",
+  "confidence": "medium"
+ },
+ {
+  "kind": "event",
+  "id": "ev-5ba80d68d3",
+  "field": "place",
+  "current": "Quirino (Jackson) Atoll, Spratlys |  |  | subregion | 6",
+  "proposed": "Quirino (Jackson) Atoll, Spratlys | 10.48333 | 115.75000 | feature | 6",
+  "reasoning": "Rule J: placement is a lookup, coordinates over a feature name. The act is at one named feature, Jackson Atoll, which the project gazetteer holds (jackson-atoll, 10.48333, 115.75000); the point tests inside polygon 6, so the sub-region stands and the precision is feature, not subregion.",
+  "evidence": "'at least four Chinese coast guard ships in the Jackson lagoons' https://www.philstar.com/headlines/2016/03/02/1558682/china-takes-philippine-atoll ; data/reference/gazetteer.csv jackson-atoll",
+  "chubb": "none comparable",
+  "confidence": "high"
+ },
+ {
+  "kind": "event",
+  "id": "ev-66585c9b2f",
+  "field": "source",
+  "current": "https://www.hurriyetdailynews.com/china-lands-first-military-plane-on-disputed-reef-state-media--97959",
+  "proposed": "https://globalnation.inquirer.net/?p=138720 | Chinese military plane lands on disputed reef | Philippine Daily Inquirer |  | en | call to land at Fiery Cross Reef to evacuate three seriously ill workers",
+  "reasoning": "Newspaper of record (wire reports, citing the PLA Daily); a second account of the 17 April landing that gives the number of workers the summary states, which the cited AFP copy does not. The page shows no date, so pub_date is empty. [Coordinator check 2026-12-08: page re-read; excerpt confirmed verbatim as one contiguous phrase; headline and date as shown on the page.]",
+  "evidence": "https://globalnation.inquirer.net/?p=138720 (see excerpt)",
+  "chubb": "",
+  "confidence": "medium"
+ },
+ {
+  "kind": "event",
+  "id": "ev-c9aac89a9d",
+  "field": "source",
+  "current": "https://www.fmprc.gov.cn/nanhai/eng/fyrbt_1/201603/t20160330_8525222.htm",
+  "proposed": "https://news.usni.org/2016/03/30/china-defends-deployment-of-anti-ship-missiles-to-south-china-sea-island | China Defends Deployment of Anti-Ship Missiles to South China Sea Island | USNI News (U.S. Naval Institute) | 2016-03-30 | en | Beijing is defending the deployment of anti-ship cruise missiles to Woody Island",
+  "reasoning": "Established institute's news service. The cited Foreign Ministry transcript speaks only of anti-ship missiles in the Xisha Islands; this page ties the 30 March statement to Woody Island and names the YJ-62, both of which the summary states.",
+  "evidence": "https://news.usni.org/2016/03/30/china-defends-deployment-of-anti-ship-missiles-to-south-china-sea-island (see excerpt)",
+  "chubb": "",
+  "confidence": "medium"
+ },
+ {
+  "kind": "event",
+  "id": "ev-5b8b6b6bd4",
+  "field": "source",
+  "current": "https://www.fmprc.gov.cn/nanhai/eng/fyrbt_1/201605/t20160530_8525430.htm",
+  "proposed": "https://newsinfo.inquirer.net/788227/china-angry-after-indonesia-detains-fishing-boat | China angry after Indonesia detains fishing boat | Philippine Daily Inquirer (Agence France-Presse) | 2016-05-30 | en | We have made stern representations with Indonesia concerning this matter.",
+  "reasoning": "International news agency in a newspaper of record; independent report of the 30 May protest over the Natuna detention.",
+  "evidence": "https://newsinfo.inquirer.net/788227/china-angry-after-indonesia-detains-fishing-boat (see excerpt)",
+  "chubb": "",
+  "confidence": "high"
+ },
+ {
+  "kind": "event",
+  "id": "ev-5b8b6b6bd4",
+  "field": "source",
+  "current": "https://www.fmprc.gov.cn/nanhai/eng/fyrbt_1/201605/t20160530_8525430.htm",
+  "proposed": "https://www.thejakartapost.com/news/2016/05/30/fresh-natuna-incident-roils-ri-china-relations.html | Fresh Natuna incident roils RI-China relations | The Jakarta Post | 2016-05-30 | en | the Indonesian Navy again arresting a Chinese fishing vessel, the Gui Bei Yu 27088",
+  "reasoning": "Newspaper of record; names the detained boat and the arresting navy, which the summary states and the cited Foreign Ministry transcript does not. [Coordinator check 2026-12-08: page re-read; excerpt confirmed verbatim as one contiguous phrase; headline and date as shown on the page.]",
+  "evidence": "https://www.thejakartapost.com/news/2016/05/30/fresh-natuna-incident-roils-ri-china-relations.html (see excerpt)",
+  "chubb": "",
+  "confidence": "medium"
+ }
+]

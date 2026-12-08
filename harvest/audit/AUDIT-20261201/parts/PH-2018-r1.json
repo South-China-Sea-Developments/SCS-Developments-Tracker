@@ -1,0 +1,9 @@
+[
+ {"kind": "event", "id": "ev-b9635295d7", "field": "place",
+  "current": "Thitu Island, near Subi Reef | 10.91330 | 114.06200 | feature | 5",
+  "proposed": "Thitu Island, near Subi Reef | 11.05222 | 114.28333 | feature | 5",
+  "reasoning": "Placement is a lookup: coordinates of the feature where the act happened. The CAAP flight went to Pag-asa (Thitu); the stored point is Subi Reef's, where the warning came from. Thitu's point (as used for the other Thitu rows of this chunk) stays in sub-region 5 by the polygon test, so only the coordinates change.",
+  "evidence": "\"flew to a Philippine-occupied island for an engineering survey\" (https://philstar.com/headlines/2016/01/18/1543918/philippine-plane-warned-chinese-navy-disputed-sea)",
+  "chubb": "none comparable",
+  "confidence": "medium"}
+]

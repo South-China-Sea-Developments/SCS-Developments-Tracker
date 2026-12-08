@@ -15,20 +15,20 @@ changes), and the rows are sent to the Re-review table at once (maintainer's ins
 
 - Work list: 1,737 records (323 project moves, 532 accepted events, 882 rejected or merged events) in 190
   claimant-year packets (`docs/audit-kit/make_packets.py`).
-- Reviewed so far: 1039 records; 358 findings: 278 on the coding and 80 proposed sources
-  ({'high': 81, 'low': 48, 'medium': 229}; by field {'source': 80, 'ongoing_through': 64, 'decision': 33, 'subregions': 31, 'dyads': 29, 'issues': 23, 'place': 19, 'description': 17, 'type': 15, 'domains': 15, 'date': 11, 'summary': 10, 'withdraw': 7, 'intensification_criterion': 3, 'move': 1}),
+- Reviewed so far: 1132 records; 387 findings: 292 on the coding and 95 proposed sources
+  ({'high': 89, 'low': 50, 'medium': 248}; by field {'source': 95, 'ongoing_through': 64, 'decision': 34, 'subregions': 33, 'dyads': 33, 'issues': 23, 'place': 22, 'description': 19, 'domains': 16, 'type': 15, 'date': 11, 'summary': 10, 'withdraw': 8, 'intensification_criterion': 3, 'move': 1}),
   every one accepted by `python -m pipeline.rereview rows`. Raw findings and tallies per job: `parts/`.
-- Rows in the Re-review table: 358 (batches 0–39), compared field by field with `batches.json`
+- Rows in the Re-review table: 387 (batches 0–42), compared field by field with `batches.json`
   after sending (`kit/verify_rows.py`).
 - Whole packets done under the first (full-size) brief: CN-2026, ID-2024, ID-2025, ID-2026, MY-2025, MY-2026,
   PH-2026, TW-2025, TW-2026, VN-2026, CN-2025, PH-2025. CN-2025 and PH-2025 were stopped after writing their
   findings and before their tallies: their unreachable sources are not recorded.
-- Jobs done under the lean brief: VN-2025-a, VN-2025-r1, CN-2024-m1, CN-2024-m2, CN-2024-r1, MY-2024-m1, MY-2024-r1, PH-2024-m1, PH-2024-m2, PH-2024-r1, TW-2024-m1, TW-2024-r1, VN-2024-m1, BN-2023-m1, CN-2023-m1, ID-2023-m1, ID-2023-r1, PH-2023-m1, PH-2023-r1, VN-2023-m1, VN-2023-r1, CN-2022-m1, CN-2022-r1, CN-2021-m1, MY-2021-m1, PH-2021-m1, VN-2021-r1, BN-2020-r1, MY-2020-r1, PH-2020-r1, TW-2020-r1, CN-2019-m1, CN-2019-r1, ID-2019-m1, MY-2019-m1, PH-2019-m1, VN-2019-m1, VN-2019-m2, VN-2019-r1, CN-2018-m1. The `-r` jobs done before
+- Jobs done under the lean brief: VN-2025-a, VN-2025-r1, CN-2024-m1, CN-2024-m2, CN-2024-r1, MY-2024-m1, MY-2024-r1, PH-2024-m1, PH-2024-m2, PH-2024-r1, TW-2024-m1, TW-2024-r1, VN-2024-m1, BN-2023-m1, CN-2023-m1, ID-2023-m1, ID-2023-r1, PH-2023-m1, PH-2023-r1, VN-2023-m1, VN-2023-r1, CN-2022-m1, CN-2022-r1, CN-2021-m1, MY-2021-m1, PH-2021-m1, VN-2021-r1, BN-2020-r1, MY-2020-r1, PH-2020-r1, TW-2020-r1, CN-2019-m1, CN-2019-r1, ID-2019-m1, MY-2019-m1, PH-2019-m1, VN-2019-m1, VN-2019-m2, VN-2019-r1, CN-2018-m1, PH-2018-m1, PH-2018-r1, CN-2017-m1, VN-2017-r1, CN-2016-m1. The `-r` jobs done before
   2026-12-02 12:40 (VN-2025-r1, CN-2024-r1, MY-2024-r1, PH-2024-r1) and the `-m` jobs before it did not have the
   same years' other project moves in their reference list (two reviewers looked them up in `data/moves.csv`);
   the planner now adds them.
-- Jobs left: 45 (698 records), in the order of `kit/chunks.json`;
-  next: PH-2018-m1, PH-2018-r1, CN-2017-m1, VN-2017-r1, CN-2016-m1, CN-2016-m2.
+- Jobs left: 40 (605 records), in the order of `kit/chunks.json`;
+  next: CN-2016-m2, CN-2016-r1, ID-2016-m1, ID-2016-r1, PH-2016-m1, TW-2016-m1.
 
 ## Sources (requirement added 2026-12-03, #197)
 - `main` is merged into this branch, so `pipeline/rereview.py` takes `source` findings. The brief
@@ -55,6 +55,9 @@ changes), and the rows are sent to the Re-review table at once (maintainer's ins
   ID201801 (Natuna Besar). Against the polygons, the North Natuna Sea west of about 108°E lies in no polygon;
   polygon 10 starts near 108.5°E (5-6°N) and polygon 9 above 6°N there. The six Tuna-block findings of
   ID-2023-m1 (10 → 9) rest on an assumed longitude east of 108.5°E and are doubtful.
+- Source excerpts (from 2026-12-08): WebFetch answers through a summary, so reviewers confirm each excerpt with
+  a second fetch asking whether it appears verbatim as one contiguous passage; the coordinator re-checks
+  those a reviewer flags. A human glance at the page when taking a source is still worthwhile.
 
 ## Systemic: continuation chains did not extend moves (found and fixed 2026-12-07)
 Half the reviewers' tallies noted it. A rejected event noted "continuation of ev-X" extended a move's

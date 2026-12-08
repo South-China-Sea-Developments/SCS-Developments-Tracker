@@ -1,0 +1,44 @@
+{
+ "records_reviewed": 13,
+ "moves": 4,
+ "events": 9,
+ "findings_by_field": {
+  "decision": 1,
+  "withdraw": 1,
+  "domains": 1,
+  "ongoing_through": 1,
+  "source": 5,
+  "place": 1
+ },
+ "reviewer_model": "claude-fable-5-2",
+ "sources_unreachable": [],
+ "judged_from_excerpt": [],
+ "single_source_searched": [
+  "ev-24c7bbf5e2",
+  "ev-ba0d3a1048",
+  "ev-4e36a01e40",
+  "ev-82537c51ee",
+  "ev-ed54657e51",
+  "ev-493737c321"
+ ],
+ "sources_proposed": {
+  "ev-24c7bbf5e2": [
+   "https://www.rfa.org/english/news/china/philippines-southchinasea-05222020090358.html",
+   "https://www.rfa.org/english/news/china/ships-02082019142041.html"
+  ],
+  "ev-4e36a01e40": [
+   "https://globalnation.inquirer.net/154483/philippines-fortify-spratly-islands-occupies"
+  ],
+  "ev-82537c51ee": [
+   "https://philstar.com/headlines/2017/05/11/1698964/philippines-sends-troops-supplies-disputed-island/amp"
+  ],
+  "ev-ed54657e51": [
+   "https://globalnation.inquirer.net/?p=161508"
+  ]
+ },
+ "left_single_source": [
+  "ev-ba0d3a1048",
+  "ev-493737c321"
+ ],
+ "notes": "All nine first sources opened with WebFetch; several were served as stored copies, and titles, dates and quotations reached me through the fetcher's summary, so each proposed excerpt should be checked against the page before a source row is written. ev-ba0d3a1048 left single: the only other report found (Philstar, 2018-05-26) relays AMTI and adds nothing. ev-493737c321 left single because I propose rejecting it; the Manila Shimbun and BusinessMirror pages used as evidence showed no date and are not proposed as sources. The domains finding on PH201702 applies only if the withdrawal is not taken; in that case its type would also be coercive (a threat to expel), which I put in the withdraw reasoning rather than as a competing type finding. PH201803 novelty kept, but it is a close call: the beaching ramp was announced in April 2017 as the first step of the Thitu programme and declared under way in November 2017 (ev-ed54657e51, in PH201701, which is open through 2018), so the December 2018 work can be read as a continuation of PH201701, as Chubb ran the Second Thomas repairs (PH201302) as one move; I read the first actual landfill by barge and excavators as a new method. AMTI (2018-05-25) dates the start of runway repair dredging at Thitu to imagery of 17 May 2018; no event records it, and it sits between PH201701 and PH201803. ev-a9e0b91394 is probably the same act as ev-34ccc4b385 (Lorenzana's announcement on the Friday of his visit, as its review note already suspects); both are in the same move, so nothing in the move's coding changes, and I filed only the place. PH201701's description names only the seven buildings though the move also carries the presidential order, the visit and the supply deliveries (wording, no finding). The Inquirer page of ev-82537c51ee shows no date; the AP report proposed dates the statement to Thursday 11 May 2017 and the arrival to the week before, consistent with the month coded. Sub-regions tested against the polygons: Thitu and Sandy Cay fall in 5, Reed Bank in 6. Dyads left as PC throughout, following PH201302; Vietnam and Taiwan also claim Thitu and Sandy Cay, a point for the maintainer if he wants PV added across the Philippine Spratly rows."
+}

@@ -1,0 +1,33 @@
+{
+ "records_reviewed": 15,
+ "moves": 5,
+ "events": 10,
+ "findings_by_field": {
+  "subregions": 1,
+  "description": 2,
+  "place": 1,
+  "source": 4
+ },
+ "sources_unreachable": [],
+ "judged_from_excerpt": [],
+ "single_source_searched": [
+  "ev-66585c9b2f",
+  "ev-c9aac89a9d",
+  "ev-5b8b6b6bd4"
+ ],
+ "sources_proposed": {
+  "ev-66585c9b2f": [
+   "https://globalnation.inquirer.net/?p=138720"
+  ],
+  "ev-c9aac89a9d": [
+   "https://news.usni.org/2016/03/30/china-defends-deployment-of-anti-ship-missiles-to-south-china-sea-island"
+  ],
+  "ev-5b8b6b6bd4": [
+   "https://newsinfo.inquirer.net/788227/china-angry-after-indonesia-detains-fishing-boat",
+   "https://www.thejakartapost.com/news/2016/05/30/fresh-natuna-incident-roils-ri-china-relations.html"
+  ]
+ },
+ "left_single_source": [],
+ "reviewer_model": "claude-fable-5-2",
+ "notes": "First source of all 10 events opened. Coordinates tested against mavd_subregions.geojson: Thitu 5, Fiery Cross 8, Mischief 6, Woody 2 agree with the records; Subi (gazetteer) 5; Jackson Atoll (gazetteer) 6. CN201604 (Natuna): its three events carry sub-region 10 with no coordinates; left to the maintainer's Natuna ruling, no finding. For information only, the position commonly reported for the Kway Fey incident (about 5.10N 109.12E, from memory, not read on a page in this job) tests inside polygon 10; unverified, not proposed. ev-11cedb20da names two features (Mischief, Subi) but carries Mischief's point and sub-region 6 only; Subi lies in 5, which is covered at move level by the subregions finding rather than by splitting the event. ev-11cedb20da date: Reuters/CCTV give 13 July, AMTI 12 July; kept 13. CN201603: the NPR page does not mention the 14 February imagery date or the 23 February fighters that the description states (they come from other reporting, not cited); no coding effect, no finding. ev-c9aac89a9d: the cited MFA transcript says only 'anti-ship missiles in the Xisha Islands'; YJ-62 and Woody Island rest on the USNI source proposed. CN201706: AMTI imagery puts the nearest navy/law-enforcement ship about 3.6 nm from Thitu and fishing vessels 1 to 5 nm; the '1 to 3 nm' and the blocking of the BFAR ship are Rep. Alejano's claims, which AMTI does not confirm; coercive kept on the reported blocking (medium), like CN201502. CN201602 carries issues 'fisheries' only where Chubb's like case CN201502 (fishers chased from Luconia) has administrative and fisheries; too slight for a finding. Inquirer page ?p=138720 and the SCMP page on the same landing show no publication date; the SCMP page was read but not proposed (adds nothing further). Types, dyads, criteria and ongoing_through of all five moves: agreed. Readings: USNI News treated as an established institute's outlet; description findings filed because the moves' later events (and for CN201601 its sub-regions) are absent from the text."
+}

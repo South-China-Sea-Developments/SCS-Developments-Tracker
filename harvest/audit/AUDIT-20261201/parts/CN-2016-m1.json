@@ -1,0 +1,123 @@
+[
+ {
+  "kind": "move",
+  "id": "CN201605",
+  "field": "dyads",
+  "current": "CA",
+  "proposed": "CP CV",
+  "reasoning": "Guide §I: an act in the Spratly outposts implicates P and V; A is for acts bearing on states at large (airspace rules, exercises in unspecified waters). A senior commander's visit to troops and construction on the Spratly outposts is feature-group-specific. The sister move CN201601 (Fiery Cross test flights) is coded CV CP.",
+  "evidence": "\"Gen. Fan Changlong led a group of military commanders to the Spratly island group\" https://www.washingtontimes.com/news/2016/apr/15/china-2nd-ranking-general-visits-disputed-islands/",
+  "chubb": "Appendix dyad rule (Spratly outposts: P and V); CN201403 and CN201504 (Spratly outposts) carry CP CV (plus CU for island-building).",
+  "confidence": "medium"
+ },
+ {
+  "kind": "move",
+  "id": "CN201605",
+  "field": "subregions",
+  "current": "8",
+  "proposed": "5, 6, 8",
+  "reasoning": "The sources give no location (the ministry named only the Spratly group), so sub-region 8 alone rests on an assumed position (Fiery Cross). The visit was to the PRC's Spratly outposts as a group; their gazetteer coordinates, tested against the polygons, fall in 5 (Subi, Gaven, Hughes, Johnson South), 6 (Mischief) and 8 (Fiery Cross, Cuarteron). Alternative reading: no sub-region at all, as the place is undisclosed.",
+  "evidence": "\"without giving a precise date or location for the visit\" https://www.hurriyetdailynews.com/china-lands-first-military-plane-on-disputed-reef-state-media--97959",
+  "chubb": "CN201403 and CN201501 (acts at the Spratly artificial islands collectively) are coded 5, 6, 8.",
+  "confidence": "low"
+ },
+ {
+  "kind": "move",
+  "id": "CN201606",
+  "field": "dyads",
+  "current": "CP",
+  "proposed": "CP CV CM",
+  "reasoning": "Guide §I: a claim to the Spratlys as a whole implicates M, P and V; a feature-specific act implicates that feature's claimants. The Government Statement of 12 July is not limited to the Philippines: as the record's description says, it reasserts sovereignty over Nanhai Zhudao as a whole (the island groups, the Paracels and Spratlys included), their maritime zones and historic rights, which bears on Vietnam (Paracels, Spratlys) and Malaysia (Spratlys) as well. The MFA statement on the award itself is Philippines-directed, hence P stays first.",
+  "evidence": "Record's own excerpt of the Government Statement (second source, not re-opened in this review): \"the first to have exercised sovereignty and jurisdiction over them continuously\" https://www.fmprc.gov.cn/nanhai/eng/snhwtlcwj_1/201607/t20160712_8527297.htm ; the MFA statement (opened) names Nansha Qundao and Nanhai Zhudao.",
+  "chubb": "No declarative case in the comparison set; the appendix rule (Spratlys as a whole: M, P, V) applies.",
+  "confidence": "low"
+ },
+ {
+  "kind": "move",
+  "id": "CN201607",
+  "field": "dyads",
+  "current": "CP",
+  "proposed": "CP CV",
+  "reasoning": "Guide §I: Scarborough implicates P; an act in the Spratlys implicates P and V. The move's second event (ev-e502919087) is a combat air patrol over the Spratly Islands as well as Scarborough, so Vietnam's claim is impinged on too. (The move's sub-region stays 4 only because that event has no coordinates; see tally notes.)",
+  "evidence": "\"patrolled the airspace around the Spratly Islands, Scarborough (Panatag) Shoal and surrounding areas\" https://philstar.com/headlines/2016/08/07/1610885/chinas-air-force-flies-combat-patrol-over-disputed-islands",
+  "chubb": "CN201302 (PLA exercises across the sea) carries CV CM CP CI CU; Spratly-outpost moves CN201403/CN201504 carry CP CV.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "move",
+  "id": "CN201609",
+  "field": "dyads",
+  "current": "CA",
+  "proposed": "CP CV CU",
+  "reasoning": "Guide §I: acts at the Spratly outposts implicate P and V, plus other states where there are clear strategic implications, as with island-building, which Chubb coded with U (the US). Anti-aircraft guns and CIWS on all seven outposts are feature-specific militarisation, not an act bearing on 'states at large' (A). The like move CN201603 (HQ-9 on Woody Island) is coded by its feature's claimant (CV).",
+  "evidence": "\"at each of its outposts in the Spratly Islands\" https://amti.csis.org/chinas-new-spratly-island-defenses/",
+  "chubb": "CN201403 and CN201504 (Spratly island-building, military issue, sub-regions 5, 6, 8): CP CV CU. CN201501: CP CU CA.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "event",
+  "id": "ev-a31de4d44e",
+  "field": "source",
+  "current": "https://philstar.com/headlines/2016/07/18/1604126/china-flies-bomber-over-scarborough",
+  "proposed": "https://www.rand.org/pubs/commentary/2016/08/china-signals-resolve-with-bomber-flights-over-the.html | China Signals Resolve with Bomber Flights Over the South China Sea | RAND Corporation | 2016-08-02 | en | state-run media have released photos and videos of H-6Ks flying over Fiery Cross Reef",
+  "reasoning": "Established research institute (RAND commentary). The event's only source (Philstar) does not carry the 18 July air force announcement of regular patrols that the summary states; this page reports it (PLAAF spokesman, July 18, patrols to continue on a regularised basis) and places the Scarborough overflight in a series of publicised H-6K flights since early May (the sentence continues with Scarborough Shoal).",
+  "evidence": "https://www.rand.org/pubs/commentary/2016/08/china-signals-resolve-with-bomber-flights-over-the.html (see excerpt)",
+  "chubb": "",
+  "confidence": "medium"
+ },
+ {
+  "kind": "event",
+  "id": "ev-e502919087",
+  "field": "source",
+  "current": "https://philstar.com/headlines/2016/08/07/1610885/chinas-air-force-flies-combat-patrol-over-disputed-islands",
+  "proposed": "https://globalnation.inquirer.net/?p=142444 | China on 'combat patrols' near disputed islands | Philippine Daily Inquirer |  | en | H-6 bombers and Su-30 fighter jets to inspect the airspace around the Spratly Islands",
+  "reasoning": "Newspaper of record (Philippine Daily Inquirer, Beijing dateline, citing Xinhua). Independent of the AP text the event rests on; adds the aircraft types (H-6 bombers, Su-30 fighters) and Shen Jinke's wording on normalised combat patrols. The page shows no publication date.",
+  "evidence": "https://globalnation.inquirer.net/?p=142444 (see excerpt)",
+  "chubb": "",
+  "confidence": "medium"
+ },
+ {
+  "kind": "event",
+  "id": "ev-f9e3216299",
+  "field": "source",
+  "current": "https://tribune.com.pk/story/1064870/amid-sea-disputes-china-to-set-up-maritime-judicial-centre",
+  "proposed": "https://www.chinadaily.com.cn/china/2016twosession/2016-03/13/content_23844198.htm | China keeps 'high pressure' on corruption: reports | China Daily (Xinhua) | 2016-03-13 | en | China will set up an international maritime judicial center",
+  "reasoning": "State news agency text (Xinhua, on China Daily) reporting Zhou Qiang's work report itself: the centre is presented as a bid to protect national sovereignty and maritime rights. The event's only source is a Reuters reprint whose page could not be fetched at review.",
+  "evidence": "https://www.chinadaily.com.cn/china/2016twosession/2016-03/13/content_23844198.htm (see excerpt)",
+  "chubb": "",
+  "confidence": "high"
+ },
+ {
+  "kind": "event",
+  "id": "ev-f9e3216299",
+  "field": "source",
+  "current": "https://tribune.com.pk/story/1064870/amid-sea-disputes-china-to-set-up-maritime-judicial-centre",
+  "proposed": "https://www.scmp.com/news/china/diplomacy-defence/article/1924477/china-floats-plans-international-maritime-legal-centre | China floats plans for international maritime legal centre amid territorial disputes | South China Morning Post |  | en | strengthen our capacity in maritime cases and establish an international maritime judicial centre",
+  "reasoning": "Newspaper of record; quotes Zhou Qiang's sentence at the NPC and ties it to the East and South China Sea claims and the pending arbitration ruling. The page shows no publication date.",
+  "evidence": "https://www.scmp.com/news/china/diplomacy-defence/article/1924477/china-floats-plans-international-maritime-legal-centre (see excerpt)",
+  "chubb": "",
+  "confidence": "medium"
+ },
+ {
+  "kind": "event",
+  "id": "ev-e30c993d81",
+  "field": "source",
+  "current": "https://m.csmonitor.com/World/Asia-Pacific/2016/0802/China-court-warns-against-illegal-fishing-in-riposte-to-Sth-China-Sea-ruling",
+  "proposed": "https://www.thejakartapost.com/news/2016/08/03/china-top-court-clarifies-law-at-sea | China top court clarifies law at sea | The Jakarta Post (China Daily/ANN) | 2016-08-03 | en | seas under China's jurisdiction include not only inland waters and territorial seas",
+  "reasoning": "National newspaper carrying China Daily's own report: gives the waters the interpretation covers (also contiguous zones, EEZ, continental shelf), the penalty, and that it was issued on Monday (1 August) and took effect on Tuesday (2 August), which the Reuters text does not say.",
+  "evidence": "https://www.thejakartapost.com/news/2016/08/03/china-top-court-clarifies-law-at-sea (see excerpt)",
+  "chubb": "",
+  "confidence": "high"
+ },
+ {
+  "kind": "event",
+  "id": "ev-050fffbf7e",
+  "field": "source",
+  "current": "https://www.npr.org/sections/thetwo-way/2016/12/16/505850933/china-seizes-unmanned-u-s-underwater-vehicle-in-international-waters",
+  "proposed": "https://www.pacom.mil/Media/News/News-Articles/Article/1035113/statement-by-pentagon-press-secretary-peter-cook-on-return-of-us-navy-unmanned/ | Statement by Pentagon Press Secretary Peter Cook on Return of U.S. Navy Unmanned Underwater Vehicle | U.S. Indo-Pacific Command (U.S. DoD News) | 2016-12-20 | en | near the location where it had been unlawfully seized on Dec. 15",
+  "reasoning": "Official US government text. The event's only source (NPR) covers the seizure only; this statement documents the return (by PLA Navy vessel 510 to USS Mustin, about 50 nautical miles northwest of Subic Bay) that the summary also states.",
+  "evidence": "https://www.pacom.mil/Media/News/News-Articles/Article/1035113/statement-by-pentagon-press-secretary-peter-cook-on-return-of-us-navy-unmanned/ (see excerpt)",
+  "chubb": "",
+  "confidence": "high"
+ }
+]

@@ -96,7 +96,9 @@ authoritative and what it adds>, "evidence": <the passage and its URL>, "chubb":
 pub_date is YYYY, YYYY-MM or YYYY-MM-DD (or empty); language a code (en, vi, zh-Hant, id, ms, tl). Take the
 title and the date from the page itself, never from the URL; if the page shows no date, leave pub_date empty. No `|`
 inside the title or the excerpt. Several `source` findings on one event are allowed, one per URL.
-Keep the excerpt under 15 words: the shortest verbatim passage that shows the act. In `evidence`, give
+Keep the excerpt under 15 words: the shortest verbatim passage that shows the act. Before proposing it, confirm
+it with a second WebFetch of the page asking whether the exact phrase appears verbatim as one contiguous
+passage (the fetch tool answers through a summary, so its first quote can be paraphrased or elided). In `evidence`, give
 the URL and "see excerpt" rather than quoting the page a second time.
 
 ## Output (for chunk `<ID>`, the file's name without .json)
