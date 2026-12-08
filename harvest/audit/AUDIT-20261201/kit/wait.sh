@@ -1,6 +1,6 @@
 #!/bin/bash
 # wait until every named chunk has its tally, or about 9.5 minutes
-end=$((SECONDS+570))
+end=$((SECONDS+520))
 while [ $SECONDS -lt $end ]; do
   ok=1; for c in "$@"; do [ -f /tmp/audit/findings/$c.tally.json ] || ok=0; done; [ $ok = 1 ] && sleep 45
   [ $ok = 1 ] && break; sleep 10

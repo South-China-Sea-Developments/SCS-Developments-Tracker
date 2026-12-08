@@ -1,0 +1,66 @@
+{
+ "records_reviewed": 16,
+ "moves": 3,
+ "events": 13,
+ "findings_by_field": {
+  "subregions": 1,
+  "ongoing_through": 1,
+  "domains": 2,
+  "date": 2,
+  "source": 10
+ },
+ "sources_unreachable": [
+  "https://berkas.dpr.go.id/pusaka/files/info_singkat/Info%20Singkat-XI-5-I-P3DI-Maret-2019-244.pdf",
+  "https://mongabay.co.id/2019/02/28/vietnam-negara-dominan-pelaku-iuuf-di-laut-indonesia/"
+ ],
+ "judged_from_excerpt": [],
+ "single_source_searched": [
+  "ev-b436f17e62",
+  "ev-57900c17a2",
+  "ev-cccc26b994",
+  "ev-aa98acba48",
+  "ev-fb28aaa9a2",
+  "ev-f90be28b1e",
+  "ev-a2c8e5b86b",
+  "ev-ab3c9bf51b",
+  "ev-f262f441ca",
+  "ev-a8e85a50aa",
+  "ev-dc695724a5"
+ ],
+ "sources_proposed": {
+  "ev-cccc26b994": [
+   "https://e.vnexpress.net/news/news/vietnam-demands-indonesia-release-fishermen-arrested-in-delimitation-area-3916906.html"
+  ],
+  "ev-aa98acba48": [
+   "https://en.baochinhphu.vn/vn-asks-indonesia-to-treat-vietnamese-fishing-vessels-fishermen-humanely-11135135.htm"
+  ],
+  "ev-fb28aaa9a2": [
+   "https://www.iseas.edu.sg/wp-content/uploads/2019/09/ISEAS_Perspective_2019_69.pdf",
+   "https://www.euronews.com/2019/10/24/chinese-ship-heads-away-from-vietnam-after-disputed-surveys-in-south-china-sea"
+  ],
+  "ev-f90be28b1e": [
+   "https://news.tuoitre.vn/vietnam-extends-operation-of-east-vietnam-sea-oil-rig-amid-beijings-harassment-at-sea-10350793.htm"
+  ],
+  "ev-a2c8e5b86b": [
+   "https://www.aljazeera.com/news/2019/7/19/vietnam-demands-china-withdraw-vessel-from-south-china-sea"
+  ],
+  "ev-ab3c9bf51b": [
+   "https://news.tuoitre.vn/top-party-member-asks-china-to-respect-vietnams-rights-at-sea-after-eez-infringement-10350732.htm"
+  ],
+  "ev-f262f441ca": [
+   "https://vietnam.vnanet.vn/english/deputy-pm-voices-concern-over-developments-in-east-sea-at-amm-52/423291.html"
+  ],
+  "ev-a8e85a50aa": [
+   "https://e.vnexpress.net/news/news/get-vessels-out-of-vietnamese-waters-vietnam-tells-china-again-3971472.html"
+  ],
+  "ev-dc695724a5": [
+   "https://en.baochinhphu.vn/china-must-stop-serious-violations-withdraw-vessels-from-vns-waters-11136300.htm"
+  ]
+ },
+ "left_single_source": [
+  "ev-b436f17e62",
+  "ev-57900c17a2"
+ ],
+ "reviewer_model": "claude-fable-5-2",
+ "notes": "All 13 first sources of the records opened with WebFetch (the two listed unreachable are candidate second sources, not record sources: Mongabay Indonesia answers only with an https-to-http redirect loop, the DPR research brief fails at its site). Left single-source: ev-b436f17e62 (SCMP and others only repeat the AMTI report; SCMP's AMP page shows no date) and ev-57900c17a2 (only a Medcom/Antara photo caption page opened, not proposed; it also reports a like obstruction on 19 Feb 2019 by VFRS KN-241 against the PSDKP vessel Hiu Macan 01 in northern Natuna, which the tracker may not hold). Sub-region tests run by point-in-polygon on mavd_subregions.geojson (Location_Number): West Reef 8.85/112.18333 = 8; Vanguard Bank 7.51667/109.76667 = 9; Sin Cowe, Namyit, Grierson (gazetteer) = 5; Pearson, Spratly Island, East, Alison = 8. The gazetteer's Natuna Islands point (3.9/108.1) falls in no polygon; the four VN201902 events carry sub-region 10 with no coordinates (areas.csv maps 'North Natuna Sea' to 10): left to the maintainer's Natuna ruling, no finding. Readings taken: VN201902 type coercive kept (dangerous manoeuvres and ramming to obstruct an arrest are physical interference; binding ruling: not force). Its description covers only the 24 Feb incident, not the 27 Apr ramming, the lead of the intensification: wording only, no finding. ev-700d7e43fc names the Vietnam Coast Guard (Indonesian account, Asia Times); VnExpress gives Vietnam's account that the ship was Fisheries Resources Surveillance vessel 213: actor wording, no coding change. ev-aa98acba48 is marginal as an assertive act (a protest at boat sinkings in West Kalimantan); kept because the statement places the boats in the overlapping area. VN201903 type coercive kept: AMTI describes Vietnamese ships shadowing since 4 July and 'trying to block its operations'. Issue 'military' kept though the ships are fisheries surveillance and coast guard, because ISEAS reports the navy frigate Quang Trung sent to Vanguard Bank in mid-August 2019; a maintainer who discounts that would code administrative, energy. AMTI's update gives 23 October for the survey ship's exit from the EEZ and 22 October for the rig's departure; Reuters gives Thursday 24 October: end date kept. ev-ab3c9bf51b: Tuoi Tre has Vo Van Thuong making the request to Huang Kunming, Hanoi Times to Zhao Leji; summary not changed. ev-a2c8e5b86b: the ministry's own page (mofa.gov.vn ns190719190308) opened but its full title could not be read out exactly and it shows no date, so Al Jazeera is proposed instead. VN201903 ongoing_through 2020 not tested beyond the chunk (chain-sweep). VN201901 criterion scope accepted against VN201801 (one reef in 2018, some ten features in 2019-2020). The date finding on ev-cccc26b994 rests on VnExpress's 'Tuesday' (30 April 2019) for the spokesperson's statement; the note's own date is not given."
+}

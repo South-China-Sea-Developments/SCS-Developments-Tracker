@@ -28,7 +28,9 @@ events rejected, merged, or accepted into another move, with `its_move`), `refer
 fields exactly as the checker renders them.
 
 Test each record:
-- **Place**: feature, coordinates, precision, sub-region (1 Tonkin, 2 Paracels, 3 central west, 4 central
+- **Place** (test coordinates against `data/reference/mavd_subregions.geojson`; never propose a sub-region
+  from an assumed position, and leave Natuna and Pratas cases, which lie outside every polygon, to the tally
+  notes while the maintainer rules on them): feature, coordinates, precision, sub-region (1 Tonkin, 2 Paracels, 3 central west, 4 central
   east, 5–8 Spratly NW/NE/SE/SW, 9 Nam Con Son, 10 far south); a move's sub-regions against its events.
 - **The decision** and its review note against the sources and the rules, and against like cases in the chunk.
 - **Type**, then **domains**, **issues**, **dyads**.

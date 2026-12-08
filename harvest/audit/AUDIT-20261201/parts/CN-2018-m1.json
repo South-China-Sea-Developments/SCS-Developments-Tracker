@@ -1,0 +1,101 @@
+[
+ {
+  "kind": "move",
+  "id": "CN201703",
+  "field": "type",
+  "current": "demonstrative",
+  "proposed": "declarative",
+  "reasoning": "Coding guide §G: 'A fishing ban announced is declarative; enforced against foreign boats it is coercive.' The event is the Ministry of Agriculture's announcement of 27 February 2017 of a longer moratorium; the cited source reports the regulation and Vietnam's rejection, no presence at sea and no enforcement against foreign boats. The move's only domain is domestic, and SR99 n. 24 places domestic/diplomatic-only acts in the declarative type ('Actions that occur in the physical domain are, at a minimum, demonstrative'). A regulation is a 'domestic law or regulation' in Chubb's declarative definition.",
+  "evidence": "'China's Ministry of Agriculture on Monday issued a ban on fishing' https://e.vnexpress.net/news/news/vietnam-opposes-chinese-fishing-ban-in-troubled-waters-3548310.html (page reports no enforcement)",
+  "chubb": "CN200202 (first enforcement of the fishing ban against foreign boats) is coercive, physical; CN199901 notes the 1999 ban's announcement only as a side note to a declarative move. No Chubb move codes an announced ban as demonstrative.",
+  "confidence": "high"
+ },
+ {
+  "kind": "move",
+  "id": "CN201701",
+  "field": "subregions",
+  "current": "2",
+  "proposed": "2, 3, 4, 5, 6, 7, 8, 9, 10",
+  "reasoning": "§J: 'Don't invent coordinates'; a sub-region is ticked where the acts fell. The move's only event has no coordinates and no sub-region, and its first source says the navy gave no location, so sub-region 2 (Paracels) alone rests on an assumed position. Proposed: Chubb's practice for PLA exercises in unspecified South China Sea waters, every sub-region 2-10 (CN201302). The alternative, no sub-region at all (as the event has), is equally defensible but the checker does not accept an empty value; the maintainer chooses.",
+  "evidence": "'did not give a precise location' https://www.ibtimes.co.uk/chinese-navy-confirms-sole-aircraft-carrier-liaoning-carried-out-drills-south-china-sea-1599010",
+  "chubb": "CN201302 (PLA exercises in the South China Sea, 2013): demonstrative, physical, military, sub-regions 2-10, dyads CV CM CP CI CU.",
+  "confidence": "low"
+ },
+ {
+  "kind": "move",
+  "id": "CN201701",
+  "field": "description",
+  "current": "The PLA Navy announced on 2 January 2017 that the aircraft carrier Liaoning and its escort group had carried out drills in the South China Sea, with J-15 fighters conducting take-off and landing exercises in complex sea conditions, the carrier's first exercise in the South China Sea after transiting south of Taiwan.",
+  "proposed": "The PLA Navy announced on 2 January 2017 that the aircraft carrier Liaoning and its escort group had carried out drills in the South China Sea, with J-15 fighters conducting flight exercises in complex sea conditions and helicopter exercises, at a location the navy did not give, after the group had transited south of Taiwan; no carrier exercise in the South China Sea is recorded for 2016 before this deployment.",
+  "reasoning": "§IV.11: the description is written from the sources, with the intensification named. Neither cited source calls this the Liaoning's first South China Sea exercise, and the dataset itself records the carrier there in 2013 (Chubb's CN201305, the Cowpens incident while it shadowed the Liaoning). The novelty holds only year-on-year (§E: a method absent in the previous year is 'new again'), so the description should say that and not claim an absolute first; the first source also reports flight and helicopter exercises, not 'take-off and landing', and no location.",
+  "evidence": "'did not give a precise location' https://www.ibtimes.co.uk/chinese-navy-confirms-sole-aircraft-carrier-liaoning-carried-out-drills-south-china-sea-1599010 ; CN201305: 'shadowing Liaoning aircraft carrier in South China Sea' (data/moves.csv)",
+  "chubb": "CN201305 (2013) places the Liaoning in the South China Sea four years earlier; CN201302 codes PLA exercises as a frequency-type increase, demonstrative.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "event",
+  "id": "ev-acb12cf567",
+  "field": "summary",
+  "current": "The PLA Navy announced on 2 January 2017 that the aircraft carrier Liaoning and its escort group had carried out drills in the South China Sea, with J-15 fighters conducting take-off and landing exercises in complex sea conditions, the carrier's first exercise in the South China Sea after transiting south of Taiwan.",
+  "proposed": "The PLA Navy announced on 2 January 2017 that the aircraft carrier Liaoning and its escort group had carried out drills in the South China Sea, with J-15 fighters conducting flight exercises in complex sea conditions and helicopter exercises, at a location the navy did not give, after the group had transited south of Taiwan; no carrier exercise in the South China Sea is recorded for 2016 before this deployment.",
+  "reasoning": "Same correction as the move's description: the sources do not say 'first exercise in the South China Sea' (the Liaoning was there in 2013, CN201305), report flight and helicopter exercises, and give no location.",
+  "evidence": "'did not give a precise location' https://www.ibtimes.co.uk/chinese-navy-confirms-sole-aircraft-carrier-liaoning-carried-out-drills-south-china-sea-1599010",
+  "chubb": "CN201305 (2013): Liaoning already operating in the South China Sea.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "event",
+  "id": "ev-5166e52f1d",
+  "field": "source",
+  "current": "https://amti.csis.org/china-lands-first-bomber-south-china-sea-island/",
+  "proposed": "https://www.thejakartapost.com/news/2018/05/19/chinese-bombers-make-debut-landing-on-disputed-south-china-sea-runway.html | Chinese bombers make debut landing on disputed South China Sea runway | The Jakarta Post (Agence France-Presse) | 2018-05-19 | en | China has for the first time landed several bombers on an island",
+  "reasoning": "AFP agency report carried by a national newspaper; independent of AMTI for the air force announcement, and adds the US warning of 'consequences', which the summary mentions and the AMTI page does not report.",
+  "evidence": "https://www.thejakartapost.com/news/2018/05/19/chinese-bombers-make-debut-landing-on-disputed-south-china-sea-runway.html (see excerpt)",
+  "chubb": "",
+  "confidence": "high"
+ },
+ {
+  "kind": "event",
+  "id": "ev-b0585d4e3a",
+  "field": "source",
+  "current": "https://amti.csis.org/china-quietly-upgrades-bombay-reef/",
+  "proposed": "https://en.qdnd.vn/vietnam-s-seas-and-islands/vietnam-resolutely-opposes-china-s-activities-in-bombay-reef-499287 | Vietnam resolutely opposes China's activities in Bombay Reef | People's Army Newspaper (Vietnam News Agency) | 2018-11-23 | en | Vietnam resolutely opposes China's installation of a new structure",
+  "reasoning": "VNA report of the Vietnamese Foreign Ministry's statement: a claimant's official confirmation of the installation at Bombay Reef and its protest, which the AMTI imagery report does not carry; supports the CV dyad.",
+  "evidence": "https://en.qdnd.vn/vietnam-s-seas-and-islands/vietnam-resolutely-opposes-china-s-activities-in-bombay-reef-499287 (see excerpt)",
+  "chubb": "",
+  "confidence": "high"
+ },
+ {
+  "kind": "event",
+  "id": "ev-62ee135542",
+  "field": "source",
+  "current": "https://e.vnexpress.net/news/news/vietnam-opposes-chinese-fishing-ban-in-troubled-waters-3548310.html",
+  "proposed": "https://www.chinadaily.com.cn/a/201705/02/WS59bb9417a310d4d9ab7eabd2.html | Fishing ban imposed earlier this year | China Daily | 2017-05-02 | en | The fishing season in the South China Sea ended at noon on Monday.",
+  "reasoning": "Chinese state newspaper of record: the claimant's own account that the 2017 ban began on 1 May, weeks earlier than in previous years and at least three months long, which the VnExpress report (Vietnam's reaction) does not state; supports the lengthening on which the intensification rests.",
+  "evidence": "https://www.chinadaily.com.cn/a/201705/02/WS59bb9417a310d4d9ab7eabd2.html (see excerpt)",
+  "chubb": "",
+  "confidence": "medium"
+ },
+ {
+  "kind": "event",
+  "id": "ev-0934929e97",
+  "field": "source",
+  "current": "https://www.rfa.org/english/news/vietnam/threat-07242017130900.html",
+  "proposed": "https://www.voanews.com/a/repsol-drilling-suspended-vietnam-oil-block-disputed-south-china-sea/3970412.html | Repsol: Drilling Suspended on Vietnam Oil Block Disputed by China | Voice of America (Reuters) | 2017-08-02 | en | China had threatened military action against Vietnam if it did not stop the drilling",
+  "reasoning": "Reuters agency report carried by VOA: adds Repsol's own on-record confirmation that operations were suspended (the RFA piece relays the BBC), and a second report of the Chinese threat.",
+  "evidence": "https://www.voanews.com/a/repsol-drilling-suspended-vietnam-oil-block-disputed-south-china-sea/3970412.html (see excerpt)",
+  "chubb": "",
+  "confidence": "high"
+ },
+ {
+  "kind": "event",
+  "id": "ev-7f733197fe",
+  "field": "source",
+  "current": "https://amti.csis.org/paracels-beijings-other-buildup/",
+  "proposed": "https://www.philstar.com/headlines/2017/08/10/1727520/photos-disprove-chinas-claim-halting-land-reclamation | Photos disprove China's claim of halting land reclamation | Philstar.com | 2017-08-10 | en | China has reclaimed new land at the southern end of North Island",
+  "reasoning": "National newspaper report of the same imagery; adds what AMTI's page lacks, the official denials of the week (Wang Yi, and Philippine Foreign Secretary Cayetano's 'They are not reclaiming land anymore'), and restates that the North Island work began in 2016.",
+  "evidence": "https://www.philstar.com/headlines/2017/08/10/1727520/photos-disprove-chinas-claim-halting-land-reclamation (see excerpt)",
+  "chubb": "",
+  "confidence": "medium"
+ }
+]

@@ -1,0 +1,145 @@
+[
+ {
+  "kind": "move",
+  "id": "VN201801",
+  "field": "subregions",
+  "current": "9",
+  "proposed": "3",
+  "reasoning": "Sub-region is a lookup from coordinates (rules J): the move's only event, at Ladd Reef 8.66583, 111.67667, tests inside polygon 3 (Central W) of mavd_subregions.geojson, and the event itself carries 3; the move's 9 (Nam Con Son) contradicts its own event.",
+  "evidence": "Point-in-polygon test of 8.66583, 111.67667 against data/reference/mavd_subregions.geojson returns LocationNo 3 only. https://amti.csis.org/vietnam-expands-another-outpost/ : 'dredged a new channel, which did not exist in older photos'.",
+  "chubb": "VN201501 (Chubb, Spratly Island and West Reef reclamation) is 5, 8; both features test in their polygons, so Chubb's sub-regions follow position; Ladd Reef's position is polygon 3.",
+  "confidence": "high"
+ },
+ {
+  "kind": "move",
+  "id": "VN201602",
+  "field": "subregions",
+  "current": "8",
+  "proposed": "5, 8",
+  "reasoning": "The source names none of the five bases, so sub-region 8 alone rests on an assumed position. Vietnam's Spratly outposts lie in both polygons: tested coordinates of Sin Cowe, Namyit, Sand Cay and Southwest Cay fall in 5, those of Spratly Island, West Reef, Pearson and Amboyna in 8. A deployment to five unnamed bases is better coded over both, as Chubb did for Vietnam's Spratly holdings generally. The event's own sub-region 8 has no coordinates behind it either (left as is: the form allows one sub-region).",
+  "evidence": "https://www.thestar.com.my/news/world/2016/08/11/exclusive--vietnam-moves-new-rocket-launchers-into-disputed-south-china-sea--sources : launchers moved to five Spratly bases, none named; Subi, Fiery Cross and Mischief in range.",
+  "chubb": "VN201501 (Vietnam's Spratly reclamation at several outposts): sub-regions 5, 8.",
+  "confidence": "low"
+ },
+ {
+  "kind": "move",
+  "id": "VN201702",
+  "field": "domains",
+  "current": "physical",
+  "proposed": "diplomatic, physical",
+  "reasoning": "Domains are non-exclusive; diplomatic is 'statements ... directed toward international audiences' outside the area. The move includes the Foreign Ministry spokesperson's 28 July 2017 reply to the media defending the drilling (ev-ebfd8bdbf7), an act in the diplomatic domain, beside the drilling itself (physical).",
+  "evidence": "https://en.qdnd.vn/politics/news/vn-s-oil-gas-activities-in-waters-completely-under-its-sovereignty-spokesperson-483217 : 'completely under the country's sovereign rights and jurisdiction'.",
+  "chubb": "PH201404 (resupply run with invited foreign media) carries diplomatic and physical together.",
+  "confidence": "low"
+ },
+ {
+  "kind": "move",
+  "id": "VN201802",
+  "field": "ongoing_through",
+  "current": "2018",
+  "proposed": "2026",
+  "reasoning": "Rules K: do not leave ongoing_through at the move's year for a law plainly still in force; laws 'remain in place until abolished'. The sources show the Law on Vietnam Coast Guard was adopted on 19 November 2018 and only entered into force on 1 July 2019, so the move cannot end in 2018. The pages read support 2019 directly; no repeal is known, hence the dataset's last year (2026) is proposed, 2019 being the minimum.",
+  "evidence": "https://vietnamlawmagazine.vn/law-on-the-vietnam-coast-guard-6626.html : 'The Law will enter into force on July 1 this year.' https://en.qdnd.vn/military/news/pm-issues-a-plan-on-implementation-of-the-law-on-vietnam-s-coast-guard-502822 : 'will come into effect from July 1, 2019.'",
+  "chubb": "none comparable in the comparison set; Chubb: declarative acts 'typically stay in effect in perpetuity unless actively renounced'.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "event",
+  "id": "ev-59a2aabc74",
+  "field": "summary",
+  "current": "The Ministry of National Defence released the 2019 Viet Nam National Defence White Paper, presented by Deputy Minister Nguyen Chi Vinh, which reaffirmed the 'four no's' policy and stated that Vietnam would settle disputes peacefully under international law while carrying out necessary defence measures when its sovereignty, territory and national interests were threatened.",
+  "proposed": "The Ministry of National Defence released the 2019 Viet Nam National Defence White Paper (its fourth edition) at a ceremony in Hanoi on 25 November 2019, presented by Deputy Minister Nguyen Chi Vinh; it stated that Vietnam would settle disputes peacefully under international law while carrying out necessary defence measures when its sovereignty, territory and national interests were threatened. ISEAS read it as a minor twist to the 'three no's' policy with no major change of defence policy.",
+  "reasoning": "The summary must follow the sources. The cited page (and VNA's report of the same ceremony) says nothing of a 'four no's' policy and names neither the East Sea nor the South China Sea; ISEAS describes only 'a minor twist' to the 'three no's'. 'Reaffirmed the four no's' is not in any source read and bears on the novelty claimed. The move's description carries the same sentence.",
+  "evidence": "https://en.baochinhphu.vn/print/white-paper-on-national-defence-released-11136749.htm : no mention of 'no's' or the East Sea. https://www.iseas.edu.sg/media/commentaries/new-white-paper-reveals-little-change-to-vietnams-defence-policy-by-le-hong-hiep/ : 'a minor twist to the longstanding and well-known \"three no's policy\"'.",
+  "chubb": "none comparable",
+  "confidence": "medium"
+ },
+ {
+  "kind": "move",
+  "id": "VN201904",
+  "field": "withdraw",
+  "current": "accepted",
+  "proposed": "withdraw",
+  "reasoning": "Act test (rules D): the act must concern the South China Sea claim, and declarative means 'official claims over the disputed area'. The sources read show a general defence-policy paper: the cited page does not mention the sea, the clause quoted is a general self-defence proviso, and ISEAS finds the paper 'does not reveal any major changes', which also weakens novelty. Low confidence: the White Paper's own text (not read here; the suggester flagged the same gap) may contain an East Sea passage that would sustain the move; if it does, cite it.",
+  "evidence": "https://en.baochinhphu.vn/print/white-paper-on-national-defence-released-11136749.htm : 'carrying out necessary defence measures when its sovereignty, territory and national benefits are threatened'. https://www.iseas.edu.sg/media/commentaries/new-white-paper-reveals-little-change-to-vietnams-defence-policy-by-le-hong-hiep/ : 'the paper does not reveal any major changes'.",
+  "chubb": "VN197502 (Chubb): South Vietnam's white paper is a move because it reaffirms sovereignty over the Spratlys and Paracels specifically; no Chubb case codes a general defence white paper.",
+  "confidence": "low"
+ },
+ {
+  "kind": "event",
+  "id": "ev-59a2aabc74",
+  "field": "source",
+  "current": "https://en.baochinhphu.vn/print/white-paper-on-national-defence-released-11136749.htm",
+  "proposed": "https://www.iseas.edu.sg/media/commentaries/new-white-paper-reveals-little-change-to-vietnams-defence-policy-by-le-hong-hiep/ | “New White Paper Reveals Little Change to Vietnam’s Defence Policy” by Le Hong Hiep | ISEAS - Yusof Ishak Institute | 2019-12-10 | en | released the fourth edition of its national defence white paper on 25 November 2019",
+  "reasoning": "Established research institute (ISEAS). Confirms the release date and gives an independent reading of what changed (a 'minor twist' to the three no's, set against Chinese pressure in the South China Sea), which the single government source lacks; the summary and withdraw findings rely on it.",
+  "evidence": "https://www.iseas.edu.sg/media/commentaries/new-white-paper-reveals-little-change-to-vietnams-defence-policy-by-le-hong-hiep/ (see excerpt)",
+  "chubb": "",
+  "confidence": "medium"
+ },
+ {
+  "kind": "event",
+  "id": "ev-54ab20c2ec",
+  "field": "source",
+  "current": "https://en.vietnamplus.vn/national-assembly-adopts-five-laws-post142134.vnp",
+  "proposed": "https://vietnamlawmagazine.vn/law-on-the-vietnam-coast-guard-6626.html | Law on the Vietnam Coast Guard | Vietnam Law and Legal Forum (VNA) | 2019-03-24 | en | was adopted at the sixth session of the 14th National Assembly last November",
+  "reasoning": "Vietnam News Agency's legal magazine. Adds the law's content, absent from the existing source: the force operates 'in the maritime zones of Vietnam' to protect sovereignty, sovereign rights and jurisdiction, and the law enters into force on 1 July 2019 (basis of the ongoing_through finding).",
+  "evidence": "https://vietnamlawmagazine.vn/law-on-the-vietnam-coast-guard-6626.html (see excerpt)",
+  "chubb": "",
+  "confidence": "medium"
+ },
+ {
+  "kind": "event",
+  "id": "ev-54ab20c2ec",
+  "field": "source",
+  "current": "https://en.vietnamplus.vn/national-assembly-adopts-five-laws-post142134.vnp",
+  "proposed": "https://en.qdnd.vn/military/news/pm-issues-a-plan-on-implementation-of-the-law-on-vietnam-s-coast-guard-502822 | PM issues a plan on implementation of the Law on Vietnam's Coast Guard | People's Army Newspaper (QDND) Online | 2019-02-13 | en | ratified at the sixth session of the 14th National Assembly in November 19, 2018",
+  "reasoning": "Official newspaper of the Vietnam People's Army. Gives the adoption date in full and the entry into force on 1 July 2019, with the Prime Minister's implementation plan.",
+  "evidence": "https://en.qdnd.vn/military/news/pm-issues-a-plan-on-implementation-of-the-law-on-vietnam-s-coast-guard-502822 (see excerpt)",
+  "chubb": "",
+  "confidence": "medium"
+ },
+ {
+  "kind": "event",
+  "id": "ev-65e2da22e5",
+  "field": "source",
+  "current": "https://www.thejakartapost.com/news/2017/05/23/ri-vietnam-vessels-clash-natuna.html",
+  "proposed": "https://e.vnexpress.net/news/news/indonesia-vietnam-to-probe-reported-skirmish-in-disputed-waters-3589198.html | Indonesia, Vietnam to probe reported skirmish in disputed waters | VnExpress International (Reuters) | 2017-05-23 | en | Vietnamese coast guards had tried to forcibly free five fishing boats and their crew",
+  "reasoning": "Reuters dispatch. Independent of the Jakarta Post account; adds the joint investigation, the Vietnamese ambassador's response, and the Indonesian official's denial that the officer aboard the sunken boat was taken hostage (the summary says officers were 'held').",
+  "evidence": "https://e.vnexpress.net/news/news/indonesia-vietnam-to-probe-reported-skirmish-in-disputed-waters-3589198.html (see excerpt)",
+  "chubb": "",
+  "confidence": "medium"
+ },
+ {
+  "kind": "event",
+  "id": "ev-65e2da22e5",
+  "field": "source",
+  "current": "https://www.thejakartapost.com/news/2017/05/23/ri-vietnam-vessels-clash-natuna.html",
+  "proposed": "https://www.thejakartapost.com/news/2017/05/22/vietnamese-indonesian-patrol-boats-square-off-in-natuna-waters | Vietnamese, Indonesian patrol boats square off in Natuna waters | The Jakarta Post | 2017-05-22 | en | intercepted and rammed into one fishing vessels, which subsequently sank",
+  "reasoning": "Newspaper of record, first report a day before the cited one. Adds that the rammed boat sank and that a PSDKP crew member was apprehended by the Vietnamese patrol boat.",
+  "evidence": "https://www.thejakartapost.com/news/2017/05/22/vietnamese-indonesian-patrol-boats-square-off-in-natuna-waters (see excerpt)",
+  "chubb": "",
+  "confidence": "medium"
+ },
+ {
+  "kind": "event",
+  "id": "ev-fff7179b99",
+  "field": "source",
+  "current": "https://www.voanews.com/a/repsol-drilling-suspended-vietnam-oil-block-disputed-south-china-sea/3970412.html",
+  "proposed": "https://www.rfa.org/english/news/vietnam/threat-07242017130900.html | Vietnam Quits South China Sea Drilling After China Threat | Radio Free Asia | 2017-07-24 | en | The company began drilling at the block on June 21.",
+  "reasoning": "International broadcaster's news report. Adds the exact start of drilling (21 June 2017, against the record's 'mid-June', month precision), the block's position about 400 km off the southeast coast, and the reported order to Repsol to leave.",
+  "evidence": "https://www.rfa.org/english/news/vietnam/threat-07242017130900.html (see excerpt)",
+  "chubb": "",
+  "confidence": "medium"
+ },
+ {
+  "kind": "event",
+  "id": "ev-ebfd8bdbf7",
+  "field": "source",
+  "current": "https://en.qdnd.vn/politics/news/vn-s-oil-gas-activities-in-waters-completely-under-its-sovereignty-spokesperson-483217",
+  "proposed": "https://mofa.gov.vn/en/tt_baochi/nr140808202328/ns170731153017/newsitem_print_preview | Remarks by MOFA Spokesperson Le Thi Thu Hang on recent information and comments regarding Viet Nam's oil and gas activities with a Spanish partner | Ministry of Foreign Affairs of Viet Nam | 2017-07-28 | en | oil and gas activities take place in the waters entirely within its sovereign rights",
+  "reasoning": "The ministry's own text of the remarks (the existing source is a newspaper relay whose page the first review could not fetch). It ties the statement to the 'Spanish partner', i.e. Repsol, which the relay leaves implicit. Title assembled from two verbatim fragments returned by the fetcher (it truncates long quotes): check on the page. [Coordinator check 2026-12-08: page re-read; date (28 July 2017) and excerpt confirmed verbatim; the middle of the title (\"recent information and comments regarding\") shows truncated in every fetch and could not be confirmed.]",
+  "evidence": "https://mofa.gov.vn/en/tt_baochi/nr140808202328/ns170731153017/newsitem_print_preview (see excerpt)",
+  "chubb": "",
+  "confidence": "medium"
+ }
+]

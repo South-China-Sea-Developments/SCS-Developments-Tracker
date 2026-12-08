@@ -1,0 +1,47 @@
+{
+ "records_reviewed": 15,
+ "moves": 7,
+ "events": 8,
+ "findings_by_field": {
+  "subregions": 2,
+  "domains": 1,
+  "ongoing_through": 1,
+  "summary": 1,
+  "withdraw": 1,
+  "source": 7
+ },
+ "reviewer_model": "claude-fable-5-2",
+ "sources_unreachable": [],
+ "judged_from_excerpt": [],
+ "single_source_searched": [
+  "ev-59a2aabc74",
+  "ev-a01d7e2cd3",
+  "ev-54ab20c2ec",
+  "ev-65e2da22e5",
+  "ev-fff7179b99",
+  "ev-ebfd8bdbf7"
+ ],
+ "sources_proposed": {
+  "ev-59a2aabc74": [
+   "https://www.iseas.edu.sg/media/commentaries/new-white-paper-reveals-little-change-to-vietnams-defence-policy-by-le-hong-hiep/"
+  ],
+  "ev-54ab20c2ec": [
+   "https://vietnamlawmagazine.vn/law-on-the-vietnam-coast-guard-6626.html",
+   "https://en.qdnd.vn/military/news/pm-issues-a-plan-on-implementation-of-the-law-on-vietnam-s-coast-guard-502822"
+  ],
+  "ev-65e2da22e5": [
+   "https://e.vnexpress.net/news/news/indonesia-vietnam-to-probe-reported-skirmish-in-disputed-waters-3589198.html",
+   "https://www.thejakartapost.com/news/2017/05/22/vietnamese-indonesian-patrol-boats-square-off-in-natuna-waters"
+  ],
+  "ev-fff7179b99": [
+   "https://www.rfa.org/english/news/vietnam/threat-07242017130900.html"
+  ],
+  "ev-ebfd8bdbf7": [
+   "https://mofa.gov.vn/en/tt_baochi/nr140808202328/ns170731153017/newsitem_print_preview"
+  ]
+ },
+ "left_single_source": [
+  "ev-a01d7e2cd3"
+ ],
+ "notes": "All eight first sources opened with WebFetch (several as stored copies); the second sources of ev-90c424bdd0 and ev-79596ac83a were not opened. ev-a01d7e2cd3 (Ladd Reef 2018): the search returned only the cited AMTI page and reports of the 2016 dredging; no second authoritative source for the 2018 work, left single-source. Not proposed as adding nothing: VNA's report of the White Paper launch (vietnamnet.vn, same text as the cited page) and VietnamPlus's copy of the 28 July 2017 spokesperson item (same VNA text as QDND); a CNBC page on the Repsol threat showed no title or date. Natuna (VN201701, ev-65e2da22e5): sub-region 10 is stated with no coordinates and precision 'subregion'; the sources give no position ('Natuna waters'), so nothing tested and no finding, left for the maintainer's Natuna ruling. Its summary says Indonesian officers 'were held (one taken to Vietnam)'; Reuters reports the Indonesian fisheries ministry denying a hostage-taking (officer rescued from the sunken boat) and the 22 May Jakarta Post says the rammed boat sank: wording only, type stays coercive under the binding ruling (the suggester's 'force' was rightly not taken). Tonkin (VN201601, ev-90c424bdd0): sub-region 1 with no coordinates; Bach Long Vi's commonly given position (about 20.13N 107.73E) and a point to its southwest tested outside every polygon although inside polygon 1's bounding box, so the event may lie outside the Tonkin polygon; no coordinates in the record or sources, so no finding. Outside the chunk: VN201603 (Ladd Reef dredging 2016) also carries sub-region 9, while Ladd Reef's coordinates test in polygon 3, as for VN201801. VN201904 and VN201802 tick sub-regions 1-9 for general declarative acts; rules J allow none for such moves: reading taken that this is a project convention, no finding. If VN201904 is kept, its ongoing_through (2019) meets the same rule K objection as VN201802 (a policy document still in effect). VN201702 ongoing_through 2018: the sources read show drilling suspended in late July 2017; presumably set by a continuation note, left to the chain-sweep job. Reuters via VOA says drilling began mid-June, RFA says 21 June; the event's month precision already covers it, no date finding. VN201801 criterion 'scope' and VN201702 'scope' could equally be read as novelty (Ladd Reef work resumed after no 2017 move; no 2016 energy move); no finding. VN201802 review note says the excerpt was not found verbatim; it is on the page as fetched. WebFetch returns summaries that truncate long quotes: the MOFA title was assembled from two fetches, and excerpts are the verbatim fragments returned."
+}

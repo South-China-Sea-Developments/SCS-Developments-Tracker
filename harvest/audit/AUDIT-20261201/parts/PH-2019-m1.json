@@ -1,0 +1,200 @@
+[
+ {
+  "kind": "move",
+  "id": "PH201901",
+  "field": "subregions",
+  "current": "5",
+  "proposed": "4, 5, 6",
+  "reasoning": "Guide J: tick each sub-region the move's acts fall in. The move's accepted events are placed at Thitu (5), Scarborough Shoal (4), Reed Bank and Second Thomas Shoal (6); the move carries only 5. The event coordinates were tested against mavd_subregions.geojson: Scarborough 4, Reed Bank 6, Second Thomas 6, Thitu 5.",
+  "evidence": "ev-9d75afef41: 'filed a diplomatic note' over Scarborough clams (https://www.philstar.com/headlines/2019/04/16/1910543/headlines); ev-7a0746f511: protest over the sinking 'in Recto Bank'; ev-3f08a20937: 'protest over the entry of Chinese vessels near Ayungin'.",
+  "chubb": "PH201406 (Philippines publicises Chinese reclamation at three reefs) carries every sub-region of the features named (5, 6, 8).",
+  "confidence": "high"
+ },
+ {
+  "kind": "move",
+  "id": "PH201901",
+  "field": "description",
+  "current": "The Department of Foreign Affairs issued a statement declaring the presence of hundreds of Chinese vessels near and around Pag-asa Island and other Kalayaan Island Group features 'illegal' and a clear violation of Philippine sovereignty, sovereign rights and jurisdiction, saying it had raised the matter with China through notes verbales and meetings.",
+  "proposed": "From April 2019 the Philippines began publicly protesting Chinese activity in the West Philippine Sea: on 4 April the DFA declared the presence of hundreds of Chinese vessels around Pag-asa and other Kalayaan features 'illegal', and Foreign Secretary Locsin then announced protest after protest: over clam harvesting at Scarborough Shoal (16 April), the sinking of F/B Gem-Ver at Reed Bank (12 June), a renewed swarm at Pag-asa (31 July) and Chinese vessels near Second Thomas Shoal (2 October). Novelty: public, announced protests in place of the quiet diplomacy of 2018.",
+  "reasoning": "Checklist 11: description written from the sources 'with the intensification named'. The current text is the summary of one event (the 4 April statement) and names neither the series of seven further accepted events nor why it is new; the move's sub-regions, issues and ongoing_through rest on the whole series.",
+  "evidence": "'the second since the sinking in June' (https://www.philstar.com/headlines/2019/08/01/1939693/philippines-fires-protest-vs-china-ships-near-pag-asa); 'has ordered the filing of another diplomatic protest' (https://www.gmanetwork.com/news/topstories/nation/710120/phl-to-protest-chinese-ships-near-ayungin-shoal/story)",
+  "chubb": "PH199805 and PH201406 describe a publicity practice as a line of behaviour, not a single statement.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "move",
+  "id": "PH201901",
+  "field": "issues",
+  "current": "military, politics",
+  "proposed": "military, administrative, fisheries, politics",
+  "reasoning": "Guide H: tick every issue that applies. The protests contest Chinese civilian and militia presence around occupied features (administrative control), and two of the events are about fisheries: Chinese clam harvesting at Scarborough Shoal and the sinking of a Filipino fishing boat at Reed Bank.",
+  "evidence": "'filed a diplomatic note, and will be taking legal action' on clam harvesting (https://www.philstar.com/headlines/2019/04/16/1910543/headlines); 'diplomatic protest over the sinking of a fishing boat' (https://www.philstar.com/headlines/2019/06/14/1926388/philippines-fires-diplomatic-protest-over-boat-sinking)",
+  "chubb": "PH201406 (publicising Chinese reclamation) and PH199805 (publicising Mischief Reef construction): administrative and politics.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "event",
+  "id": "ev-923dc880cf",
+  "field": "decision",
+  "current": "accepted",
+  "proposed": "reject",
+  "reasoning": "Guide D(4): the act must concern the South China Sea claim, not the Bashi Channel or the Sulu Sea. The record's own first source places Zhang Jian 80 nautical miles off the east (Pacific) coast, Dong Fang Hong 3 'in northern Luzon', and the warships in the Sibutu Strait; no ship is placed in the South China Sea, and a point off Ilocos Norte falls in none of the ten polygons. The protest asserts EEZ jurisdiction outside the dispute area.",
+  "evidence": "'spotted 80 nautical miles off the east coast of the Philippines'; 'passed through the Sibutu Strait in Tawi-Tawi' (https://www.philstar.com/headlines/2019/08/09/1941959/headlines); 'operating 80 nautical miles off the east coast' (https://globalnation.inquirer.net/178798/locsin-dfa-firing-off-diplomatic-protest-over-presence-of-chinese-ships-in-ph-waters)",
+  "chubb": "none comparable (CN201406, the Reed Bank survey the Philippines protested, lay inside the dispute area)",
+  "confidence": "medium"
+ },
+ {
+  "kind": "move",
+  "id": "PH201801",
+  "field": "subregions",
+  "current": "7",
+  "proposed": "5, 6, 7",
+  "reasoning": "Guide J: tick each sub-region the acts fall in. The move covers four features; tested against mavd_subregions.geojson with the gazetteer coordinates: Commodore Reef 7, Loaita Cay 5, West York Island 5, Nanshan Island 6. Only Commodore Reef's sub-region is ticked because the event carries one coordinate pair.",
+  "evidence": "'new shelters at Commodore Reef and Loaita Cay ... helipad on Nanshan Island'; lighthouse 'on the western shore of West York Island' (https://amti.csis.org/under-pressure-philippine-construction-paramilitary-response/)",
+  "chubb": "PH200801 (visits across Kalayaan) ticks 5, 6 and 7; PH199003 ticks 5 and 6.",
+  "confidence": "high"
+ },
+ {
+  "kind": "move",
+  "id": "PH201801",
+  "field": "dyads",
+  "current": "PA",
+  "proposed": "PC PV",
+  "reasoning": "Guide I: an act in the Spratly outposts implicates the other claimants to those features; A is for acts bearing on 'states at large' (airspace rules, exercises in unspecified waters). Construction on four named Philippine-held Spratly features is feature-specific: China and Vietnam claim all four. The project's own Thitu construction moves (PH201701, PH201803) use PC.",
+  "evidence": "'new shelters at Commodore Reef and Loaita Cay' (https://amti.csis.org/under-pressure-philippine-construction-paramilitary-response/)",
+  "chubb": "Chubb coded Philippine construction in the Spratlys PC PV PR (PH197803, PH199301 Thitu airstrip; PH200801 Kalayaan visits), never PA. R is left out under the guide's R rule; Commodore Reef is also claimed by Malaysia (PM would be defensible).",
+  "confidence": "medium"
+ },
+ {
+  "kind": "move",
+  "id": "PH201802",
+  "field": "subregions",
+  "current": "4",
+  "proposed": "4, 6",
+  "reasoning": "Guide J: sub-regions where the acts bear. Two of the red lines concern Second Thomas Shoal (sub-region 6 by the geojson test), not Scarborough: removing BRP Sierra Madre and harassing its resupply. The event's place already names Second Thomas Shoal.",
+  "evidence": "Philstar paraphrases the red lines on BRP Sierra Madre and resupply; 'they cannot build on Scarborough' (https://www.philstar.com/headlines/2018/05/29/1819745/headlines); 'should not be harassed' (https://www.trtworld.com/asia/philippines-says-it-told-china-of-red-lines-in-sea-feud-17811)",
+  "chubb": "PH201402 (Second Thomas Shoal declared a permanent installation) is coded sub-region 6.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "move",
+  "id": "PH201902",
+  "field": "description",
+  "current": "In a bilateral meeting with Chinese President Xi Jinping in Beijing, President Duterte raised the 2016 arbitral award for the first time, describing it as 'final, binding and not subject to appeal' and asserting Philippine rights over its 200-nautical-mile EEZ; Xi reiterated China's non-recognition of the ruling.",
+  "proposed": "In a bilateral meeting with Chinese President Xi Jinping in Beijing on 29 August 2019, President Duterte formally raised the 2016 arbitral award, describing it as 'final, binding and not subject to appeal' and asserting Philippine rights over its 200-nautical-mile EEZ; Xi reiterated China's non-recognition of the ruling. Ambassador Sta. Romana said Duterte had mentioned the award to Xi before, but not in a direct exchange of views; nothing comparable is coded for 2018.",
+  "reasoning": "The intensification test rests on the previous calendar year, and the description's 'for the first time' is contradicted by the Philippine envoy: earlier mentions existed. The move stands as novelty against 2018 (no like act), but the claim of an absolute first should go.",
+  "evidence": "'had actually mentioned the arbitral ruling to Xi several times in the past' (https://www.benarnews.org/english/news/philippine/philippines-china-08292019095559.html)",
+  "chubb": "PH201401 (Aquino's rhetorical escalation) is a like declarative, diplomatic move; none coded differently.",
+  "confidence": "low"
+ },
+ {
+  "kind": "event",
+  "id": "ev-aad5b5e1f0",
+  "field": "source",
+  "current": "https://www.philstar.com/headlines/2019/08/30/1947670/headlines",
+  "proposed": "https://www.benarnews.org/english/news/philippine/philippines-china-08292019095559.html | Xi Rebuffs Duterte on South China Sea Ruling | BenarNews | 2019-08-29 | en | Philippine President Rodrigo Duterte has discussed an international ruling invalidating Beijing's territorial claims",
+  "reasoning": "BenarNews (RFA-affiliated news service) reports the same meeting and adds the envoy's remark that Duterte had mentioned the ruling to Xi before, which the description finding relies on. The page shows only an 'Updated' date, 2019-08-29.",
+  "evidence": "https://www.benarnews.org/english/news/philippine/philippines-china-08292019095559.html (see excerpt)",
+  "chubb": "",
+  "confidence": "high"
+ },
+ {
+  "kind": "event",
+  "id": "ev-9d75afef41",
+  "field": "source",
+  "current": "https://www.philstar.com/headlines/2019/04/16/1910543/headlines",
+  "proposed": "https://www.aljazeera.com/news/2019/04/philippines-legal-action-china-clams-harvest-190416043453578.html | Philippines to take legal action against China for clams harvest | Al Jazeera | 2019-04-16 | en | We just caught them doing that recently, filed a diplomatic note",
+  "reasoning": "International news organisation; independent report of Locsin's announcement of the diplomatic note and legal action over Scarborough clams. Single-source event.",
+  "evidence": "https://www.aljazeera.com/news/2019/04/philippines-legal-action-china-clams-harvest-190416043453578.html (see excerpt)",
+  "chubb": "",
+  "confidence": "high"
+ },
+ {
+  "kind": "event",
+  "id": "ev-39b9179375",
+  "field": "source",
+  "current": "https://www.philstar.com/headlines/2019/06/12/1925872/dnd-wants-probe-collision-near-recto-bank-sank-filipino-fishing-boat",
+  "proposed": "https://globalnation.inquirer.net/176155/china-fishing-vessel-sinks-filipino-boat-after-collision-in-west-philippine-sea | China fishing vessel sinks Filipino boat after 'collision' in West Philippine Sea | Philippine Daily Inquirer | 2019-06-12 | en | We condemn in the strongest terms the cowardly action",
+  "reasoning": "Newspaper of record; carries Lorenzana's 12 June statement, including his call for diplomatic steps, and places the incident at Recto Bank. Single-source event.",
+  "evidence": "https://globalnation.inquirer.net/176155/china-fishing-vessel-sinks-filipino-boat-after-collision-in-west-philippine-sea (see excerpt)",
+  "chubb": "",
+  "confidence": "high"
+ },
+ {
+  "kind": "event",
+  "id": "ev-7a0746f511",
+  "field": "source",
+  "current": "https://www.philstar.com/headlines/2019/06/14/1926388/philippines-fires-diplomatic-protest-over-boat-sinking",
+  "proposed": "https://www.rfa.org/english/news/china/philippines-fishermen-06132019141719.html | Philippines Files Diplomatic Protest against China over Sinking of Fishing Boat | Radio Free Asia | 2019-06-13 | en | I fired off a diplomatic protest yesterday",
+  "reasoning": "International news service; Locsin's own words on 13 June fix the protest at 12 June, the event's date. Single-source event.",
+  "evidence": "https://www.rfa.org/english/news/china/philippines-fishermen-06132019141719.html (see excerpt)",
+  "chubb": "",
+  "confidence": "high"
+ },
+ {
+  "kind": "event",
+  "id": "ev-7a0746f511",
+  "field": "source",
+  "current": "https://www.philstar.com/headlines/2019/06/14/1926388/philippines-fires-diplomatic-protest-over-boat-sinking",
+  "proposed": "https://globalnation.inquirer.net/176306/ph-files-protest-vs-china-over-boat-sinking | PH files protest vs China over boat sinking | Philippine Daily Inquirer |  | en | I fired off a diplomatic protest yesterday (Wednesday).",
+  "reasoning": "Newspaper of record; reports the protest and Panelo's conditional remark on cutting ties ('If it was intentional'). The page shows no publication date.",
+  "evidence": "https://globalnation.inquirer.net/176306/ph-files-protest-vs-china-over-boat-sinking (see excerpt)",
+  "chubb": "",
+  "confidence": "medium"
+ },
+ {
+  "kind": "event",
+  "id": "ev-2df1f96785",
+  "field": "source",
+  "current": "https://www.philstar.com/headlines/2019/08/01/1939693/philippines-fires-protest-vs-china-ships-near-pag-asa",
+  "proposed": "https://www.aljazeera.com/amp/news/2019/7/31/philippines-protests-swarming-of-more-than-100-chinese-vessels | Philippines protests 'swarming' of more than 100 Chinese vessels | Al Jazeera | 2019-07-31 | en | The Philippines has “fired off” a diplomatic protest against China",
+  "reasoning": "International news organisation; dates Locsin's announcement to Wednesday 31 July and gives Esperon's count of 113 vessels on 24-25 July. Single-source event.",
+  "evidence": "https://www.aljazeera.com/amp/news/2019/7/31/philippines-protests-swarming-of-more-than-100-chinese-vessels (see excerpt)",
+  "chubb": "",
+  "confidence": "high"
+ },
+ {
+  "kind": "event",
+  "id": "ev-3f08a20937",
+  "field": "source",
+  "current": "https://philstar.com/headlines/2019/10/02/1956773/dfa-chief-orders-filing-protest-over-chinese-ships-near-ayungin-shoal",
+  "proposed": "https://www.gmanetwork.com/news/topstories/nation/710120/phl-to-protest-chinese-ships-near-ayungin-shoal/story | PHL to protest Chinese ships near Ayungin Shoal | GMA News Online | 2019-10-02 | en | has ordered the filing of another diplomatic protest against China",
+  "reasoning": "National news organisation; adds that the order followed AFP chief Clement's report of the unannounced entry near Ayungin Shoal. Single-source event.",
+  "evidence": "https://www.gmanetwork.com/news/topstories/nation/710120/phl-to-protest-chinese-ships-near-ayungin-shoal/story (see excerpt)",
+  "chubb": "",
+  "confidence": "medium"
+ },
+ {
+  "kind": "event",
+  "id": "ev-4c8e310fa8",
+  "field": "source",
+  "current": "https://amti.csis.org/under-pressure-philippine-construction-paramilitary-response/",
+  "proposed": "https://www.benarnews.org/english/news/philippine/philippines-china-05302018093724.html | Philippines Building Lighthouses in South China Sea: National Security Adviser | BenarNews | 2018-05-30 | en | Lighthouses are also now being constructed on features held by the Philippines",
+  "reasoning": "Contemporary report of National Security Adviser Esperon's 30 May 2018 announcement of the lighthouse construction, which AMTI only mentions in retrospect. The page shows only an 'Updated' date, 2018-05-30. Single-source event.",
+  "evidence": "https://www.benarnews.org/english/news/philippine/philippines-china-05302018093724.html (see excerpt)",
+  "chubb": "",
+  "confidence": "high"
+ },
+ {
+  "kind": "event",
+  "id": "ev-f4af04adf5",
+  "field": "source",
+  "current": "https://www.philstar.com/headlines/2018/05/29/1819745/headlines",
+  "proposed": "https://www.benarnews.org/english/news/philippine/philippines-china-05302018093724.html | Philippines Building Lighthouses in South China Sea: National Security Adviser | BenarNews | 2018-05-30 | en | natural resources in the West Philippine Sea, he will go to war",
+  "reasoning": "Independent report of Cayetano's Monday speech and the threat of war attached to the red lines, the passage the coercive type rests on. The page shows only an 'Updated' date. Single-source event.",
+  "evidence": "https://www.benarnews.org/english/news/philippine/philippines-china-05302018093724.html (see excerpt)",
+  "chubb": "",
+  "confidence": "medium"
+ },
+ {
+  "kind": "event",
+  "id": "ev-f4af04adf5",
+  "field": "source",
+  "current": "https://www.philstar.com/headlines/2018/05/29/1819745/headlines",
+  "proposed": "https://www.trtworld.com/asia/philippines-says-it-told-china-of-red-lines-in-sea-feud-17811 | Philippines says it told China of 'red lines' in sea feud | TRT World (AP) |  | en | Nobody can extract natural resources there on their own.",
+  "reasoning": "Associated Press agency text carried by TRT World; reports the red lines told to China, including that troops on resupply 'should not be harassed'. The page shows no publication date.",
+  "evidence": "https://www.trtworld.com/asia/philippines-says-it-told-china-of-red-lines-in-sea-feud-17811 (see excerpt)",
+  "chubb": "",
+  "confidence": "medium"
+ }
+]
