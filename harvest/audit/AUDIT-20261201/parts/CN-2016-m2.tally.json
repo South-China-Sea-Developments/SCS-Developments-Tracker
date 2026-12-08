@@ -1,0 +1,27 @@
+{
+ "records_reviewed": 2,
+ "moves": 1,
+ "events": 1,
+ "findings_by_field": {
+  "date": 1,
+  "summary": 1,
+  "description": 1,
+  "source": 2
+ },
+ "sources_unreachable": [
+  "https://www.chinadaily.com.cn/china/2016-12/23/content_27752374.htm"
+ ],
+ "judged_from_excerpt": [],
+ "single_source_searched": [
+  "ev-fdf2c4c55e"
+ ],
+ "sources_proposed": {
+  "ev-fdf2c4c55e": [
+   "https://global.chinadaily.com.cn/usa/2016-12/23/content_27761082.htm",
+   "https://china.zjol.com.cn/gnxw/201612/t20161223_2225531.shtml"
+  ]
+ },
+ "left_single_source": [],
+ "reviewer_model": "claude-fable-5-2",
+ "notes": "Woody Island coordinates tested against mavd_subregions.geojson: inside polygon 2 (Paracels) only; place agreed. Type demonstrative, novelty, dyad CV, issues administrative agreed (like Chubb CN201306, first Paracel tourist cruise: demonstrative, administrative, CV, sub-region 2; Chubb ticked physical only there, the project adds domestic: left as is, the airport licence is a domestic administrative act). Date conflict: Reuters (relaying Xinhua) says the maiden flight was Wednesday 21 Dec; China Daily (Thursday) and Global Times (22日) say 22 Dec; proposed 22 Dec at medium confidence. The Global Times excerpt's '10时20分…起飞' sits oddly with China Daily's 10:20 arrival, but both agree on the day. The existing source does not name Hainan Airlines (listed in actors); not a coded field, no finding. ongoing_through 2016: the service was announced as daily and very probably ran into 2017 and later, but no source read here shows it, so no finding. The reference set's CN201601 (Fiery Cross civil test flights, January 2016) is a different act (test flights, Spratlys), so novelty stands for a scheduled civil service. The first China Daily URL found (www.chinadaily.com.cn) failed; the global.chinadaily.com.cn page was read from a stored copy, its pub_date taken from the page's 'Updated' stamp. A VnExpress article of 2016-12-23 (Vietnam chides China on daily civil charter flights to troubled island) reports Vietnam's protest of 23 Dec: a Vietnamese act, outside this chunk, not proposed as a source here. Language code zh-Hans used for the simplified-Chinese page."
+}

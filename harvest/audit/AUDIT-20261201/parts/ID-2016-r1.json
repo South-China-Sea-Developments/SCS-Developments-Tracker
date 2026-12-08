@@ -1,0 +1,123 @@
+[
+ {
+  "kind": "event",
+  "id": "ev-79e24ce1de",
+  "field": "place",
+  "current": "Ranai and Tarempa (Natuna/Anambas), among eight locations |  |  | subregion | 10",
+  "proposed": "Ranai and Tarempa (Natuna/Anambas), among eight locations |  |  | feature | ",
+  "reasoning": "Rule (rules §J; ruling 2026-12-08): Natuna Besar and waters clearly west of polygon 10 lie outside the ten sub-regions, so the event carries none. Sub-region 10's western edge (data/reference/mavd_subregions.geojson) runs from 109.97E 3.36N via 109.04E 4.18N to 108.35E 6.01N, and the polygon lies wholly north of 3.09N; the Natuna/Anambas sinking sites are the harbours of Ranai (Natuna Besar, c.108.4E 3.9N) and Tarempa (Anambas, c.106.2E 3.2N), both far west of the polygon.",
+  "evidence": "'the ships were sunk off Ranai, Batam, Tarempa' https://www.thejakartapost.com/news/2016/08/17/indonesia-marks-independence-day-by-sinking-illegal-ships-.html",
+  "chubb": "none comparable",
+  "confidence": "high"
+ },
+ {
+  "kind": "event",
+  "id": "ev-3e3b067db3",
+  "field": "place",
+  "current": "territorial waters of Laut Anambas, Kepulauan Riau |  |  | feature | 10",
+  "proposed": "territorial waters of Laut Anambas, Kepulauan Riau |  |  | feature | ",
+  "reasoning": "Rule (rules §J; ruling 2026-12-08): Natuna Besar and waters clearly west of polygon 10 lie outside the ten sub-regions, so the event carries none. Sub-region 10's western edge (data/reference/mavd_subregions.geojson) runs from 109.97E 3.36N via 109.04E 4.18N to 108.35E 6.01N, and the polygon lies wholly north of 3.09N; the territorial sea of the Anambas Islands (c.106.2E 3.2N) is some 400 km west of the polygon's edge at that latitude.",
+  "evidence": "'di perairan teritorial Laut Anambas' per record; https://mongabay.co.id/2015/03/17/wooww-kkp-telah-tangkap-31-kapal-penangkap-ikan-ilegal-selama-2015/amp/",
+  "chubb": "none comparable",
+  "confidence": "high"
+ },
+ {
+  "kind": "event",
+  "id": "ev-9ae34ee2ae",
+  "field": "place",
+  "current": "Natuna Sea, some 30 nautical miles off Tanjung Datu Melintang |  |  | subregion | 10",
+  "proposed": "Natuna Sea, some 30 nautical miles off Tanjung Datu Melintang |  |  | feature | ",
+  "reasoning": "Rule (rules §J; ruling 2026-12-08): Natuna Besar and waters clearly west of polygon 10 lie outside the ten sub-regions, so the event carries none. Sub-region 10's western edge (data/reference/mavd_subregions.geojson) runs from 109.97E 3.36N via 109.04E 4.18N to 108.35E 6.01N, and the polygon lies wholly north of 3.09N; Tanjung Datu (c.109.65E 2.08N) plus 30 nm (0.5 degree) reaches at most 2.6N, south of the polygon's southern limit of 3.09N.",
+  "evidence": "'some 30 nautical miles off Tanjung Datu Melintang' https://en.tempo.co/amp/660483/kri-pattimura-intercepts-illegal-ship-in-natuna-waters (judged from excerpt; page 403)",
+  "chubb": "none comparable",
+  "confidence": "high"
+ },
+ {
+  "kind": "event",
+  "id": "ev-7d261f9658",
+  "field": "place",
+  "current": "Territorial sea of Serasan Island, Natuna Regency |  |  | subregion | 10",
+  "proposed": "Territorial sea of Serasan Island, Natuna Regency |  |  | feature | ",
+  "reasoning": "Rule (rules §J; ruling 2026-12-08): Natuna Besar and waters clearly west of polygon 10 lie outside the ten sub-regions, so the event carries none. Sub-region 10's western edge (data/reference/mavd_subregions.geojson) runs from 109.97E 3.36N via 109.04E 4.18N to 108.35E 6.01N, and the polygon lies wholly north of 3.09N; Serasan Island (c.109.05E 2.5N) and its 12-nm territorial sea lie south of the polygon's southern limit of 3.09N.",
+  "evidence": "'di perairan teritorial Pulau Serasan, Kabupaten Natuna' https://www.antaranews.com/berita/485750/kkp-tangkap-empat-kapal-ilegal-asal-vietnam",
+  "chubb": "none comparable",
+  "confidence": "high"
+ },
+ {
+  "kind": "event",
+  "id": "ev-27e117a4c8",
+  "field": "place",
+  "current": "Natuna, Riau Islands |  |  | subregion | 10",
+  "proposed": "Natuna, Riau Islands |  |  | feature | ",
+  "reasoning": "Rule (rules §J; ruling 2026-12-08): Natuna Besar and waters clearly west of polygon 10 lie outside the ten sub-regions, so the event carries none. Sub-region 10's western edge (data/reference/mavd_subregions.geojson) runs from 109.97E 3.36N via 109.04E 4.18N to 108.35E 6.01N, and the polygon lies wholly north of 3.09N; the police chief's visit was to Natuna (Ranai, Natuna Besar), which the ruling places outside the sub-regions.",
+  "evidence": "'National police chief inspects Natuna Islands' https://en.republika.co.id/berita/ng5x0c/national-police-chief-inspects-natuna-islands",
+  "chubb": "none comparable",
+  "confidence": "high"
+ },
+ {
+  "kind": "event",
+  "id": "ev-561125aa98",
+  "field": "place",
+  "current": "73 km east of Tarempa, Anambas Islands |  |  | feature | 10",
+  "proposed": "73 km east of Tarempa, Anambas Islands |  |  | feature | ",
+  "reasoning": "Rule (rules §J; ruling 2026-12-08): Natuna Besar and waters clearly west of polygon 10 lie outside the ten sub-regions, so the event carries none. Sub-region 10's western edge (data/reference/mavd_subregions.geojson) runs from 109.97E 3.36N via 109.04E 4.18N to 108.35E 6.01N, and the polygon lies wholly north of 3.09N; 73 km east of Tarempa (c.106.2E 3.2N) is about 106.9E, some 3 degrees west of the polygon's edge at 3.2N (c.110.2E).",
+  "evidence": "'73 km east of Tarempa' per record; https://www.antaranews.com/berita/467727/pemerintah-tenggelamkan-tiga-kapal-ikan-asing-ilegal",
+  "chubb": "none comparable",
+  "confidence": "high"
+ },
+ {
+  "kind": "event",
+  "id": "ev-00d31aba18",
+  "field": "place",
+  "current": "Natuna waters, Indonesia–Malaysia border waters about 50 km from Tarempa |  |  | subregion | 10",
+  "proposed": "Natuna waters, Indonesia–Malaysia border waters about 50 km from Tarempa |  |  | feature | ",
+  "reasoning": "Rule (rules §J; ruling 2026-12-08): Natuna Besar and waters clearly west of polygon 10 lie outside the ten sub-regions, so the event carries none. Sub-region 10's western edge (data/reference/mavd_subregions.geojson) runs from 109.97E 3.36N via 109.04E 4.18N to 108.35E 6.01N, and the polygon lies wholly north of 3.09N; about 50 km from Tarempa (c.106.2E 3.2N) is at most c.106.7E, far west of the polygon.",
+  "evidence": "'around 50 kilometers from Tarempa, Natuna' https://www.thejakartapost.com/news/2014/11/17/navy-nabs-two-foreign-ships-suspected-illegal-fishing-natuna-waters",
+  "chubb": "none comparable",
+  "confidence": "high"
+ },
+ {
+  "kind": "event",
+  "id": "ev-f3324a9adb",
+  "field": "place",
+  "current": "Waters of Bintan, South China Sea (01°29'N 104°59'E); Natuna Sea fisheries management area |  |  | subregion | 10",
+  "proposed": "Waters of Bintan, South China Sea (01°29'N 104°59'E); Natuna Sea fisheries management area | 1.49 | 104.99 | point | ",
+  "reasoning": "Rule (rules §J; ruling 2026-12-08): Natuna Besar and waters clearly west of polygon 10 lie outside the ten sub-regions, so the event carries none. Sub-region 10's western edge (data/reference/mavd_subregions.geojson) runs from 109.97E 3.36N via 109.04E 4.18N to 108.35E 6.01N, and the polygon lies wholly north of 3.09N; the source gives the position 01 29'N 104 59'E (off Bintan), about 4 degrees west and 1.6 degrees south of the polygon; the coordinates are the source's own.",
+  "evidence": "'arrested at the position of 01029'505 LU-104059'312 BT in the waters of Bintan' https://en.antaranews.com/news/81011/hiu-intercept-six-illegal-foreign-ship",
+  "chubb": "none comparable",
+  "confidence": "high"
+ },
+ {
+  "kind": "event",
+  "id": "ev-4a18c7fc41",
+  "field": "place",
+  "current": "Indonesian EEZ in the South China Sea (04°12'N 108°52'E) |  |  | feature | 10",
+  "proposed": "Indonesian EEZ in the South China Sea (04°12'N 108°52'E) | 4.2 | 108.8681 | point | ",
+  "reasoning": "Rule (rules §J; ruling 2026-12-08): Natuna Besar and waters clearly west of polygon 10 lie outside the ten sub-regions, so the event carries none. Sub-region 10's western edge (data/reference/mavd_subregions.geojson) runs from 109.97E 3.36N via 109.04E 4.18N to 108.35E 6.01N, and the polygon lies wholly north of 3.09N; the source's position 04 12'00\"N 108 52'05\"E tests outside polygon 10: its edge at 4.2N is at c.109.03E, about 18 km east, so the boats were west of the drawn line; with the source's coordinates entered, a sub-region 10 would fail the validator's lookup.",
+  "evidence": "'04 derajat 12 menit 00 detik Lintang Utara dan 108 derajat 52 menit 5 detik' https://www.antaranews.com/berita/249736/petugas-tangkap-dua-kapal-vietnam",
+  "chubb": "none comparable",
+  "confidence": "medium"
+ },
+ {
+  "kind": "event",
+  "id": "ev-a2b3df6ddf",
+  "field": "place",
+  "current": "South China Sea (05°55'N 108°03'E); Tarempa, Anambas |  |  | feature | 10",
+  "proposed": "South China Sea (05°55'N 108°03'E); Tarempa, Anambas | 5.9167 | 108.05 | point | ",
+  "reasoning": "Rule (rules §J; ruling 2026-12-08): Natuna Besar and waters clearly west of polygon 10 lie outside the ten sub-regions, so the event carries none. Sub-region 10's western edge (data/reference/mavd_subregions.geojson) runs from 109.97E 3.36N via 109.04E 4.18N to 108.35E 6.01N, and the polygon lies wholly north of 3.09N; the source's position 05 55'N 108 03'E tests outside polygon 10: its edge at 5.92N is at c.108.38E, about 37 km east; the coordinates are the source's own.",
+  "evidence": "'posisi koordinat sekitar 05`55\"00 N-108`03`00 E' https://www.antaranews.com/berita/259170/patroli-kkp-tangkap-enam-kapal-ikan-vietnam",
+  "chubb": "none comparable",
+  "confidence": "medium"
+ },
+ {
+  "kind": "event",
+  "id": "ev-b21314c08f",
+  "field": "decision",
+  "current": "rejected",
+  "proposed": "reconsider",
+  "reasoning": "Declarative covers 'remarks by officials' and claims with no threat (rules §I.3, §G). The note 'Not done yet' rests on the protest to Beijing being only announced, but the act coded is the Foreign Minister's own public statement of 28 Nov 2012 that Indonesia cannot recognise China's passport map and that accepting the passports does not mean recognising China's claim: that statement was made. Year-on-year (§E): Indonesia has no moves in 2011 (nor 2012); the last non-recognition was the 2010 note verbale (ID201001, ongoing through 2010), so a method absent in the previous year is new again (novelty). Consistency: ID201402 (2014, a lesser official's statement on the same passport map) was accepted as declarative novelty. Proposed new move ID2012xx: declarative; domains diplomatic; issues administrative, politics (as ID201001); dyads IC; subregions 10 (as ID201402) or none as a general claim; criterion novelty; ongoing_through 2012.",
+  "evidence": "'we cannot recognize the inclusion in the passports' and 'it does not mean that Indonesia recognizes China's territory claim' https://en.republika.co.id/berita/me912i/indonesia-objects-to-chinas-territory-claims-on-new-passports ; 'They can issue [the map] but it will have no effect' https://www.thejakartapost.com/news/2012/11/29/ri-concerned-about-map-new-chinese-passports.html",
+  "chubb": "Chubb codes official verbal claims without threat as declarative (CN201101, CN201201 People's Daily sovereignty claims: declarative, domestic, politics); none of his cases is a non-claimant-style EEZ non-recognition.",
+  "confidence": "medium"
+ }
+]

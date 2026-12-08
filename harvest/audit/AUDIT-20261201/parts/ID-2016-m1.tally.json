@@ -1,0 +1,63 @@
+{
+ "records_reviewed": 16,
+ "moves": 4,
+ "events": 12,
+ "reviewer_model": "claude-fable-5-2",
+ "findings_by_field": {
+  "subregions": 1,
+  "place": 4,
+  "issues": 3,
+  "source": 4
+ },
+ "sources_unreachable": [
+  "https://setkab.go.id/tiba-di-natuna-presiden-jokowi-saksikan-latihan-tempur-angkasa-yudha-2016/",
+  "https://www.thejakartapost.com/news/2016/10/05/indonesia-says-military-training-over-natuna-regular-exercise",
+  "https://www.antaranews.com/berita/513064/24-kapal-ikan-ilegal-ditenggelamkan",
+  "https://www.antaranews.com/berita/524435/kkp-tenggelamkan-54-kapal-tni-al-49",
+  "https://www.antaranews.com/berita/526726/enam-kapal-vietnam-ditenggelamkan",
+  "https://setkab.go.id/?p=95112"
+ ],
+ "judged_from_excerpt": [
+  "ev-b089ffb9bc",
+  "ev-169a8b7241",
+  "ev-acee3a30bb",
+  "ev-872229c888"
+ ],
+ "single_source_searched": [
+  "ev-4e92c6e045",
+  "ev-ac86336b1d",
+  "ev-11870bdaba",
+  "ev-eb13b3fa8a",
+  "ev-872229c888"
+ ],
+ "sources_proposed": {
+  "ev-11870bdaba": [
+   "https://setkab.go.id/en/president-jokowi-instructs-ministers-to-develop-natuna-economy/",
+   "https://globalnation.inquirer.net/?p=140429"
+  ],
+  "ev-eb13b3fa8a": [
+   "https://setkab.go.id/en/?p=95238"
+  ],
+  "ev-872229c888": [
+   "https://www.jawapos.com/berita-sekitar-anda/01200285/kkp-kembali-tenggelamkan-6-kapal-ikan-asing"
+  ]
+ },
+ "left_single_source": [
+  "ev-4e92c6e045",
+  "ev-ac86336b1d"
+ ],
+ "notes": "Blocked URLs: the three ANTARA pages and the Setkab Angkasa Yudha page answered that approval was needed (nobody present); the four title searches went to the Setkab protest page (listed, then opened) and the three ANTARA pages (not listed, not retried); the Jakarta Post 2016-10-05 page failed at its site. ev-872229c888 was judged from its excerpt plus the Jawa Pos page and an ANT copy on hukumonline (not proposed: a mirror of the cited text). Readings taken: (1) ID201501's place is read by where the boats were sunk (all sites outside the polygons), not where they were seized; the seizure waters are unlocated, and on the other reading 10 stays. (2) ID201601, ID201602, ID201603 keep 10: the Kway Fey position as commonly reported (about 5.08N 109.12E) tests inside polygon 10, and the May and June 2016 incidents and the meeting at sea are unlocated in the Natuna EEZ. (3) Susi's ITLOS remark (21 March) is read as a legal step, not a threat of punishment, so ID201601 stays declarative (compare PH201301). Observations without a finding: ev-ac86336b1d's summary says the Navy 'the previous day vowed to clear Natuna waters'; its one source does not mention this (the Luhut quote is there, ending in a comma). ev-26aeb5a373's sources do not state the incident date (17 June comes from ANTARA, https://en.antaranews.com/news/105356/homepage-v2.html, which also reports a further Luhut statement of 22 June). No second source found for ev-4e92c6e045 (the Jakarta Post 2016-03-23 piece is the ministry's Edy Yusuf on 22 March, a different statement) or ev-ac86336b1d. The descriptions of ID201601, ID201602 and ID201603 each describe only the move's first event. Outside the chunk's records: the arrest of the Kway Fey 10078 crew by the fisheries patrol boat Hiu 11 on 19 March 2016 is not an event of any move here (ANTARA, https://en.antaranews.com/news/103813/homepage-v2.html); it would sit naturally in ID201602 as its first act. [Coordinator 2026-12-08: the ID201501 subregions -> none finding is held back, not filed: its events (off Pontianak, Batam waters, Anambas) have neither coordinates nor a gazetteer feature, so the validator cannot confirm they lie outside the ten and taking it would block a sitting (kit/simulate.py). The event place findings clearing sub-region 10 are filed; the move needs located events first, like MY201901.]",
+ "held_back": [
+  {
+   "kind": "move",
+   "id": "ID201501",
+   "field": "subregions",
+   "current": "10",
+   "proposed": "none",
+   "reasoning": "Ruling of 2026-12-08: a move whose accepted events all lie outside the ten sub-regions has none. The coded acts are the sinkings, and every sinking site tests outside all ten polygons of mavd_subregions.geojson: Pontianak (0.0N 109.33E), Lemukutan (0.77N 108.71E), Tarempa (3.2N 106.18E, clearly west of polygon 10), Ranai (on Natuna Besar, 3.95N 108.38E), Batam (1.05N 104.03E). The seizures behind them (Natuna/Anambas EEZ) are not the coded act and are unlocated; if the maintainer reads the move by where the boats were caught, 10 stays.",
+   "evidence": "Sites per the records: 'six off Pontianak' (https://www.thejakartapost.com/news/2015/05/21/nation-marks-awakening-day-sinks-big-chinese-boat.html); ANTARA pages not reachable, sites taken from the records' place fields and excerpts.",
+   "chubb": "none comparable (Chubb coded no destruction of seized boats in port; CN201004, CN201304 are at-sea incidents in 10)",
+   "confidence": "medium"
+  }
+ ]
+}
