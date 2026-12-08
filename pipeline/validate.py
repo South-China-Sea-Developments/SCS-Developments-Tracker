@@ -98,6 +98,31 @@ def read_mavd_extras(path: Path) -> dict[str, dict]:
                 for r in csv.DictReader(f) if r["AltCaseNo"]}
 
 
+def _outside_the_ten(e: dict, data_dir: Path) -> bool:
+    """Whether an event lies outside the ten MAVD sub-regions, as Pratas and the Natuna waters do (guide §D):
+    it carries no sub-region of its own, and either its coordinates fall in no polygon or, without
+    coordinates, its place names a gazetteer feature whose coordinates fall in none. An event that is
+    merely unlocated (a sea-wide claim, a law) is not outside: its move still needs a sub-region."""
+    if e.get("subregion"):
+        return False
+    ref = data_dir / "reference"
+    polygons = ref / "mavd_subregions.geojson"
+    polygons = polygons if polygons.exists() else gazetteer.SUBREGIONS
+    if e.get("lat") and e.get("lon"):
+        try:
+            return gazetteer.subregion_of(float(e["lat"]), float(e["lon"]), polygons) is None
+        except ValueError:
+            return False
+    if not e.get("location_name"):
+        return False
+    gaz, extra = ref / "gazetteer.csv", ref / "gazetteer_extra.csv"
+    feat = (gazetteer.resolve(e["location_name"], gaz, extra) if gaz.exists() and extra.exists()
+            else gazetteer.resolve(e["location_name"]))
+    if not feat or not feat.get("lat") or not feat.get("lon"):
+        return False
+    return gazetteer.subregion_of(float(feat["lat"]), float(feat["lon"]), polygons) is None
+
+
 def validate(data_dir: Path, xlsx_path: Path | None, mavd_path: Path | None = None) -> list[str]:
     data_dir = Path(data_dir)
     errors: list[str] = []
@@ -143,7 +168,13 @@ def validate(data_dir: Path, xlsx_path: Path | None, mavd_path: Path | None = No
         if mid in retired:
             errors.append(f"CODE: moves {mid} uses a retired move id (data/reference/retired_moves.csv)")
         if m["coded_by"] == "project" and m["status"] == "accepted" and not any(m[f] == "1" for f in schema.SUBREGION_FLAGS):
-            errors.append(f"CODE: moves {mid} is project-coded without a sub-region (it could not be counted on the map)")
+            inside = [e["event_id"] for e in tables["events"] if e["move_id"] == mid and e["status"] == "accepted"
+                      and not _outside_the_ten(e, data_dir)]
+            if inside or not any(e["move_id"] == mid and e["status"] == "accepted" for e in tables["events"]):
+                errors.append(f"CODE: moves {mid} is project-coded without a sub-region, but "
+                              + (f"its event(s) {', '.join(inside)} are not placed outside the ten sub-regions"
+                                 if inside else "it has no accepted event")
+                              + " (guide §D: only a move whose events all lie outside them, as at Pratas or Natuna, has none)")
         if m["intensification_criterion"] and m["intensification_criterion"] not in schema.INTENSIFICATION_CRITERIA:
             errors.append(f"CODE: moves {mid} intensification_criterion {m['intensification_criterion']!r}")
         for f in schema.FLAG_COLUMNS:

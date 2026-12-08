@@ -24,7 +24,8 @@ Your value):
   move   type            declarative | demonstrative | coercive | force
          domains         flag names, comma-separated: "domestic, physical"
          issues          flag names, comma-separated: "military, fisheries"
-         subregions      sub-region numbers, comma-separated: "2, 5"
+         subregions      sub-region numbers, comma-separated: "2, 5"; "none" for a move whose events
+                         all lie outside the ten sub-regions (Pratas, the Natuna waters; guide §D)
          dyads           Chubb's letter pairs, space-separated: "CV CP"
          intensification_criterion   novelty | frequency | scope
          ongoing_through a year
@@ -113,7 +114,7 @@ def _flags(row: dict, names: list[str]) -> str:
 
 
 def _subs(row: dict) -> str:
-    return ", ".join(str(i + 1) for i, n in enumerate(schema.SUBREGION_FLAGS) if row.get(n) == "1")
+    return ", ".join(str(i + 1) for i, n in enumerate(schema.SUBREGION_FLAGS) if row.get(n) == "1") or "none"
 
 
 def source_urls(eid: str, sources: list[dict] | None) -> list[str]:
@@ -181,9 +182,11 @@ def parse(kind: str, field: str, value: str, moves: dict[str, dict], row: dict) 
                 raise FindingError(f"a move needs at least one of the {field}")
             return {n: "1" if n in got else "0" for n in names}
         if field == "subregions":
+            if v.strip().lower() == "none":    # a move whose events all lie outside the ten (guide §D); validate checks it
+                return {n: "0" for n in schema.SUBREGION_FLAGS}
             nums = [x.strip() for x in re.split(r"[,;]", v) if x.strip()]
             if not nums or any(x not in {str(i) for i in range(1, 11)} for x in nums):
-                raise FindingError(f"subregions must be numbers 1-10, comma-separated, got {v!r}")
+                raise FindingError(f"subregions must be numbers 1-10, comma-separated, or 'none', got {v!r}")
             return {n: "1" if str(i + 1) in nums else "0" for i, n in enumerate(schema.SUBREGION_FLAGS)}
         if field == "dyads":
             pairs = v.upper().split()
