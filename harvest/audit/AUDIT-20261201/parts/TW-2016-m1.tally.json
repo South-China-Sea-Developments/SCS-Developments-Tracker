@@ -1,0 +1,50 @@
+{
+ "records_reviewed": 12,
+ "moves": 3,
+ "events": 9,
+ "reviewer_model": "claude-fable-5-2",
+ "findings_by_field": {
+  "dyads": 2,
+  "description": 1,
+  "subregions": 1,
+  "decision": 1,
+  "place": 1,
+  "source": 4
+ },
+ "sources_unreachable": [
+  "https://www.mofa.gov.tw/News_Content.aspx?n=96&s=73936",
+  "https://www.mofa.gov.tw/News_Content.aspx?n=96&s=74004",
+  "https://taiwantoday.tw/AMP/politics/top-news/3933/%7B%7Burl%7D%7D"
+ ],
+ "judged_from_excerpt": [
+  "ev-0304343be9",
+  "ev-7fa83b52b7"
+ ],
+ "single_source_searched": [
+  "ev-0304343be9",
+  "ev-ba481f4ff5",
+  "ev-7fa83b52b7",
+  "ev-9ca9695db5",
+  "ev-f5ef230e38",
+  "ev-8666c321f6"
+ ],
+ "sources_proposed": {
+  "ev-ba481f4ff5": [
+   "https://globalnation.inquirer.net/?p=135765"
+  ],
+  "ev-9ca9695db5": [
+   "https://focustaiwan.tw/politics/201603220029"
+  ],
+  "ev-8666c321f6": [
+   "https://taiwan.huanqiu.com/article/9CaKrnJURJ1"
+  ],
+  "ev-7fa83b52b7": [
+   "https://www-en.scu.edu.tw/news/1652"
+  ]
+ },
+ "left_single_source": [
+  "ev-0304343be9",
+  "ev-f5ef230e38"
+ ],
+ "notes": "Readings taken: ev-ba481f4ff5 cites the same URL twice, treated as single-source. ev-2e3e4cefea judged from its second source (Eye on Taiwan/China Post), the first did not open. TW201603: subregions -> none left to job pratas-sweep, not repeated; Pratas (20.70222, 116.72750, and points west and 12nm south) tested outside all ten polygons; Taiping tested inside 5. ev-0304343be9: a Taipei Times page (2016/01/25/2003638022) reports the expert team but the fetch returned no title or date, and roc-taiwan.org/uschi_en/post/967.html did not open, so nothing proposed. ev-f5ef230e38: no second source found for the 15 June 2016 Kaohsiung notice (Kaohsiung and National Park PDFs fetched did not mention it); no source proposed since a reject is proposed. Not filed, for the maintainer: (1) TW201602 may be a continuation of TW201501 (the 2015 MOFA statement already asserted the four groups and Taiping's island status; ongoing through 2016) rather than a novelty; no source says the paper was a first, so left as coded. (2) TW201602 date: the paper is dated 21 March 2016, CNA reports it issued 'Tuesday' (22 March); left at 21 March. (3) TW201603 date: Huanqiu dates the boarding to the morning of the 23rd, AFP to 22 March; left. Huanqiu also says it was the coast guard's first enforcement at Dongsha since its founding, which supports novelty. (4) ev-d1eedbbd8d: the Philstar/AP page dated 23 March says the media flight was 'yesterday'; the Presidential Office page says 23 March; left. (5) Huanqiu page prints no date (only a raw timestamp), pub_date left empty; language given as zh (simplified). (6) The Soochow University source is a co-organiser's page, proposed at low confidence."
+}

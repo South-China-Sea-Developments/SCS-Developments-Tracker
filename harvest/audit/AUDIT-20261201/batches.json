@@ -8082,5 +8082,183 @@
     "fldfqbvxrV0gWXnOT": "undecided"
    }
   }
+ ],
+ [
+  {
+   "fields": {
+    "fldxVoT40U6c8YjJR": "AUDIT-20261201:TW201601:dyads",
+    "fldAWlqCGuzfFvQ9q": "move",
+    "fldEueixqATojA8MX": "TW201601",
+    "fldlegw6Hok3Vffx8": "TW",
+    "fldj3fzMuJeAg0Nrs": "2016",
+    "fldk6Brf934jWJoi4": "dyads",
+    "fldIzgxZucsqyZ67L": "RA RP",
+    "fldUCuBtMUeU5AMG8": "RC RP RV",
+    "fld3FUpxOvRcPS3jn": "Guide §I: 'a Taiwanese act regarding Itu Aba implicates C, P and V'. All six events are visits to Taiping, a feature also claimed by China, the Philippines and Vietnam; Vietnam protested the January, May and July visits. A is for acts bearing on states at large (airspace rules, exercises in unspecified waters), which a feature-specific visit is not.",
+    "fldLNKEDNLcHZGvvr": "'The Philippines and Vietnam also claim Taiping' https://www.philstar.com/world/2016/03/23/1566227/pushing-territorial-claim-taiwan-says-rock-island ; 'visited the Ba Binh Island' (Vietnam's protest) https://e.vnexpress.net/news/news/vietnam-demands-taiwan-stop-sovereignty-violations-in-east-sea-3402145.html",
+    "fldAeztfk1EYEofB7": "Chubb's appendix rule: a feature-specific act implicates the claimants to that feature (Paracels -> V, Scarborough -> P); CN201105 (markers at Iroquois Reef) is CP only, no A.",
+    "fldKc2iU5ksoa0hLI": "medium",
+    "fldwl7ABRAv6LyFpD": "AUDIT-20261201",
+    "fldfqbvxrV0gWXnOT": "undecided"
+   }
+  },
+  {
+   "fields": {
+    "fldxVoT40U6c8YjJR": "AUDIT-20261201:TW201601:description",
+    "fldAWlqCGuzfFvQ9q": "move",
+    "fldEueixqATojA8MX": "TW201601",
+    "fldlegw6Hok3Vffx8": "TW",
+    "fldj3fzMuJeAg0Nrs": "2016",
+    "fldk6Brf934jWJoi4": "description",
+    "fldIzgxZucsqyZ67L": "President Ma Ying-jeou led government officials and scholars on a visit to Taiwan-held Taiping Island in the Spratlys, where he asserted that Taiping is an island under UNCLOS Article 121 entitled to an EEZ and continental shelf; Vietnam's foreign ministry protested the visit the same day.",
+    "fldUCuBtMUeU5AMG8": "From January to July 2016 Taiwan's government staged a series of official visits to Taiwan-held Taiping Island in the Spratlys to show that it is an island under UNCLOS Article 121 and to assert ROC sovereignty during the Philippines v. China arbitration: an expert survey and a ministers' delegation (22-23 January), President Ma Ying-jeou's own visit (28 January), a tour for international media (23 March), a visit by foreign and Taiwanese international law scholars (15 April), former premiers and senior officials (5 May) and eight legislators after the award (20 July). Vietnam protested the January, May and July visits.",
+    "fld3FUpxOvRcPS3jn": "The description repeats the summary of one event (28 January) though the move carries six events from 22 January to 20 July; a move's description should name the intensification its events show (checklist 11), here the series of high-level and publicity visits, and the lead event is not the earliest.",
+    "fldLNKEDNLcHZGvvr": "Events ev-0304343be9, ev-ba481f4ff5, ev-d1eedbbd8d, ev-7fa83b52b7, ev-2deaea07da, ev-2e3e4cefea and their cited sources; 'Remarks by President Ma on Taiping Island' https://english.president.gov.tw/NEWS/4832",
+    "fldAeztfk1EYEofB7": "CN200701-style: one move carrying every incident, described as the pattern ('Regular rights protection patrols begin, and then expand in scope').",
+    "fldKc2iU5ksoa0hLI": "medium",
+    "fldwl7ABRAv6LyFpD": "AUDIT-20261201",
+    "fldfqbvxrV0gWXnOT": "undecided"
+   }
+  },
+  {
+   "fields": {
+    "fldxVoT40U6c8YjJR": "AUDIT-20261201:TW201602:subregions",
+    "fldAWlqCGuzfFvQ9q": "move",
+    "fldEueixqATojA8MX": "TW201602",
+    "fldlegw6Hok3Vffx8": "TW",
+    "fldj3fzMuJeAg0Nrs": "2016",
+    "fldk6Brf934jWJoi4": "subregions",
+    "fldIzgxZucsqyZ67L": "4",
+    "fldUCuBtMUeU5AMG8": "2, 4, 5, 6, 7, 8",
+    "fld3FUpxOvRcPS3jn": "The paper claims all four island groups, not the central-east area alone. Tested against mavd_subregions.geojson: Paracels (Woody, Triton) fall in 2, Macclesfield Bank and Scarborough in 4, Spratly features (Taiping, Second Thomas, Swallow, Spratly Island) in 5, 6, 7, 8; Pratas in none. The move's one event is unlocated, so it keeps sub-regions; they should be those of the groups claimed. (Alternative reading: none, as a general declarative; 4 alone fits neither.)",
+    "fldLNKEDNLcHZGvvr": "'recognizes no such claim or occupation' (paper names Nansha, Shisha, Chungsha, Tungsha) https://multilingual.mofa.gov.tw/web/web_UTF-8/South/Position%20Paper%20on%20ROC%20South%20China%20Sea%20Policy.pdf",
+    "fldAeztfk1EYEofB7": "CN201210 (nine-dash-line passports, a claim-wide act) carries every sub-region the claim covers (2-10).",
+    "fldKc2iU5ksoa0hLI": "medium",
+    "fldwl7ABRAv6LyFpD": "AUDIT-20261201",
+    "fldfqbvxrV0gWXnOT": "undecided"
+   }
+  },
+  {
+   "fields": {
+    "fldxVoT40U6c8YjJR": "AUDIT-20261201:TW201602:dyads",
+    "fldAWlqCGuzfFvQ9q": "move",
+    "fldEueixqATojA8MX": "TW201602",
+    "fldlegw6Hok3Vffx8": "TW",
+    "fldj3fzMuJeAg0Nrs": "2016",
+    "fldk6Brf934jWJoi4": "dyads",
+    "fldIzgxZucsqyZ67L": "RA",
+    "fldUCuBtMUeU5AMG8": "RC RM RP RV",
+    "fld3FUpxOvRcPS3jn": "Guide §I (Chubb's rules): a claim to the Spratlys as a whole implicates M, P, V; the Paracels V; and for a Taiwanese claim, C. The paper asserts sovereignty over all four groups and calls every other country's claim or occupation illegal, so it bears on the rival claimants, not on states at large (A).",
+    "fldLNKEDNLcHZGvvr": "'recognizes no such claim or occupation' https://multilingual.mofa.gov.tw/web/web_UTF-8/South/Position%20Paper%20on%20ROC%20South%20China%20Sea%20Policy.pdf",
+    "fldAeztfk1EYEofB7": "Appendix rule: claim to the Spratlys as a whole -> M, P, V; A reserved for airspace regulations and exercises in unspecified waters.",
+    "fldKc2iU5ksoa0hLI": "medium",
+    "fldwl7ABRAv6LyFpD": "AUDIT-20261201",
+    "fldfqbvxrV0gWXnOT": "undecided"
+   }
+  },
+  {
+   "fields": {
+    "fldxVoT40U6c8YjJR": "AUDIT-20261201:ev-f5ef230e38:decision",
+    "fldAWlqCGuzfFvQ9q": "event",
+    "fldEueixqATojA8MX": "ev-f5ef230e38",
+    "fldlegw6Hok3Vffx8": "TW",
+    "fldj3fzMuJeAg0Nrs": "2016",
+    "fldk6Brf934jWJoi4": "decision",
+    "fldIzgxZucsqyZ67L": "accepted",
+    "fldUCuBtMUeU5AMG8": "reject",
+    "fld3FUpxOvRcPS3jn": "Guide §F: one move per intensification; an event must belong to it. TW201603 is the 22 March detention of a Chinese crew (coercive, physical). This is a later (15 June) city-government notice listing species that may not be taken in the Pratas territorial sea, applying to all comers; the cited visitor notice only refers to it and shows neither enforcement against foreign boats nor that the ban was new (the record's own reasoning ties it to a 2005 Kaohsiung ban). It is a routine regulatory text, not part of the detention move and not an intensification of its own.",
+    "fldLNKEDNLcHZGvvr": "Source only cites the notice by number and title: https://dongsha-mr.nsysu.edu.tw/static/file/272/1272/img/1546/615913407.pdf",
+    "fldAeztfk1EYEofB7": "none comparable",
+    "fldKc2iU5ksoa0hLI": "low",
+    "fldwl7ABRAv6LyFpD": "AUDIT-20261201",
+    "fldfqbvxrV0gWXnOT": "undecided"
+   }
+  },
+  {
+   "fields": {
+    "fldxVoT40U6c8YjJR": "AUDIT-20261201:ev-8666c321f6:place",
+    "fldAWlqCGuzfFvQ9q": "event",
+    "fldEueixqATojA8MX": "ev-8666c321f6",
+    "fldlegw6Hok3Vffx8": "TW",
+    "fldj3fzMuJeAg0Nrs": "2016",
+    "fldk6Brf934jWJoi4": "place",
+    "fldIzgxZucsqyZ67L": "Pratas Island |  |  | unknown | ",
+    "fldUCuBtMUeU5AMG8": "Pratas Island | 20.70222 | 116.72750 | feature |",
+    "fld3FUpxOvRcPS3jn": "Guide §J: placement is a lookup, 'coordinates over a feature name'. Both sources place the detention off Pratas (Dongsha) Island, a gazetteer feature (gazetteer_extra.csv, pratas-islands), so the event can carry the feature's coordinates; tested against mavd_subregions.geojson they fall in no polygon, so the sub-region stays empty.",
+    "fldLNKEDNLcHZGvvr": "'operating illegally off the shore of Tongsha island' https://www.thestar.com.my/news/environment/2016/03/28/taiwan-arrests-41-chinese-poachers-in-south-china-sea",
+    "fldAeztfk1EYEofB7": "none comparable",
+    "fldKc2iU5ksoa0hLI": "medium",
+    "fldwl7ABRAv6LyFpD": "AUDIT-20261201",
+    "fldfqbvxrV0gWXnOT": "undecided"
+   }
+  },
+  {
+   "fields": {
+    "fldxVoT40U6c8YjJR": "AUDIT-20261201:ev-8666c321f6:source:c035c3eb",
+    "fldAWlqCGuzfFvQ9q": "event",
+    "fldEueixqATojA8MX": "ev-8666c321f6",
+    "fldlegw6Hok3Vffx8": "TW",
+    "fldj3fzMuJeAg0Nrs": "2016",
+    "fldk6Brf934jWJoi4": "source",
+    "fldIzgxZucsqyZ67L": "https://www.thestar.com.my/news/environment/2016/03/28/taiwan-arrests-41-chinese-poachers-in-south-china-sea",
+    "fldUCuBtMUeU5AMG8": "https://taiwan.huanqiu.com/article/9CaKrnJURJ1 | 台“海巡署”扣押41名大陆渔工 恐面临一年以下有期徒刑 | Huanqiu (Global Times) | | zh | 发现一艘大陆籍渔船“琼琼海渔05055”号进入东沙海域",
+    "fld3FUpxOvRcPS3jn": "A national newspaper of the targeted claimant reporting the same seizure: it names the vessel (Qiongqionghai Yu 05055), gives the 41 crew, and says this was the coast guard's first enforcement at Dongsha since its founding, which bears on the move's novelty. It dates the boarding to the morning of the 23rd, against AFP's 22 March. The page prints no date.",
+    "fldLNKEDNLcHZGvvr": "https://taiwan.huanqiu.com/article/9CaKrnJURJ1 (see excerpt)",
+    "fldKc2iU5ksoa0hLI": "medium",
+    "fldwl7ABRAv6LyFpD": "AUDIT-20261201",
+    "fldfqbvxrV0gWXnOT": "undecided"
+   }
+  },
+  {
+   "fields": {
+    "fldxVoT40U6c8YjJR": "AUDIT-20261201:ev-ba481f4ff5:source:8eee07db",
+    "fldAWlqCGuzfFvQ9q": "event",
+    "fldEueixqATojA8MX": "ev-ba481f4ff5",
+    "fldlegw6Hok3Vffx8": "TW",
+    "fldj3fzMuJeAg0Nrs": "2016",
+    "fldk6Brf934jWJoi4": "source",
+    "fldIzgxZucsqyZ67L": "https://english.president.gov.tw/NEWS/4832 ; https://english.president.gov.tw/NEWS/4832",
+    "fldUCuBtMUeU5AMG8": "https://globalnation.inquirer.net/?p=135765 | Taiwan president visits island in disputed South China Sea | Philippine Daily Inquirer (Inquirer.net) | 2016-01-28 | en | President Ma Ying-jeou is visiting Taiwan’s largest island holding in the South China Sea",
+    "fld3FUpxOvRcPS3jn": "The event's two source rows are the same Presidential Office page. A newspaper of record of the claimant the visit was aimed at reports it independently, with the flight by air force C-130 and the US criticism.",
+    "fldLNKEDNLcHZGvvr": "https://globalnation.inquirer.net/?p=135765 (see excerpt)",
+    "fldKc2iU5ksoa0hLI": "high",
+    "fldwl7ABRAv6LyFpD": "AUDIT-20261201",
+    "fldfqbvxrV0gWXnOT": "undecided"
+   }
+  },
+  {
+   "fields": {
+    "fldxVoT40U6c8YjJR": "AUDIT-20261201:ev-9ca9695db5:source:13ee31b9",
+    "fldAWlqCGuzfFvQ9q": "event",
+    "fldEueixqATojA8MX": "ev-9ca9695db5",
+    "fldlegw6Hok3Vffx8": "TW",
+    "fldj3fzMuJeAg0Nrs": "2016",
+    "fldk6Brf934jWJoi4": "source",
+    "fldIzgxZucsqyZ67L": "https://multilingual.mofa.gov.tw/web/web_UTF-8/South/Position%20Paper%20on%20ROC%20South%20China%20Sea%20Policy.pdf",
+    "fldUCuBtMUeU5AMG8": "https://focustaiwan.tw/politics/201603220029 | Taiwan details South China Sea policy | Focus Taiwan (CNA) | 2016-03-22 | en | issued a position paper to lay out the Republic of China's policy",
+    "fld3FUpxOvRcPS3jn": "The national news agency's report that the Foreign Ministry issued the paper; the event otherwise rests on the paper itself. It reports the release as 'Tuesday' (22 March), one day before the media tour, while the paper is dated 21 March.",
+    "fldLNKEDNLcHZGvvr": "https://focustaiwan.tw/politics/201603220029 (see excerpt)",
+    "fldKc2iU5ksoa0hLI": "high",
+    "fldwl7ABRAv6LyFpD": "AUDIT-20261201",
+    "fldfqbvxrV0gWXnOT": "undecided"
+   }
+  },
+  {
+   "fields": {
+    "fldxVoT40U6c8YjJR": "AUDIT-20261201:ev-7fa83b52b7:source:15bde450",
+    "fldAWlqCGuzfFvQ9q": "event",
+    "fldEueixqATojA8MX": "ev-7fa83b52b7",
+    "fldlegw6Hok3Vffx8": "TW",
+    "fldj3fzMuJeAg0Nrs": "2016",
+    "fldk6Brf934jWJoi4": "source",
+    "fldIzgxZucsqyZ67L": "https://www.mofa.gov.tw/News_Content.aspx?n=96&s=74004",
+    "fldUCuBtMUeU5AMG8": "https://www-en.scu.edu.tw/news/1652 | Soochow University holds the 'International Conference on the South China Sea Disputes and International Law' | Soochow University | 2016-05-09 | en | for domestic and foreign scholars to visit Taiping Island",
+    "fld3FUpxOvRcPS3jn": "The co-organiser's own account: on 15 April the university and the Foreign Ministry arranged the scholars' tour of Taiping after the 14 April conference. A university news page, not an agency or ministry, so weaker than the listed kinds; no news-agency report of the visit was found, and the MOFA page did not open.",
+    "fldLNKEDNLcHZGvvr": "https://www-en.scu.edu.tw/news/1652 (see excerpt)",
+    "fldKc2iU5ksoa0hLI": "low",
+    "fldwl7ABRAv6LyFpD": "AUDIT-20261201",
+    "fldfqbvxrV0gWXnOT": "undecided"
+   }
+  }
  ]
 ]
