@@ -1,0 +1,167 @@
+[
+ {
+  "kind": "event",
+  "id": "ev-b257d8b70a",
+  "field": "source",
+  "current": "https://philstar.com/headlines/2024/08/26/2380596/chinese-vessels-ram-philippines-ship-near-escoda",
+  "proposed": "https://www.inquirer.net/411830/china-ships-ram-blast-water-at-bfar-vessel/ | China ships ram, blast water at BFAR vessel | Philippine Daily Inquirer | 2024-08-26 | en | rammed it six times near Escoda (Sabina) Shoal in the West Philippine Sea",
+  "reasoning": "Philippine Daily Inquirer (newspaper of record), reporter aboard BRP Datu Sanday; independently reports the CCG ramming and water-cannon attack at Escoda Shoal on 25 Aug 2024 and the aborted humanitarian resupply, adding the six rammings and the CCG 21551 bow number.",
+  "evidence": "https://www.inquirer.net/411830/china-ships-ram-blast-water-at-bfar-vessel/ (see excerpt)",
+  "chubb": "",
+  "confidence": "high"
+ },
+ {
+  "kind": "event",
+  "id": "ev-bb5ca07b73",
+  "field": "source",
+  "current": "https://www.rfa.org/english/news/southchinasea/philippines-south-china-sea-china-vietnam-10042024150348.html",
+  "proposed": "https://abcnews.go.com/International/wireStory/vietnam-condemns-china-assault-fishermen-disputed-south-china-114457863 | Vietnam condemns China for assault on its fishermen in the disputed South China Sea | Associated Press (ABC News) | 2024-10-03 | en | Chinese law enforcement personnel assaulted 10 Vietnamese fishermen",
+  "reasoning": "AP wire report from Hanoi on the Paracels assault on the Quang Ngai crew and Vietnam's condemnation; adds the number of fishermen and the seizure of gear and catch, independent of RFA.",
+  "evidence": "https://abcnews.go.com/International/wireStory/vietnam-condemns-china-assault-fishermen-disputed-south-china-114457863 (see excerpt)",
+  "chubb": "",
+  "confidence": "high"
+ },
+ {
+  "kind": "event",
+  "id": "ev-bf8e4bb670",
+  "field": "source",
+  "current": "https://www.rfa.org/english/news/southchinasea/triton-airstrip-08162023123123.html",
+  "proposed": "https://amti.csis.org/a-new-chinese-runway-in-the-paracels-probably-not/ | A New Chinese Runway in the Paracels? Probably Not | CSIS Asia Maritime Transparency Initiative | 2023-08-18 | en | launched a new construction project on Triton Island in the Paracels",
+  "reasoning": "AMTI/CSIS imagery analysis confirming the July-August 2023 construction of a strip about 600 m long and 15 m wide on Triton Island; note it judges the strip more likely an embankment or elevated roadway than an airstrip, a nuance the maintainer may wish to weigh.",
+  "evidence": "https://amti.csis.org/a-new-chinese-runway-in-the-paracels-probably-not/ (see excerpt)",
+  "chubb": "",
+  "confidence": "high"
+ },
+ {
+  "kind": "event",
+  "id": "ev-c0d57c1d4f",
+  "field": "source",
+  "current": "https://www.philstar.com/headlines/2025/01/06/2412139/pcg-challenges-china-monster-ship-seen-near-zambales",
+  "proposed": "https://www.inquirer.net/424430/chinas-monster-ship-detected-near-luzon/ | China's monster ship detected near Luzon | Philippine Daily Inquirer | 2025-01-04 | en | confirmed the CCG vessel's presence 54 nautical miles off the coast of Capones Island",
+  "reasoning": "Philippine Daily Inquirer (newspaper of record) reporting PCG spokesperson Tarriela's confirmation of CCG 5901 at 54 nm off Capones Island on 4 Jan 2025, the same day as the act.",
+  "evidence": "https://www.inquirer.net/424430/chinas-monster-ship-detected-near-luzon/ (see excerpt)",
+  "chubb": "",
+  "confidence": "high"
+ },
+ {
+  "kind": "event",
+  "id": "ev-c2b6e63edc",
+  "field": "source",
+  "current": "https://www.philstar.com/headlines/2026/05/08/2526532/philippines-warns-chinese-research-ship-disputed-waters",
+  "proposed": "https://www.inquirer.net/?p=474543 | West PH Sea: PCG spots Chinese research ship, dozens of militia vessels | Philippine Daily Inquirer | 2026-05-07 | en | was seen deploying a small service boat toward the area",
+  "reasoning": "Philippine Daily Inquirer (newspaper of record), independent of the AFP wire used by Philstar; places Xiang Yang Hong 33 about 13.6 km west of Rozul (Iroquois) Reef when it launched the service boat, seen on a PCG flight.",
+  "evidence": "https://www.inquirer.net/?p=474543 (see excerpt)",
+  "chubb": "",
+  "confidence": "high"
+ },
+ {
+  "kind": "event",
+  "id": "ev-c367bf4fc4",
+  "field": "source",
+  "current": "https://archives.lincolndailynews.com/2023/Dec/01/NEWS/news_q.shtml",
+  "proposed": "https://globalnation.inquirer.net/?p=223746 | New Pag-asa Island station to get more tech for watching China | Philippine Daily Inquirer | 2023-12-02 | en | will soon be equipped with radars, automatic identification systems, satellite communication",
+  "reasoning": "Philippine Daily Inquirer (newspaper of record) on the three-storey PCG building on Pag-asa inaugurated by Ano on 1 Dec 2023; confirms the equipment the record codes, which the current Reuters reprint describes only generally.",
+  "evidence": "https://globalnation.inquirer.net/?p=223746 (see excerpt)",
+  "chubb": "",
+  "confidence": "high"
+ },
+ {
+  "kind": "event",
+  "id": "ev-c367bf4fc4",
+  "field": "source",
+  "current": "https://archives.lincolndailynews.com/2023/Dec/01/NEWS/news_q.shtml",
+  "proposed": "https://philstar.com/headlines/2023/12/02/2315913/philippines-installing-monitoring-station-west-philippine-sea | Philippines installing monitoring station in West Philippine Sea | The Philippine Star (AFP) | 2023-12-02 | en | The station has been built and is expected to be operational early next year.",
+  "reasoning": "AFP wire in The Philippine Star from Thitu Island; independent of the Reuters report and adds that the station was expected to become operational in early 2024.",
+  "evidence": "https://philstar.com/headlines/2023/12/02/2315913/philippines-installing-monitoring-station-west-philippine-sea (see excerpt)",
+  "chubb": "",
+  "confidence": "high"
+ },
+ {
+  "kind": "event",
+  "id": "ev-c463d22d3c",
+  "field": "source",
+  "current": "https://tuoitrenews.vn/news/politics/20240621/vietnam-clarifies-stance-on-philippines-extended-continental-shelf-claim/80551.html",
+  "proposed": "https://e.vnexpress.net/news/news/vietnam-ready-to-discuss-with-philippines-over-continental-shelf-claim-spokeswoman-4760825.html | Vietnam ready to discuss with Philippines over continental shelf claim: spokeswoman | VnExpress International | 2024-06-20 | en | Vietnam asserts its full rights and interests under international law",
+  "reasoning": "Major Vietnamese national newspaper reporting spokeswoman Pham Thu Hang's 20 June 2024 response to the Philippine CLCS submission, dated the day of the statement.",
+  "evidence": "https://e.vnexpress.net/news/news/vietnam-ready-to-discuss-with-philippines-over-continental-shelf-claim-spokeswoman-4760825.html (see excerpt)",
+  "chubb": "",
+  "confidence": "high"
+ },
+ {
+  "kind": "event",
+  "id": "ev-d78e824e39",
+  "field": "source",
+  "current": "https://amti.csis.org/a-well-oiled-machine-chinese-patrols-at-luconia-shoals/",
+  "proposed": "https://www.petronas.com/media/media-releases/malaysia-records-over-1-billion-barrels-oil-equivalent-exploration-discoveries | Malaysia Records Over 1 Billion Barrels of Oil Equivalent of Exploration Discoveries in 2023 | PETRONAS | 2023-11-30 | en | which saw the drilling of 25 wells; the highest number of exploration wells drilled",
+  "reasoning": "Petronas's own release (the national oil company of the claimant, evidence of what it did) giving the 25 wells, 19 discoveries, two appraisal successes and the Sarawak Basin concentration, the primary source behind AMTI's figures.",
+  "evidence": "https://www.petronas.com/media/media-releases/malaysia-records-over-1-billion-barrels-oil-equivalent-exploration-discoveries (see excerpt)",
+  "chubb": "",
+  "confidence": "high"
+ },
+ {
+  "kind": "event",
+  "id": "ev-db430aff42",
+  "field": "source",
+  "current": "https://amti.csis.org/scaling-up-vietnams-islands-and-harbors-continue-to-grow/",
+  "proposed": "https://rfa.org/english/vietnam/2025/03/27/south-china-sea-spratly-islands-reclamation/ | Vietnam expands island building in disputed waters | Radio Free Asia | 2025-03-27 | en | Since June 2024, Vietnam created 641 acres (260 hectares) of new land",
+  "reasoning": "International news outlet reporting the March 2025 AMTI findings (641 new acres since June 2024, record 2024, landfills finished at Barque Canada, Discovery Great, Ladd and South Reef, eight new harbours).",
+  "evidence": "https://rfa.org/english/vietnam/2025/03/27/south-china-sea-spratly-islands-reclamation/ (see excerpt)",
+  "chubb": "",
+  "confidence": "high"
+ },
+ {
+  "kind": "event",
+  "id": "ev-df9a43cbc2",
+  "field": "source",
+  "current": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPX1JOV0UxbVFsbmw0MHlxNzB6ZlFaaDl6NWowTzBhdGxEcVJVT0JzMHZ2TjhVZnlHeG1tZy1BVHNpSGw5WEtnT1U2S0xwRlRFSnRjOEU2QTJmNFFWRnB2T2VLRFZha1lzdFRoV3VrOUxtU1V3S0VPa2J6VjdPZHRZUWtpeW1nNXhRd1Vlci1MVk5YS29jbTlBSERBamxCM2Ft?oc=5&hl=en-US&gl=US&ceid=US:en",
+  "proposed": "https://www.thejakartapost.com/indonesia/2024/10/23/bakamla-drives-chinese-coast-guard-vessel-out-of-north-natuna-waters | Bakamla drives Chinese coast guard vessel out of North Natuna waters | The Jakarta Post | 2024-10-22 | en | drove off a Chinese coast guard vessel on Monday",
+  "reasoning": "Indonesian newspaper of record describing the act itself (current source is a Google News headline stub): Bakamla's KN Tanjung Datu-301 with KRI Sutedi Senaputera-378 drove CCG 5402, which had disrupted Pertamina's seismic survey, out of the North Natuna EEZ on 21 Oct 2024.",
+  "evidence": "https://www.thejakartapost.com/indonesia/2024/10/23/bakamla-drives-chinese-coast-guard-vessel-out-of-north-natuna-waters (see excerpt)",
+  "chubb": "",
+  "confidence": "high"
+ },
+ {
+  "kind": "event",
+  "id": "ev-df9a43cbc2",
+  "field": "source",
+  "current": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPX1JOV0UxbVFsbmw0MHlxNzB6ZlFaaDl6NWowTzBhdGxEcVJVT0JzMHZ2TjhVZnlHeG1tZy1BVHNpSGw5WEtnT1U2S0xwRlRFSnRjOEU2QTJmNFFWRnB2T2VLRFZha1lzdFRoV3VrOUxtU1V3S0VPa2J6VjdPZHRZUWtpeW1nNXhRd1Vlci1MVk5YS29jbTlBSERBamxCM2Ft?oc=5&hl=en-US&gl=US&ceid=US:en",
+  "proposed": "https://www.thejakartapost.com/world/2024/10/27/bakamla-drives-chinese-ship-from-disputed-waters-again.html | Bakamla drives Chinese ship from disputed waters again | The Jakarta Post | 2024-10-27 | en | driven a Chinese coast guard ship from contested waters in the South China Sea",
+  "reasoning": "Indonesian newspaper of record, same date as the current stub (27 Oct 2024): CCG 5402 was driven out for the third time that week (Monday, Wednesday, and after re-entry on Friday).",
+  "evidence": "https://www.thejakartapost.com/world/2024/10/27/bakamla-drives-chinese-ship-from-disputed-waters-again.html (see excerpt)",
+  "chubb": "",
+  "confidence": "high"
+ },
+ {
+  "kind": "event",
+  "id": "ev-e0d74e8f0e",
+  "field": "source",
+  "current": "https://www.philstar.com/headlines/2026/09/26/2558942/china-blocks-ayungin-resupply-mission-anew",
+  "proposed": "https://www.inquirer.net/490844/afp-mission-aborted-due-to-chinese-ships/ | AFP mission aborted due to Chinese ships | Philippine Daily Inquirer | 2026-09-26 | en | aborted a rotation and resupply (Rore) mission to Ayungin (Second Thomas) Shoal",
+  "reasoning": "Philippine Daily Inquirer (newspaper of record): PLAN warship radio challenge threatening 'compulsory measures', nine CCG and five militia vessels, M/V Lapu-Lapu shadowed, mission discontinued at about 11:08 p.m.",
+  "evidence": "https://www.inquirer.net/490844/afp-mission-aborted-due-to-chinese-ships/ (see excerpt)",
+  "chubb": "",
+  "confidence": "high"
+ },
+ {
+  "kind": "event",
+  "id": "ev-e42c0f52d1",
+  "field": "source",
+  "current": "https://www.globaltimes.cn/page/202411/1323024.shtml",
+  "proposed": "https://www.chinadaily.com.cn/a/202411/13/WS67343ad4a310f1265a1cd1d3.html | PLA conducts combat readiness patrols over Huangyan Island | China Daily | 2024-11-13 | en | its naval and air forces had carried out the patrols",
+  "reasoning": "Chinese national newspaper relaying the PLA Southern Theater Command statement (claimant's own statement) on the 13 Nov 2024 combat-readiness patrols in Huangyan Dao's territorial waters and airspace.",
+  "evidence": "https://www.chinadaily.com.cn/a/202411/13/WS67343ad4a310f1265a1cd1d3.html (see excerpt)",
+  "chubb": "",
+  "confidence": "high"
+ },
+ {
+  "kind": "event",
+  "id": "ev-e42c0f52d1",
+  "field": "source",
+  "current": "https://www.globaltimes.cn/page/202411/1323024.shtml",
+  "proposed": "https://rfa.org/english/southchinasea/2024/11/13/scs-scarborough-china-patrol/ | China patrols at disputed shoal; Manila summons Beijing's envoy | Radio Free Asia | 2024-11-13 | en | conduct combat readiness patrols in the territorial waters and airspace",
+  "reasoning": "International news outlet quoting the Southern Theater Command statement and tying the patrols to the baselines declared days earlier; adds Manila's summoning of China's envoy.",
+  "evidence": "https://rfa.org/english/southchinasea/2024/11/13/scs-scarborough-china-patrol/ (see excerpt)",
+  "chubb": "",
+  "confidence": "high"
+ }
+]

@@ -1,0 +1,79 @@
+[
+ {
+  "kind": "event",
+  "id": "ev-e732b19ecc",
+  "field": "source",
+  "current": "https://tribune.net.ph/2026/10/09/china-coast-guard-disrupts-medical-evacuation-at-ayungin-shoal",
+  "proposed": "https://www.inquirer.net/492371/navy-sailor-evacuated-from-ayungin-after-10-hour-china-blockade/ | Navy sailor evacuated from Ayungin after 10-hour China blockade | INQUIRER.net | 2026-10-09 | en | 5306 activated its water cannon and approached within about 366 meters of BRP Cabra",
+  "reasoning": "Inquirer (Philippine Daily Inquirer's news site), a Philippine newspaper of record; independently reports, citing PCG spokesperson Tarriela, CCG 5306 activating its water cannon near BRP Cabra and the more-than-10-hour obstruction of the sailor's evacuation from BRP Sierra Madre, adding the 366 m approach distance and the CCG small boat's interference.",
+  "evidence": "https://www.inquirer.net/492371/navy-sailor-evacuated-from-ayungin-after-10-hour-china-blockade/ - see excerpt",
+  "chubb": "",
+  "confidence": "high"
+ },
+ {
+  "kind": "event",
+  "id": "ev-e74eccab57",
+  "field": "source",
+  "current": "https://amti.csis.org/three-rounds-of-coercion-in-philippine-waters/",
+  "proposed": "https://newsinfo.inquirer.net/?p=1584100 | Chinese vessel shadows two survey ships hired by PH firm | Inquirer | 2022-04-18 | en | CCG vessel 4201 shadowed survey ship Geo Coral and its support vessel Mariska G",
+  "reasoning": "Philippine Daily Inquirer, newspaper of record; contemporaneous report (18 April 2022) that ship-tracking data showed CCG 4201 shadowing Geo Coral and Mariska G off northwest Palawan in SC 75, independent of and earlier than the AMTI analysis.",
+  "evidence": "https://newsinfo.inquirer.net/?p=1584100 - see excerpt",
+  "chubb": "",
+  "confidence": "high"
+ },
+ {
+  "kind": "event",
+  "id": "ev-ea3d2cff34",
+  "field": "source",
+  "current": "https://philstar.com/bansa/2025/01/06/2412278/2-philippine-occupied-features-spratlys-get-p3-billion-airport-ports",
+  "proposed": "https://mb.com.ph/2025/1/19/over-p3-b-set-aside-this-2025-for-west-philippine-sea-infrastructure-projects-pimentel | Over P3B set aside this 2025 for West Philippine Sea infrastructure projects--Pimentel | Manila Bulletin | 2025-01-19 | en | The three projects are fully itemized in the P6.352-trillion 2025 General Appropriations Act",
+  "reasoning": "Manila Bulletin, a Philippine national newspaper; reports House Deputy Majority Leader Pimentel's account that the 2025 GAA itemizes P1.65 billion for the Pag-asa airport, P300 million for the Pag-asa shelter port and P1.08 billion for the Lawak Island shelter port, confirming all three appropriations the record codes (the existing source is the only one so far). The page itself does not name its publisher; the site is Manila Bulletin's.",
+  "evidence": "https://mb.com.ph/2025/1/19/over-p3-b-set-aside-this-2025-for-west-philippine-sea-infrastructure-projects-pimentel - see excerpt",
+  "chubb": "",
+  "confidence": "high"
+ },
+ {
+  "kind": "event",
+  "id": "ev-eab244eec8",
+  "field": "source",
+  "current": "https://www.philstar.com/headlines/2025/10/12/2479355/philippines-says-chinese-ship-rammed-bfar-vessel-disputed-sea",
+  "proposed": "https://www.inquirer.net/?p=457587 | PH says Chinese vessel 'deliberately rammed' government ship | INQUIRER.net | 2025-10-12 | en | the same CCG vessel deliberately rammed the stern of the BRP Datu Pagbuaya",
+  "reasoning": "Inquirer, Philippine newspaper of record; quotes the PCG statement that CCG 21559 fired its water cannon at BRP Datu Pagbuaya at about 9:15 a.m. and rammed its stern at 9:18 a.m. near Pag-asa, adding the CCG hull number and timings to the existing AFP report.",
+  "evidence": "https://www.inquirer.net/?p=457587 - see excerpt",
+  "chubb": "",
+  "confidence": "high"
+ },
+ {
+  "kind": "event",
+  "id": "ev-f37ff16628",
+  "field": "source",
+  "current": "https://www.rfa.org/english/news/southchinasea/chinese-vessels-04282023103446.html",
+  "proposed": "https://globalnation.inquirer.net/?p=214005 | PH, China trade blame for near-collision in WPS | INQUIRER.net |  | en | two CCG ships with bow numbers 5201 and 4202 blocked the PCG vessels",
+  "reasoning": "Inquirer Global Nation (Philippine Daily Inquirer), newspaper of record; reports, citing PCG spokesperson Tarriela, that on the morning of 23 April CCG 5201 and 4202 blocked the PCG vessels off Ayungin, with CCG 5201 within 45 m of Malapascua and CCG 4202 following Malabrigo at about 640 m. Page shows no publication date.",
+  "evidence": "https://globalnation.inquirer.net/?p=214005 - see excerpt",
+  "chubb": "",
+  "confidence": "high"
+ },
+ {
+  "kind": "event",
+  "id": "ev-fbbb9d1be4",
+  "field": "source",
+  "current": "https://www.philstar.com/headlines/2026/07/21/2543548/philippine-navy-personnel-hurt-china-coast-guard-baton-attack",
+  "proposed": "https://www.inquirer.net/481346/afp-china-coast-guard-assaults-philippine-navy-officer-in-ayungin/ | AFP: China Coast Guard assaults Philippine Navy officer in Ayungin | INQUIRER.net | 2026-07-20 | en | striking a Philippine Navy personnel on the head with a wooden baton",
+  "reasoning": "Inquirer, Philippine newspaper of record; reports the Armed Forces of the Philippines' account that a RHIB with eight personnel from CCGV 21560 approached BRP Sierra Madre and struck a Navy serviceman on the head with a wooden baton, adding the CCG hull number and the military's own statement.",
+  "evidence": "https://www.inquirer.net/481346/afp-china-coast-guard-assaults-philippine-navy-officer-in-ayungin/ - see excerpt",
+  "chubb": "",
+  "confidence": "high"
+ },
+ {
+  "kind": "event",
+  "id": "ev-fd91811923",
+  "field": "source",
+  "current": "https://www.manilatimes.net/2026/11/19/news/national/beijing-bolsters-south-china-sea-push-with-new-island-runway/2472811",
+  "proposed": "https://theprint.in/world/exclusive-chinese-work-gathering-pace-on-antelope-reef-in-south-china-sea-latest-satellite-images-show/3059891/ | Exclusive-Chinese work gathering pace on Antelope Reef in South China Sea, latest satellite images show | ThePrint (Reuters) | 2026-10-02 | en | construction of a runway on Antelope Reef in the Paracels archipelago is well underway",
+  "reasoning": "Reuters exclusive (Greg Torode) carried by ThePrint; independent of the AFP report, it shows runway construction on Antelope Reef in satellite images taken on 25 September 2026, corroborating the September imagery the record codes.",
+  "evidence": "https://theprint.in/world/exclusive-chinese-work-gathering-pace-on-antelope-reef-in-south-china-sea-latest-satellite-images-show/3059891/ - see excerpt",
+  "chubb": "",
+  "confidence": "high"
+ }
+]

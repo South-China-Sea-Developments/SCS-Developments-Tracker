@@ -1,0 +1,17 @@
+{
+ "records_reviewed": 14,
+ "events": 14,
+ "reviewer_model": "claude-opus-5-5",
+ "findings_by_field": {
+  "source": 13
+ },
+ "sources_unreachable": [
+  "https://news.ltn.com.tw/news/politics/paper/1604635",
+  "https://www.abs-cbn.com/news/07/05/23/chinese-vessels-blocked-ph-coast-guard-ships-off-ayungin-shoal-official"
+ ],
+ "left_single_source": [
+  "ev-1cbd802dd7",
+  "ev-36cf3c00a8"
+ ],
+ "notes": "14 single-source events searched; 13 source findings on 12 events, each excerpt confirmed verbatim by a second fetch. ev-1cbd802dd7 (Dongsha ministers' visit): no authoritative second source found (LTN page failed to load). ev-36cf3c00a8 (Kasawari jacket, CCG 5901): Al Jazeera 2023-04-25 checked but does not describe the 2023 jacket installation or CCG 5901; nothing else found. Not proposed: PBS/AP (describes the April 2023 Malapascua blocking, not 30 June); mirror.pco.gov.ph release (official but undated and duplicated by the GMA report); PTS 749998 (2025 incident). ev-38f224df40: AMTI attributes the 21 Oct encounter to CCG 5302, not 5402 - flagged in the finding's reasoning. ev-1e821d32ea: the statement was made at the 1 June 2023 briefing per Viet Nam News; record date 2023-06-02 follows the portal's publication date."
+}

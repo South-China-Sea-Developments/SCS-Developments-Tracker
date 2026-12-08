@@ -1,0 +1,18 @@
+{
+ "records_reviewed": 17,
+ "events": 11,
+ "reviewer_model": "claude-opus-5-5",
+ "findings_by_field": {
+  "source": 1
+ },
+ "sources_unreachable": [
+  "https://news.usni.org/2025/04/27/philippine-forces-land-on-contested-south-china-sea-feature",
+  "https://mb.com.ph/2025/4/27/china-declares-sovereign-jurisdiction-over-sandy-cay-report",
+  "https://www.nbcnews.com/world/china/china-philippines-both-plant-flags-disputed-sandbar-rcna203256",
+  "https://english.news.cn/20260801/b0ea8ece30a245719aa0217843bd5025/c.html",
+  "https://dayakdaily.com/200km-offshore-sarawak-petronas-kasawari-field-begins-first-gas-production-at-200-mln-cubic-feet-daily",
+  "https://www.militarytimes.com/flashpoints/china/2023/03/08/philippines-launches-strategy-of-publicizing-chinese-actions/?nb=1"
+ ],
+ "left_single_source": [],
+ "notes": "17 earlier findings, 11 distinct candidate events. Rejected events skipped without proposing (ev-515e8e3480, ev-7af16173a4, ev-33741bdfea; maritime-executive URL not opened). WebFetch permission requests went unanswered for 6 URLs (listed as unreachable, not opened; brief defines no title-search fallback): USNI, Manila Bulletin, NBC (ev-68a528aa95 Sandy Cay), Xinhua 2026-08-01 (ev-77b669121f), DayakDaily (Kasawari, not a candidate act), Military Times/AP (ev-8ad91e945e). Opened but not proposed: AMTI 'Well-Oiled Machine' (names Jerun only as a platform CCG passes, does not show the July 2024 start of production, ev-b088992f0c); Al Jazeera 2023-04-25 (no 2023 jacket installation or CCG 5901, ev-36cf3c00a8); Philstar 2024-09-16 Escoda (no EO 57, ev-30e404b6d1); GMA 894193 Brawner (neither the Romualdez pledge nor the station inauguration); UN Vietnam note 136/CH-2024 (concerns the Philippine submission, not note 174, ev-af5f71757f); DOALOS preliminary-information table (2009 row only, not the 1988 act, ev-cef7d9f601). Proposed: AMTI 'Scaling Up' (2025-03-21) on ev-78db19e7fc, excerpt confirmed verbatim by a second fetch."
+}

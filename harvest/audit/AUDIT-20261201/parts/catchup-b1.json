@@ -1,0 +1,24 @@
+[
+ {
+  "kind": "event",
+  "id": "ev-df9a43cbc2",
+  "field": "source",
+  "current": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPX1JOV0UxbVFsbmw0MHlxNzB6ZlFaaDl6NWowTzBhdGxEcVJVT0JzMHZ2TjhVZnlHeG1tZy1BVHNpSGw5WEtnT1U2S0xwRlRFSnRjOEU2QTJmNFFWRnB2T2VLRFZha1lzdFRoV3VrOUxtU1V3S0VPa2J6VjdPZHRZUWtpeW1nNXhRd1Vlci1MVk5YS29jbTlBSERBamxCM2Ft?oc=5&hl=en-US&gl=US&ceid=US:en",
+  "proposed": "https://en.antaranews.com/news/331441/indonesia-again-expels-china-coast-guard-ship-from-natuna-sea | Indonesia again expels China coast guard ship from Natuna Sea | ANTARA | 2024-10-26 | en | The Indonesian Coast Guard (Bakamla) once again expelled Chinese coast guard ship CCG-5402",
+  "reasoning": "ANTARA is Indonesia's national news agency. The event's only source is a headline-only Google News link (to the Polri article); this page itself reports the act: Bakamla (KN Pulau Dana-323) expelling CCG-5402 from the North Natuna Sea, the incident occurring on Friday 25 October 2024. Cited by the earlier reviewer's ID202402 finding; that finding would reject this event with the move (it duplicates ev-172c2ceb83, which already cites this page), in which case this source falls with it.",
+  "evidence": "https://en.antaranews.com/news/331441/indonesia-again-expels-china-coast-guard-ship-from-natuna-sea (see excerpt)",
+  "chubb": "",
+  "confidence": "medium"
+ },
+ {
+  "kind": "event",
+  "id": "ev-1d1468491c",
+  "field": "source",
+  "current": "https://www.inquirer.net/457638/ph-to-protest-chinas-attack-on-bfar-vessel/",
+  "proposed": "https://www.gmanetwork.com/news/topstories/nation/962142/china-coast-guard-ship-watercannons-rams-pcg-vessel-near-pag-asa/story | China Coast Guard ship watercannons, rams PH vessel near Pag-asa | GMA News | 2025-10-12 | en | the same CCG vessel deliberately rammed the stern of the Datu Pagbuaya",
+  "reasoning": "GMA News is a major Philippine national news organisation, reporting the PCG's own account. The event's only source (Inquirer) could not be opened by the earlier reviewer; this page reports the same act: CCG 21559 water-cannoned and then rammed BRP Datu Pagbuaya on 12 October 2025 while three BFAR vessels were anchored in Pag-asa Island's territorial waters. Cited in the PH202503 sub-region and dyad findings.",
+  "evidence": "https://www.gmanetwork.com/news/topstories/nation/962142/china-coast-guard-ship-watercannons-rams-pcg-vessel-near-pag-asa/story (see excerpt)",
+  "chubb": "",
+  "confidence": "high"
+ }
+]

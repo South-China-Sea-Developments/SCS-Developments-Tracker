@@ -1,0 +1,145 @@
+[
+ {
+  "kind": "event",
+  "id": "ev-011e1600f7",
+  "field": "source",
+  "current": "https://www.rfa.org/english/news/southchinasea/water-cannons-08062023115053.html",
+  "proposed": "https://www.npr.org/2023/08/06/1192384562/philippines-condemns-chinese-coast-guard-water-cannon-boat-disputed-seas | Philippines condemns Chinese coast guard use of water cannon on its boat | NPR (Associated Press) |  | en | a Chinese coast guard ship approached and used a powerful water cannon",
+  "reasoning": "Associated Press wire report carried by NPR, a national news organisation; independently reports the CCG water-cannoning of the Philippine resupply mission at Second Thomas Shoal on 5 August 2023, from the Philippine side (the existing RFA source leans on the CCG statement). Page shows no publication date.",
+  "evidence": "https://www.npr.org/2023/08/06/1192384562/philippines-condemns-chinese-coast-guard-water-cannon-boat-disputed-seas - see excerpt",
+  "chubb": "",
+  "confidence": "high"
+ },
+ {
+  "kind": "event",
+  "id": "ev-0d1ef93d8b",
+  "field": "source",
+  "current": "https://philstar.com/headlines/2024/09/16/2385541/brp-teresa-magbanua-leaves-escoda-shoal",
+  "proposed": "https://gmanetwork.com/news/topstories/nation/920518/nmc-brp-teresa-magbanua-departed-sabina-shoal-after-mission-accomplished/story | NMC: BRP Teresa Magbanua departed Sabina Shoal after 'mission accomplished' | GMA News Online | 2024-09-15 | en | BRP Teresa Magbanua is now sailing back to her homeport with her mission accomplished",
+  "reasoning": "Major Philippine national news organisation; quotes NMC chair Bersamin's statement directly, supporting the 'mission accomplished' element of the summary that the existing Philstar source does not quote.",
+  "evidence": "https://gmanetwork.com/news/topstories/nation/920518/nmc-brp-teresa-magbanua-departed-sabina-shoal-after-mission-accomplished/story - see excerpt",
+  "chubb": "",
+  "confidence": "high"
+ },
+ {
+  "kind": "event",
+  "id": "ev-19311e4a9e",
+  "field": "source",
+  "current": "https://focustaiwan.tw/politics/202606110018",
+  "proposed": "https://www.taipeitimes.com/News/taiwan/archives/2026/06/12/2003858967 | Coast guard expels Chinese vessels from Itu Aba restricted waters | Taipei Times | 2026-06-12 | en | Sansha Zhifa 301 and the supply ship Sansha 2 were detected entering restricted waters",
+  "reasoning": "Taipei Times is a newspaper of record named in the source rule; reports the same CGA release on the two incursions, the expulsion at about 8:43am and the CGA's condemnation, corroborating the CNA report.",
+  "evidence": "https://www.taipeitimes.com/News/taiwan/archives/2026/06/12/2003858967 - see excerpt",
+  "chubb": "",
+  "confidence": "high"
+ },
+ {
+  "kind": "event",
+  "id": "ev-1d1468491c",
+  "field": "source",
+  "current": "https://www.inquirer.net/457638/ph-to-protest-chinas-attack-on-bfar-vessel/",
+  "proposed": "https://www.gmanetwork.com/news/topstories/nation/962142/china-coast-guard-ship-watercannons-rams-pcg-vessel-near-pag-asa/story | China Coast Guard ship watercannons, rams PH vessel near Pag-asa | GMA News Online | 2025-10-12 | en | the same CCG vessel deliberately rammed the stern of the Datu Pagbuaya",
+  "reasoning": "Major Philippine national news organisation reporting the PCG account the same day; adds the CCG bow number 21559, the 9:15 a.m. water-cannon hit and the ramming of the Datu Pagbuaya in Pag-asa's territorial waters.",
+  "evidence": "https://www.gmanetwork.com/news/topstories/nation/962142/china-coast-guard-ship-watercannons-rams-pcg-vessel-near-pag-asa/story - see excerpt",
+  "chubb": "",
+  "confidence": "high"
+ },
+ {
+  "kind": "event",
+  "id": "ev-1e821d32ea",
+  "field": "source",
+  "current": "https://en.baochinhphu.vn/viet-nam-always-keeps-close-watch-on-developments-in-east-sea-111230602110653027.htm",
+  "proposed": "https://vietnamnews.vn/politics-laws/1545663/viet-nam-s-law-enforcement-closely-following-chinese-ship-in-vietnamese-waters.html | Việt Nam's law enforcement closely following Chinese ship in Vietnamese waters | Viet Nam News (VNA) | 2023-06-01 | en | closely following the intrusion by the Chinese survey ship Xiang Yang Hong 10",
+  "reasoning": "Viet Nam News is the English daily of the Vietnam News Agency; reports Deputy Spokesman Nguyen Duc Thang's remarks at the regular briefing on Thursday 1 June 2023 that maritime law enforcement was closely following Xiang Yang Hong 10 and that Vietnam wanted it and its escorts withdrawn. Page dated 1 June, a day before the existing government-portal item (2 June) on the same statement; the record's date_start may merit a check.",
+  "evidence": "https://vietnamnews.vn/politics-laws/1545663/viet-nam-s-law-enforcement-closely-following-chinese-ship-in-vietnamese-waters.html - see excerpt",
+  "chubb": "",
+  "confidence": "high"
+ },
+ {
+  "kind": "event",
+  "id": "ev-217cb2b82a",
+  "field": "source",
+  "current": "https://amti.csis.org/hanoi-in-high-gear-vietnams-spratly-expansion-accelerates/",
+  "proposed": "https://www.rfa.org/english/news/southchinasea/island-building-06112024045556.html | Vietnam's South China Sea island building sets record in 2024: report | Radio Free Asia | 2024-06-11 | en | since November 2023, Vietnam has created 692 new acres (280 ha) of land",
+  "reasoning": "Established news organisation reporting the AMTI findings (692 acres, Barque Canada Reef 238 to 412 acres) and adding reactions not in the AMTI report: no immediate Vietnamese government response and a comment from PCG spokesman Jay Tarriela.",
+  "evidence": "https://www.rfa.org/english/news/southchinasea/island-building-06112024045556.html - see excerpt",
+  "chubb": "",
+  "confidence": "medium"
+ },
+ {
+  "kind": "event",
+  "id": "ev-2e16c3a143",
+  "field": "source",
+  "current": "https://www.philstar.com/headlines/2025/09/17/2473508/new-tactic-china-warships-live-fire-threat-forces-pcg-fishermen-flee",
+  "proposed": "https://www.inquirer.net/?p=455349 | PH Coast Guard: China's 'live-fire' show aims to intimidate fishers | Philippine Daily Inquirer | 2025-09-17 | en | issued the radio warning at about 8:30 a.m., providing coordinates near Bajo de Masinloc",
+  "reasoning": "Philippine Daily Inquirer is a newspaper of record named in the source rule; reports PCG spokesman Tarriela's account that PLAN warship bow number 525 issued the live-fire radio warning, adding the hull number, time and coordinates near Bajo de Masinloc.",
+  "evidence": "https://www.inquirer.net/?p=455349 - see excerpt",
+  "chubb": "",
+  "confidence": "high"
+ },
+ {
+  "kind": "event",
+  "id": "ev-30e404b6d1",
+  "field": "source",
+  "current": "https://philstar.com/headlines/2024/04/01/2344396/president-marcos-signs-order-maritime-security",
+  "proposed": "https://newsinfo.inquirer.net/1924279/bbm-signs-eo-reinforcing-ph-maritime-security-amid-chinas-actions-in-wps/amp | BBM signs EO reinforcing PH maritime security amid China's actions in WPS | Philippine Daily Inquirer |  | en | Executive Order No. 57, which Executive Secretary Lucas P. Bersamin signed on March 25",
+  "reasoning": "Philippine Daily Inquirer, a newspaper of record; independently reports EO 57's signing on 25 March and its release to the media, and the NMC replacing the National Coast Watch Council. Page shows no full publication date.",
+  "evidence": "https://newsinfo.inquirer.net/1924279/bbm-signs-eo-reinforcing-ph-maritime-security-amid-chinas-actions-in-wps/amp - see excerpt",
+  "chubb": "",
+  "confidence": "high"
+ },
+ {
+  "kind": "event",
+  "id": "ev-3615b67ffd",
+  "field": "source",
+  "current": "https://www.fmprc.gov.cn/nanhai/eng/fyrbt_1/202307/t20230706_11109401.htm",
+  "proposed": "https://www.thejakartapost.com/world/2023/07/06/philippines-accuses-china-of-more-harassment-near-disputed-reef | Philippines accuses China of more 'harassment' near disputed reef | The Jakarta Post (Reuters) | 2023-07-06 | en | constantly followed, harassed, and obstructed by the significantly larger Chinese coast guard vessels",
+  "reasoning": "Reuters report carried by The Jakarta Post; gives the Philippine side (PCG spokesman Tarriela) of the 30 June 2023 obstruction near Second Thomas Shoal, complementing the existing Chinese MFA source.",
+  "evidence": "https://www.thejakartapost.com/world/2023/07/06/philippines-accuses-china-of-more-harassment-near-disputed-reef - see excerpt",
+  "chubb": "",
+  "confidence": "high"
+ },
+ {
+  "kind": "event",
+  "id": "ev-38f224df40",
+  "field": "source",
+  "current": "https://www.benarnews.org/english/news/indonesian/ship-response-10292024154131.html",
+  "proposed": "https://abcnews.go.com/International/wireStory/indonesia-coast-guard-drove-chinese-ship-interrupted-survey-115095298 | Indonesia says its coast guard drove away Chinese ship that interrupted survey in disputed sea | ABC News |  | en | the Chinese ship twice approached the MV Geo Coral, interrupting a seismic data survey",
+  "reasoning": "Wire story (ABC News) reporting Bakamla's account that CCG 5402 was detected near MV Geo Coral on Monday (21 October 2024) and interrupted the Pertamina seismic survey before being driven away. Page shows no publication date.",
+  "evidence": "https://abcnews.go.com/International/wireStory/indonesia-coast-guard-drove-chinese-ship-interrupted-survey-115095298 - see excerpt",
+  "chubb": "",
+  "confidence": "high"
+ },
+ {
+  "kind": "event",
+  "id": "ev-38f224df40",
+  "field": "source",
+  "current": "https://www.benarnews.org/english/news/indonesian/ship-response-10292024154131.html",
+  "proposed": "https://amti.csis.org/seismic-strife-china-and-indonesia-clash-over-natuna-survey/ | Seismic Strife: China and Indonesia clash over Natuna Survey | CSIS Asia Maritime Transparency Initiative | 2024-10-28 | en | The CCG 5402 has remained at the survey location since October 25",
+  "reasoning": "AMTI/CSIS research analysis (AIS-based) of the CCG presence at the Geo Coral survey for Pertamina; confirms CCG 5402 at the survey site and repeated Bakamla/navy efforts to push it off Indonesia's continental shelf. Note for review: AMTI says the 21 October encounter with KN Tanjung Datu 301 involved CCG 5302, which 5402 had relieved on 19 October, whereas Bakamla (per AP) names 5402.",
+  "evidence": "https://amti.csis.org/seismic-strife-china-and-indonesia-clash-over-natuna-survey/ - see excerpt",
+  "chubb": "",
+  "confidence": "medium"
+ },
+ {
+  "kind": "event",
+  "id": "ev-3c31156a99",
+  "field": "source",
+  "current": "https://www.gmanetwork.com/news/topstories/nation/917562/us-condemns-china-s-dangerous-maneuvers-in-latest-collisions-at-escoda-shoal/story",
+  "proposed": "https://philstar.com/headlines/2024/08/19/2378985/chinese-ships-ram-philippine-coast-guard-vessels-near-escoda-shoal | Chinese ships ram Philippine Coast Guard vessels near Escoda Shoal | Philstar.com | 2024-08-19 | en | the BRP Cape Engaño was rammed by a Chinese Coast Guard vessel",
+  "reasoning": "The Philippine Star, a national newspaper; reports the 19 August 2024 rammings with times and damage for both vessels (a 5-inch hole on Cape Engaño's deck, Bagacay hit twice), adding the Cape Engaño damage the existing GMA excerpt does not show.",
+  "evidence": "https://philstar.com/headlines/2024/08/19/2378985/chinese-ships-ram-philippine-coast-guard-vessels-near-escoda-shoal - see excerpt",
+  "chubb": "",
+  "confidence": "high"
+ },
+ {
+  "kind": "event",
+  "id": "ev-404d7d9886",
+  "field": "source",
+  "current": "https://www.philstar.com/cebu-news/2024/05/16/2355525/wps-civilian-convoy-reaches-panatag-today",
+  "proposed": "https://globalnation.inquirer.net/235955/pcg-deploys-assets-to-ensure-safety-of-scarborough-civilian-convoy | PCG deploys assets to ensure safety of Scarborough civilian convoy | Philippine Daily Inquirer |  | en | PCG deployed 44-meter BRP Bagacay this morning upon the directive of our Commandant",
+  "reasoning": "Philippine Daily Inquirer, a newspaper of record; reports PCG spokesman Tarriela on the deployment of BRP Bagacay and a Coast Guard aircraft to secure the Atin Ito convoy to Bajo de Masinloc. Page shows no publication date.",
+  "evidence": "https://globalnation.inquirer.net/235955/pcg-deploys-assets-to-ensure-safety-of-scarborough-civilian-convoy - see excerpt",
+  "chubb": "",
+  "confidence": "high"
+ }
+]

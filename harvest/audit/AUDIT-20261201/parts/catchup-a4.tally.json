@@ -1,0 +1,19 @@
+{
+ "records_reviewed": 14,
+ "events": 14,
+ "reviewer_model": "claude-opus-5-5",
+ "findings_by_field": {
+  "source": 13
+ },
+ "sources_unreachable": [
+  "https://www.petronas.com/mpm/media/media-releases/jerun-field-achieves-first-gas-production-boost-malaysias-energy-supply",
+  "https://www.nst.com.my/amp/business/corporate/2024/07/1074054/petronas-announces-first-gas-production-jerun-field-sarawak",
+  "https://www.un.org/depts/los/clcs_new/submissions_files/submission_vnm_95_2024.htm"
+ ],
+ "left_single_source": [
+  "ev-9a3bba41b6",
+  "ev-a831186d56",
+  "ev-af5f71757f"
+ ],
+ "notes": "ev-9a3bba41b6: the AMTI analysis is the primary source; the only further report found (Inquirer feature, 21 Apr 2025) merely restates AMTI's figures and adds nothing. ev-a831186d56: no second report of the June 2020 MND-confirmed training deployment found; SCMP and Taipei Times items concern the August 2020 reinforcement (unnamed sources, ministry declined comment), a different act. ev-af5f71757f: CLCS listing only records a Viet Nam communication dated 18 Sept 2024 without describing it; no news report found. ev-94a5a42c4d: the BFAR primary statement (bfar.da.gov.ph) shows no title or date on the page, so the Inquirer report carrying it is proposed instead. ev-acaf7258f5: VNA/VietnamPlus text duplicates the existing government-portal source, so only the MOFA primary text proposed. ev-a620e73798: AP says eight M4 rifles seized vs seven in the summary (not changed here). Shell release on Jerun not proposed (company statement, no date)."
+}

@@ -1,0 +1,19 @@
+{
+ "records_reviewed": 18,
+ "events": 23,
+ "reviewer_model": "claude-opus-5-5",
+ "findings_by_field": {
+  "source": 2
+ },
+ "sources_unreachable": [
+  "https://tribune.net.ph/2026/07/05/ccg-presence-at-scarborough-shoal-nearly-matches-2025-total-in-first-half-of-2026-amti",
+  "https://www.abs-cbn.com/news/nation/2026/2/23/pcg-accuses-china-of-signal-jamming-near-bajo-de-masinloc-1432",
+  "https://mb.com.ph/2026/02/23/tarriela-accuses-china-of-jamming-ph-ships-starlink-internet-connection-during-patrol-in-bajo-de-masinloc",
+  "https://tribune.net.ph/2026/02/23/chinese-navy-warship-challenges-pcg-via-radio-tarriela",
+  "https://www.tribuneindia.com/news/world/taiwan-coast-guard-drives-out-chinese-vessel-from-dongsha-marine-park-in-11th-incursion-of-2025/amp",
+  "https://inp.polri.go.id/artikel/bakamla-expels-chinese-coast-guard-vessel-from-north-natuna-sea",
+  "https://mb.com.ph/2025/1/4/china-s-monster-ship-detected-near-zambales-pcg"
+ ],
+ "left_single_source": [],
+ "notes": "18 earlier findings; 29 uncited URLs. Proposed: ANTARA for ev-df9a43cbc2, GMA for ev-1d1468491c (both excerpts confirmed verbatim by a second fetch). 7 URLs unreachable: WebFetch refused them with a permission request nobody answered (not a site failure); worth retrying for ev-c2b6e63edc, ev-e240303694 (ABS-CBN, Manila Bulletin, Daily Tribune), ev-80e8827849 (ANI via Tribune India), ev-df9a43cbc2 (Polri) and ev-7c7bd93042 (Manila Bulletin). Not proposed: URLs of findings on rejected events (ev-0b4811f8e6, ev-c92724dbf0, ev-0d5d9e0be5, ev-1d6fa9449f, ev-fc5872ffac, ev-7b87238a9f, ev-515aa42946); Taipei Times 2026-06-01 for ev-80e8827849 (served only as a stored copy with no title or date, and the shadowing sentence names neither Pratas nor the CCG); GMA 985116 for ev-b769b65700 (no mention of Zhongzhou Reef, so not the act); Taipei Times 2026-04-29 already cited by ev-b769b65700; MB 2025-01-24 and GMA 901735 for ev-94a5a42c4d (earlier, different acts, cited as precedents); USNI 2025-10-08 for PH202503 (reports the 7 Oct 2025 Kadiwa mission, which is not among the events; ev-82422dd7c4 codes the programme launch). Events counted: 23 distinct candidate events across the 18 findings."
+}

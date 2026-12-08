@@ -17,10 +17,10 @@ changes), and the rows are sent to the Re-review table at once (maintainer's ins
 
 - Work list: 1,737 records (323 project moves, 532 accepted events, 882 rejected or merged events) in 190
   claimant-year packets (`docs/audit-kit/make_packets.py`).
-- Reviewed so far: 1601 records; 603 findings: 466 on the coding and 137 proposed sources
-  ({'high': 162, 'low': 67, 'medium': 374}; by field {'source': 137, 'dyads': 71, 'ongoing_through': 71, 'place': 65, 'subregions': 58, 'decision': 44, 'issues': 33, 'description': 30, 'domains': 23, 'type': 21, 'date': 17, 'summary': 15, 'withdraw': 13, 'intensification_criterion': 4, 'move': 1}),
+- Reviewed so far: 1601 records; 682 findings: 466 on the coding and 216 proposed sources
+  ({'high': 225, 'low': 67, 'medium': 390}; by field {'source': 216, 'dyads': 71, 'ongoing_through': 71, 'place': 65, 'subregions': 58, 'decision': 44, 'issues': 33, 'description': 30, 'domains': 23, 'type': 21, 'date': 17, 'summary': 15, 'withdraw': 13, 'intensification_criterion': 4, 'move': 1}),
   every one accepted by `python -m pipeline.rereview rows`. Raw findings and tallies per job: `parts/`.
-- Rows in the Re-review table: 603 (batches 0–67), compared field by field with `batches.json`
+- Rows in the Re-review table: 682 (batches 0–75), compared field by field with `batches.json`
   after sending (`kit/verify_rows.py`).
 - Whole packets done under the first (full-size) brief: CN-2026, ID-2024, ID-2025, ID-2026, MY-2025, MY-2026,
   PH-2026, TW-2025, TW-2026, VN-2026, CN-2025, PH-2025. CN-2025 and PH-2025 were stopped after writing their
@@ -60,6 +60,16 @@ changes), and the rows are sent to the Re-review table at once (maintainer's ins
   located events first. Before filing, each sitting is applied as if taken to a scratch copy and validated
   (`kit/simulate.py`), so no finding can block a sitting. The six
   Tuna-block findings of ID-2023-m1 (10 -> 9) are doubtful: the block is in 10 or outside, most likely.
+- Catch-up done 2026-12-08 on Opus 5.5 (jobs `catchup-a1`..`a6` for the 79 single-source accepted or merged events
+  still on one source; `catchup-b1`, `b2` for the URLs cited in earlier findings' evidence): 79 `source` findings
+  (80 proposed, one already filed), batches 68-75. Still on one source after the search: ev-1cbd802dd7,
+  ev-36cf3c00a8, ev-4a57a94e66, ev-73c2ddaf62, ev-9a3bba41b6, ev-a831186d56, ev-af5f71757f, ev-c00bfcbcbb,
+  ev-cef7d9f601, ev-f2a7a0758f, ev-fb9e3a0cf7. 27 pages could not be opened (WebFetch permission prompts went
+  unanswered); each job's tally lists them for a retry. Clashes the new sources raise, for the maintainer (not
+  filed): ev-38f224df40 (AMTI names CCG 5302, not 5402, at Natuna on 21 Oct 2024); ev-68a528aa95 (RFA dates the
+  Sandy Cay landing to mid-April, not 26 April); ev-a620e73798 (AP counts eight rifles, the summary seven);
+  ev-bf8e4bb670 (AMTI doubts the Triton "airstrip").
+- Source findings in all: 36 in the sittings + 79 in the catch-up = 115.
 - Source excerpts (from 2026-12-08): WebFetch answers through a summary, so reviewers confirm each excerpt with
   a second fetch asking whether it appears verbatim as one contiguous passage; the coordinator re-checks
   those a reviewer flags. A human glance at the page when taking a source is still worthwhile.
