@@ -1,0 +1,13 @@
+{
+ "records_reviewed": 15,
+ "moves": 0,
+ "events": 15,
+ "reviewer_model": "claude-opus-5-5",
+ "findings_by_field": {"decision": 1},
+ "sources_unreachable": ["https://files.pca-cpa.org/pcadocs/The%20Philippines'%20Written%20Responses%20on%20Itu%20Aba%20(25%20April%202016)%20(Annexes%20893-913).pdf"],
+ "judged_from_excerpt": ["ev-8ae61b1da6", "ev-81e97c9e67", "ev-8c8bcba4df", "ev-d06478552c", "ev-9e60a35763", "ev-8b2b5389fd", "ev-9a9ad21bd5", "ev-7ab7550369", "ev-d55ce9b4cc", "ev-6fb31e7f6a", "ev-5e304e4673", "ev-21e8304a9d", "ev-42a9f03f0f", "ev-9aac2dceda"],
+ "single_source_searched": [],
+ "sources_proposed": {},
+ "left_single_source": [],
+ "notes": "Every record in the chunk is rejected; none is merged, so no single-source search applied. Continuation targets were checked with a single grep of data/*.csv. (1) ev-52c1d45738: the 'continuation of ev-3c246a4303' note points at TW198901 (Pratas stele). TW198901's ongoing_through of 1990 probably comes from this note. If the finding is taken, TW198901 should revert to 1989 (or have the extension reviewed). If the stele is merged into TW199001, that move may also need the physical domain and the politics issue: a move-level matter for TW199001, which is outside this chunk. (2) Chain notes that point at rejected events: ev-9e60a35763 and ev-8b2b5389fd (1976) name ev-d55ce9b4cc, and ev-9a9ad21bd5 (1975) names ev-21e8304a9d. Both targets are rejected events, not moves, so the notes advance no ongoing_through. Rejecting these events is still right, as routine reiterations and routine quarterly resupply. Left to the chain-sweep job. (3) ev-5e304e4673 and ev-42a9f03f0f (Feb 1974) are noted as continuations of TW197301, although TW197401 is a same-year move of the same practice. This changes no coding, since TW197301 already runs through 1974. (4) Rejected events whose place carries a sub-region (e.g. ev-d55ce9b4cc, given sub-region 2 for 'Paracels and Spratlys') were not flagged, because place on a rejected event changes nothing. (5) Agreed with the remaining rejections: the 1993 desalination units continue TW199201; the 1993 airstrip plan was only reported and not executed; the 1991 conference remark came from a retired officer; the 1990 committees were internal preparation; the 1975 'legal warning' is undated and has no text; the 1970 petroleum statute concerns the ECS and Taiwan Strait."
+}

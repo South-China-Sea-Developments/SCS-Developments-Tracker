@@ -1,0 +1,90 @@
+[
+ {
+  "kind": "event",
+  "id": "ev-868363285a",
+  "field": "place",
+  "current": "Ranai waters, Natuna (04 52 N, 107 07 E) |  |  | subregion | 10",
+  "proposed": "Ranai waters, Natuna (04 52 N, 107 07 E) | 4.8792 | 107.1167 | point | ",
+  "reasoning": "Coordinates over a feature name (guide §J); the source's position 04°52.75'N 107°07'E tests outside all ten polygons, about 1.6 degrees west of polygon 10 (maintainer's ruling 2026-12-08: waters clearly west of polygon 10 are outside). Polygon 10's western edge runs from about 109.8E at 3.4N to 108.6E at 5.0N (mavd_subregions.geojson).",
+  "evidence": "'pada posisi 04 52 75 Utara ? 107 07 00 Timur' https://www.antaranews.com/berita/135093/tni-al-tangkap-kapal-taiwan-dan-singapura",
+  "chubb": "none comparable",
+  "confidence": "high"
+ },
+ {
+  "kind": "event",
+  "id": "ev-574d7e8a33",
+  "field": "place",
+  "current": "Manggirai island, Tambelan (Bintan regency, Riau Islands) |  |  | feature | 10",
+  "proposed": "Manggirai island, Tambelan (Bintan regency, Riau Islands) |  |  | feature | ",
+  "reasoning": "Tambelan lies at about 1N 107.5E, far south-west of polygon 10 (southernmost vertex 3.09N, westernmost 108.35E); 'Don't put the Natuna waters ... in a polygon they are not in' (§J).",
+  "evidence": "'di perairan Pulau Manggirai yang berhadapan dengan Pulau Tambelan' https://www.antaranews.com/berita/152289/nelayan-vietnam-pencuri-akar-bahar-kembali-ditangkap",
+  "chubb": "none comparable",
+  "confidence": "high"
+ },
+ {
+  "kind": "event",
+  "id": "ev-ce262c6747",
+  "field": "place",
+  "current": "Tarempa waters (Anambas, Natuna) |  |  | subregion | 10",
+  "proposed": "Tarempa waters (Anambas, Natuna) |  |  | feature | ",
+  "reasoning": "Tarempa (Anambas, about 3.2N 106.2E) is west of the Natuna group and some 3 degrees west of polygon 10; under the 2026-12-08 ruling waters clearly west of polygon 10 carry no sub-region. The source names a place, so precision feature.",
+  "evidence": "'empat kapal ikan asal Vietnam yang beroperasi di perairan Tarempa' https://www.antaranews.com/berita/65384/kapal-pengawas-dkp-tangkap-empat-kapal-ikan-vietnam",
+  "chubb": "none comparable",
+  "confidence": "high"
+ },
+ {
+  "kind": "event",
+  "id": "ev-e48b5a82b4",
+  "field": "place",
+  "current": "30 nautical miles north-east of Laut Island, Natuna Islands |  |  | subregion | 10",
+  "proposed": "30 nautical miles north-east of Laut Island, Natuna Islands |  |  | feature | ",
+  "reasoning": "Pulau Laut (about 4.70N 107.97E) plus 30 miles NE puts the seizure near 5.05N 108.3E; polygon 10's edge at 5.0N is 108.63E, so the position is about 0.3 degrees west of the polygon (ruling 2026-12-08: waters west of polygon 10 are outside). Position derived from the source's bearing, so no coordinates proposed.",
+  "evidence": "'pada posisi 30 mil timur laut Pulau Laut di Kepulauan Natuna' https://www.antaranews.com/berita/267461/kapal-vietnam-pencuri-ikan-ditangkap-di-natuna",
+  "chubb": "none comparable",
+  "confidence": "medium"
+ },
+ {
+  "kind": "event",
+  "id": "ev-dcfa42a2fc",
+  "field": "place",
+  "current": "Natuna Sea (Laut Natuna) baselines; Indonesian archipelagic baselines |  |  | subregion | 10",
+  "proposed": "Natuna Sea (Laut Natuna) baselines; Indonesian archipelagic baselines |  |  | feature | ",
+  "reasoning": "Archipelagic base points lie on the Natuna islands' outer coasts (gazetteer natuna-islands carries no sub-region; Natuna Besar is outside per the 2026-12-08 ruling), all west of polygon 10 (edge 109.1E at 4N); the regulation's place is the base points, not the nine-dash overlap.",
+  "evidence": "'Garis Pangkal Kepulauan Indonesia di Laut Natuna' https://jdih.kemenkeu.go.id/api/download/fulltext/2002/38TAHUN2002PP.htm",
+  "chubb": "none comparable",
+  "confidence": "medium"
+ },
+ {
+  "kind": "event",
+  "id": "ev-f0c68a475a",
+  "field": "place",
+  "current": "Indonesian EEZ in the South China Sea near Natuna (04°57.5'N 109°39.4'E) |  |  | subregion | 10",
+  "proposed": "Indonesian EEZ in the South China Sea near Natuna (04°57.5'N 109°39.4'E) | 4.9583 | 109.6567 | point | 10",
+  "reasoning": "The source gives coordinates; placement is coordinates over a name (§J). The point tests inside polygon 10, so the sub-region stands and the coordinates and precision are filled.",
+  "evidence": "'di titik koordinat 04.57.500 Lintang Utara dan 109.39.400 Bujur Timur' https://www.antaranews.com/berita/228904/tni-al-amankan-dua-kapal-vietnam",
+  "chubb": "none comparable",
+  "confidence": "high"
+ },
+ {
+  "kind": "event",
+  "id": "ev-76df87e6ee",
+  "field": "place",
+  "current": "Indonesian EEZ in the South China Sea, about 5 N 110 E (north-east of Natuna) |  |  | subregion | 10",
+  "proposed": "Indonesian EEZ in the South China Sea, about 5 N 110 E (north-east of Natuna) | 5.0 | 110.0 | point | 10",
+  "reasoning": "The source gives the position 5N 110E; it tests inside polygon 10, so the coordinates are filled and the sub-region stands (§J: coordinates over a name).",
+  "evidence": "'pada koordinat lima derajat lintang utara dan 110 bujur timur' https://www.antaranews.com/berita/145095/dkp-tangkap-8-dari-30-kapal-ikan-china-hanya-selamatkan-rp24-miliar",
+  "chubb": "none comparable",
+  "confidence": "high"
+ },
+ {
+  "kind": "event",
+  "id": "ev-da4d8bf65e",
+  "field": "place",
+  "current": "Indonesian EEZ in the South China Sea (ZEEI Laut Cina Selatan) |  |  | feature | 10",
+  "proposed": "Indonesian EEZ in the South China Sea (ZEEI Laut Cina Selatan) |  |  | subregion | 10",
+  "reasoning": "Precision feature means the sources name a feature (§J); the source names only the EEZ, an expanse of sea, so precision is subregion, as for the other unlocated EEZ seizures in this chunk.",
+  "evidence": "'ditangkap pada 14 Maret 2009' (EEZ, no feature named) https://www.antaranews.com/berita/135966/tiga-kapal-asing-pencuri-ikan-tertangkap",
+  "chubb": "none comparable",
+  "confidence": "medium"
+ }
+]

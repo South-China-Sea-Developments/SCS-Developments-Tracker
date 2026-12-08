@@ -7772,5 +7772,315 @@
     "fldfqbvxrV0gWXnOT": "undecided"
    }
   }
+ ],
+ [
+  {
+   "fields": {
+    "fldxVoT40U6c8YjJR": "AUDIT-20261201:ev-868363285a:place",
+    "fldAWlqCGuzfFvQ9q": "event",
+    "fldEueixqATojA8MX": "ev-868363285a",
+    "fldlegw6Hok3Vffx8": "ID",
+    "fldj3fzMuJeAg0Nrs": "2009",
+    "fldk6Brf934jWJoi4": "place",
+    "fldIzgxZucsqyZ67L": "Ranai waters, Natuna (04 52 N, 107 07 E) |  |  | subregion | 10",
+    "fldUCuBtMUeU5AMG8": "Ranai waters, Natuna (04 52 N, 107 07 E) | 4.8792 | 107.1167 | point |",
+    "fld3FUpxOvRcPS3jn": "Coordinates over a feature name (guide §J); the source's position 04°52.75'N 107°07'E tests outside all ten polygons, about 1.6 degrees west of polygon 10 (maintainer's ruling 2026-12-08: waters clearly west of polygon 10 are outside). Polygon 10's western edge runs from about 109.8E at 3.4N to 108.6E at 5.0N (mavd_subregions.geojson).",
+    "fldLNKEDNLcHZGvvr": "'pada posisi 04 52 75 Utara ? 107 07 00 Timur' https://www.antaranews.com/berita/135093/tni-al-tangkap-kapal-taiwan-dan-singapura",
+    "fldAeztfk1EYEofB7": "none comparable",
+    "fldKc2iU5ksoa0hLI": "high",
+    "fldwl7ABRAv6LyFpD": "AUDIT-20261201",
+    "fldfqbvxrV0gWXnOT": "undecided"
+   }
+  },
+  {
+   "fields": {
+    "fldxVoT40U6c8YjJR": "AUDIT-20261201:ev-574d7e8a33:place",
+    "fldAWlqCGuzfFvQ9q": "event",
+    "fldEueixqATojA8MX": "ev-574d7e8a33",
+    "fldlegw6Hok3Vffx8": "ID",
+    "fldj3fzMuJeAg0Nrs": "2009",
+    "fldk6Brf934jWJoi4": "place",
+    "fldIzgxZucsqyZ67L": "Manggirai island, Tambelan (Bintan regency, Riau Islands) |  |  | feature | 10",
+    "fldUCuBtMUeU5AMG8": "Manggirai island, Tambelan (Bintan regency, Riau Islands) | | | feature |",
+    "fld3FUpxOvRcPS3jn": "Tambelan lies at about 1N 107.5E, far south-west of polygon 10 (southernmost vertex 3.09N, westernmost 108.35E); 'Don't put the Natuna waters ... in a polygon they are not in' (§J).",
+    "fldLNKEDNLcHZGvvr": "'di perairan Pulau Manggirai yang berhadapan dengan Pulau Tambelan' https://www.antaranews.com/berita/152289/nelayan-vietnam-pencuri-akar-bahar-kembali-ditangkap",
+    "fldAeztfk1EYEofB7": "none comparable",
+    "fldKc2iU5ksoa0hLI": "high",
+    "fldwl7ABRAv6LyFpD": "AUDIT-20261201",
+    "fldfqbvxrV0gWXnOT": "undecided"
+   }
+  },
+  {
+   "fields": {
+    "fldxVoT40U6c8YjJR": "AUDIT-20261201:ev-ce262c6747:place",
+    "fldAWlqCGuzfFvQ9q": "event",
+    "fldEueixqATojA8MX": "ev-ce262c6747",
+    "fldlegw6Hok3Vffx8": "ID",
+    "fldj3fzMuJeAg0Nrs": "2007",
+    "fldk6Brf934jWJoi4": "place",
+    "fldIzgxZucsqyZ67L": "Tarempa waters (Anambas, Natuna) |  |  | subregion | 10",
+    "fldUCuBtMUeU5AMG8": "Tarempa waters (Anambas, Natuna) | | | feature |",
+    "fld3FUpxOvRcPS3jn": "Tarempa (Anambas, about 3.2N 106.2E) is west of the Natuna group and some 3 degrees west of polygon 10; under the 2026-12-08 ruling waters clearly west of polygon 10 carry no sub-region. The source names a place, so precision feature.",
+    "fldLNKEDNLcHZGvvr": "'empat kapal ikan asal Vietnam yang beroperasi di perairan Tarempa' https://www.antaranews.com/berita/65384/kapal-pengawas-dkp-tangkap-empat-kapal-ikan-vietnam",
+    "fldAeztfk1EYEofB7": "none comparable",
+    "fldKc2iU5ksoa0hLI": "high",
+    "fldwl7ABRAv6LyFpD": "AUDIT-20261201",
+    "fldfqbvxrV0gWXnOT": "undecided"
+   }
+  },
+  {
+   "fields": {
+    "fldxVoT40U6c8YjJR": "AUDIT-20261201:ev-e48b5a82b4:place",
+    "fldAWlqCGuzfFvQ9q": "event",
+    "fldEueixqATojA8MX": "ev-e48b5a82b4",
+    "fldlegw6Hok3Vffx8": "ID",
+    "fldj3fzMuJeAg0Nrs": "2011",
+    "fldk6Brf934jWJoi4": "place",
+    "fldIzgxZucsqyZ67L": "30 nautical miles north-east of Laut Island, Natuna Islands |  |  | subregion | 10",
+    "fldUCuBtMUeU5AMG8": "30 nautical miles north-east of Laut Island, Natuna Islands | | | feature |",
+    "fld3FUpxOvRcPS3jn": "Pulau Laut (about 4.70N 107.97E) plus 30 miles NE puts the seizure near 5.05N 108.3E; polygon 10's edge at 5.0N is 108.63E, so the position is about 0.3 degrees west of the polygon (ruling 2026-12-08: waters west of polygon 10 are outside). Position derived from the source's bearing, so no coordinates proposed.",
+    "fldLNKEDNLcHZGvvr": "'pada posisi 30 mil timur laut Pulau Laut di Kepulauan Natuna' https://www.antaranews.com/berita/267461/kapal-vietnam-pencuri-ikan-ditangkap-di-natuna",
+    "fldAeztfk1EYEofB7": "none comparable",
+    "fldKc2iU5ksoa0hLI": "medium",
+    "fldwl7ABRAv6LyFpD": "AUDIT-20261201",
+    "fldfqbvxrV0gWXnOT": "undecided"
+   }
+  },
+  {
+   "fields": {
+    "fldxVoT40U6c8YjJR": "AUDIT-20261201:ev-dcfa42a2fc:place",
+    "fldAWlqCGuzfFvQ9q": "event",
+    "fldEueixqATojA8MX": "ev-dcfa42a2fc",
+    "fldlegw6Hok3Vffx8": "ID",
+    "fldj3fzMuJeAg0Nrs": "2002",
+    "fldk6Brf934jWJoi4": "place",
+    "fldIzgxZucsqyZ67L": "Natuna Sea (Laut Natuna) baselines; Indonesian archipelagic baselines |  |  | subregion | 10",
+    "fldUCuBtMUeU5AMG8": "Natuna Sea (Laut Natuna) baselines; Indonesian archipelagic baselines | | | feature |",
+    "fld3FUpxOvRcPS3jn": "Archipelagic base points lie on the Natuna islands' outer coasts (gazetteer natuna-islands carries no sub-region; Natuna Besar is outside per the 2026-12-08 ruling), all west of polygon 10 (edge 109.1E at 4N); the regulation's place is the base points, not the nine-dash overlap.",
+    "fldLNKEDNLcHZGvvr": "'Garis Pangkal Kepulauan Indonesia di Laut Natuna' https://jdih.kemenkeu.go.id/api/download/fulltext/2002/38TAHUN2002PP.htm",
+    "fldAeztfk1EYEofB7": "none comparable",
+    "fldKc2iU5ksoa0hLI": "medium",
+    "fldwl7ABRAv6LyFpD": "AUDIT-20261201",
+    "fldfqbvxrV0gWXnOT": "undecided"
+   }
+  },
+  {
+   "fields": {
+    "fldxVoT40U6c8YjJR": "AUDIT-20261201:ev-f0c68a475a:place",
+    "fldAWlqCGuzfFvQ9q": "event",
+    "fldEueixqATojA8MX": "ev-f0c68a475a",
+    "fldlegw6Hok3Vffx8": "ID",
+    "fldj3fzMuJeAg0Nrs": "2010",
+    "fldk6Brf934jWJoi4": "place",
+    "fldIzgxZucsqyZ67L": "Indonesian EEZ in the South China Sea near Natuna (04°57.5'N 109°39.4'E) |  |  | subregion | 10",
+    "fldUCuBtMUeU5AMG8": "Indonesian EEZ in the South China Sea near Natuna (04°57.5'N 109°39.4'E) | 4.9583 | 109.6567 | point | 10",
+    "fld3FUpxOvRcPS3jn": "The source gives coordinates; placement is coordinates over a name (§J). The point tests inside polygon 10, so the sub-region stands and the coordinates and precision are filled.",
+    "fldLNKEDNLcHZGvvr": "'di titik koordinat 04.57.500 Lintang Utara dan 109.39.400 Bujur Timur' https://www.antaranews.com/berita/228904/tni-al-amankan-dua-kapal-vietnam",
+    "fldAeztfk1EYEofB7": "none comparable",
+    "fldKc2iU5ksoa0hLI": "high",
+    "fldwl7ABRAv6LyFpD": "AUDIT-20261201",
+    "fldfqbvxrV0gWXnOT": "undecided"
+   }
+  },
+  {
+   "fields": {
+    "fldxVoT40U6c8YjJR": "AUDIT-20261201:ev-76df87e6ee:place",
+    "fldAWlqCGuzfFvQ9q": "event",
+    "fldEueixqATojA8MX": "ev-76df87e6ee",
+    "fldlegw6Hok3Vffx8": "ID",
+    "fldj3fzMuJeAg0Nrs": "2009",
+    "fldk6Brf934jWJoi4": "place",
+    "fldIzgxZucsqyZ67L": "Indonesian EEZ in the South China Sea, about 5 N 110 E (north-east of Natuna) |  |  | subregion | 10",
+    "fldUCuBtMUeU5AMG8": "Indonesian EEZ in the South China Sea, about 5 N 110 E (north-east of Natuna) | 5.0 | 110.0 | point | 10",
+    "fld3FUpxOvRcPS3jn": "The source gives the position 5N 110E; it tests inside polygon 10, so the coordinates are filled and the sub-region stands (§J: coordinates over a name).",
+    "fldLNKEDNLcHZGvvr": "'pada koordinat lima derajat lintang utara dan 110 bujur timur' https://www.antaranews.com/berita/145095/dkp-tangkap-8-dari-30-kapal-ikan-china-hanya-selamatkan-rp24-miliar",
+    "fldAeztfk1EYEofB7": "none comparable",
+    "fldKc2iU5ksoa0hLI": "high",
+    "fldwl7ABRAv6LyFpD": "AUDIT-20261201",
+    "fldfqbvxrV0gWXnOT": "undecided"
+   }
+  },
+  {
+   "fields": {
+    "fldxVoT40U6c8YjJR": "AUDIT-20261201:ev-da4d8bf65e:place",
+    "fldAWlqCGuzfFvQ9q": "event",
+    "fldEueixqATojA8MX": "ev-da4d8bf65e",
+    "fldlegw6Hok3Vffx8": "ID",
+    "fldj3fzMuJeAg0Nrs": "2009",
+    "fldk6Brf934jWJoi4": "place",
+    "fldIzgxZucsqyZ67L": "Indonesian EEZ in the South China Sea (ZEEI Laut Cina Selatan) |  |  | feature | 10",
+    "fldUCuBtMUeU5AMG8": "Indonesian EEZ in the South China Sea (ZEEI Laut Cina Selatan) | | | subregion | 10",
+    "fld3FUpxOvRcPS3jn": "Precision feature means the sources name a feature (§J); the source names only the EEZ, an expanse of sea, so precision is subregion, as for the other unlocated EEZ seizures in this chunk.",
+    "fldLNKEDNLcHZGvvr": "'ditangkap pada 14 Maret 2009' (EEZ, no feature named) https://www.antaranews.com/berita/135966/tiga-kapal-asing-pencuri-ikan-tertangkap",
+    "fldAeztfk1EYEofB7": "none comparable",
+    "fldKc2iU5ksoa0hLI": "medium",
+    "fldwl7ABRAv6LyFpD": "AUDIT-20261201",
+    "fldfqbvxrV0gWXnOT": "undecided"
+   }
+  },
+  {
+   "fields": {
+    "fldxVoT40U6c8YjJR": "AUDIT-20261201:ev-e24c6cc6a3:decision",
+    "fldAWlqCGuzfFvQ9q": "event",
+    "fldEueixqATojA8MX": "ev-e24c6cc6a3",
+    "fldlegw6Hok3Vffx8": "TW",
+    "fldj3fzMuJeAg0Nrs": "2000",
+    "fldk6Brf934jWJoi4": "decision",
+    "fldIzgxZucsqyZ67L": "rejected",
+    "fldUCuBtMUeU5AMG8": "accept into TW200001",
+    "fld3FUpxOvRcPS3jn": "Same claimant and year as TW200001 (CGA Dongsha Command, Feb 2000, driving off illegal fishing boats at Pratas). A same-year event of an existing move is merged into it (§F); 'continuation' is for a later year, and as a reject it drops this presidential order to expel Chinese boats from the map. Demonstrative/coercive-instruction fits TW200001's administrative, fisheries, RC coding.",
+    "fldLNKEDNLcHZGvvr": "'Chen wanted the coast guard stationed on the island to drive away fishing boats from China'; 'the newly established CGA took over defense of the archipelago' (https://www.taipeitimes.com/News/local/archives/2000/12/22/0000066524)",
+    "fldAeztfk1EYEofB7": "PH200801 (military chief visit to Kalayaan, demonstrative, physical, administrative/military) is Chubb's like case of a leader visit coded within a move.",
+    "fldKc2iU5ksoa0hLI": "medium",
+    "fldwl7ABRAv6LyFpD": "AUDIT-20261201",
+    "fldfqbvxrV0gWXnOT": "undecided"
+   }
+  },
+  {
+   "fields": {
+    "fldxVoT40U6c8YjJR": "AUDIT-20261201:ev-8e3fb7bfff:place",
+    "fldAWlqCGuzfFvQ9q": "event",
+    "fldEueixqATojA8MX": "ev-8e3fb7bfff",
+    "fldlegw6Hok3Vffx8": "TW",
+    "fldj3fzMuJeAg0Nrs": "2010",
+    "fldk6Brf934jWJoi4": "place",
+    "fldIzgxZucsqyZ67L": "South China Sea (Spratly, Paracel, Macclesfield Bank, Pratas) | 16.00000 | 114.50000 | feature | 4",
+    "fldUCuBtMUeU5AMG8": "South China Sea (Spratly, Paracel, Macclesfield Bank, Pratas) | | | unknown |",
+    "fld3FUpxOvRcPS3jn": "A MOFA statement on all four island groups made in Taipei has no point; 16.0N 114.5E is an assumed centroid that lands in polygon 4. Rule: 'Don't invent coordinates'; never a sub-region from an assumed position; a general declarative may have none.",
+    "fldLNKEDNLcHZGvvr": "Excerpt: '任何國家無論以任何理由或方式予以主張或佔據，中華民國政府一概不予承認' (https://www.mofa.gov.tw/News_Content.aspx?n=96&s=72053) - a claim over the whole area, no location.",
+    "fldAeztfk1EYEofB7": "none comparable",
+    "fldKc2iU5ksoa0hLI": "medium",
+    "fldwl7ABRAv6LyFpD": "AUDIT-20261201",
+    "fldfqbvxrV0gWXnOT": "undecided"
+   }
+  }
+ ],
+ [
+  {
+   "fields": {
+    "fldxVoT40U6c8YjJR": "AUDIT-20261201:ev-960779aae7:decision",
+    "fldAWlqCGuzfFvQ9q": "event",
+    "fldEueixqATojA8MX": "ev-960779aae7",
+    "fldlegw6Hok3Vffx8": "MY",
+    "fldj3fzMuJeAg0Nrs": "1988",
+    "fldk6Brf934jWJoi4": "decision",
+    "fldIzgxZucsqyZ67L": "rejected",
+    "fldUCuBtMUeU5AMG8": "accept into MY198801",
+    "fld3FUpxOvRcPS3jn": "Rule §F: one intensification shown by many incidents is one move. The February 1988 reaffirmation of sovereignty over the claimed southern Spratly islands and atolls (continental shelf, 1979 map) is Malaysia's response to the same 1988 China-Vietnam fighting that MY198801 (Dewan Negara answers of 29 March 1988, declarative) codes. The note's target, ev-529eaee2a6 (1987), is itself rejected, so the 'continuation' moves no ongoing_through and leaves this statement outside any move; the same-year move it belongs to exists.",
+    "fldLNKEDNLcHZGvvr": "'The islands and atolls are under Malaysian sovereignty' (NST 25 Feb 1988 via Haller-Trost), https://dur.ac.uk/media/durham-university/research-/research-centres/ibru-centre-for-borders-research/maps-and-databases/publications-database/Maritime-Briefings-(Vol.-2-no.-1).pdf",
+    "fldAeztfk1EYEofB7": "CN198701 (1987 spike in People's Daily sovereignty articles): Chubb codes a year's run of sovereignty reaffirmations as one declarative move rather than leaving its parts out.",
+    "fldKc2iU5ksoa0hLI": "medium",
+    "fldwl7ABRAv6LyFpD": "AUDIT-20261201",
+    "fldfqbvxrV0gWXnOT": "undecided"
+   }
+  },
+  {
+   "fields": {
+    "fldxVoT40U6c8YjJR": "AUDIT-20261201:ev-09f3d81fdc:decision",
+    "fldAWlqCGuzfFvQ9q": "event",
+    "fldEueixqATojA8MX": "ev-09f3d81fdc",
+    "fldlegw6Hok3Vffx8": "MY",
+    "fldj3fzMuJeAg0Nrs": "1982",
+    "fldk6Brf934jWJoi4": "decision",
+    "fldIzgxZucsqyZ67L": "rejected",
+    "fldUCuBtMUeU5AMG8": "reconsider",
+    "fld3FUpxOvRcPS3jn": "Proposed new move MY1982: demonstrative (state survey of a disputed reef without confrontation, §G), domains physical, issues administrative, military, sub-region 7 (7.5N 113.75E lies in polygon 7), dyads MV MC MP MR (as MY198301 for Swallow Reef), criterion novelty (no Malaysian physical act at Swallow Reef is coded for 1981; the last, Op Tugu MY198001, ran through 1980), ongoing_through 1983 (the surveys and patrols prepared the May 1983 occupation, MY198301). The event is rejected as a 'continuation of ev-69d9556a4e', but that 1981 Cabinet order was itself rejected ('intentions but no actions'), so the dated physical act is covered by no move. Alternative reading for the maintainer: if he holds the 1981-83 preparations to be absorbed by the force move MY198301, reject with note 'precursor of MY198301' instead.",
+    "fldLNKEDNLcHZGvvr": "'commencement of a hydrographic survey from 11 to 23 May 1982'; 'intensified RMN patrols and surveys of Layang-Layang' (Lai, Kuik and Abdullah 2021), https://ics.um.edu.my/img/files/Lai-Kuik-Amy.pdf",
+    "fldAeztfk1EYEofB7": "CN198401 (first CAS comprehensive survey of the Spratlys) and CN198501 (SOA team sent to Scarborough Shoal): state surveys of disputed features coded demonstrative moves, physical, administrative.",
+    "fldKc2iU5ksoa0hLI": "low",
+    "fldwl7ABRAv6LyFpD": "AUDIT-20261201",
+    "fldfqbvxrV0gWXnOT": "undecided"
+   }
+  },
+  {
+   "fields": {
+    "fldxVoT40U6c8YjJR": "AUDIT-20261201:ev-52c1d45738:decision",
+    "fldAWlqCGuzfFvQ9q": "event",
+    "fldEueixqATojA8MX": "ev-52c1d45738",
+    "fldlegw6Hok3Vffx8": "TW",
+    "fldj3fzMuJeAg0Nrs": "1990",
+    "fldk6Brf934jWJoi4": "decision",
+    "fldIzgxZucsqyZ67L": "rejected",
+    "fldUCuBtMUeU5AMG8": "accept into TW199001",
+    "fld3FUpxOvRcPS3jn": "Rejected as 'continuation of ev-3c246a4303', the 1989 Pratas (Dongsha) stele of TW198901 (sub-region 4, dyad RC). A sovereignty stele on Taiping in the Spratlys (sub-region 5, held against PRC, Vietnamese and Philippine claims) is not the same behaviour carried on at Pratas: it is a different feature, sub-region and set of rival claims. The previous Taiping stele the source lists dates from 1963, so nothing like it ran in 1989. Grouping rule (§F): 'a closely linked series of actions' is one move. The Control Yuan report's entry for 1990 puts this landing (12 Jan) together with the Executive Yuan's approval (16 Feb) of Kaohsiung's takeover of Taiping. That approval is TW199001, an existing 1990 move of the same claimant at the same feature (sub-region 5, RA). Both are Interior Ministry-led acts that manifest ROC jurisdiction over Taiping within five weeks. Merging keeps the count to one intensification and lets TW199001 carry the event. If the maintainer prefers to keep the acts apart, the alternative is a separate demonstrative scope move (sub-region 5, RC RV RP). Either way, the continuation note that extended TW198901 to 1990 should go.",
+    "fldLNKEDNLcHZGvvr": "Control Yuan report, item 12: '79 年 1 月 12 日 ... 登島設立「南疆鎖鑰」石碑乙座' followed by '2 月 16 日，行政院核定高雄市成立管理委員會，接管太帄島' (https://cybsbox.cy.gov.tw/CYBSBoxSSL/edoc/download/38766); earlier Taiping stele entries: 1946, 1949, 1956, 1963 (same report).",
+    "fldAeztfk1EYEofB7": "CN198502 (1985 Hu Yaobang and Liu Huaqing visit to the Paracels) was coded demonstrative, physical/domestic, administrative/politics: a high-level official landing on a held feature. CN198804 (Hainan Province given jurisdiction over the islands) is an administrative arrangement coded as its own move.",
+    "fldKc2iU5ksoa0hLI": "medium",
+    "fldwl7ABRAv6LyFpD": "AUDIT-20261201",
+    "fldfqbvxrV0gWXnOT": "undecided"
+   }
+  },
+  {
+   "fields": {
+    "fldxVoT40U6c8YjJR": "AUDIT-20261201:ev-532ff4c1d7:decision",
+    "fldAWlqCGuzfFvQ9q": "event",
+    "fldEueixqATojA8MX": "ev-532ff4c1d7",
+    "fldlegw6Hok3Vffx8": "ID",
+    "fldj3fzMuJeAg0Nrs": "1992",
+    "fldk6Brf934jWJoi4": "decision",
+    "fldIzgxZucsqyZ67L": "rejected",
+    "fldUCuBtMUeU5AMG8": "reconsider",
+    "fld3FUpxOvRcPS3jn": "Frequency criterion: 'an increase in patrol activity' (rules §E). 'Stepping up' air and naval patrols reports an increase under way, not a bare plan, so the note 'Announcement but no clear actions' does not fit; the like case ID199502 (Air Force said it had 'intensified air patrols', 1995) was accepted as a demonstrative move on a statement of the same kind. No ID move in 1992, and 1991 has only ID199101 (court penalties on Vietnamese fishers), so the increase is new against the previous year. Would need a new move: ID 1992, demonstrative, physical, military, subregion 10 (unlocated waters around the islands), dyads IC (reaction to China's 1992 law and Crestone contract), criterion frequency. Caveat: the year is inferred (Storey's footnote cites Reuters, 1 August, year lost in the OCR); confirm the year first, and if it proves 1993 accept into ID199303 instead. Source URL exceeds 250 characters, so judged from the excerpt.",
+    "fldLNKEDNLcHZGvvr": "Excerpt: 'stepping up air and naval patrols around the Natuna Islands' (Storey 2000, Contemporary Southeast Asia 22(1), archive.org scan cited by the record).",
+    "fldAeztfk1EYEofB7": "CN200701 'Regular rights protection patrols begin, and then expand in scope': patrols coded demonstrative; ID199502 (project) intensified air patrols, demonstrative, physical, military.",
+    "fldKc2iU5ksoa0hLI": "low",
+    "fldwl7ABRAv6LyFpD": "AUDIT-20261201",
+    "fldfqbvxrV0gWXnOT": "undecided"
+   }
+  },
+  {
+   "fields": {
+    "fldxVoT40U6c8YjJR": "AUDIT-20261201:ev-6f97d09d98:place",
+    "fldAWlqCGuzfFvQ9q": "event",
+    "fldEueixqATojA8MX": "ev-6f97d09d98",
+    "fldlegw6Hok3Vffx8": "ID",
+    "fldj3fzMuJeAg0Nrs": "1995",
+    "fldk6Brf934jWJoi4": "place",
+    "fldIzgxZucsqyZ67L": "Natuna Islands |  |  | subregion | 10",
+    "fldUCuBtMUeU5AMG8": "Natuna Islands | | | feature |",
+    "fld3FUpxOvRcPS3jn": "Maintainer's ruling of 2026-12-08: Natuna Besar itself lies outside the ten sub-regions. Resettlement of families on the islands is on land of the Natuna group, all west and south of polygon 10 (its western edge runs about 108.6E at 5N to 109.3E at 3.8N; Natuna Besar is about 108.0-108.4E).",
+    "fldLNKEDNLcHZGvvr": "Summary: 'resettling families on the Natuna Islands'; data/reference/mavd_subregions.geojson polygon 10 tested.",
+    "fldAeztfk1EYEofB7": "none comparable",
+    "fldKc2iU5ksoa0hLI": "high",
+    "fldwl7ABRAv6LyFpD": "AUDIT-20261201",
+    "fldfqbvxrV0gWXnOT": "undecided"
+   }
+  },
+  {
+   "fields": {
+    "fldxVoT40U6c8YjJR": "AUDIT-20261201:ev-6f08af8ccb:place",
+    "fldAWlqCGuzfFvQ9q": "event",
+    "fldEueixqATojA8MX": "ev-6f08af8ccb",
+    "fldlegw6Hok3Vffx8": "ID",
+    "fldj3fzMuJeAg0Nrs": "1995",
+    "fldk6Brf934jWJoi4": "place",
+    "fldIzgxZucsqyZ67L": "Natuna Islands |  |  | subregion | 10",
+    "fldUCuBtMUeU5AMG8": "Natuna Islands | | | feature |",
+    "fld3FUpxOvRcPS3jn": "Maintainer's ruling of 2026-12-08: Natuna Besar itself lies outside the ten sub-regions. The planned ports (one for the Navy) and airport are onshore facilities on the Natuna Islands, west of polygon 10.",
+    "fldLNKEDNLcHZGvvr": "Excerpt: 'The port for the Navy is designed for ensuring security of the project' (ANTARA via FBIS, https://archive.org/download/micro_IA1176901_1497/micro_IA1176901_1497_djvu.txt); geojson polygon 10 tested.",
+    "fldAeztfk1EYEofB7": "none comparable",
+    "fldKc2iU5ksoa0hLI": "medium",
+    "fldwl7ABRAv6LyFpD": "AUDIT-20261201",
+    "fldfqbvxrV0gWXnOT": "undecided"
+   }
+  },
+  {
+   "fields": {
+    "fldxVoT40U6c8YjJR": "AUDIT-20261201:ev-fe81521c5a:place",
+    "fldAWlqCGuzfFvQ9q": "event",
+    "fldEueixqATojA8MX": "ev-fe81521c5a",
+    "fldlegw6Hok3Vffx8": "ID",
+    "fldj3fzMuJeAg0Nrs": "1978",
+    "fldk6Brf934jWJoi4": "place",
+    "fldIzgxZucsqyZ67L": "Northwest of Natuna Island (Marathon contract area) |  |  | subregion | 10",
+    "fldUCuBtMUeU5AMG8": "Northwest of Natuna Island (Marathon contract area) | | | subregion |",
+    "fld3FUpxOvRcPS3jn": "Maintainer's ruling of 2026-12-08: waters clearly west of polygon 10 are outside the ten sub-regions. A find northwest of Natuna Island lies west of polygon 10 (western edge about 108.6E at 5N) and south of polygon 9 (southern edge 6N); test points at 107.0E 4.5N and 107.5E 5.0N fall in no polygon.",
+    "fldLNKEDNLcHZGvvr": "Summary: 'in the South China Sea northwest of Natuna Island'; geojson polygons 9 and 10 tested.",
+    "fldAeztfk1EYEofB7": "none comparable",
+    "fldKc2iU5ksoa0hLI": "medium",
+    "fldwl7ABRAv6LyFpD": "AUDIT-20261201",
+    "fldfqbvxrV0gWXnOT": "undecided"
+   }
+  }
  ]
 ]
