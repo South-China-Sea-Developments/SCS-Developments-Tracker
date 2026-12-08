@@ -1,0 +1,112 @@
+[
+ {
+  "kind": "move",
+  "id": "MY201301",
+  "field": "domains",
+  "current": "physical",
+  "proposed": "diplomatic, physical",
+  "reasoning": "Diplomatic covers statements directed at international audiences outside the disputed area (rule H). The move's first event, ev-94b1641f13, is a private protest to Beijing; no domain of the move covers it.",
+  "evidence": "\"prompted it to make a rare private protest to Beijing\" (https://www.marinelink.com/news/assertiveness-malaysian364728, Reuters; read)",
+  "chubb": "CN200905 (note with nine-dash line map) is diplomatic; the physical cases CN201305 and VN200904 have no diplomatic act in them.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "event",
+  "id": "ev-fadf832845",
+  "field": "place",
+  "current": "Luconia Shoals, off Miri, Sarawak | 5.90000 | 112.55000 | feature | 10",
+  "proposed": "South Luconia Shoals | 5.08333 | 112.66667 | feature | 10",
+  "reasoning": "The source names Beting Patinggi Ali, which the gazetteer lists as South Luconia Shoals (5.08333, 112.66667); the event carries the coordinates of the northern group (Beting Raja Jarum). Both points test inside polygon 10, so the sub-region stands. Hansard page not reachable: name taken from the record's excerpt.",
+  "evidence": "Record excerpt: \"di perairan Beting Patinggi Ali\"; data/reference/gazetteer.csv, south-luconia-shoals, Malay name Gugusan Beting Patinggi Ali; https://amti.csis.org/tracking-chinas-coast-guard-off-borneo/ (see the source finding)",
+  "chubb": "none comparable",
+  "confidence": "medium"
+ },
+ {
+  "kind": "event",
+  "id": "ev-fadf832845",
+  "field": "source",
+  "current": "https://hansard.parlimen.gov.my/ms-MY/hansard/dewan-negara/2015-12-14",
+  "proposed": "https://amti.csis.org/tracking-chinas-coast-guard-off-borneo/ | Tracking China's Coast Guard off Borneo | Asia Maritime Transparency Initiative (CSIS) | 2017-04-05 | en | In September 2013, a CCG vessel dropped anchor at South Luconia Shoals",
+  "reasoning": "AMTI/CSIS is an established research institute. It independently dates the Chinese coast guard arrival to September 2013 and places it at South Luconia Shoals, which the place finding relies on. It does not itself report KD Serang's dispatch: no second source for the Malaysian act was found.",
+  "evidence": "https://amti.csis.org/tracking-chinas-coast-guard-off-borneo/ : see excerpt",
+  "chubb": "",
+  "confidence": "medium"
+ },
+ {
+  "kind": "event",
+  "id": "ev-fadf832845",
+  "field": "decision",
+  "current": "accepted",
+  "proposed": "reconsider",
+  "reasoning": "One move per intensification (rule F). MY201301 is described as the order to PLA Navy ships to leave James Shoal in March; sending a ship in September to stand near a China Coast Guard vessel at the Luconia Shoals answers a different Chinese act by a different method (presence, no reported warning), and it became a standing practice. It would be its own 2013 move: demonstrative, physical, administrative, MC, sub-region 10, novelty. If it stays, the move's description should name it. The review note's possible duplicate (ev-c9063fba75) is outside this chunk and was not checked. Hansard page not reachable: judged from the excerpt.",
+  "evidence": "Record excerpt: \"TLDM telah mengarahkan KD Serang ke lokasi pada 5 September 2013\"; https://amti.csis.org/tracking-chinas-coast-guard-off-borneo/ (CCG anchored September 2013)",
+  "chubb": "CN201303 (constant presence at Second Thomas Shoal) is demonstrative and a move of its own, apart from China's other 2013 moves.",
+  "confidence": "low"
+ },
+ {
+  "kind": "move",
+  "id": "MY201302",
+  "field": "dyads",
+  "current": "MC MA",
+  "proposed": "MC MP MV",
+  "reasoning": "A claim to a part of the Spratlys bears on the claimants to those features, and A is for acts with implications for states at large (rule I). The statement claims part of the Spratlys under the 1979 map and the features in it, which China, the Philippines and Vietnam also claim; nothing in it bears on states at large. Hansard page not reachable: judged from the record's summary and excerpt.",
+  "evidence": "Record excerpt: \"ciri-ciri geografi seperti terumbu, beting ... dalam kawasan maritim Malaysia adalah merupakan kepunyaan Malaysia\"",
+  "chubb": "CN200901, CN201101, CN201201 (island sovereignty claims): CM CP CV, no A. A appears where a rule binds all comers (CN201209 board-and-search rules, CA).",
+  "confidence": "medium"
+ },
+ {
+  "kind": "move",
+  "id": "MY201303",
+  "field": "type",
+  "current": "demonstrative",
+  "proposed": "declarative",
+  "reasoning": "Demonstrative acts \"manifest a state's presence or jurisdiction in the disputed area\"; the sources report only a ministerial statement of a plan, with no timeline, and nothing was built or deployed in 2013. An announced intention is a statement: declarative.",
+  "evidence": "\"it announced plans to build a navy base in Bintulu\" (https://www.marinelink.com/news/assertiveness-malaysian364728); Jane's reprint: \"Malaysia is to set up a marine corps\" (https://army.ca/forums/threads/malaysia-to-establish-marine-corps-set-up-naval-base-in-disputed-waters.112523/)",
+  "chubb": "CN201209 (Hainan board-and-search rules passed, not yet enforced) declarative, domestic. Project's own like case: ID201401 (Moeldoko says forces will be added around Natuna) is declarative, while ID201502 (base upgrade inaugurated) is demonstrative.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "move",
+  "id": "MY201303",
+  "field": "domains",
+  "current": "domestic, physical",
+  "proposed": "domestic",
+  "reasoning": "\"Don't tick physical for a statement made in a capital about the sea\" (rule H). The act is a defence ministry statement of 10 October 2013; no action took place in the disputed geography.",
+  "evidence": "Jane's reprint: \"said in a statement on 10 October\" (https://army.ca/forums/threads/malaysia-to-establish-marine-corps-set-up-naval-base-in-disputed-waters.112523/)",
+  "chubb": "CN201209 and CN201206: domestic only for domestic legal and administrative announcements.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "event",
+  "id": "ev-4d26731ad8",
+  "field": "source",
+  "current": "https://army.ca/forums/threads/malaysia-to-establish-marine-corps-set-up-naval-base-in-disputed-waters.112523/ ; https://scsi.xmu.edu.cn/info/1180/6302.htm",
+  "proposed": "https://www.marinelink.com/news/assertiveness-malaysian364728 | China's Assertiveness Hardens Malaysian Stance in Sea Dispute | MarineLink (Reuters) | 2014-02-26 | en | it announced plans to build a navy base in Bintulu",
+  "reasoning": "A Reuters report (news agency), where the event's two sources are a forum repost and an institute's reprint. It shows that, four months later, the base was still an announced plan, which the type finding on MY201303 relies on. Already cited by ev-94b1641f13, not by this event.",
+  "evidence": "https://www.marinelink.com/news/assertiveness-malaysian364728 : see excerpt",
+  "chubb": "",
+  "confidence": "medium"
+ },
+ {
+  "kind": "event",
+  "id": "ev-4d26731ad8",
+  "field": "place",
+  "current": "Bintulu, Sarawak (near James Shoal) | 3.97389 | 112.34889 | feature | 10",
+  "proposed": "Bintulu, Sarawak (near James Shoal) |  |  | subregion | 10",
+  "reasoning": "Don't invent coordinates (rule J). The coordinates are the gazetteer's for James Shoal, about 60 nautical miles from the announced site, and the minister did not name the shoal; the event names Bintulu, which the gazetteer does not hold. The statement concerns the waters and oil reserves off Bintulu, in area 10, so the sub-region is kept without a point. Reading taken: a town with no gazetteer entry gets no coordinates from me.",
+  "evidence": "Jane's reprint: \"James Shoal, which is 60 n miles away\" (https://army.ca/forums/threads/malaysia-to-establish-marine-corps-set-up-naval-base-in-disputed-waters.112523/)",
+  "chubb": "none comparable",
+  "confidence": "low"
+ },
+ {
+  "kind": "move",
+  "id": "MY200901",
+  "field": "domains",
+  "current": "diplomatic",
+  "proposed": "domestic, diplomatic",
+  "reasoning": "Domestic covers \"laws, directives, administrative changes\" (rule H). The move's first event, ev-24cd4032fd, is the Continental Shelf (Amendment) Act 2009 passed by both houses of Parliament; the move ticks only diplomatic. Hansard page not reachable: judged from the record's summary and excerpts.",
+  "evidence": "Record excerpt: \"suatu akta untuk meminda Akta Pelantar Benua 1966 dibaca kali yang kedua sekarang\" (https://hansard.parlimen.gov.my/ms-MY/hansard/dewan-rakyat/2009-03-24, not reachable)",
+  "chubb": "CN201209 (provincial law) is domestic; CN200905 (note to the UN) is diplomatic. A move holding both kinds of act takes both.",
+  "confidence": "medium"
+ }
+]

@@ -1,0 +1,189 @@
+[
+ {
+  "kind": "move",
+  "id": "TW201604",
+  "field": "type",
+  "current": "demonstrative",
+  "proposed": "coercive",
+  "reasoning": "Binding ruling: a statement is coercive when it threatens punishment, 'threats to deploy ships or to expel' included; a move takes the highest type met. On 13 July 2016, as the patrol step-up was announced, the deputy coast guard chief told a legislative committee the coast guard would drive foreign fishing boats out of 200 nm around Taiping. That is a stated threat of expulsion attached to the patrols of ev-e9dcab9527. Caveat: one reported remark; if the maintainer reads it as standing policy rather than part of this step-up, demonstrative stands.",
+  "evidence": "'would drive away any foreign fishing boats that venture within 200 nautical miles of Taiping' https://www.globalsecurity.org/wmd/library/news/taiwan/2016/taiwan-160713-cna01.htm",
+  "chubb": "None coercive in the comparison set; CN201208 (presence increase, no stated warning) is demonstrative. IS n. 24: actions conveying a clear threat or warning are coercive.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "move",
+  "id": "TW201604",
+  "field": "issues",
+  "current": "military, politics",
+  "proposed": "military, fisheries, politics",
+  "reasoning": "Guide §H: tick every issue that applies. The coast guard patrols were announced as protection of Taiwanese fishermen, and the escorted flotilla sailed to assert fishing rights; two of the four events are about fisheries.",
+  "evidence": "'strengthen its Coast Guard patrols in the South China Sea to protect its fishermen' https://www.globalsecurity.org/wmd/library/news/taiwan/2016/taiwan-160713-cna01.htm ; 'to highlight Republic of China sovereignty and fishing rights' https://www.eyeontaiwan.com/cga-protects-fishing-boats-heading-for-taiping-island",
+  "chubb": "none comparable",
+  "confidence": "medium"
+ },
+ {
+  "kind": "move",
+  "id": "TW201604",
+  "field": "dyads",
+  "current": "RA",
+  "proposed": "RC RP RV",
+  "reasoning": "Guide §I: 'a Taiwanese act regarding Itu Aba implicates C, P and V'; A is for acts bearing on states at large, which an act at Taiping is not. Warship dockings, navy and coast guard patrols and an escorted flotilla at Taiping after the award.",
+  "evidence": "All events of the move are at or around Taiping Island (10.375, 114.36667; polygon 5 by test).",
+  "chubb": "Chubb's rule for Spratly outposts: P and V (appendix, dyadic analysis); CN201105 at Iroquois Reef is CP, feature-specific, not CA.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "move",
+  "id": "TW201604",
+  "field": "description",
+  "current": "President Tsai Ing-wen boarded the Kang Ding-class frigate Di Hua at Zuoying naval base and addressed its crew before the ship departed, a day early, on a South China Sea patrol meant to show Taiwan's determination to defend its interests after the arbitral award.",
+  "proposed": "From May 2016 ROC Navy warships docked at Taiping Island's new pier; after the 12 July arbitral award President Tsai Ing-wen sent the frigate Di Hua from Zuoying a day early on a patrol near the Spratlys, the Coast Guard Administration stepped up patrols around Taiping with the Wei-hsing and Taitung to protect Taiwanese fishermen, saying foreign fishing boats within 200 nautical miles would be driven away, and escorted a Pingtung fishing flotilla to the island (20-25 July).",
+  "reasoning": "Checklist 11: the description names the intensification. The current text is the summary of one event (13 July) only; the move carries four events from May to 25 July, three of them not described.",
+  "evidence": "The move's own events ev-9ea126bc40, ev-e9dcab9527, ev-88ca18d348; https://www.globalsecurity.org/wmd/library/news/taiwan/2016/taiwan-160713-cna01.htm",
+  "chubb": "none comparable",
+  "confidence": "medium"
+ },
+ {
+  "kind": "event",
+  "id": "ev-c7151410a8",
+  "field": "place",
+  "current": "South China Sea patrol from Zuoying (Taiping Island area) | 10.37500 | 114.36667 | feature | 5",
+  "proposed": "Waters near the Spratly Islands (patrol from Zuoying) |  |  | unknown | ",
+  "reasoning": "Guide §J: don't invent coordinates. No source puts the Di Hua at Taiping: the President's office says only 'South China Sea', CNA 'waters near the Spratly Islands', and CNA separately says it was the coast guard's Wei Hsing that went to Taiping. The address itself was at Zuoying (outside every polygon by test). The event is unlocated within the Spratlys; the move keeps sub-region 5 from its other events.",
+  "evidence": "'completing a routine patrol mission in waters near the Spratly Islands' https://www.globalsecurity.org/wmd/library/news/taiwan/2016/taiwan-160718-cna01.htm ; https://english.president.gov.tw/NEWS/4942 names no place beyond the South China Sea.",
+  "chubb": "none comparable",
+  "confidence": "medium"
+ },
+ {
+  "kind": "event",
+  "id": "ev-c7151410a8",
+  "field": "source",
+  "current": "https://english.president.gov.tw/NEWS/4942",
+  "proposed": "https://www.globalsecurity.org/wmd/library/news/taiwan/2016/taiwan-160718-cna01.htm | Naval frigate on way back after patrol mission near Spratlys | Central News Agency (via GlobalSecurity.org) | 2016-07-18 | en | completing a routine patrol mission in waters near the Spratly Islands",
+  "reasoning": "National news agency (CNA), in the form the tracker already cites it. Supports the place finding: it shows the patrol was carried out, where (near the Spratlys, not Taiping) and that it ended by 18 July, none of which the President's office page gives.",
+  "evidence": "https://www.globalsecurity.org/wmd/library/news/taiwan/2016/taiwan-160718-cna01.htm (see excerpt)",
+  "chubb": "",
+  "confidence": "medium"
+ },
+ {
+  "kind": "event",
+  "id": "ev-c7151410a8",
+  "field": "source",
+  "current": "https://english.president.gov.tw/NEWS/4942",
+  "proposed": "https://www.globalsecurity.org/wmd/library/news/taiwan/2016/taiwan-160713-cna04.htm | Tsai gives pep talk aboard frigate headed to South China Sea | Central News Agency (via GlobalSecurity.org) | 2016-07-13 | en | on a routine patrol mission in waters near the Spratly Islands",
+  "reasoning": "National news agency (CNA) report of the same act on the day; independent of the official page, and adds the destination and that the mission began a day ahead of schedule.",
+  "evidence": "https://www.globalsecurity.org/wmd/library/news/taiwan/2016/taiwan-160713-cna04.htm (see excerpt)",
+  "chubb": "",
+  "confidence": "medium"
+ },
+ {
+  "kind": "event",
+  "id": "ev-e9dcab9527",
+  "field": "source",
+  "current": "https://www.thejakartapost.com/seasia/2016/07/14/no-contact-between-taipei-beijing-after-south-china-sea-decision",
+  "proposed": "https://www.globalsecurity.org/wmd/library/news/taiwan/2016/taiwan-160713-cna01.htm | Taiwan stepping up Coast Guard patrols in South China Sea | Central News Agency (via GlobalSecurity.org) | 2016-07-13 | en | strengthen its Coast Guard patrols in the South China Sea to protect its fishermen",
+  "reasoning": "National news agency (CNA). The event's only source did not open; this one reports the same step-up, adds the Wei Hsing's departure on 10 July, the Taitung's indefinite stay from 16 July and the deputy coast guard chief's threat to drive away foreign fishing boats, on which the type, date and summary findings rely.",
+  "evidence": "https://www.globalsecurity.org/wmd/library/news/taiwan/2016/taiwan-160713-cna01.htm (see excerpt)",
+  "chubb": "",
+  "confidence": "high"
+ },
+ {
+  "kind": "event",
+  "id": "ev-e9dcab9527",
+  "field": "date",
+  "current": "2016-07-13 | 2016-07-16 | day",
+  "proposed": "2016-07-10 | 2016-07-16 | day",
+  "reasoning": "The summary counts the Wei-hsing's deployment as part of the event; CNA dates its departure 10 July, before the award, with the Taitung following on 16 July. The start is the first deployment, not the announcement.",
+  "evidence": "'the 1,800-ton \"Wei Hsing\" patrol vessel, which left Taiwan proper on July 10' https://www.globalsecurity.org/wmd/library/news/taiwan/2016/taiwan-160713-cna01.htm",
+  "chubb": "none comparable",
+  "confidence": "low"
+ },
+ {
+  "kind": "event",
+  "id": "ev-e9dcab9527",
+  "field": "summary",
+  "current": "Coast Guard Administration Minister Lee Chung-wei told the Legislative Yuan that patrols would be increased with the Navy to protect Taiwanese fishermen near Taiping Island; the cabinet said the 1,000-ton patrol vessel Taitung would deploy on Saturday 16 July, after the 1,800-ton Wei-hsing and the frigate Di Hua.",
+  "proposed": "The cabinet and the Coast Guard Administration said patrols would be increased with the Navy to protect Taiwanese fishermen near Taiping Island: the 1,800-ton Wei-hsing had left on 10 July, the frigate Di Hua on 13 July, and the 1,000-ton Taitung would deploy on 16 July and stay indefinitely; deputy CGA chief Hu Yi-gang told a legislative committee the coast guard would drive away foreign fishing boats within 200 nautical miles of Taiping.",
+  "reasoning": "The summary omits the one element that sets the type: the stated threat to expel foreign fishing boats (binding ruling, threats to expel are coercive). It also leaves out that the Taitung was to remain indefinitely.",
+  "evidence": "'would drive away any foreign fishing boats that venture within 200 nautical miles of Taiping' https://www.globalsecurity.org/wmd/library/news/taiwan/2016/taiwan-160713-cna01.htm",
+  "chubb": "none comparable",
+  "confidence": "medium"
+ },
+ {
+  "kind": "move",
+  "id": "TW201605",
+  "field": "dyads",
+  "current": "RA RV",
+  "proposed": "RC RP RV",
+  "reasoning": "Guide §I: 'a Taiwanese act regarding Itu Aba implicates C, P and V'; A is for acts bearing on states at large, which an act at Taiping is not. A coast guard and navy exercise off Taiping; Vietnam's protest is one of the three claims touched, not the only one.",
+  "evidence": "All events of the move are at or around Taiping Island (10.375, 114.36667; polygon 5 by test).",
+  "chubb": "Chubb's rule for Spratly outposts: P and V (appendix, dyadic analysis); CN201105 at Iroquois Reef is CP, feature-specific, not CA.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "move",
+  "id": "TW201606",
+  "field": "dyads",
+  "current": "RA",
+  "proposed": "RC RP RV",
+  "reasoning": "Guide §I: 'a Taiwanese act regarding Itu Aba implicates C, P and V'; A is for acts bearing on states at large, which an act at Taiping is not. Live firing from Taiping Island.",
+  "evidence": "All events of the move are at or around Taiping Island (10.375, 114.36667; polygon 5 by test).",
+  "chubb": "Chubb's rule for Spratly outposts: P and V (appendix, dyadic analysis); CN201105 at Iroquois Reef is CP, feature-specific, not CA.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "move",
+  "id": "TW201606",
+  "field": "description",
+  "current": "The Coast Guard Administration and the Defence Ministry held an artillery firing demonstration on Taiping Island, including the first firing there of the ministry's 120mm mortar alongside 40mm cannon; the display, first planned for October, was scheduled for 21-23 December and reported on 22 December.",
+  "proposed": "The Coast Guard Administration and the Defence Ministry held an artillery firing demonstration on Taiping Island with the ministry's 120mm mortar and 40mm cannon, the first such display since the July arbitral award; first planned for October, it was scheduled for 21-23 December and the firing took place on 22 December. (The source calls it the mortar's first firing on the island; CNA reported both weapons used in a live-fire drill there in April 2013.)",
+  "reasoning": "Checklist 11 and 2: the novelty is stated as a first-ever firing, and the review note says this is the first record of the weapons' use. CNA's report of the 22 April 2013 live-fire drill says the 40mm guns and 120mm mortars were then used on the island for the first time. The move can stand as novelty only against 2015 (no firing known that year), not as a first.",
+  "evidence": "'which were being used on the island for the first time' https://www.globalsecurity.org/wmd/library/news/taiwan/2013/taiwan-130422-cna01.htm ; 'The demonstration was the first since an arbitration' https://www.eyeontaiwan.com/military-blasts-signal-with-taiping-artillery-demo",
+  "chubb": "none comparable",
+  "confidence": "medium"
+ },
+ {
+  "kind": "move",
+  "id": "TW201401",
+  "field": "dyads",
+  "current": "RA",
+  "proposed": "RC RP RV",
+  "reasoning": "Guide §I: 'a Taiwanese act regarding Itu Aba implicates C, P and V'; A is for acts bearing on states at large, which an act at Taiping is not. An amphibious landing exercise on Taiping.",
+  "evidence": "All events of the move are at or around Taiping Island (10.375, 114.36667; polygon 5 by test).",
+  "chubb": "Chubb's rule for Spratly outposts: P and V (appendix, dyadic analysis); CN201105 at Iroquois Reef is CP, feature-specific, not CA.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "move",
+  "id": "TW201301",
+  "field": "dyads",
+  "current": "RA",
+  "proposed": "RC RP RV",
+  "reasoning": "Guide §I: 'a Taiwanese act regarding Itu Aba implicates C, P and V'; A is for acts bearing on states at large, which an act at Taiping is not. A state-company hydrocarbon survey in the waters around Taiping.",
+  "evidence": "All events of the move are at or around Taiping Island (10.375, 114.36667; polygon 5 by test).",
+  "chubb": "Chubb's rule for Spratly outposts: P and V (appendix, dyadic analysis); CN201105 at Iroquois Reef is CP, feature-specific, not CA.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "event",
+  "id": "ev-3b554e2e9b",
+  "field": "source",
+  "current": "https://www.mofa.gov.tw/News_Content.aspx?n=97&s=75162",
+  "proposed": "https://amti.csis.org/taiwans-response-to-the-philippines-prc-south-china-sea-arbitration/ | Taiwan's Response to the Philippines-PRC South China Sea Arbitration | Asia Maritime Transparency Initiative (CSIS) | 2015-07-15 | en | on July 7, the ROC Ministry of Foreign Affairs issued an eight point statement",
+  "reasoning": "Established research institute (AMTI/CSIS), author Yann-huei Song. An independent account of the statement, its date and its points on Taiping's island status and on arrangements reached without the ROC, set in the context of the arbitration hearing.",
+  "evidence": "https://amti.csis.org/taiwans-response-to-the-philippines-prc-south-china-sea-arbitration/ (see excerpt)",
+  "chubb": "",
+  "confidence": "high"
+ },
+ {
+  "kind": "event",
+  "id": "ev-f25e15d566",
+  "field": "source",
+  "current": "https://www.mofa.gov.tw/News_Content.aspx?n=96&s=73836",
+  "proposed": "https://focustaiwan.tw/politics/201510310010 | Taiwan does not recognize ruling on South China Sea case | Focus Taiwan (CNA) | 2015-10-31 | en | does not recognize or accept a ruling by an international arbitration panel",
+  "reasoning": "National news agency (CNA) report of the same statement on the day it was made. Only the lead sentence is readable without a subscription, so it adds independent confirmation of the act and date rather than detail.",
+  "evidence": "https://focustaiwan.tw/politics/201510310010 (see excerpt)",
+  "chubb": "",
+  "confidence": "medium"
+ }
+]

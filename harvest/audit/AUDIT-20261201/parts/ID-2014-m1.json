@@ -1,0 +1,90 @@
+[
+ {
+  "kind": "move",
+  "id": "ID201404",
+  "field": "type",
+  "current": "demonstrative",
+  "proposed": "declarative",
+  "reasoning": "Rules §G: an administrative act with no presence attached is declarative (\"changes in domestic administrative arrangements governing the disputed area\"); the binding ruling treats a reorganisation of administrative units as declarative. The source reports only the President's announcement of Bakamla under Perpres 178/2014, renaming Bakorkamla with wider powers; no patrol or act in the sea is reported, and the move's only domain is domestic, where §H says declarative acts sit. The page names neither Natuna nor the South China Sea, so the act's bearing on the claim is itself thin (act test, question 4).",
+  "evidence": "\"BAKORKAMLA telah berubah nama menjadi BAKAMLA dengan kekuasaan yang lebih besar\" https://setkab.go.id/presiden-jokowi-resmi-bentuk-badan-keamanan-laut/",
+  "chubb": "CN199601 (State Council rules on marine research, domestic) is declarative. Chubb's 2013 PRC rows (CN201301-CN201306) contain no row for the creation of the China Coast Guard, the closest like act.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "move",
+  "id": "ID201404",
+  "field": "dyads",
+  "current": "IU",
+  "proposed": "IA",
+  "reasoning": "Rules §I: \"Don't use U for 'no particular target' — that is A\"; U is reserved for the US. A national agency for all Indonesian waters has implications for states at large and names no state.",
+  "evidence": "\"patroli keamanan dan keselamatan di wilayah perairan dan yurisdiksi Indonesia\" https://setkab.go.id/presiden-jokowi-resmi-bentuk-badan-keamanan-laut/",
+  "chubb": "CN199601, a domestic regulation of general application, is coded CA.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "move",
+  "id": "ID201303",
+  "field": "dyads",
+  "current": "IU",
+  "proposed": "IA",
+  "reasoning": "Rules §I: \"Don't use U for 'no particular target' — that is A\"; U is the PRC-US dyad in Chubb's practice. The air force named no target; ANTARA only notes that Natuna borders waters contested by five states. An exercise with no stated adversary bears on states at large.",
+  "evidence": "\"berbatasan langsung dengan perairan Laut China Selatan yang diperebutkan lima negara\" https://www.antaranews.com/berita/402953/latihan-angkasa-yudha-2013-libatkan-21-pesawat-tempur",
+  "chubb": "Appendix rule: military exercises in unspecified waters take A. CN201302 (PLA exercises, 2013) lists the states concerned rather than U alone.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "event",
+  "id": "ev-6423cf1f68",
+  "field": "date",
+  "current": "2013-03-21 | 2013-03-21 | day",
+  "proposed": "2013-03-21 | 2013-03-24 | day",
+  "reasoning": "The event's summary includes the fourth Malaysian boat, KM JHF 1336 T; the cited source dates that seizure to 24 March 2013, by KP Hiu 001 on an independent patrol, so the event runs 21-24 March.",
+  "evidence": "\"ditangkap oleh KP Hiu 001 pada tanggal 24 Maret 2013\" https://www.antaranews.com/berita/365787/diduga-mencuri-ikan-4-kapal-malaysia-ditangkap-kapal-pengawas-kkp",
+  "chubb": "none comparable",
+  "confidence": "medium"
+ },
+ {
+  "kind": "event",
+  "id": "ev-c717a29256",
+  "field": "date",
+  "current": "2009-03-25 | 2009-03-25 | day",
+  "proposed": "2009-03-11 | 2009-03-11 | day",
+  "reasoning": "25 March 2009 is the date of the UN circular M.Z.N.67.2009.LOS, not of the act: the circular itself and Schofield and Arsana both date Indonesia's deposit to 11 March 2009. The summary's 'deposited ... on 25 March 2009' follows the same slip.",
+  "evidence": "https://www.un.org/depts/los/LEGISLATIONANDTREATIES/PDFFILES/mzn_s/mzn67.pdf (see excerpt); https://ro.uow.edu.au/articles/journal_contribution/Closing_the_loop_Indonesia_s_revised_archipelagic_baselines_systems/27786510 (see excerpt)",
+  "chubb": "none comparable",
+  "confidence": "high"
+ },
+ {
+  "kind": "event",
+  "id": "ev-c717a29256",
+  "field": "source",
+  "current": "https://www.un.org/depts/los/LEGISLATIONANDTREATIES/STATEFILES/IDN.htm",
+  "proposed": "https://www.un.org/depts/los/LEGISLATIONANDTREATIES/PDFFILES/mzn_s/mzn67.pdf | M.Z.N.67.2009.LOS (Maritime Zone Notification) | United Nations (Division for Ocean Affairs and the Law of the Sea) | 2009-03-25 | en | On 11 March 2009, the Republic of Indonesia deposited",
+  "reasoning": "Official text: the Secretary-General's circular notifying the deposit under article 47(9). It adds the date of the act (11 March 2009), which the cited listing page does not give, and supports the date finding.",
+  "evidence": "https://www.un.org/depts/los/LEGISLATIONANDTREATIES/PDFFILES/mzn_s/mzn67.pdf (see excerpt)",
+  "chubb": "",
+  "confidence": "high"
+ },
+ {
+  "kind": "event",
+  "id": "ev-c717a29256",
+  "field": "source",
+  "current": "https://www.un.org/depts/los/LEGISLATIONANDTREATIES/STATEFILES/IDN.htm",
+  "proposed": "https://ro.uow.edu.au/articles/journal_contribution/Closing_the_loop_Indonesia_s_revised_archipelagic_baselines_systems/27786510 | Closing the loop: Indonesia's revised archipelagic baselines systems | Australian Journal of Maritime and Ocean Affairs (University of Wollongong repository) | 2009 | en | Indonesia delivered to the United Nations Secretary General a list of geographic coordinates",
+  "reasoning": "Peer-reviewed article (Schofield and Arsana) on this deposit. It gives the date 11 March 2009 and says the revisions concern the Sulawesi Sea, Timor Island and the Indian Ocean south of Java, which bears on the date and withdraw findings.",
+  "evidence": "https://ro.uow.edu.au/articles/journal_contribution/Closing_the_loop_Indonesia_s_revised_archipelagic_baselines_systems/27786510 (see excerpt)",
+  "chubb": "",
+  "confidence": "high"
+ },
+ {
+  "kind": "move",
+  "id": "ID200901",
+  "field": "withdraw",
+  "current": "accepted",
+  "proposed": "withdraw",
+  "reasoning": "Act test, question 4 (does it concern the South China Sea claim) and §E novelty. The deposit is the art. 47(9) filing of the whole archipelago's baselines; Schofield and Arsana's abstract places the 2008 revisions it records in the Sulawesi Sea, around Timor and in the Indian Ocean, not at Natuna, whose base points date from Regulation 38 of 2002 (inferred from the abstract; the full coordinate list was not compared). Nothing in the sources ties the 2009 filing to the South China Sea, so it is not a new method of advancing that claim.",
+  "evidence": "\"the Sulawesi (Celebes) Sea to the east of Borneo\" https://ro.uow.edu.au/articles/journal_contribution/Closing_the_loop_Indonesia_s_revised_archipelagic_baselines_systems/27786510",
+  "chubb": "Chubb treats baselines as coercive only where they upgrade disputed waters to territorial sea; none in the comparison set is a routine nationwide filing.",
+  "confidence": "low"
+ }
+]

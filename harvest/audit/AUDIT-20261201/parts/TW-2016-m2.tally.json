@@ -1,0 +1,55 @@
+{
+ "records_reviewed": 16,
+ "moves": 6,
+ "events": 10,
+ "findings_by_field": {
+  "type": 1,
+  "issues": 1,
+  "dyads": 5,
+  "description": 2,
+  "place": 1,
+  "source": 5,
+  "date": 1,
+  "summary": 1
+ },
+ "sources_unreachable": [
+  "https://www.thejakartapost.com/seasia/2016/07/14/no-contact-between-taipei-beijing-after-south-china-sea-decision",
+  "https://www.roc-taiwan.org/us_en/post/5144.html"
+ ],
+ "judged_from_excerpt": [
+  "ev-e9dcab9527"
+ ],
+ "single_source_searched": [
+  "ev-9ea126bc40",
+  "ev-c7151410a8",
+  "ev-e9dcab9527",
+  "ev-0416376333",
+  "ev-3b554e2e9b",
+  "ev-f25e15d566",
+  "ev-6298a5a055",
+  "ev-6a967f69cc"
+ ],
+ "sources_proposed": {
+  "ev-c7151410a8": [
+   "https://www.globalsecurity.org/wmd/library/news/taiwan/2016/taiwan-160718-cna01.htm",
+   "https://www.globalsecurity.org/wmd/library/news/taiwan/2016/taiwan-160713-cna04.htm"
+  ],
+  "ev-e9dcab9527": [
+   "https://www.globalsecurity.org/wmd/library/news/taiwan/2016/taiwan-160713-cna01.htm"
+  ],
+  "ev-3b554e2e9b": [
+   "https://amti.csis.org/taiwans-response-to-the-philippines-prc-south-china-sea-arbitration/"
+  ],
+  "ev-f25e15d566": [
+   "https://focustaiwan.tw/politics/201510310010"
+  ]
+ },
+ "left_single_source": [
+  "ev-9ea126bc40",
+  "ev-0416376333",
+  "ev-6298a5a055",
+  "ev-6a967f69cc"
+ ],
+ "reviewer_model": "claude-fable-5-2",
+ "notes": "Place: Taiping (10.375, 114.36667) tested inside polygon 5; Zuoying (22.70, 120.27) inside none. No Pratas move in this chunk. Readings taken: (1) Dyads: the guide's rule (Taiwanese act regarding Itu Aba implicates C, P, V) is applied to the five Taiping-specific moves; RA looks like a convention across all TW moves (TW201201-03, TW201302, TW201601 in the reference list carry it too, outside this chunk), so the maintainer may prefer one ruling to five findings. TW201501 (statement on all four island groups, RA RP) left as is. (2) TW201604 type: the coercive proposal rests on one remark by the deputy CGA chief (CNA, 13 July 2016); the event's own source (Jakarta Post/China Post) did not open, so it was judged from its excerpt plus CNA. CNA attributes the patrol announcement to Cabinet spokesman Tung Chen-yuan, the record to Minister Lee Chung-wei; not resolved. (3) TW201604 grouping: the May warship dockings under Ma (new pier, resupply, student trip) and the post-award patrol surge under Tsai could be read as two intensifications; left as one move, not filed. (4) ev-88ca18d348 (flotilla): the first source shows CGA protection but not the landing permission or the Executive Yuan's stance; the second cited source was not opened (not the first source); accepted as state-sanctioned on the excerpts. First source prints 24 July in its byline against pub_date 2016-07-25 (metadata); not filed. (5) TW201606: no evidence either way of a firing in 2015; novelty kept, description corrected. The 2013 CNA page is cited as evidence only, not proposed as a source, since it does not report the 2016 act. Outside the chunk: CNA reports a live-fire drill on Taiping on 22 April 2013 with the 40mm guns and 120mm mortars (https://www.globalsecurity.org/wmd/library/news/taiwan/2013/taiwan-130422-cna01.htm) and a September 2012 drill observed by lawmakers; neither appears among the TW 2012-2013 reference moves (TW201201 covers the shipment only). Sources not proposed: news.ltn.com.tw copy of the Taipei Times docking article (same text); Taipei Times 2014-04-29 on the marine drill and 2015-11-01 on the ruling (relevant, but the fetched pages print no title or date, so none could be taken from the page); Bangkok Post copy of the same AFP survey story; Focus Taiwan 2015-07-07 (paywalled one-line summary). ev-9ea126bc40: its Taipei Times source opened this time; text matches the record (the fetched page prints no headline or date)."
+}

@@ -1,0 +1,29 @@
+{
+ "records_reviewed": 14,
+ "moves": 7,
+ "events": 7,
+ "findings_by_field": {
+  "type": 1,
+  "dyads": 2,
+  "date": 2,
+  "source": 2,
+  "withdraw": 1
+ },
+ "sources_unreachable": [],
+ "judged_from_excerpt": [],
+ "single_source_searched": [
+  "ev-6423cf1f68",
+  "ev-c717a29256"
+ ],
+ "sources_proposed": {
+  "ev-c717a29256": [
+   "https://www.un.org/depts/los/LEGISLATIONANDTREATIES/PDFFILES/mzn_s/mzn67.pdf",
+   "https://ro.uow.edu.au/articles/journal_contribution/Closing_the_loop_Indonesia_s_revised_archipelagic_baselines_systems/27786510"
+  ]
+ },
+ "left_single_source": [
+  "ev-6423cf1f68"
+ ],
+ "reviewer_model": "claude-fable-5-2",
+ "notes": "All seven first sources opened (the two UN pages and the UOW page came from stored copies). Sub-regions tested with a point-in-polygon check on mavd_subregions.geojson: a point 200 km north-east of Natuna (about 5.2-5.5N, 109.5-109.65E, my own estimate from the source's distance) falls in polygon 10, so ev-9d10de4cf6 stands; Kotabaru, Ranai and Pulau Laut (approximate coordinates of mine, not gazetteer entries except Natuna Besar) fall in no polygon, but no event of the chunk has coordinates and none names a gazetteer feature outside the polygons, so under the 2026-12-08 ruling no 'none' is proposed (ID201404 and ID201303 keep their sub-regions as unlocated). ev-6423cf1f68: the only further report found is Kontan (nasional.kontan.co.id, 28 March 2013), a rewrite of the same KKP press release that adds nothing, so not proposed; one search only. Readings and doubts not filed as findings: (1) ID201404 could also be withdrawn as a national act that the source does not connect to the South China Sea; I filed the type instead and left that to the maintainer. (2) ID201301: the source says KKP 'kembali menangkap' (again caught) Malaysian boats, so novelty against 2012 rests on the absence of coded 2010-2012 moves, not on the source; the boats' JHF and PAF registrations suggest Peninsular Malaysian boats, possibly west of polygon 10, but the source gives only 'ZEEI Perairan Natuna', so sub-region 10 stays. (3) ID201304: the cited article says aerial surveillance was already flown twice a year and does not call the 16 November flight a first, so the novelty lies in the July 2013 designation of Natuna as a focal area (second source), not in the dated event; the '58 vessels ... 17 Vietnamese and 11 Malaysian' figure is national, not Natuna-only, and the dyads IV IM lean on it. (4) ID201302 matches Chubb's CN201304 (the same incident from the PRC side, coercive, CI). (5) IU for 'no particular target' also appears on ID200802, ID200803 and ID200804 outside this chunk's records; the same IA reading would apply. (6) ID201001's issues (administrative, politics) differ from Chubb's CN200905 (politics only); left as is. The withdraw finding on ID200901 and its date finding are alternatives: if the move stays, the date still needs correcting."
+}
