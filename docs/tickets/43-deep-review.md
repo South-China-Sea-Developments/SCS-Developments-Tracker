@@ -84,3 +84,12 @@ passages its other findings rely on and, on the maintainer's instruction, one or
 authoritative sources for every accepted event that rests on a single source (294 of 532 on 2026-12-02).
 Each is a Re-review row; taken, it becomes a row of `data/sources.csv` (`pipeline/rereview.py`, field `source`;
 criteria in `docs/audit-prompt.md` §2).
+
+**2026-12-08. Edit copies.** An *edit* answer no longer needs the packed notation: a Re-review row decided *edit*
+with a blank *Your value* gets a full copy of its move or event in the new `Edits` table (`tbl307kEobWuzLCK2`),
+every field in a typed cell with a link to the record's case page; the maintainer changes any cells, including
+ones no finding was about, ticks *Ready*, and the sitting applies the differences through the same code
+(`pipeline/edits.py` over `rereview.apply_decisions`), clears the copy and the finding it answered (filed as
+*edit* or *keep*). Copies can also be made for any project record on request. The Your-value route still works.
+Rules unchanged: project records only, never Chubb's (ADR 0001); nothing applied until Ready (ADR 0003); a record
+changed since the copy, or an invalid cell, leaves the row in the base with its *Problem*.

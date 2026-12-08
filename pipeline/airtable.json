@@ -5,7 +5,7 @@
  "table_id": "tbl1jZACWLq6FXPOq",
  "reviewer": "Angelo",
  "runs_table_id": "tblLK3YqY7mDL2QqW",
- "other_tables": {"Sources": "tblRxHeawvsBiAUfC", "Re-review": "tblR8Lb34BDuu6KjF", "Codings": "tblyiY7dn1ROAKXzv", "Adjudication": "tbl7bp97rTkgLL3bd"},
+ "other_tables": {"Sources": "tblRxHeawvsBiAUfC", "Re-review": "tblR8Lb34BDuu6KjF", "Codings": "tblyiY7dn1ROAKXzv", "Adjudication": "tbl7bp97rTkgLL3bd", "Edits": "tbl307kEobWuzLCK2"},
  "interface": "https://airtable.com/appK9OckCTV15vQwx/pbdWq70PPQffUrIye",
  "episodes": {
   "table": "Episodes", "table_id": "tblgnx0ydOXJsJskT",
@@ -67,6 +67,21 @@
    "your_value": "fldbmYVRQ9pTYKXRe", "your_note": "fldjzYnfJBQhbpVnm", "benchmark": "fldOdgWR6IDY6ZKN9", "kind": "fldYL6AZ2CAyKRkP1",
    "claimant": "fldYEnaElAQjCK3cP", "year": "fldyg6EN8nPnSGau9", "batch": "fldrVry4THCI5B23X"
    }
+  }
+ },
+ "edits": {
+  "table": "Edits", "table_id": "tbl307kEobWuzLCK2",
+  "field_ids": {
+   "record": "fldjjcKE55do93Ewv", "kind": "fldi7eJLMld7IYJz6", "claimant": "fldocKPJiuzLZKY2E", "year": "fldkp8FTZGghx0xJN",
+   "case_page": "fldTYIpL316iq3Ccg", "finding": "fldcU5SrBo5ytUCnH", "finding_row": "fldeIRc2y3SP3IJKe",
+   "finding_field": "fldk66hL0RNRTdYdP", "proposed": "fldIHWeU0QcYc7ptY", "copied_on": "fldsuw14JpT9SqUXF",
+   "type": "fldKqYOeOkakpfPVP", "domains": "fldxjTzk8Te4B2kZO", "issues": "fldc3a3Eos5QU7ftc", "subregions": "fld6mwimP2xp9xwZ0",
+   "dyads": "fldBCUIYPx9XcFESZ", "criterion": "fldIqiMoIhO9A7OpH", "ongoing_through": "fldPZHlnJA7W3B5KL",
+   "description": "fldQ6YXF21Q2XfuuT", "withdraw": "fldMFgvxdo7zBM7Io",
+   "status": "fldLslkNQGxohXbg9", "move": "fld0JICVYzxgfwaBe", "date_start": "fldFo6Ju2kkFhc1Ju", "date_end": "fldMNemiLkWG1wgJO",
+   "date_precision": "fldDqjQzPCjJTft1I", "location_name": "fldDqZBC9XG7fd0Uo", "lat": "fldupJxKNda54xmQ9", "lon": "fldN3MoXCsdQA24uY",
+   "location_precision": "fldQM7KbtjIj3d6AU", "subregion": "fldeI9QJAVRMUXA9n", "summary": "fldWr1AYzbmdeaQks",
+   "your_note": "fldePrEx5lF8ZJ2kA", "ready": "fldKaV97mOjUZQWB8", "problem": "fldm4DrreFZPh9jTE", "snapshot": "fldzlARlndn16Y3F6"
   }
  }
 }

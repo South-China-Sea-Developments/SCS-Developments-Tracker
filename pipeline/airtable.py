@@ -52,6 +52,18 @@ from pathlib import Path
 from typing import Any
 
 from pipeline import places, schema
+from pipeline.chips import (
+    CLAIMANT_COLOURS,
+    DOMAIN_COLOURS,
+    DYAD_ACTOR_COLOURS,
+    DYADS,
+    ISSUE_COLOURS,
+    PRECISION_COLOURS,
+    SUBREGION_CHOICES,
+    SUBREGION_COLOURS,
+    TYPE_COLOURS,
+)
+from pipeline.chips import choices as _choices
 from pipeline.queue import EDITABLE, read_table, repo_root, review_context
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -60,31 +72,12 @@ API = "https://api.airtable.com/v0"
 BATCH = 10
 DECISIONS = ["undecided", "merge", "new_move", "duplicate", "reject"]
 CRITERIA = list(schema.INTENSIFICATION_CRITERIA)
-SUBREGION_CHOICES = [f"{i} {n}" for i, n in zip(range(1, 11), schema.SUBREGION_NAMES)]
 FLAGS = ["Excerpt not checked", "Excerpt not found", "Source unreachable", "Possible duplicate", "Date approximate",
          "Low confidence", "Type uncertain", "Needs a second source"]
 DATASET_STATUSES = ["In review", "Decision recorded", "Pulled into dataset", "Merged", "Published on site", "Closed without change"]
 RUN_TYPES = ["Weekly harvest", "Backfill", "Manual", "Catch-up"]
 RUN_VERDICTS = ["Pass", "Partial", "Failed", "No candidates"]
 REPO_URL = "https://github.com/South-China-Sea-Developments/SCS-Developments-Tracker"
-CLAIMANT_COLOURS = {"CN": "redLight2", "VN": "yellowLight2", "PH": "blueLight2", "MY": "greenLight2", "ID": "orangeLight2", "TW": "purpleLight2", "BN": "cyanLight2"}
-TYPE_COLOURS = {"declarative": "blueLight2", "demonstrative": "tealLight2", "coercive": "orangeLight2", "force": "redLight2"}
-PRECISION_COLOURS = {"day": "greenLight2", "month": "yellowLight2", "year": "orangeLight2"}
-SUBREGION_COLOURS = ["grayLight2", "redLight2", "orangeLight2", "yellowLight2", "greenLight2", "tealLight2", "cyanLight2", "blueLight2", "purpleLight2", "pinkLight2"]
-DOMAIN_COLOURS = {"domestic": "purpleLight2", "diplomatic": "blueLight2", "physical": "orangeLight2"}
-ISSUE_COLOURS = {"military": "redLight2", "administrative": "blueLight2", "energy": "yellowLight2", "fisheries": "tealLight2", "politics": "purpleLight2"}
-DYAD_ACTOR_COLOURS = {"C": "redLight2", "V": "yellowLight2", "P": "blueLight2", "M": "greenLight2", "I": "orangeLight2", "R": "purpleLight2"}
-DYADS = [a + b for a in "CVPMBIR" for b in "CVPMBIRAU" if a != b]   # actor first; a dyad not listed is typecast into a grey option
-
-
-def _choices(names, colours=None) -> dict:
-    """Select options, coloured when a colour map is given (the base's chips, ticket 21)."""
-    if colours is None:
-        return {"choices": [{"name": n} for n in names]}
-    if isinstance(colours, list):
-        return {"choices": [{"name": n, "color": c} for n, c in zip(names, colours)]}
-    return {"choices": [{"name": n, "color": colours[n] if n in colours else colours.get(n[0], "grayLight2")} for n in names]}
-
 # One Airtable field per thing the review page shows or asks. Order is the column order.
 FIELDS: list[tuple[str, str, dict]] = [
     # identity and context (written by push, read-only for the coder)
@@ -744,7 +737,8 @@ def sitting(exports: dict[str, list[dict]], date: str, root: Path | None = None,
         git("fetch", "-q", "--unshallow", "origin", cwd=root)
     git("checkout", "-q", "-B", branch, "origin/main", cwd=root)
     report = {"branch": branch, "applied": {}, "folded": [], "refused": {}, "held_back": {}, "clear": {}}
-    import csv as _csv, io as _io
+    import csv as _csv
+    import io as _io
     on_main = {e["event_id"] for e in _csv.DictReader(_io.StringIO(git("show", "origin/main:data/events.csv", cwd=root)))}
     cfg_ids = load_config().get("field_ids") or {}
     for run in sorted(exports):
