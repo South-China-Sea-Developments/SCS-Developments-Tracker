@@ -269,3 +269,40 @@ def test_a_move_with_a_retired_id_is_refused(good):
     (good / "reference" / "retired_moves.csv").write_text("move_id,date,by,reason\nCN201101,2026-11-20,T,test\n", encoding="utf-8")
     assert any("CN201101 uses a retired move id" in e for e in validate(good, RAW_XLSX, RAW_MAVD))
 
+
+
+def test_a_move_may_have_no_subregion_only_when_its_events_lie_outside_the_ten(good):
+    """Guide §D: Pratas and the Natuna waters lie outside the ten polygons, so a move there has no sub-region.
+    A move whose events are merely unlocated (a sea-wide claim) still needs one."""
+    from pipeline.validate import _outside_the_ten
+    pratas = {"subregion": "", "lat": "", "lon": "", "location_name": "Pratas Islands"}
+    natuna = {"subregion": "", "lat": "", "lon": "", "location_name": "Selat Lampa, Natuna Besar Island"}
+    point_outside = {"subregion": "", "lat": "21.0", "lon": "117.5", "location_name": ""}
+    thitu = {"subregion": "", "lat": "", "lon": "", "location_name": "Thitu Island"}
+    unlocated = {"subregion": "", "lat": "", "lon": "", "location_name": "South China Sea"}
+    coded = dict(pratas, subregion="4")
+    assert _outside_the_ten(pratas, DATA_DIR) and _outside_the_ten(natuna, DATA_DIR) and _outside_the_ten(point_outside, DATA_DIR)
+    assert not _outside_the_ten(thitu, DATA_DIR) and not _outside_the_ten(unlocated, DATA_DIR) and not _outside_the_ten(coded, DATA_DIR)
+
+    def add_move(rows):
+        m = {c: "" for c in schema.TABLES["moves"]}
+        m.update(move_id="TW202099", claimant="TW", year="2020", instance_no="99", status="accepted", coded_by="project",
+                 coder="T", coding_date="2026-12-08", data_version=schema.DATASET_VERSION, dyads="RC",
+                 intensification_criterion="novelty", description="Test.", ongoing_through="2020")
+        for f in schema.FLAG_COLUMNS:
+            m[f] = "1" if f in ("demonstrative", "physical", "military") else "0"   # no sub-region at all
+        return rows + [m]
+
+    def add_event(place):
+        def fn(rows):
+            e = {c: "" for c in schema.TABLES["events"]}
+            e.update(event_id="ev-test202099", move_id="TW202099", claimant="TW", date_start="2020-06-01", date_precision="day",
+                     summary="Test.", status="accepted", location_name=place, location_precision="feature")
+            return [r for r in rows if r["event_id"] != "ev-test202099"] + [e]
+        return fn
+
+    edit(good, "moves", add_move)
+    edit(good, "events", add_event("Pratas Islands"))
+    assert not [x for x in validate(good, RAW_XLSX, RAW_MAVD) if "TW202099" in x]
+    edit(good, "events", add_event("South China Sea"))
+    assert any("TW202099 is project-coded without a sub-region" in x for x in validate(good, RAW_XLSX, RAW_MAVD))

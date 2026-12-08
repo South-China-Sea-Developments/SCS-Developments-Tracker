@@ -374,6 +374,59 @@ def test_a_follower_of_a_lead_decided_in_the_same_batch_resolves_through_it(open
     assert counts["new_moves"] == 1 and counts["rejected"] == 1 and counts["extended"] == 0   # same year: nothing to extend, no error
 
 
+def test_a_chain_of_rejected_continuations_extends_the_move_at_its_head(opened):
+    """A continuation of an event that was itself rejected as a continuation reaches the move at the head of
+    the chain (AUDIT-20261201: 41 moves ended before the continuations that reached them this way)."""
+    cands = candidates(opened)
+    cn = [x for x in cands if x["claimant"] == "CN"]
+    scar = next(x for x in cn if x["location_name"].startswith("Scarb"))
+    thitu = next(x for x in cn if x["location_name"].startswith("Thitu"))
+    headline = next(x for x in cn if not x["location_name"])
+    moves = rows(opened, "moves")
+    for m in moves:
+        if m["move_id"] == "CN201501":
+            m["ongoing_through"] = "2016"
+    queue.write_table("moves", moves, opened)
+    queue.write_table("corrections", [c for c in rows(opened, "corrections") if c["move_id"] != "CN201501" or c["field"] != "ongoing_through"], opened)
+    # an earlier sitting rejected the Scarborough event as a continuation of CN201501 (stored with earlier text before it)
+    queue.apply_decisions([{"event_id": scar["event_id"], "action": "reject", "note": "continuation of CN201501"}], REVIEWER, DATE, opened, RAW_XLSX, RAW_MAVD)
+    events = rows(opened, "events")
+    for e in events:
+        if e["event_id"] == scar["event_id"]:
+            e["review_note"] = "Source's wording for the place: Scarborough. | Reviewer: continuation of CN201501"
+    queue.write_table("events", events, opened)
+    moves = rows(opened, "moves")
+    for m in moves:                                    # as if that sitting had not reached the move
+        if m["move_id"] == "CN201501":
+            m["ongoing_through"] = "2016"
+    queue.write_table("moves", moves, opened)
+    queue.write_table("corrections", [c for c in rows(opened, "corrections") if c["move_id"] != "CN201501" or c["field"] != "ongoing_through"], opened)
+    # this sitting: Thitu continues Scarborough, and the headline continues Thitu, decided in the same batch
+    counts = queue.apply_decisions([
+        {"event_id": thitu["event_id"], "action": "reject", "note": f"continuation of {scar['event_id']}"},
+        {"event_id": headline["event_id"], "action": "reject", "note": f"continuation of {thitu['event_id']}"},
+    ], REVIEWER, DATE, opened, RAW_XLSX, RAW_MAVD)
+    assert counts["rejected"] == 2 and counts["extended"] == 1
+    after = {m["move_id"]: m for m in rows(opened, "moves")}
+    assert after["CN201501"]["ongoing_through"] == "2026"
+    assert validate(opened, RAW_XLSX, RAW_MAVD) == []            # Chubb's move: the extension is documented
+
+
+def test_follow_continuation_stops_at_loops_and_undecided_events():
+    by_id = {"ev-a": {"status": "rejected", "move_id": "", "review_note": "continuation of ev-b"},
+             "ev-b": {"status": "rejected", "move_id": "", "review_note": "x | Reviewer: continuation of ev-a"},
+             "ev-c": {"status": "candidate", "move_id": "", "review_note": ""},
+             "ev-d": {"status": "rejected", "move_id": "", "review_note": "continuation of ev-c"},
+             "ev-e": {"status": "rejected", "move_id": "", "review_note": "Routine: continuation of previous events"},
+             "ev-f": {"status": "accepted", "move_id": "CN201501", "review_note": ""},
+             "ev-g": {"status": "rejected", "move_id": "", "review_note": "continuation of ev-f"}}
+    assert queue._follow_continuation("ev-a", by_id) is None       # a loop
+    assert queue._follow_continuation("ev-d", by_id) is None       # ends at an undecided candidate
+    assert queue._follow_continuation("ev-e", by_id) == "previous"  # names no move: the caller skips it
+    assert queue._follow_continuation("ev-g", by_id) == "CN201501"
+    assert queue._follow_continuation("ev-missing", by_id) is None
+
+
 
 def test_the_previous_year_list_holds_every_move_open_through_that_year(opened):
     """A continuation target is usually an older move still running (CN200802, 2008, open through 2015),

@@ -33,8 +33,8 @@ jobs:
           else
             echo "SCOPE=full" >> "$GITHUB_ENV"; echo "scope: full (push to main)"
           fi
-      - name: Install a browser for the site render tests
-        if: env.SCOPE == 'full' || env.SCOPE == 'site'
+      - name: Install a browser for the render tests (the site's, and the reliability note's in test_agreement)
+        if: env.SCOPE == 'full' || env.SCOPE == 'site' || env.SCOPE == 'pipeline'
         run: python -m playwright install --with-deps chromium
       - name: Tests at the three seams (full)
         if: env.SCOPE == 'full'
