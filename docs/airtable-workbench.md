@@ -17,6 +17,7 @@ Base `appK9OckCTV15vQwx`, interface "Review queue" `pbdWq70PPQffUrIye`
 | `Sources` | `tblRxHeawvsBiAUfC` | Sources | A read-only mirror of `pipeline/sources.json`: feeds and lists the weekly harvest reads, archives the backfill agents are pointed to; access, status, reachability, how to use, quirks. Edit the file, not the table. Emptied on 2026-11-18 to stay under the free plan's 1,000-record cap; the registry's canonical copy is `pipeline/sources.json`, and the mirror can be re-pushed when space allows. |
 | `Codings` | `tblyiY7dn1ROAKXzv` | — | The coding round (ADR 0006): one row per record and coder. See *The coding round* below. |
 | `Adjudication` | `tbl7bp97rTkgLL3bd` | — | The coding round: one row per record and field where a coder differs from the current coding, answered by the maintainer. |
+| `Edits` | `tbl307kEobWuzLCK2` | — | Edit copies (ticket 43, 2026-12-08): one row per move or event the maintainer asked to edit whole, every field in a typed cell. See *The Edits table* below. |
 
 The `Sidelines` and `Notes` tables (the TPD sheet's Informal and Narratives tabs) were never used and were
 deleted on 2026-12-04, with their pages.
@@ -187,6 +188,36 @@ apply --from <export.json>` applies the decided rows to `data/`, archives them u
 `harvest/airtable/rereview/` and writes `clear.json`. A row whose record changed after the finding was made
 is skipped and stays. The weekly task applies decided rows and pushes waiting ones as room frees.
 The rows count toward the base's 1,000-record cap.
+
+## The Edits table (ticket 43, 2026-12-08)
+
+`Edits` (`tbl307kEobWuzLCK2`) holds **edit copies**: a move or event copied whole, every field in its own typed
+cell — single-selects for *Type*, *Criterion*, *Status*, the precisions and the event's *Sub-region*;
+multi-selects for *Domains*, *Issues*, *Sub-regions* and *Dyads*; numbers for *Year*, *Ongoing through*, *Lat* and
+*Lon*; dates for *Date start* and *Date end*; long text for *Description* and *Summary* — with a *Case page* link to
+the record's page on the site (an event links to its move's page; a rejected event has none). Change any cells,
+including ones no finding was about, write a *Your note* if you like, and tick **Ready**. The next sitting applies
+every cell that differs from the record and clears the row; a row with a problem stays, with the reason written
+into **Problem**, until it is fixed and Ready again. *Withdraw* removes a move and rejects its accepted events;
+*Status* = rejected or reconsider decides an event (merged cannot be set here; accepting a rejected event needs a
+*Move*). *Snapshot* is the record as it was when copied, used for the changed-since check: not for editing.
+
+A copy is made only on demand, so the base stays under its cap: for a Re-review row decided **edit** with a blank
+*Your value* (the copy then answers that finding: applied, the finding is filed as *edit* if its field changed, as
+*keep* if not, and the Re-review row is cleared with the copy), or for any record the maintainer names in a
+session. Only the project's own records are copied (project moves; harvested events he decided); Chubb's moves
+never (ADR 0001). One open copy per record. The old route still works: an *edit* with a value in *Your value* is
+applied as before.
+
+`python -m pipeline.edits copy --record ID … [--from-rereview export.json] [--open edits-export.json] --out
+batches.json` builds the rows (it prints how many records the base needs; count the tables first, as the weekly
+task does) and the session pushes them with `create_records_for_table`, `typecast: true`. `python -m
+pipeline.edits apply --from edits-export.json --date D` applies the Ready rows through
+`rereview.apply_decisions` (the same checks and review-note marks as the Your-value route; a row is applied whole
+or not at all), archives the sitting under `harvest/airtable/edits/` (`records.json`, `applied-DATE.json`,
+`clear.json` with the Edits rows and the Re-review rows they answered, `problems.json` for the *Problem* cells),
+and the session clears and writes back with the connector after the pull request merges. The weekly task does
+both in step A3 (`docs/scheduled-task-prompt.md`).
 
 ## The Episodes table (ticket 45)
 
