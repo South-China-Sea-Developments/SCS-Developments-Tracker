@@ -29,8 +29,12 @@ fields exactly as the checker renders them.
 
 Test each record:
 - **Place** (test coordinates against `data/reference/mavd_subregions.geojson`; never propose a sub-region
-  from an assumed position, and leave Natuna and Pratas cases, which lie outside every polygon, to the tally
-  notes while the maintainer rules on them): feature, coordinates, precision, sub-region (1 Tonkin, 2 Paracels, 3 central west, 4 central
+  from an assumed position. Maintainer's ruling of 2026-12-08: a move whose accepted events
+  all lie outside the ten sub-regions has none; propose `subregions` `none` and, for each of its events that
+  carries a sub-region, a `place` finding clearing it. Pratas lies wholly outside. For the Natuna area, only
+  Natuna Besar itself and waters clearly west of polygon 10 are outside: polygon 10 is drawn around the
+  nine-dash line's overlap with Indonesia's EEZ, so an intrusion inside the line there is in 10. A move with
+  any event inside a polygon, or merely unlocated, keeps a sub-region): feature, coordinates, precision, sub-region (1 Tonkin, 2 Paracels, 3 central west, 4 central
   east, 5–8 Spratly NW/NE/SE/SW, 9 Nam Con Son, 10 far south); a move's sub-regions against its events.
 - **The decision** and its review note against the sources and the rules, and against like cases in the chunk.
 - **Type**, then **domains**, **issues**, **dyads**.

@@ -15,10 +15,10 @@ changes), and the rows are sent to the Re-review table at once (maintainer's ins
 
 - Work list: 1,737 records (323 project moves, 532 accepted events, 882 rejected or merged events) in 190
   claimant-year packets (`docs/audit-kit/make_packets.py`).
-- Reviewed so far: 1132 records; 387 findings: 292 on the coding and 95 proposed sources
-  ({'high': 89, 'low': 50, 'medium': 248}; by field {'source': 95, 'ongoing_through': 64, 'decision': 34, 'subregions': 33, 'dyads': 33, 'issues': 23, 'place': 22, 'description': 19, 'domains': 16, 'type': 15, 'date': 11, 'summary': 10, 'withdraw': 8, 'intensification_criterion': 3, 'move': 1}),
+- Reviewed so far: 1132 records; 400 findings: 305 on the coding and 95 proposed sources
+  ({'high': 102, 'low': 50, 'medium': 248}; by field {'source': 95, 'ongoing_through': 64, 'subregions': 46, 'decision': 34, 'dyads': 33, 'issues': 23, 'place': 22, 'description': 19, 'domains': 16, 'type': 15, 'date': 11, 'summary': 10, 'withdraw': 8, 'intensification_criterion': 3, 'move': 1}),
   every one accepted by `python -m pipeline.rereview rows`. Raw findings and tallies per job: `parts/`.
-- Rows in the Re-review table: 387 (batches 0–42), compared field by field with `batches.json`
+- Rows in the Re-review table: 400 (batches 0–44), compared field by field with `batches.json`
   after sending (`kit/verify_rows.py`).
 - Whole packets done under the first (full-size) brief: CN-2026, ID-2024, ID-2025, ID-2026, MY-2025, MY-2026,
   PH-2026, TW-2025, TW-2026, VN-2026, CN-2025, PH-2025. CN-2025 and PH-2025 were stopped after writing their
@@ -49,12 +49,13 @@ changes), and the rows are sent to the Re-review table at once (maintainer's ins
 - Not filed (the checker takes no empty sub-region list), for the maintainer: MY201901 sub-regions "7, 8, 10"
   would be none (Ops Naga ran off Pahang, Terengganu and Kelantan); TW202001, TW202102, TW202301 sub-region 4
   would be none (Pratas lies in no polygon). Details in the jobs' tally notes.
-- Natuna and Pratas (raised with the maintainer 2026-12-07): the guide (§D) gives events in the Natuna waters
-  and at Pratas no sub-region, but the validator and the checker require one on every move, so reviewers
-  cannot propose it. Cases so far: TW202001, TW202102, TW202301 (Pratas); MY201901 (off the Peninsula);
-  ID201801 (Natuna Besar). Against the polygons, the North Natuna Sea west of about 108°E lies in no polygon;
-  polygon 10 starts near 108.5°E (5-6°N) and polygon 9 above 6°N there. The six Tuna-block findings of
-  ID-2023-m1 (10 → 9) rest on an assumed longitude east of 108.5°E and are doubtful.
+- Natuna and Pratas: the maintainer chose (2026-12-08) to follow guide §D; #209 lets a project move carry no
+  sub-region when every accepted event lies outside the ten (by its coordinates, or the gazetteer feature its
+  place names). `kit/pratas_sweep.py` filed `subregions -> none` for the 13 project moves whose events are all at
+  Pratas (job `pratas-sweep`, batches 43-44; applied together they validate). Natuna is left to the reviewers:
+  polygon 10 is drawn around the nine-dash line's overlap with Indonesia's EEZ, so only Natuna Besar and waters
+  clearly west of it are outside (brief updated). MY201901 (off the Peninsula) needs located events first. The six
+  Tuna-block findings of ID-2023-m1 (10 -> 9) are doubtful: the block is in 10 or outside, most likely.
 - Source excerpts (from 2026-12-08): WebFetch answers through a summary, so reviewers confirm each excerpt with
   a second fetch asking whether it appears verbatim as one contiguous passage; the coordinator re-checks
   those a reviewer flags. A human glance at the page when taking a source is still worthwhile.
