@@ -375,6 +375,31 @@ def _build_move(eid: str, e: dict, spec: dict, reviewer: str, date: str, moves: 
 
 
 CONTINUATION = re.compile(r"^continuation of\s+\(?([A-Za-z0-9-]+)", re.I)   # the note form of a rejected continuation (guide §K)
+CONTINUATION_IN_NOTE = re.compile(r"continuation of\s+\(?([A-Za-z0-9-]+)", re.I)   # the same, anywhere in a stored review note
+
+
+def _follow_continuation(target: str, by_id: dict[str, dict]) -> str | None:
+    """The move a continuation of event `target` continues. An event with a move gives that move; a rejected
+    event whose own review note is a continuation gives what that note names, followed in turn, so a chain of
+    continuations reaches the move at its head. None when the chain ends at an event that is undecided, has
+    no continuation note or is missing, or when it loops."""
+    seen: set[str] = set()
+    while target.startswith("ev-"):
+        if target in seen:
+            return None
+        seen.add(target)
+        lead = by_id.get(target)
+        if lead is None:
+            return None
+        if lead.get("move_id"):
+            return lead["move_id"]
+        if lead.get("status") != "rejected":
+            return None
+        names = CONTINUATION_IN_NOTE.findall(lead.get("review_note") or "")
+        if not names:
+            return None
+        target = names[-1]                 # the last note is the reviewer's, after any earlier text
+    return target
 
 
 def _reject_with_rejected_lead(decisions: list[dict], by_id: dict[str, dict]) -> list[dict]:
@@ -497,7 +522,8 @@ def apply_decisions(decisions: list[dict], reviewer: str, date: str, data_dir: P
         counts["merged"] += 1; counts["accepted_events"] += 1; finish(e, d, note)
 
     # pass 3: a rejection noted "continuation of X" keeps X running through the event's year (ticket 24).
-    # X is a move id, or a candidate's event id once that candidate has a move. Chubb's rows are guarded,
+    # X is a move id, or a candidate's event id once that candidate has a move; when X was itself rejected
+    # as a continuation, the chain is followed to the move at its head. Chubb's rows are guarded,
     # so each extension of one is documented in corrections.csv as the validator requires.
     corrections = read_table("corrections", data_dir)
     new_corrections: list[dict] = []
@@ -509,17 +535,22 @@ def apply_decisions(decisions: list[dict], reviewer: str, date: str, data_dir: P
         if not m:
             continue
         eid, e, target = d["event_id"], by_id[d["event_id"]], m.group(1)
+        chained = False
         if target.startswith("ev-"):
-            lead = by_id.get(target)
-            if lead is None:
+            if by_id.get(target) is None:
                 raise ValueError(f"{eid}: the note says continuation of {target}, which is not an event")
-            if not lead.get("move_id"):
-                continue                                   # the lead is not decided yet: nothing to extend
-            target = lead["move_id"]
+            chained = not by_id[target].get("move_id")
+            target = _follow_continuation(target, by_id)
+            if target is None:
+                continue                                   # the chain ends at an undecided event, or loops: nothing to extend
         mv = all_moves.get(target)
         if mv is None:
+            if chained:
+                continue                                   # an older note down the chain names no move: nothing to extend
             raise ValueError(f"{eid}: the note says continuation of {target}, which is not a move")
         if mv["claimant"] != e["claimant"]:
+            if chained:
+                continue
             raise ValueError(f"{eid}: continuation of {target}, a {mv['claimant']} move, for a {e['claimant']} event")
         year = int(e["date_start"][:4])
         if year > int(mv["ongoing_through"] or mv["year"]) and year > extend.get(target, (0, ""))[0]:
