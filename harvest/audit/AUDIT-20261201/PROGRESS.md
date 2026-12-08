@@ -17,10 +17,10 @@ changes), and the rows are sent to the Re-review table at once (maintainer's ins
 
 - Work list: 1,737 records (323 project moves, 532 accepted events, 882 rejected or merged events) in 190
   claimant-year packets (`docs/audit-kit/make_packets.py`).
-- Reviewed so far: 1601 records; 587 findings: 450 on the coding and 137 proposed sources
-  ({'high': 146, 'low': 67, 'medium': 374}; by field {'source': 137, 'ongoing_through': 71, 'place': 65, 'subregions': 58, 'dyads': 55, 'decision': 44, 'issues': 33, 'description': 30, 'domains': 23, 'type': 21, 'date': 17, 'summary': 15, 'withdraw': 13, 'intensification_criterion': 4, 'move': 1}),
+- Reviewed so far: 1601 records; 603 findings: 466 on the coding and 137 proposed sources
+  ({'high': 162, 'low': 67, 'medium': 374}; by field {'source': 137, 'dyads': 71, 'ongoing_through': 71, 'place': 65, 'subregions': 58, 'decision': 44, 'issues': 33, 'description': 30, 'domains': 23, 'type': 21, 'date': 17, 'summary': 15, 'withdraw': 13, 'intensification_criterion': 4, 'move': 1}),
   every one accepted by `python -m pipeline.rereview rows`. Raw findings and tallies per job: `parts/`.
-- Rows in the Re-review table: 587 (batches 0–65), compared field by field with `batches.json`
+- Rows in the Re-review table: 603 (batches 0–67), compared field by field with `batches.json`
   after sending (`kit/verify_rows.py`).
 - Whole packets done under the first (full-size) brief: CN-2026, ID-2024, ID-2025, ID-2026, MY-2025, MY-2026,
   PH-2026, TW-2025, TW-2026, VN-2026, CN-2025, PH-2025. CN-2025 and PH-2025 were stopped after writing their
@@ -75,13 +75,12 @@ the continuations reaching them. On the maintainer's answer (both fixes):
 2. #207 makes the queue follow a chain to its move, so future sittings extend moves themselves (and installs
    the CI browser for the pipeline scope, which every pipeline-scoped pull request lacked).
 
-## Open question: Taiwan dyads (raised 2026-12-08)
-Guide §I: "a Taiwanese act regarding Itu Aba implicates C, P and V". 31 of the project's Taiwan moves are coded
-`RA` (no particular target); reviewers have filed one-off `dyads` findings (RA -> RC RP RV) on 6 of them. A ruling
-(follow §I for every Taiping move, or keep RA as the project's convention and say so in §I) would settle the rest
-in one sweep instead of move by move.
-From TW-2013-m1 on, reviewers hold RA -> RC RP RV changes back for the ruling and list them in their tallies
-(held back since 2026-12-08: TW-2013-m1, TW-2011-m1, TW-2005-m1, TW-2003-m1, TW-1995-m1).
+## Taiwan dyads (raised and ruled 2026-12-08)
+Guide §I: "a Taiwanese act regarding Itu Aba implicates C, P and V". The maintainer ruled on 2026-12-08 to follow
+§I for every Taiping move. `kit/taiping_sweep.py` filed RA -> RC RP RV on the 16 Taiwan moves coded exactly RA whose
+accepted events all concern Taiping and that had no dyads finding yet (batches 66-67). The changes reviewers held
+back (TW-2013-m1, TW-2011-m1, TW-2005-m1, TW-2003-m1, TW-1995-m1) are covered by it. Left as RA: TW201202 and the
+claim-wide moves (not about Taiping alone). Reviewers no longer hold Taiping dyads back.
 
 TW200501 (pratas-sweep, `none`): TW-2005-m1 notes that ev-bd245f9ba6 names Pratas in its place but its sources
 do not show it there; the maintainer may prefer to keep its sub-region until that event is checked.
