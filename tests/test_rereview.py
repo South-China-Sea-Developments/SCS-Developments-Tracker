@@ -231,3 +231,10 @@ def test_a_source_finding_is_refused_for_a_rejected_event_a_repeated_url_or_a_ma
     batches, errors = rereview.rows_for_findings(findings, "A", data, IDS)
     assert not [r for b in batches for r in b] and len(errors) == 6
     assert any("already cites" in x for x in errors) and any("only to accepted or merged" in x for x in errors)
+
+
+def test_subregions_none_reads_and_renders(data):
+    m = next(r for r in table(data, "moves") if r["coded_by"] == "project")
+    flags = rereview.parse("move", "subregions", "none", {m["move_id"]: m}, m)
+    assert set(flags.values()) == {"0"} and len(flags) == 10
+    assert rereview.render("move", {**m, **flags}, "subregions") == "none"
