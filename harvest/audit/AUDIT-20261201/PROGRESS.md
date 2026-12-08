@@ -1,5 +1,7 @@
 # AUDIT-20261201 — progress (work in progress)
 
+Fable limit reached 2026-12-08 16:50 during ID-1993-m1 (nothing filed from it; rerun it from the start); resets 2026-12-13 15:00 ET.
+
 Review is paced in small sittings to limit model allowance (maintainer's instruction, 2026-12-02): one
 reviewer at a time, five jobs a sitting, then stop and report. A sitting runs only when the maintainer asks for it in a
 live session (instruction of 2026-12-03): never schedule one, so the account's weekly tasks keep their
