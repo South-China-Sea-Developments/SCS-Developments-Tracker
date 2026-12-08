@@ -1,0 +1,30 @@
+{
+ "records_reviewed": 14,
+ "moves": 5,
+ "events": 9,
+ "findings_by_field": {
+  "description": 1,
+  "issues": 1,
+  "source": 1
+ },
+ "sources_unreachable": [],
+ "judged_from_excerpt": [],
+ "single_source_searched": [
+  "ev-5058d48b9b",
+  "ev-1526955fc1",
+  "ev-11528739e7",
+  "ev-4b1f445596"
+ ],
+ "sources_proposed": {
+  "ev-4b1f445596": [
+   "https://www.philstar.com/headlines/2004/04/22/247184/vietnam-envoy-summoned-over-spratlys-boat-tours/amp/"
+  ]
+ },
+ "left_single_source": [
+  "ev-5058d48b9b",
+  "ev-1526955fc1",
+  "ev-11528739e7"
+ ],
+ "reviewer_model": "claude-fable-5-2",
+ "notes": "All first sources opened; three (WikiLeaks cable, mnd.gov.tw PDF, ipsnews) first answered 'needs approval' and opened after a title search listed the same URL. The two Taipei Times pages and the 29 Jul 2005 one came back as stored copies without a printed title or date, so those records' titles/dates were not re-verified. The WikiLeaks page is a partial extract of the cable. Coordinates tested by point-in-polygon against mavd_subregions.geojson: Taiping (10.375, 114.36667) and Zhongzhou Reef (10.38611, 114.41361) both in polygon 5; a Pratas point (20.70, 116.72) in none. TW200501 subregions 4 -> none was already filed by pratas-sweep and is not repeated; caution for it: ev-bd245f9ba6's place is 'Waters off the Pratas Island / Taiwan's south-western EEZ' without coordinates (the cable says 'off the Taiwan-controlled Pratas Island'; the record's own note says CNA puts the ship off south-western Taiwan from 22 May), so that event is unlocated rather than shown outside, though both candidate positions tested fall outside all polygons. Dyads not filed (maintainer has not ruled): TW200502 RA and TW200503 RA RV would be RC RP RV under guide I; I also held back TW200401 RV -> RC RP RV (Zhongzhou Reef on Tizard Bank, same question, Vietnam alone protested) and left TW200402 RV (a protest aimed at Vietnam). Readings taken: the February scuffle with fishermen (ev-5058d48b9b) and the July presidential visit (ev-bc20dbd663) kept in TW200501 as one 2005 intensification of Coast Guard confrontation at Pratas, since the cable and the President's speech themselves tie them to the May intrusions; if the maintainer splits the February event off, 'fisheries' in the issues finding goes with it. ev-5983888b99: Taiwan's own act is 4 May ('yesterday' in the 5 May report); 3 May is the Tanbao's entry per CNA, which I did not open; date left as is. ev-ad0e2ec86f: PacNet 22A (Pacific Forum CSIS, 21 May 2004, https://pacforum.org/wp-content/uploads/2019/02/pac0422a.pdf) dates the landing and construction on Ban Than to 23 March 2004, against the CGA's completion date of 28 March; compatible, no date finding, and the event already has two sources. TW200502 ongoing_through 2005: guide K says a structure still in place should run on, but the one source (article of 2016 or later, no printed date) gives only the July 2005 establishment and does not say the station still operates, so no finding; a Control Yuan report lists a tracking station at Dongsha, not Taiping. TW200503: Taipei Times of 16 Dec 2005 describes a plan only; the start of work in mid-December rests on the CGA chronology (PCA annex, not opened: URL is the second source); Jamestown China Brief (29 Feb 2008) also says the airstrip work 'began in 2005'. TW200402 ongoing_through was filed by chain-sweep (2005 -> 2009); CNA text has no threat of punishment, declarative stands. Second-source search results: ev-5058d48b9b only GlobalSecurity's page repeating the cable's words (adds nothing); ev-1526955fc1 nothing naming the Taiping station; ev-11528739e7 nothing reporting the minister's 1 April statement; RFA (20 Apr 2004) says only that Taiwan 'questioned or protested' the Vietnamese tour and was not proposed. Second sources not opened (first source opened, per brief): the CGA spratly_islands.pdf and the PCA annex PDF."
+}

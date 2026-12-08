@@ -1,0 +1,134 @@
+[
+ {
+  "kind": "event",
+  "id": "ev-0f2946457c",
+  "field": "summary",
+  "current": "From 27 April 2011 the army soldiers seconded to the Coast Guard garrisons on Pratas and Taiping islands were replaced by marines, the CGA announced on 18 April, ending an eleven-year absence of marines from the South China Sea outposts.",
+  "proposed": "On 18 April 2011 the CGA announced that from 27 April its garrisons on Pratas and Taiping islands would be made up of marine-trained personnel instead of army-trained ones. No Marine Corps unit returned to the islands: from early 2011 the marines trained the coast guards posted there, and coast guards, not military troops, still held both islands in June 2011 and May 2012.",
+  "reasoning": "Summary against the sources: the 18 April CNA report announced a plan, but later CNA reports and the Control Yuan report show marines did not take over the garrisons; the Marine Corps trained the coast guards who stayed. The summary states as fact a return of marines that did not happen.",
+  "evidence": "CNA 2012-05-07: 'coast guards, instead of military troops, are responsible for defending Taiping and Pratas islands' (https://www.globalsecurity.org/wmd/library/news/taiwan/2012/taiwan-120507-cna01.htm); CNA 2011-06-12: 'Currently, only the coast guard and weathermen are based on Taiping Island' (https://www.globalsecurity.org/wmd/library/news/taiwan/2011/taiwan-110612-cna02.htm); Control Yuan report quoting a June 2011 editorial: '目前駐守東、南沙為海巡士兵，國防部並未派駐軍隊' (https://cybsbox.cy.gov.tw/CYBSBoxSSL/edoc/download/38766).",
+  "chubb": "none comparable",
+  "confidence": "high"
+ },
+ {
+  "kind": "move",
+  "id": "TW201101",
+  "field": "description",
+  "current": "From 27 April 2011 the army soldiers seconded to the Coast Guard garrisons on Pratas and Taiping islands were replaced by marines, the CGA announced on 18 April, ending an eleven-year absence of marines from the South China Sea outposts.",
+  "proposed": "On 18 April 2011 the CGA announced that from 27 April its garrisons on Pratas and Taiping islands would be made up of marine-trained personnel instead of army-trained ones. No Marine Corps unit returned to the islands: from early 2011 the marines trained the coast guards posted there, and coast guards, not military troops, still held both islands in June 2011 and May 2012.",
+  "reasoning": "Description 'written from the sources': the move's only event is the marine-training change of the CGA garrisons, not a return of marines (see the summary finding on ev-0f2946457c). Type stays demonstrative and the criterion novelty (a new way of strengthening the garrisons' military ability), though the act is weaker than the record says; the maintainer may prefer to withdraw it.",
+  "evidence": "CNA 2012-05-07: 'coast guards, instead of military troops, are responsible for defending Taiping and Pratas islands' (https://www.globalsecurity.org/wmd/library/news/taiwan/2012/taiwan-120507-cna01.htm); CNA 2011-06-12: 'Currently, only the coast guard and weathermen are based on Taiping Island' (https://www.globalsecurity.org/wmd/library/news/taiwan/2011/taiwan-110612-cna02.htm); Control Yuan report quoting a June 2011 editorial: '目前駐守東、南沙為海巡士兵，國防部並未派駐軍隊' (https://cybsbox.cy.gov.tw/CYBSBoxSSL/edoc/download/38766).",
+  "chubb": "PH201103 (announced increase of patrols and outpost upgrades) demonstrative, physical, administrative+military: like coding kept.",
+  "confidence": "high"
+ },
+ {
+  "kind": "move",
+  "id": "TW201101",
+  "field": "ongoing_through",
+  "current": "2011",
+  "proposed": "2012",
+  "reasoning": "Duration rule: last year the behaviour continued. In May 2012 the Defence Ministry reiterated that it was training the coast guards on Pratas and Taiping to marine standard, so the practice ran through 2012 at least.",
+  "evidence": "CNA 2012-05-07, 'Ministry reiterates mission to train coast guards in South China Sea' (https://www.globalsecurity.org/wmd/library/news/taiwan/2012/taiwan-120507-cna01.htm).",
+  "chubb": "none comparable",
+  "confidence": "medium"
+ },
+ {
+  "kind": "event",
+  "id": "ev-0f2946457c",
+  "field": "source",
+  "current": "https://www.globalsecurity.org/wmd/library/news/taiwan/2011/taiwan-110418-cna02.htm",
+  "proposed": "https://www.globalsecurity.org/wmd/library/news/taiwan/2012/taiwan-120507-cna01.htm | Ministry reiterates mission to train coast guards in South China Sea | Central News Agency (via GlobalSecurity.org) | 2012-05-07 | en | coast guards, instead of military troops, are responsible for defending Taiping and Pratas islands",
+  "reasoning": "National news agency report; shows that the 2011 change left coast guards, trained by marines, on the islands, and that the training continued in 2012. Relied on by the summary, description and ongoing_through findings.",
+  "evidence": "https://www.globalsecurity.org/wmd/library/news/taiwan/2012/taiwan-120507-cna01.htm : see excerpt",
+  "chubb": "",
+  "confidence": "high"
+ },
+ {
+  "kind": "event",
+  "id": "ev-0f2946457c",
+  "field": "source",
+  "current": "https://www.globalsecurity.org/wmd/library/news/taiwan/2011/taiwan-110418-cna02.htm",
+  "proposed": "https://www.globalsecurity.org/wmd/library/news/taiwan/2011/taiwan-110612-cna02.htm | Lawmaker calls for marines to be stationed on South China Sea islet | Central News Agency (via GlobalSecurity.org) | 2011-06-12 | en | the marines have been helping to train members of the coast guard",
+  "reasoning": "National news agency report two months after the announcement; states what the 2011 change was (marine training of coast guards since early 2011) and that no marines were on Taiping.",
+  "evidence": "https://www.globalsecurity.org/wmd/library/news/taiwan/2011/taiwan-110612-cna02.htm : see excerpt",
+  "chubb": "",
+  "confidence": "high"
+ },
+ {
+  "kind": "event",
+  "id": "ev-a0fbce106d",
+  "field": "place",
+  "current": "South China Sea (Spratly, Paracel, Macclesfield, Pratas groups) | 16.00000 | 114.50000 | feature | 4",
+  "proposed": "South China Sea (Spratly, Paracel, Macclesfield, Pratas groups) |  |  | unknown | ",
+  "reasoning": "'Don't invent coordinates': the statement, made in Taipei, concerns four island groups and the claim in general; the point 16.0N 114.5E (inside polygon 4, Central E, tested against the geojson) is a centroid no source gives, and 'feature' precision pins a general claim to Macclesfield Bank. The twin event ev-aecd64893a is, rightly, unlocated.",
+  "evidence": "CNA 2009-05-09: sovereignty over the Spratly, Paracel, Macclesfield Bank and Pratas groups (https://www.globalsecurity.org/wmd/library/news/taiwan/2009/taiwan-090509-cna01.htm).",
+  "chubb": "CN200901, CN200503: general declarative claims carry sub-regions at move level only.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "event",
+  "id": "ev-aecd64893a",
+  "field": "source",
+  "current": "https://cybsbox.cy.gov.tw/CYBSBoxSSL/edoc/download/38766",
+  "proposed": "https://cybsbox.cy.gov.tw/CYBSBoxSSL/edoc/download/64497 | 調查報告（案由：內政部自95年起，分5年辦理我國大陸礁層調查計畫案） | Control Yuan (監察院) |  | zh-Hant | 如期於2009年5月12日發布「中華民國大陸礁層外部界限聲明」",
+  "reasoning": "Official text: a second Control Yuan investigation report, on the continental shelf survey project, which records the Foreign Ministry's issue of the declaration on 12 May 2009 and appends the declaration itself (Chinese and English), naming the four South China Sea island groups. The page has no title line (title taken from its 案由) and no date.",
+  "evidence": "https://cybsbox.cy.gov.tw/CYBSBoxSSL/edoc/download/64497 : see excerpt",
+  "chubb": "",
+  "confidence": "medium"
+ },
+ {
+  "kind": "move",
+  "id": "TW200801",
+  "field": "description",
+  "current": "On 21 January 2008 an ROC Air Force C-130 transport landed on Taiping Island for the first time, testing the new runway, and an air force service detachment was stationed on the island to maintain it.",
+  "proposed": "On 21 January 2008 an ROC Air Force C-130 landed on Taiping Island for the first time, testing the new runway, and an air force detachment was stationed there to maintain it. On 2 February President Chen Shui-bian became the first ROC president to land on Taiping, flying in by C-130 with the defence, interior and Coast Guard ministers under a large naval deployment, opening the airstrip and proposing a 'Spratly Initiative'; on 10 February he visited the Pratas Islands. The Philippines and Vietnam protested.",
+  "reasoning": "Description against the sources: the move holds three events, and the description gives only the first. The presidential landing with a naval deployment is the larger part of the intensification and the act the Philippines and Vietnam answered; a reader of the move cannot see it.",
+  "evidence": "Taipei Times 2008-02-03: 'the first president from Taiwan to ever set a foot on Taiping Island' (https://taiwantt.org.tw/taipeitimes/2008/02/20080203.htm); Taipei Times 2008-02-11: 'paid a third visit to the Dongsha Islands' (https://taiwantt.org.tw/taipeitimes/2008/02/20080211.htm).",
+  "chubb": "PH200801 (military chief visits Kalayaan, February 2008): the visit is the move's description.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "move",
+  "id": "TW200801",
+  "field": "issues",
+  "current": "military",
+  "proposed": "military, administrative",
+  "reasoning": "Administrative is 'the state's civilian administrative capacities over the area': the president came with the interior and Coast Guard ministers to open an airstrip described as serving the coastguard and maritime rescue, a leader's visit to civilian-run outposts, beside the military landing and naval escort.",
+  "evidence": "Taipei Times 2008-02-03: airstrip 'will supplement Taiwan coastguard and military facilities on Taiping' (https://taiwantt.org.tw/taipeitimes/2008/02/20080203.htm).",
+  "chubb": "PH200801 (military chief visits Kalayaan, 2008) and PH201103: demonstrative, physical, issues administrative and military.",
+  "confidence": "low"
+ },
+ {
+  "kind": "move",
+  "id": "TW200701",
+  "field": "subregions",
+  "current": "4",
+  "proposed": "5",
+  "reasoning": "A move's sub-regions follow its events: the Pratas national park event lies outside all ten polygons (Pratas 20.70N 116.73E tested: no polygon; ruling of 2026-12-08) and the Taiping turtle-area event (10.375N 114.367E) tests inside polygon 5. No event of the move is in polygon 4.",
+  "evidence": "data/reference/mavd_subregions.geojson point tests; gazetteer pratas-islands (no sub-region), taiping-island (5).",
+  "chubb": "none comparable",
+  "confidence": "high"
+ },
+ {
+  "kind": "move",
+  "id": "TW200701",
+  "field": "dyads",
+  "current": "RC",
+  "proposed": "RC RP RV",
+  "reasoning": "Guide: 'a Taiwanese act regarding Itu Aba implicates C, P and V'. The move includes the Taiping sea-turtle conservation area out to 12 nm (ev-201ba334c7), a Spratly feature claimed by the Philippines and Vietnam too; RC covers only the Pratas event. Not an RA case; depends on the pending Taiping-dyad ruling only if that ruling goes to RA.",
+  "evidence": "Control Yuan report: '高雄市政府海洋局…公告劃設太帄島海龜繁殖保育區' (https://cybsbox.cy.gov.tw/CYBSBoxSSL/edoc/download/38766).",
+  "chubb": "PH200801, PH201105: Spratly outpost acts coded PC PV PR.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "move",
+  "id": "TW200701",
+  "field": "ongoing_through",
+  "current": "2007",
+  "proposed": "2010",
+  "reasoning": "Guide: don't leave ongoing_through at the move's year for 'an administrative arrangement that is plainly still in force'. The record's own sources show the park run by the Marine National Park Headquarters in February 2008 and in the June 2010 NP Quarterly (closed to the public, fishing kept out with Coast Guard support). 2010 is the last year these sources show; the park still exists, so the maintainer may set a later year.",
+  "evidence": "NP Quarterly (June 2010 issue): 'MNP is currently closed to the public' (https://www.taiwan.nps.gov.tw/home/en-us/NP_Quarterly/31691/9342.html); Taipei Times 2008-02-11 (https://taiwantt.org.tw/taipeitimes/2008/02/20080211.htm).",
+  "chubb": "CN200503 (administrative measure, declared 2005, ongoing through 2015).",
+  "confidence": "medium"
+ }
+]

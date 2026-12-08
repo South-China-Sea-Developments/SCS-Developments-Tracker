@@ -1,0 +1,167 @@
+[
+ {
+  "kind": "move",
+  "id": "ID200803",
+  "field": "subregions",
+  "current": "10",
+  "proposed": "none",
+  "reasoning": "Maintainer's ruling of 2026-12-08: a move whose accepted events all lie outside the ten sub-regions has none; for the Natuna area, Natuna Besar itself is outside polygon 10. The move's only event is a landing at Sengiap beach and the retaking of Ranai air base, both on Natuna Besar. The gazetteer points for Natuna Besar (3.91659, 108.20204) and for 'Ranai'/'Natuna' (natuna-islands, 3.9, 108.1) were tested against mavd_subregions.geojson and fall in no polygon.",
+  "evidence": "ANTARA 2008-06-07: 'mendarat di Pantai Sengiap'; drills set in Ranai, Natuna; https://www.antaranews.com/berita/104769/latgab-akan-digelar-rutin-kata-panglima-tni",
+  "chubb": "none comparable",
+  "confidence": "high"
+ },
+ {
+  "kind": "event",
+  "id": "ev-7887a06047",
+  "field": "place",
+  "current": "Sengiap beach and Ranai air base, Natuna |  |  | subregion | 10",
+  "proposed": "Sengiap beach and Ranai air base, Natuna Besar | 3.91659 | 108.20204 | feature | ",
+  "reasoning": "Maintainer's ruling of 2026-12-08: a move whose accepted events all lie outside the ten sub-regions has none; for the Natuna area, Natuna Besar itself is outside polygon 10. Both sites are on Natuna Besar; the gazetteer coordinates of Natuna Besar (data/reference/gazetteer_extra.csv, natuna-besar) lie in none of the ten polygons, so the event carries no sub-region. Coordinates are the gazetteer's island point, not the beach or the runway.",
+  "evidence": "ANTARA 2008-06-07: landing at Pantai Sengiap, paratroops seize Lanud Ranai; https://www.antaranews.com/berita/104769/latgab-akan-digelar-rutin-kata-panglima-tni",
+  "chubb": "none comparable",
+  "confidence": "high"
+ },
+ {
+  "kind": "move",
+  "id": "ID200803",
+  "field": "dyads",
+  "current": "IU",
+  "proposed": "IA",
+  "reasoning": "Guide §I: do not use U for 'no particular target', that is A; Chubb's appendix gives A for military exercises with implications for states at large. The scenario enemy is fictional and the commander named no foreign state; nothing concerns the United States.",
+  "evidence": "ANTARA 2008-06-07: no foreign country named, 'tidak ada perang terbuka'; https://www.antaranews.com/berita/104769/latgab-akan-digelar-rutin-kata-panglima-tni",
+  "chubb": "Appendix rule: exercises in unspecified waters take A; in the chunk, ID200901 is coded IA",
+  "confidence": "medium"
+ },
+ {
+  "kind": "move",
+  "id": "ID200601",
+  "field": "withdraw",
+  "current": "accepted",
+  "proposed": "withdraw",
+  "reasoning": "Guide §D asks whether the act concerns the South China Sea claim and strengthens the actor's position. The source reports a presidential stop on Natuna before flying to Hanoi and a general remark that outer islands bordering neighbours must be looked after, with pioneer shipping routes; it names no rival, no sea, no claim. Natuna Besar is not a disputed feature. The suggester itself rated this low confidence.",
+  "evidence": "Liputan6 2006-11-18: 'posisi pulau-pulau tersebut harus diselamatkan'; only 'negara tetangga', unnamed; https://www.liputan6.com/news/read/132757/pulau-terluar-tetap-diperhatikan-pemerintah",
+  "chubb": "none comparable",
+  "confidence": "medium"
+ },
+ {
+  "kind": "move",
+  "id": "ID200601",
+  "field": "subregions",
+  "current": "10",
+  "proposed": "none",
+  "reasoning": "Maintainer's ruling of 2026-12-08: a move whose accepted events all lie outside the ten sub-regions has none; for the Natuna area, Natuna Besar itself is outside polygon 10. If the move is kept: its only event is the President's visit on Natuna Island (he flew on 'dari Pulau Natuna'); the gazetteer points for the Natuna Islands (3.9, 108.1) and Natuna Besar (3.91659, 108.20204) were tested against mavd_subregions.geojson and fall in no polygon.",
+  "evidence": "Liputan6 2006-11-17: 'berangkat dari Pulau Natuna'; https://www.liputan6.com/news/read/132704/presiden-yudhoyono-bertolak-ke-hanoi",
+  "chubb": "none comparable",
+  "confidence": "medium"
+ },
+ {
+  "kind": "event",
+  "id": "ev-dbad155a5b",
+  "field": "place",
+  "current": "Natuna Islands, Riau Islands |  |  | subregion | 10",
+  "proposed": "Natuna Besar (Natuna Islands), Riau Islands | 3.91659 | 108.20204 | feature | ",
+  "reasoning": "Maintainer's ruling of 2026-12-08: a move whose accepted events all lie outside the ten sub-regions has none; for the Natuna area, Natuna Besar itself is outside polygon 10. The visit was on the island (departure 'dari Pulau Natuna', whose airport is on Natuna Besar); the gazetteer coordinates of Natuna Besar lie in none of the ten polygons, so the event carries no sub-region. Reading taken: 'Pulau Natuna' is Natuna Besar.",
+  "evidence": "Liputan6 2006-11-17: 'berangkat dari Pulau Natuna'; https://www.liputan6.com/news/read/132704/presiden-yudhoyono-bertolak-ke-hanoi",
+  "chubb": "none comparable",
+  "confidence": "medium"
+ },
+ {
+  "kind": "move",
+  "id": "ID200601",
+  "field": "dyads",
+  "current": "IU",
+  "proposed": "IA",
+  "reasoning": "Guide §I: U is reserved for the United States; an act with no particular target takes A. The source names no state at all.",
+  "evidence": "Liputan6 2006-11-18: only 'negara tetangga', unnamed; https://www.liputan6.com/news/read/132757/pulau-terluar-tetap-diperhatikan-pemerintah",
+  "chubb": "In the chunk, ID200901 is coded IA",
+  "confidence": "medium"
+ },
+ {
+  "kind": "move",
+  "id": "ID200401",
+  "field": "withdraw",
+  "current": "accepted",
+  "proposed": "withdraw",
+  "reasoning": "Guide §E: do not form a move because it is the first such act you have seen; novelty needs a method unseen the previous year. The source presents the 24th edition of the Navy's recurring Armada Jaya exercise, a readiness test with a landing at Pasir Panjang, Singkawang (tested: outside all ten polygons) and an unnamed enemy 'di perairan Singkawang'; it does not mention the South China Sea or any claim (§D question 4), and nothing shows the 2003 edition differed. Judged on the one source; no second source was found.",
+  "evidence": "Liputan6 2004-02-13: 'mengukur hasil pembinaan dan kesiapan operasional sistem senjata'; https://www.liputan6.com/news/read/72106/puncak-latihan-armada-jaya-xxiv-di-singkawang",
+  "chubb": "none comparable",
+  "confidence": "low"
+ },
+ {
+  "kind": "move",
+  "id": "ID200401",
+  "field": "dyads",
+  "current": "IU",
+  "proposed": "IA",
+  "reasoning": "Guide §I: do not use U for 'no particular target', that is A; Chubb's appendix gives A for military exercises with implications for states at large. The enemy is generic and nothing concerns the United States.",
+  "evidence": "Liputan6 2004-02-13: 'masuknya musuh di perairan Singkawang', unnamed; https://www.liputan6.com/news/read/72106/puncak-latihan-armada-jaya-xxiv-di-singkawang",
+  "chubb": "Appendix rule: exercises in unspecified waters take A; in the chunk, ID200901 is coded IA",
+  "confidence": "medium"
+ },
+ {
+  "kind": "move",
+  "id": "ID200801",
+  "field": "dyads",
+  "current": "IV IC IR",
+  "proposed": "IV IC IR IM",
+  "reasoning": "Guide §I: write every state whose claim the act impinges on. The move's second accepted event (ev-79ad7dc38f) is the seizure on 22 April 2008 of two Malaysian-flagged pair trawlers in Natuna waters, so Malaysia belongs in the dyads as long as that event stays in the move. The event is not a duplicate of ev-e15b562893: those 17 boats were Vietnamese, Chinese and Taiwanese and held at Pontianak, these were held at Sabang Mawang.",
+  "evidence": "ANTARA 2008-06-26: 'kapal gandeng asal Malaysia, TS 0555 BTS dan ST 0332 TS'; https://www.antaranews.com/berita/106943/patroli-hiu-rutin-disambut-baik-nelayan-lokal-natuna ; ANTARA 2008-04-24: notes to Vietnam, China, Taiwan only; https://www.antaranews.com/berita/100184/151-nelayan-ilegal-china-taiwan-dan-vietnam-siap-dideportasi",
+  "chubb": "CN200403 (special operations against foreign fishing) is coded CV CA; none closer",
+  "confidence": "medium"
+ },
+ {
+  "kind": "move",
+  "id": "ID200802",
+  "field": "dyads",
+  "current": "IU",
+  "proposed": "IA",
+  "reasoning": "Guide §I: U is reserved for the United States; a threat addressed to foreign poachers at large takes A. The Jakarta Post lists vessels from Vietnam, Thailand, the Philippines, Taiwan and Malaysia among others, and the policy is national in scope.",
+  "evidence": "Jakarta Post 2008-05-06: 'The shoot-and-sink policy will be part of a show of force'; https://www.thejakartapost.com/news/2008/05/06/govt-shoot-fish-poachers.html",
+  "chubb": "CN201209 (Hainan board-and-search rules for foreign boats) is coded CA",
+  "confidence": "medium"
+ },
+ {
+  "kind": "move",
+  "id": "ID200804",
+  "field": "dyads",
+  "current": "IU",
+  "proposed": "IA",
+  "reasoning": "Guide §I: U is reserved for the United States; a framework law on the whole state territory bears on states at large, which is A. The law names many neighbours (Malaysia, Vietnam, the Philippines and others) and not the United States.",
+  "evidence": "Law 43/2008, arts. 6 and 8 list neighbouring states; https://jdih.kemenkeu.go.id/fulltext/2008/43TAHUN2008UU.htm",
+  "chubb": "VN201202 (Law of the Sea of Vietnam) is coded VA; CN201209 CA",
+  "confidence": "medium"
+ },
+ {
+  "kind": "move",
+  "id": "ID200804",
+  "field": "ongoing_through",
+  "current": "2008",
+  "proposed": "2026",
+  "reasoning": "Guide §K: do not leave ongoing_through at the move's year for a law plainly still in force; such acts 'remain in place until abolished or abandoned'. Law 43/2008 has not been repealed: the State Secretariat in 2018 describes border bodies set up under it, and a legal reference page of October 2025 still cites it as the governing law. Reading taken: the open end is the current year, as for other project moves still running.",
+  "evidence": "Setneg 2018-09-26: see excerpt in the source finding on ev-e5f5cfa5e2; https://www.setneg.go.id/view/index/badan_pengelola_perbatasan_di_tingkat_daerah_1 ; Hukumonline 2025-10-17 cites 'UU 43/2008' as current; https://www.hukumonline.com/klinik/a/batas-wilayah-indonesia-lt623c508fde9c6",
+  "chubb": "VN201202 (law, 2012) and PH200901 (baseline law, 2009) both run to 2015, the end of Chubb's data",
+  "confidence": "medium"
+ },
+ {
+  "kind": "event",
+  "id": "ev-e5f5cfa5e2",
+  "field": "source",
+  "current": "https://jdih.kemenkeu.go.id/fulltext/2008/43TAHUN2008UU.htm",
+  "proposed": "https://www.setneg.go.id/view/index/badan_pengelola_perbatasan_di_tingkat_daerah_1 | Badan Pengelola (Perbatasan) di Tingkat Daerah | Sekretariat Negara | 2018-09-26 | id | Untuk mengelola Batas Wilayah Negara dan mengelola Kawasan Perbatasan",
+  "reasoning": "Official page of Indonesia's State Secretariat; it shows Law 43/2008 still applied in 2018 (provincial and regency border management bodies set up under 'UU Nomor 43 Tahun 2008'), which the ongoing_through finding on ID200804 relies on. It does not report the enactment itself.",
+  "evidence": "https://www.setneg.go.id/view/index/badan_pengelola_perbatasan_di_tingkat_daerah_1 : see excerpt",
+  "chubb": "",
+  "confidence": "medium"
+ },
+ {
+  "kind": "event",
+  "id": "ev-8356b4f7df",
+  "field": "place",
+  "current": "Pontianak; Indonesian EEZ in the South China Sea |  |  | feature | 10",
+  "proposed": "Indonesian EEZ in the South China Sea, about 5°N 110°E (statement made at Pontianak) | 5.0 | 110.0 | subregion | 10",
+  "reasoning": "Guide §J: placement is a lookup, coordinates over a feature name. The record's own source gives the position of the seizure the statement is about; 5°N 110°E was tested against mavd_subregions.geojson and falls in polygon 10, which confirms the sub-region by coordinates rather than by assumption. The position is rounded to whole degrees, hence precision 'subregion'.",
+  "evidence": "ANTARA 2009-06-23: 'laut China Selatan, lima derajat lintang utara, 110 bujur timur'; https://www.antaranews.com/berita/145028/china-protes-penangkapan-delapan-kapal-nelayannya",
+  "chubb": "none comparable",
+  "confidence": "medium"
+ }
+]
