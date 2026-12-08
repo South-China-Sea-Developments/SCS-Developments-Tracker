@@ -1,0 +1,24 @@
+[
+ {
+  "kind": "move",
+  "id": "MY199202",
+  "field": "dyads",
+  "current": "MC",
+  "proposed": "MC MV MP",
+  "reasoning": "Rule I: write 'every state whose claim the act impinges on'. The move's own statements reject the claims of other countries in the plural, China included (28 April, 11 May), and 'all' other countries' claims to the area of the 1979 map (27 and 29 July); that area's features (Swallow, Mariveles, Ardasier and others) are also claimed by Vietnam and, inside the Kalayaan polygon, by the Philippines. The sibling moves of 1992 on Swallow Reef carry MV, and MY199401 on Mariveles carries MV MP. R is left out, following the guide's practice of not adding R to a general statement; the maintainer may add it. Judged from the record's Hansard excerpts: the Hansard pages could not be read (two refused, two truncated before the answer).",
+  "evidence": "'menolak tuntutan hakmilik dan kedaulatan negara-negara lain, termasuk tuntutan negeri China' https://hansard.parlimen.gov.my/ms-MY/hansard/dewan-rakyat/1992-04-28 ; 'Malaysia menolak semua tuntutan negara-negara lain ke atas wilayahnya di Laut China Selatan' https://hansard.parlimen.gov.my/ms-MY/hansard/dewan-rakyat/1992-07-27",
+  "chubb": "PH199201 (declarative warning that the Philippines will fight for its Spratly claims): PC PV PM PR, every rival claimant, not only the one that prompted it.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "move",
+  "id": "MY199501",
+  "field": "issues",
+  "current": "military, fisheries",
+  "proposed": "military, administrative, fisheries",
+  "reasoning": "Rule H: tick every issue that applies; administrative is 'the state's civilian administrative capacities over the area'. Naval fire on a foreign fishing boat in waters Malaysia claims is on-water enforcement of jurisdiction, which Chubb's like cases code administrative alongside military (and fisheries).",
+  "evidence": "'was fired upon by Malaysian naval vessels in waters claimed by Kuala Lumpur' https://rsis.edu.sg/wp-content/uploads/2023/02/MN05-The-South-China-Sea-Dispute-in-Philippine-Foreign-Policy.pdf",
+  "chubb": "PH199704 (navy warning shots at a Chinese fishing vessel, 1997): administrative, military. PH199901 (navy sinkings of PRC trawlers, 1999): administrative, fisheries, military. PH200001 (shots fired at Scarborough): administrative, military.",
+  "confidence": "low"
+ }
+]

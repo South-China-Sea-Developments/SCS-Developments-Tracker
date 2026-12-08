@@ -1,0 +1,42 @@
+{
+ "records_reviewed": 16,
+ "moves": 7,
+ "events": 9,
+ "findings_by_field": {
+  "decision": 1,
+  "type": 1,
+  "subregions": 2,
+  "ongoing_through": 2,
+  "dyads": 1,
+  "description": 1,
+  "source": 2
+ },
+ "sources_unreachable": [
+  "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=A0000009",
+  "https://law.moj.gov.tw/ENG/LawClass/LawAll.aspx?pcode=A0000010",
+  "https://archive.org/download/micro_IA1176901_1427/micro_IA1176901_1427_djvu.txt",
+  "https://archive.org/download/micro_IA1176901_1431/micro_IA1176901_1431_djvu.txt",
+  "https://files.pca-cpa.org/pcadocs/The%20Philippines'%20Written%20Responses%20on%20Itu%20Aba%20(25%20April%202016)%20(Annexes%20893-913).pdf"
+ ],
+ "judged_from_excerpt": [
+  "ev-4b5c2da0dc",
+  "ev-e318e2c970"
+ ],
+ "single_source_searched": [
+  "ev-e4e4d9c83f",
+  "ev-b5af29b0b4",
+  "ev-f1f1f5745a"
+ ],
+ "sources_proposed": {
+  "ev-b5af29b0b4": [
+   "https://www.cga.gov.tw/GipOpen/wSite/public/Attachment/f1386835858418.pdf",
+   "https://www.businesstoday.com.tw/article/category/183027/post/199905200012/"
+  ]
+ },
+ "left_single_source": [
+  "ev-e4e4d9c83f",
+  "ev-f1f1f5745a"
+ ],
+ "reviewer_model": "claude-fable-5-2",
+ "notes": "Sources: law.moj.gov.tw (both URLs) answered approval-required and the title search did not list the same URL, so TW199801 was judged from the excerpts; archive.org answered with a redirect to a download host that then needed approval (both FBIS files), so TW199501 was judged from the excerpts; the PCA PDF failed at its site, and ev-e479824bd4 was checked instead against its second source (CGA) and the Control Yuan report (92.8.16, flag on Zhongzhou), which agree with the record. The two CGA PDFs and the ICAS PDF opened on a second fetch after a search listed the same URLs. Searches used for approval: 2 of 4. Dyads not filed (maintainer's ruling pending, RA versus RC RP RV for Taiping acts): TW200301 (RA RV), TW199802 (RA); Chubb's nearest case PH200801 (military chief visits Kalayaan) is PC PV PR. Also not filed: TW199901 dyads RA RP, where Scarborough and the Pratas would add RC (CN199602 is CV CA), and TW199501 RV (Ban Than; Chubb's outpost rule would add P). Readings taken: ev-e4e4d9c83f proposed reject because the CGA sentence dates the survey together with the making of the South China Sea Policy Guidelines (1993), so '92年' looks like a misprint for 82年; if the maintainer keeps the event, TW200301 is otherwise unchanged. No second source was proposed for it (none found; two Control Yuan reports and a CGA Spratly chapter do not mention a 2003 survey). No second source found for ev-f1f1f5745a (Tang Fei, 1998): a Navy journal article, a China Times piece and a Taipei Times page did not mention the visit. TW199901 ongoing_through proposed 2009 because that is what the source shows (order amended and re-announced 18 Nov 2009); the baselines are still in force. TW199801 (the two 1998 laws) is likewise still in force and its ongoing_through 1998 looks short under rule K, but no page that opened shows it, so no finding. TW200001 ongoing_through proposed 2016 from the latest dated source; the garrison arrangement continues. TW199902: the mayor was Hsieh Chang-ting (CGA page, Business Today), not Wu Den-yih as the suggestion note guessed; the summary names nobody, so no summary finding. Business Today gives the plate as 旗津區中興里十八鄰三十一號 (without 東沙). pratas-sweep (subregions none) and chain-sweep (ongoing 2003) already cover TW199902; not repeated. TW200001: the move pairs a Pratas event (no sub-region) with a Taiping event; sub-region 4 matches neither (coordinates tested: Taiping and Ban Than in polygon 5, Scarborough in 4, Pratas in none). Whether replacing marines with coast guards is an intensification at all is open (the government later presented it as demilitarisation; Control Yuan quotes it as a 'withdrawal'); left as the maintainer decided. TW199801 keeps sub-regions 2-10 for a general law (VN197701 is coded 1-9); no finding."
+}

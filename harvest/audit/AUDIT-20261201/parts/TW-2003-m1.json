@@ -1,0 +1,112 @@
+[
+ {
+  "kind": "event",
+  "id": "ev-e4e4d9c83f",
+  "field": "decision",
+  "current": "accepted",
+  "proposed": "reject",
+  "reasoning": "The only source dates the survey by a sentence that cannot be right as printed: it puts the making of the South China Sea Policy Guidelines and the Kaohsiung cadastral survey in '92年' (2003), but the Guidelines were approved on 13 April 1993 (民國82年, move TW199301) and the survey and registration of Taiping under them are already coded as TW199401 (1994). '92年' is most likely a misprint for 82年 that runs into the next sentence on Minister Yu's 2003 visit. Neither Control Yuan report lists a cadastral survey among its 2003 entries (they give only the satellite control point and the flag on Zhongzhou). A 2003 survey is therefore not established; the act is the 1993-94 one (continuation or duplicate of TW199401), not part of the 2003 move. TW200301 stands on ev-e479824bd4 alone.",
+  "evidence": "「92 年政府制定「南海政策綱領」，高雄市政府完成南沙太平島地籍測量工作。」 https://www.cga.gov.tw/GipOpen/wSite/public/Attachment/f1386835266360.pdf ; 2003 entry has only 「設立太帄島一等衛星測量控制點」 https://cybsbox.cy.gov.tw/CYBSBoxSSL/edoc/download/38766",
+  "chubb": "none comparable",
+  "confidence": "medium"
+ },
+ {
+  "kind": "move",
+  "id": "TW199901",
+  "field": "type",
+  "current": "declarative",
+  "proposed": "coercive",
+  "reasoning": "Rules §G: a law is declarative, but baselines 'that upgrade disputed waters to sovereign territorial seas' are coercive (Chubb's own example of administrative coercion). The 1999 order does exactly that: it fixes straight and normal baselines and territorial-sea limits around the Pratas and a normal baseline for Scarborough Shoal (Huangyan Dao), a feature disputed with the Philippines and the PRC, and announces mixed baselines for all the Spratlys. The review treated it as a 'formal legal assertion'; under the guide's boundary it is the baselines case, not the law case.",
+  "evidence": "「中華民國 88 年 2 月 10 日行政院台 88 內字第 06161 號令公告」; Huangyan Dao listed with a normal baseline https://chinaus-icas.org/wp-content/uploads/2019/08/Taiwans-Straight-Baseline-Claim.pdf",
+  "chubb": "CN199602 (1996 PRC baselines around the Paracels): coercive, domestic, military/administrative/politics, CV CA, ongoing 2015. Against: PH200901 (baseline law, regime of islands) and VN198203 (baseline statement) are declarative, but neither draws territorial-sea baselines around a disputed offshore feature.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "move",
+  "id": "TW199901",
+  "field": "subregions",
+  "current": "4",
+  "proposed": "4, 5, 6, 7, 8",
+  "reasoning": "Scarborough Shoal (15.15N 117.75E) tests inside polygon 4, which is kept; the Pratas lie outside all ten. The same order declares every Spratly feature inside the U-shaped line ROC territory with mixed baselines to follow, so the act also bears on the four Spratly sub-regions, as Chubb coded like baseline acts.",
+  "evidence": "「在我國傳統 U 形線內之南沙群島全部島礁均為我國領土」 https://chinaus-icas.org/wp-content/uploads/2019/08/Taiwans-Straight-Baseline-Claim.pdf",
+  "chubb": "PH200901 (baseline law naming Kalayaan and Scarborough): 4, 5, 6, 7, 8. VN198203 (baseline statement, Paracel and Spratly baselines deferred): 2, 5, 6, 7, 8.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "move",
+  "id": "TW199901",
+  "field": "ongoing_through",
+  "current": "1999",
+  "proposed": "2009",
+  "reasoning": "Rules §K: do not leave ongoing_through at the move's year for an arrangement plainly still in force. The source reproduces the 1999 order as amended and re-announced on 18 November 2009 with the same Pratas, Huangyan Dao and Spratly provisions, so the baselines ran at least to 2009; they have not been withdrawn since, and the maintainer may wish to carry the year further.",
+  "evidence": "「中華民國 98 年 11 月 18 日行政院院臺建字第 0980097355 號令修正」 https://chinaus-icas.org/wp-content/uploads/2019/08/Taiwans-Straight-Baseline-Claim.pdf",
+  "chubb": "CN199602 baselines: ongoing through 2015 (the end of Chubb's series).",
+  "confidence": "medium"
+ },
+ {
+  "kind": "move",
+  "id": "TW200001",
+  "field": "subregions",
+  "current": "4",
+  "proposed": "5",
+  "reasoning": "No event of the move lies in polygon 4. Tested against mavd_subregions.geojson: Taiping Island (10.375N 114.36667E, ev-17f5914086) falls in polygon 5; the Pratas (ev-3a2b87b7bd, about 20.70N 116.72E) fall in none. Under the 2026-12-08 ruling the move keeps a sub-region because one event is inside a polygon, and that polygon is 5. (Not covered by pratas-sweep, which took only all-Pratas moves.)",
+  "evidence": "「89 年 2 月 1 日，行政院海岸巡防署接防南沙太平島，並成立「南沙指揮部」。」 https://www.cga.gov.tw/GipOpen/wSite/public/Attachment/f1386835266360.pdf",
+  "chubb": "none comparable",
+  "confidence": "high"
+ },
+ {
+  "kind": "move",
+  "id": "TW200001",
+  "field": "dyads",
+  "current": "RC",
+  "proposed": "RC RP RV",
+  "reasoning": "RC fits the Pratas half only. The move also holds the Coast Guard's takeover of Taiping Island, and rules §I say an act in the Spratly outposts implicates P and V ('a Taiwanese act regarding Itu Aba implicates C, P and V'). This is not the pending RA question: the current value has no dyad at all for the Taiping event.",
+  "evidence": "\"the Coast Guard Administration (CGA) took over defense of Taiping Island\" https://english.president.gov.tw/NEWS/4832",
+  "chubb": "PH200103 and PH200801 (Philippine acts in its Spratly outposts): PC PV PR.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "move",
+  "id": "TW200001",
+  "field": "description",
+  "current": "On 1 February 2000 the newly created Coast Guard Administration (CGA) set up its Dongsha Command (東沙指揮部) and took over the garrison of Dongsha (Pratas) Island from the armed forces; the CGA later added radar and used its vessels to drive off boats fishing illegally in the atoll's waters.",
+  "proposed": "On 1 February 2000 the newly created Coast Guard Administration (CGA) took over the garrisons of Dongsha (Pratas) Island and Taiping Island (Itu Aba) from the armed forces, setting up its Dongsha Command (東沙指揮部) and, on Taiping, its Nansha Command (南沙指揮部, 16 February by the Control Yuan's account); on the Pratas the CGA later added radar and used its vessels to drive off boats fishing illegally in the atoll's waters.",
+  "reasoning": "The description repeats the Pratas event only and omits the move's second accepted event, the takeover of Taiping Island, on which the move's sub-region (5) and its P and V dyads rest. Rules, checklist 11: description written from the sources.",
+  "evidence": "「接管原由軍方駐守之東沙島、太帄島」 https://cybsbox.cy.gov.tw/CYBSBoxSSL/edoc/download/38766 ; 「海巡署成立「東沙指揮部」駐守東沙島」 https://www.cga.gov.tw/GipOpen/wSite/public/Attachment/f1386835858418.pdf",
+  "chubb": "none comparable",
+  "confidence": "medium"
+ },
+ {
+  "kind": "move",
+  "id": "TW200001",
+  "field": "ongoing_through",
+  "current": "2000",
+  "proposed": "2016",
+  "reasoning": "Rules §K: an administrative arrangement plainly still in force is not left at its own year. The coast guard garrison that replaced the marines in 2000 was still the arrangement on Taiping when President Ma described it on 28 January 2016, the latest dated source on the record; the undated CGA pages describe the same commands as current. No chain-sweep finding exists for this move.",
+  "evidence": "\"in 2000, the Coast Guard Administration (CGA) took over defense of Taiping Island\" https://english.president.gov.tw/NEWS/4832 (28 January 2016)",
+  "chubb": "PH200103 (civilians settled on Thitu, an arrangement): ongoing through 2015.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "event",
+  "id": "ev-b5af29b0b4",
+  "field": "source",
+  "current": "https://cybsbox.cy.gov.tw/CYBSBoxSSL/edoc/download/38766",
+  "proposed": "https://www.cga.gov.tw/GipOpen/wSite/public/Attachment/f1386835858418.pdf | 轄區特色-東沙 | Coast Guard Administration (海巡署) |  | zh-Hant | 當時高雄市長謝長廷至島上漁民服務站掛上",
+  "reasoning": "Official text of the agency that garrisons the island; independent of the Control Yuan report. It adds the mayor's name, Hsieh Chang-ting (謝長廷), which the cited source omits (the suggestion's guess of Wu Den-yih was wrong: Hsieh took office in December 1998), with the same month and plate address.",
+  "evidence": "https://www.cga.gov.tw/GipOpen/wSite/public/Attachment/f1386835858418.pdf (see excerpt)",
+  "chubb": "",
+  "confidence": "high"
+ },
+ {
+  "kind": "event",
+  "id": "ev-b5af29b0b4",
+  "field": "source",
+  "current": "https://cybsbox.cy.gov.tw/CYBSBoxSSL/edoc/download/38766",
+  "proposed": "https://www.businesstoday.com.tw/article/category/183027/post/199905200012/ | 東沙島的美 謝長廷最知道 P.96 | 今周刊 (Business Today) | 1999-05-20 | zh-Hant | 設立「高雄市旗津區中興里十八鄰三十一號」門牌",
+  "reasoning": "Contemporaneous report in a national weekly, published 20 May 1999, the month of the act: Mayor Hsieh Chang-ting took a 52-member delegation to Dongsha by charter flight and set up the Qijin District house-number plate at the fishermen's service office. It confirms the month and the actor from outside government; a weekly magazine rather than a newspaper of record, hence medium.",
+  "evidence": "https://www.businesstoday.com.tw/article/category/183027/post/199905200012/ (see excerpt)",
+  "chubb": "",
+  "confidence": "medium"
+ }
+]

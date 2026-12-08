@@ -1,0 +1,67 @@
+{
+ "records_reviewed": 16,
+ "moves": 5,
+ "events": 11,
+ "findings_by_field": {
+  "domains": 2,
+  "place": 3,
+  "source": 1,
+  "issues": 1,
+  "subregions": 1,
+  "dyads": 1,
+  "intensification_criterion": 1
+ },
+ "sources_unreachable": [
+  "https://archive.org/download/micro_IA1176901_1431/micro_IA1176901_1431_djvu.txt",
+  "https://archive.org/download/micro_IA1176901_1471/micro_IA1176901_1471_djvu.txt",
+  "https://archive.org/download/micro_IA1176901_1484/micro_IA1176901_1484_djvu.txt",
+  "https://archive.org/download/micro_IA1176901_1485/micro_IA1176901_1485_djvu.txt",
+  "https://archive.org/download/micro_IA1176901_1487/micro_IA1176901_1487_djvu.txt",
+  "https://archive.org/download/micro_IA1176901_1394/micro_IA1176901_1394_djvu.txt",
+  "https://archive.org/download/micro_IA1176901_1433/micro_IA1176901_1433_djvu.txt",
+  "https://archive.org/download/micro_IA1176901_1467/micro_IA1176901_1467_djvu.txt",
+  "https://www.nytimes.com/1994/11/17/business/worldbusiness/17iht-gas.html",
+  "https://archive.org/download/pfrq_contemporary-southeast-asia-a-journal-of-international-and-strategic-affair/Contemporary%20Southeast%20Asia%20A%20Journal%20of%20International%20and%20Strategic%20Affairs%20Volume%2022%20Issue%201%202%203%20Thrice%20Yearly%20Journal%202000%20Singapore%20-%20Institute%20of%20Southeast%20Asian%20Stu_djvu.txt"
+ ],
+ "judged_from_excerpt": [
+  "ev-814e47453d",
+  "ev-8d94958b34",
+  "ev-5907a9182a",
+  "ev-9f6d4b98b9",
+  "ev-3488966987",
+  "ev-254f046a37",
+  "ev-9af9a5f279",
+  "ev-c827b9dc74",
+  "ev-7fd58a53ba",
+  "ev-681d0f31dc",
+  "ev-502251531b"
+ ],
+ "single_source_searched": [
+  "ev-8d94958b34",
+  "ev-5907a9182a",
+  "ev-9f6d4b98b9",
+  "ev-3488966987",
+  "ev-254f046a37",
+  "ev-9af9a5f279",
+  "ev-c827b9dc74",
+  "ev-7fd58a53ba",
+  "ev-502251531b"
+ ],
+ "sources_proposed": {
+  "ev-7fd58a53ba": [
+   "https://www.ogj.com/home/article/17211477/exxon-unit-plans-big-indonesian-lng-export-project"
+  ]
+ },
+ "left_single_source": [
+  "ev-8d94958b34",
+  "ev-5907a9182a",
+  "ev-9f6d4b98b9",
+  "ev-3488966987",
+  "ev-254f046a37",
+  "ev-9af9a5f279",
+  "ev-c827b9dc74",
+  "ev-502251531b"
+ ],
+ "reviewer_model": "claude-fable-5-2",
+ "notes": "No record source could be opened. The eight archive.org FBIS texts answer with a redirect to an archive.org data node (dn*.ca.archive.org, ia*.us.archive.org); the fetcher then asked for an approval nobody was there to give (one of the eight was also rate-limited on the first try). nytimes.com asked for approval too, and a title search did not list its URL. The Storey/Contemporary Southeast Asia URL is over 250 characters and was skipped. All eleven events were therefore judged from their excerpts, and no title searches were spent on the FBIS items (OCR volumes are not indexed by title). Readings taken: (1) ID199501 keeps sub-region 10: its statements concern the nine-dash line's overlap with the Natuna EEZ, its first event is placed in the waters north-east of Natuna Besar, and under the Natuna ruling a move with an event inside or unlocated keeps its sub-region; events named 'Natuna Islands' in it were left alone. (2) ID199502 keeps 10: the air patrols are unlocated. (3) ID199302 (resettlement on the islands) is the one move whose only event names a gazetteer feature outside all ten polygons, hence 'none'. (4) The readiness statements of General Feisal Tanjung (ev-254f046a37, ev-c827b9dc74) are declarative, not coercive: readiness 'to face any eventuality' and a duty to defend state no consequence for a named act (binding ruling; Chubb PH199201 coded a like warning declarative); they were left in ID199502 as part of one military-posture intensification, though ev-254f046a37 is about spill-over from the Spratly dispute and is a marginal assertive act. (5) ev-9f6d4b98b9's note 'possible duplicate of ev-5907a9182a' does not hold: different speakers, days and places (Djalal in Denpasar on 19 June, Alatas to Commission I on 21 June); accepted is right. (6) ID199401: Offshore magazine (1 Nov 1995, https://offshore-mag.com/regional-reports/article/16762299/southeast-asia-pertamina-putting-indonesia39s-priority-on-development-of-esso39s-natuna-field) says Pertamina and Esso Natuna signed the agreement to develop the field 'Earlier this year', i.e. a further signing in 1995 after the November 1994 accord, which supports ongoing_through 1995; not proposed as a source because it does not describe the 16 November 1994 act. (7) Second-source searches for the eight other single-source events returned only later commentary (Lowy 2016, ISEAS 2020, ASPI 2014, NBR country profile), none describing the 1993 or 1995 acts; nothing proposed. Outside the chunk: ID199303 (1993 exercise around the Natunas) also carries dyad IU where the guide's rule points to A, or to IC/IV given a scenario of an enemy based in the Spratlys."
+}

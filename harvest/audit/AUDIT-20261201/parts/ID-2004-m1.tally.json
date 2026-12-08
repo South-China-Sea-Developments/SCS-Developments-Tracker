@@ -1,0 +1,37 @@
+{
+ "records_reviewed": 14,
+ "moves": 7,
+ "events": 7,
+ "findings_by_field": {
+  "type": 2,
+  "dyads": 1,
+  "subregions": 2,
+  "place": 2,
+  "withdraw": 1,
+  "date": 1,
+  "source": 1
+ },
+ "reviewer_model": "claude-fable-5-2",
+ "sources_unreachable": [
+  "https://archive.org/download/micro_IA1176901_1780/micro_IA1176901_1780_djvu.txt",
+  "https://peraturan.bpk.go.id/Details/45399/uu-no-53-tahun-1999",
+  "https://peraturan.bpk.go.id/Details/45399",
+  "https://www.peraturan.go.id/id/uu-no-53-tahun-1999"
+ ],
+ "judged_from_excerpt": [
+  "ev-80d2f0ea55"
+ ],
+ "single_source_searched": [
+  "ev-cdd40a3eca",
+  "ev-4d5b0cdec2"
+ ],
+ "sources_proposed": {
+  "ev-4d5b0cdec2": [
+   "https://peraturan.go.id/files/uu53-1999.pdf"
+  ]
+ },
+ "left_single_source": [
+  "ev-cdd40a3eca"
+ ],
+ "notes": "ev-80d2f0ea55 (ID199602): first source URL is over 250 characters and was skipped; the second (FBIS OCR) redirected to an archive.org data node, and the fetcher read only the first 100,000 of 372,027 characters, in which the Jakarta Post item was not found; judged from the record's excerpts, no finding. ev-cdd40a3eca: two searches found no second report of the April 2004 handover. ev-4d5b0cdec2: the Finance Ministry copy was read only to character 100,000 (no enactment line seen); the date 4 October 1999 was confirmed on the peraturan.go.id PDF proposed as a source; its title was assembled from that page's line-broken heading and matches the existing source's. Place: every named point tested (Pontianak, Karimata Strait, Pemangkat, Pejantan, Singkawang, Ranai, Natuna Besar, Anambas, Serasan, Pulau Laut, Midai, Tanjung Berakit) lies outside all ten polygons; under the 2026-12-08 ruling 'none' is proposed only for ID199603 (Natuna Besar, gazetteer point) and ID200402 (Pontianak; coordinates are the city's general position, not from the gazetteer, which has no Pontianak entry). ID200101 keeps 10 because its event also names the Natuna Sea, unlocated; ID199901 (regency includes sea north of the islands), ID199801 (baselines), ID199602 (exercise 'around' the islands) and ID199601 keep 10 as unlocated, though Law 6/1996 does not mention the Natuna Sea at all and is a general declarative act that I would otherwise code with no sub-region. Readings taken: ID200402 withdraw is filed at low confidence; if it is kept, the sub-region and place findings still apply. ID200101: the first source names no earlier operation, so novelty against 2000 could not be tested from the sources ('Operasi Karimata 2001' suggests a yearly operation); its second source was not opened, the date finding rests on the record's excerpt and pub_date. ID199901 dyads: IC proposed, IA is the alternative. Observation, no finding filed: ongoing_through equals the move's year for the laws ID199601, ID199801, ID199901 and the decree ID199603, although rules §K says laws and administrative arrangements stay open until abolished and Chubb carries CN201206 (Sansha) and CN198302 to 2015; this looks systematic across the Indonesian backfill and is left to the maintainer (PP 61/1998 is, to my knowledge, superseded by PP 38/2002; the LEAP page still lists it as not repealed). ID199603 could also carry the energy issue (the decree refers to securing the Natuna gas project); not filed."
+}

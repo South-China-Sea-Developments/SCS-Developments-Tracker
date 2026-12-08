@@ -9822,5 +9822,693 @@
     "fldfqbvxrV0gWXnOT": "undecided"
    }
   }
+ ],
+ [
+  {
+   "fields": {
+    "fldxVoT40U6c8YjJR": "AUDIT-20261201:ID199901:type",
+    "fldAWlqCGuzfFvQ9q": "move",
+    "fldEueixqATojA8MX": "ID199901",
+    "fldlegw6Hok3Vffx8": "ID",
+    "fldj3fzMuJeAg0Nrs": "1999",
+    "fldk6Brf934jWJoi4": "type",
+    "fldIzgxZucsqyZ67L": "demonstrative",
+    "fldUCuBtMUeU5AMG8": "declarative",
+    "fld3FUpxOvRcPS3jn": "Binding ruling (rules §G): a reorganisation of the administrative units governing the islands is a 'change in domestic administrative arrangements', declarative. Law 53/1999 only splits Natuna Regency from Riau Islands Regency, one of eight new units in Riau; the text creates no presence on the ground. The move's domain is domestic only, which fits declarative.",
+    "fldLNKEDNLcHZGvvr": "'Ibukota Kabupaten Natuna berkedudukan di Ranai.' https://jdih.kemenkeu.go.id/api/download/fulltext/1999/53TAHUN1999UU.htm",
+    "fldAeztfk1EYEofB7": "CN201206 (Sansha City established, 2012): declarative, domestic, administrative/politics. PH197802 (PD 1596, Kalayaan) is demonstrative, but it annexed territory; the Natuna law does not.",
+    "fldKc2iU5ksoa0hLI": "high",
+    "fldwl7ABRAv6LyFpD": "AUDIT-20261201",
+    "fldfqbvxrV0gWXnOT": "undecided"
+   }
+  },
+  {
+   "fields": {
+    "fldxVoT40U6c8YjJR": "AUDIT-20261201:ID199901:dyads",
+    "fldAWlqCGuzfFvQ9q": "move",
+    "fldEueixqATojA8MX": "ID199901",
+    "fldlegw6Hok3Vffx8": "ID",
+    "fldj3fzMuJeAg0Nrs": "1999",
+    "fldk6Brf934jWJoi4": "dyads",
+    "fldIzgxZucsqyZ67L": "IU",
+    "fldUCuBtMUeU5AMG8": "IC",
+    "fld3FUpxOvRcPS3jn": "Rules §I: U is reserved for the US (or the unclear); 'no particular target' is A. The law has nothing to do with the US. The claim an act on the Natuna group bears on is China's nine-dash line, as coded for the like administrative act ID199603 (IC) and the baselines ID199801 (IC IV). The law names no state, so IA is the alternative reading.",
+    "fldLNKEDNLcHZGvvr": "Borders of the regency: 'sebelah utara dengan Laut Cina Selatan' https://jdih.kemenkeu.go.id/api/download/fulltext/1999/53TAHUN1999UU.htm",
+    "fldAeztfk1EYEofB7": "CN201206 (Sansha City): CV CA, never U for a domestic administrative act.",
+    "fldKc2iU5ksoa0hLI": "medium",
+    "fldwl7ABRAv6LyFpD": "AUDIT-20261201",
+    "fldfqbvxrV0gWXnOT": "undecided"
+   }
+  },
+  {
+   "fields": {
+    "fldxVoT40U6c8YjJR": "AUDIT-20261201:ID199603:type",
+    "fldAWlqCGuzfFvQ9q": "move",
+    "fldEueixqATojA8MX": "ID199603",
+    "fldlegw6Hok3Vffx8": "ID",
+    "fldj3fzMuJeAg0Nrs": "1996",
+    "fldk6Brf934jWJoi4": "type",
+    "fldIzgxZucsqyZ67L": "demonstrative",
+    "fldUCuBtMUeU5AMG8": "declarative",
+    "fld3FUpxOvRcPS3jn": "Rules §G: an administrative act with no presence attached is declarative; it is demonstrative only when it manifests jurisdiction on the ground (court case, post office, resettlement). Keppres 71/1996 designates Natuna Island a development zone on paper; the source shows no construction or settlement. Domain is domestic only.",
+    "fldLNKEDNLcHZGvvr": "'Pulau Natuna ditetapkan sebagai kawasan pengembangan ekonomi terpadu' https://peraturan.go.id/files/kp71-1996.pdf",
+    "fldAeztfk1EYEofB7": "CN201206 (Sansha City) and CN198302 (naming of 287 features): declarative, domestic, administrative.",
+    "fldKc2iU5ksoa0hLI": "medium",
+    "fldwl7ABRAv6LyFpD": "AUDIT-20261201",
+    "fldfqbvxrV0gWXnOT": "undecided"
+   }
+  },
+  {
+   "fields": {
+    "fldxVoT40U6c8YjJR": "AUDIT-20261201:ID199603:subregions",
+    "fldAWlqCGuzfFvQ9q": "move",
+    "fldEueixqATojA8MX": "ID199603",
+    "fldlegw6Hok3Vffx8": "ID",
+    "fldj3fzMuJeAg0Nrs": "1996",
+    "fldk6Brf934jWJoi4": "subregions",
+    "fldIzgxZucsqyZ67L": "10",
+    "fldUCuBtMUeU5AMG8": "none",
+    "fld3FUpxOvRcPS3jn": "Maintainer's ruling of 2026-12-08: Natuna Besar itself is outside polygon 10; a move whose accepted events all lie outside has no sub-region. The only event is a decree on Pulau Natuna (Natuna Besar, gazetteer natuna-besar 3.91659, 108.20204), which tests outside all ten polygons.",
+    "fldLNKEDNLcHZGvvr": "'meliputi seluruh wilayah Pulau Natuna dan pulau-pulau di sekitarnya' https://peraturan.go.id/files/kp71-1996.pdf",
+    "fldAeztfk1EYEofB7": "none comparable",
+    "fldKc2iU5ksoa0hLI": "medium",
+    "fldwl7ABRAv6LyFpD": "AUDIT-20261201",
+    "fldfqbvxrV0gWXnOT": "undecided"
+   }
+  },
+  {
+   "fields": {
+    "fldxVoT40U6c8YjJR": "AUDIT-20261201:ev-83b3419890:place",
+    "fldAWlqCGuzfFvQ9q": "event",
+    "fldEueixqATojA8MX": "ev-83b3419890",
+    "fldlegw6Hok3Vffx8": "ID",
+    "fldj3fzMuJeAg0Nrs": "1996",
+    "fldk6Brf934jWJoi4": "place",
+    "fldIzgxZucsqyZ67L": "Pulau Natuna |  |  | subregion | 10",
+    "fldUCuBtMUeU5AMG8": "Natuna Besar | 3.91659 | 108.20204 | feature |",
+    "fld3FUpxOvRcPS3jn": "The decree names one island, Pulau Natuna, which is the gazetteer's Natuna Besar; its point tests outside all ten polygons of mavd_subregions.geojson, and the 2026-12-08 ruling places Natuna Besar outside polygon 10. Precision is the feature, not a sub-region.",
+    "fldLNKEDNLcHZGvvr": "'Pulau Natuna ditetapkan sebagai kawasan pengembangan ekonomi terpadu' https://peraturan.go.id/files/kp71-1996.pdf",
+    "fldAeztfk1EYEofB7": "none comparable",
+    "fldKc2iU5ksoa0hLI": "medium",
+    "fldwl7ABRAv6LyFpD": "AUDIT-20261201",
+    "fldfqbvxrV0gWXnOT": "undecided"
+   }
+  },
+  {
+   "fields": {
+    "fldxVoT40U6c8YjJR": "AUDIT-20261201:ID200402:subregions",
+    "fldAWlqCGuzfFvQ9q": "move",
+    "fldEueixqATojA8MX": "ID200402",
+    "fldlegw6Hok3Vffx8": "ID",
+    "fldj3fzMuJeAg0Nrs": "2004",
+    "fldk6Brf934jWJoi4": "subregions",
+    "fldIzgxZucsqyZ67L": "10",
+    "fldUCuBtMUeU5AMG8": "none",
+    "fld3FUpxOvRcPS3jn": "Rules §J: do not put a place in a polygon it is not in. The only event is a handover at Pontianak of boats seized in West Kalimantan waters. Pontianak tests outside all ten polygons, and polygon 10 does not reach south of 3.09 N, while West Kalimantan's coast ends near 2.1 N. The source names neither Natuna nor the nine-dash line.",
+    "fldLNKEDNLcHZGvvr": "'hasil tangkapan jajaran TNI AL di perairan Kalbar' https://www.liputan6.com/news/read/75423/belasan-kapal-asing-tangkapan-diserahkan-ke-nelayan",
+    "fldAeztfk1EYEofB7": "none comparable",
+    "fldKc2iU5ksoa0hLI": "medium",
+    "fldwl7ABRAv6LyFpD": "AUDIT-20261201",
+    "fldfqbvxrV0gWXnOT": "undecided"
+   }
+  },
+  {
+   "fields": {
+    "fldxVoT40U6c8YjJR": "AUDIT-20261201:ev-cdd40a3eca:place",
+    "fldAWlqCGuzfFvQ9q": "event",
+    "fldEueixqATojA8MX": "ev-cdd40a3eca",
+    "fldlegw6Hok3Vffx8": "ID",
+    "fldj3fzMuJeAg0Nrs": "2004",
+    "fldk6Brf934jWJoi4": "place",
+    "fldIzgxZucsqyZ67L": "Pontianak; West Kalimantan waters |  |  | feature | 10",
+    "fldUCuBtMUeU5AMG8": "Pontianak | -0.02 | 109.34 | feature |",
+    "fld3FUpxOvRcPS3jn": "The coded act, the handover, took place at Pontianak; the city (about 0.02 S, 109.34 E; not in the gazetteer, the position is the city's general one) tests outside all ten polygons. The seizures are placed only in 'perairan Kalbar', which lies south of polygon 10's southern edge (3.09 N).",
+    "fldLNKEDNLcHZGvvr": "'hasil tangkapan jajaran TNI AL di perairan Kalbar' https://www.liputan6.com/news/read/75423/belasan-kapal-asing-tangkapan-diserahkan-ke-nelayan",
+    "fldAeztfk1EYEofB7": "none comparable",
+    "fldKc2iU5ksoa0hLI": "medium",
+    "fldwl7ABRAv6LyFpD": "AUDIT-20261201",
+    "fldfqbvxrV0gWXnOT": "undecided"
+   }
+  },
+  {
+   "fields": {
+    "fldxVoT40U6c8YjJR": "AUDIT-20261201:ID200402:withdraw",
+    "fldAWlqCGuzfFvQ9q": "move",
+    "fldEueixqATojA8MX": "ID200402",
+    "fldlegw6Hok3Vffx8": "ID",
+    "fldj3fzMuJeAg0Nrs": "2004",
+    "fldk6Brf934jWJoi4": "withdraw",
+    "fldIzgxZucsqyZ67L": "accepted",
+    "fldUCuBtMUeU5AMG8": "withdraw",
+    "fld3FUpxOvRcPS3jn": "Act test, rules §D(4): the act must concern the South China Sea claim. The boats were seized in West Kalimantan waters, undisputed Indonesian waters south of the Natuna area; the source does not say how many were Vietnamese, nor names Natuna. Giving court-confiscated boats to local fishermen is a domestic disposal of forfeited property, not an act against a rival claim.",
+    "fldLNKEDNLcHZGvvr": "'hasil tangkapan jajaran TNI AL di perairan Kalbar' https://www.liputan6.com/news/read/75423/belasan-kapal-asing-tangkapan-diserahkan-ke-nelayan",
+    "fldAeztfk1EYEofB7": "Chubb's fisheries-enforcement moves (PH199702, PH200101, CN200403) are all at disputed features or waters: Scarborough, Spratlys, Paracels.",
+    "fldKc2iU5ksoa0hLI": "low",
+    "fldwl7ABRAv6LyFpD": "AUDIT-20261201",
+    "fldfqbvxrV0gWXnOT": "undecided"
+   }
+  },
+  {
+   "fields": {
+    "fldxVoT40U6c8YjJR": "AUDIT-20261201:ev-59b17deec7:date",
+    "fldAWlqCGuzfFvQ9q": "event",
+    "fldEueixqATojA8MX": "ev-59b17deec7",
+    "fldlegw6Hok3Vffx8": "ID",
+    "fldj3fzMuJeAg0Nrs": "2001",
+    "fldk6Brf934jWJoi4": "date",
+    "fldIzgxZucsqyZ67L": "2001-05-01 | 2001-05-10 | month",
+    "fldUCuBtMUeU5AMG8": "2001-05-01 | 2001-09-04 | month",
+    "fld3FUpxOvRcPS3jn": "The summary and the move's description include the early-September seizure of 11 boats in the Karimata Strait, reported by the record's second source on 4 September 2001; the event's date range stops at the first report (10 May) and should cover the acts it describes.",
+    "fldLNKEDNLcHZGvvr": "'menangkap 11 kapal ikan asing berbendera Thailand dan Vietnam' https://www.liputan6.com/news/read/19317/belasan-kapal-ikan-asing-ditangkap-di-selat-karimata (record's excerpt, page not opened)",
+    "fldAeztfk1EYEofB7": "none comparable",
+    "fldKc2iU5ksoa0hLI": "medium",
+    "fldwl7ABRAv6LyFpD": "AUDIT-20261201",
+    "fldfqbvxrV0gWXnOT": "undecided"
+   }
+  },
+  {
+   "fields": {
+    "fldxVoT40U6c8YjJR": "AUDIT-20261201:ev-4d5b0cdec2:source:c84f2c45",
+    "fldAWlqCGuzfFvQ9q": "event",
+    "fldEueixqATojA8MX": "ev-4d5b0cdec2",
+    "fldlegw6Hok3Vffx8": "ID",
+    "fldj3fzMuJeAg0Nrs": "1999",
+    "fldk6Brf934jWJoi4": "source",
+    "fldIzgxZucsqyZ67L": "https://jdih.kemenkeu.go.id/api/download/fulltext/1999/53TAHUN1999UU.htm",
+    "fldUCuBtMUeU5AMG8": "https://peraturan.go.id/files/uu53-1999.pdf | Undang-Undang Republik Indonesia Nomor 53 Tahun 1999 tentang Pembentukan Kabupaten Pelalawan, Kabupaten Rokan Hulu, Kabupaten Rokan Hilir, Kabupaten Siak, Kabupaten Karimun, Kabupaten Natuna, Kabupaten Kuantan Singingi, dan Kota Batam | peraturan.go.id (Kementerian Hukum) | 1999-10-04 | id | Ibukota Kabupaten Natuna berkedudukan di Ranai",
+    "fld3FUpxOvRcPS3jn": "Official text of the law on the Ministry of Law's regulations database, a second official copy beside the Finance Ministry's. It carries the enactment line (Jakarta, 4 October 1999) that supports the event's date, and the article seating the new regency at Ranai.",
+    "fldLNKEDNLcHZGvvr": "https://peraturan.go.id/files/uu53-1999.pdf see excerpt",
+    "fldKc2iU5ksoa0hLI": "high",
+    "fldwl7ABRAv6LyFpD": "AUDIT-20261201",
+    "fldfqbvxrV0gWXnOT": "undecided"
+   }
+  }
+ ],
+ [
+  {
+   "fields": {
+    "fldxVoT40U6c8YjJR": "AUDIT-20261201:ev-e4e4d9c83f:decision",
+    "fldAWlqCGuzfFvQ9q": "event",
+    "fldEueixqATojA8MX": "ev-e4e4d9c83f",
+    "fldlegw6Hok3Vffx8": "TW",
+    "fldj3fzMuJeAg0Nrs": "2003",
+    "fldk6Brf934jWJoi4": "decision",
+    "fldIzgxZucsqyZ67L": "accepted",
+    "fldUCuBtMUeU5AMG8": "reject",
+    "fld3FUpxOvRcPS3jn": "The only source dates the survey by a sentence that cannot be right as printed: it puts the making of the South China Sea Policy Guidelines and the Kaohsiung cadastral survey in '92年' (2003), but the Guidelines were approved on 13 April 1993 (民國82年, move TW199301) and the survey and registration of Taiping under them are already coded as TW199401 (1994). '92年' is most likely a misprint for 82年 that runs into the next sentence on Minister Yu's 2003 visit. Neither Control Yuan report lists a cadastral survey among its 2003 entries (they give only the satellite control point and the flag on Zhongzhou). A 2003 survey is therefore not established; the act is the 1993-94 one (continuation or duplicate of TW199401), not part of the 2003 move. TW200301 stands on ev-e479824bd4 alone.",
+    "fldLNKEDNLcHZGvvr": "「92 年政府制定「南海政策綱領」，高雄市政府完成南沙太平島地籍測量工作。」 https://www.cga.gov.tw/GipOpen/wSite/public/Attachment/f1386835266360.pdf ; 2003 entry has only 「設立太帄島一等衛星測量控制點」 https://cybsbox.cy.gov.tw/CYBSBoxSSL/edoc/download/38766",
+    "fldAeztfk1EYEofB7": "none comparable",
+    "fldKc2iU5ksoa0hLI": "medium",
+    "fldwl7ABRAv6LyFpD": "AUDIT-20261201",
+    "fldfqbvxrV0gWXnOT": "undecided"
+   }
+  },
+  {
+   "fields": {
+    "fldxVoT40U6c8YjJR": "AUDIT-20261201:TW199901:type",
+    "fldAWlqCGuzfFvQ9q": "move",
+    "fldEueixqATojA8MX": "TW199901",
+    "fldlegw6Hok3Vffx8": "TW",
+    "fldj3fzMuJeAg0Nrs": "1999",
+    "fldk6Brf934jWJoi4": "type",
+    "fldIzgxZucsqyZ67L": "declarative",
+    "fldUCuBtMUeU5AMG8": "coercive",
+    "fld3FUpxOvRcPS3jn": "Rules §G: a law is declarative, but baselines 'that upgrade disputed waters to sovereign territorial seas' are coercive (Chubb's own example of administrative coercion). The 1999 order does exactly that: it fixes straight and normal baselines and territorial-sea limits around the Pratas and a normal baseline for Scarborough Shoal (Huangyan Dao), a feature disputed with the Philippines and the PRC, and announces mixed baselines for all the Spratlys. The review treated it as a 'formal legal assertion'; under the guide's boundary it is the baselines case, not the law case.",
+    "fldLNKEDNLcHZGvvr": "「中華民國 88 年 2 月 10 日行政院台 88 內字第 06161 號令公告」; Huangyan Dao listed with a normal baseline https://chinaus-icas.org/wp-content/uploads/2019/08/Taiwans-Straight-Baseline-Claim.pdf",
+    "fldAeztfk1EYEofB7": "CN199602 (1996 PRC baselines around the Paracels): coercive, domestic, military/administrative/politics, CV CA, ongoing 2015. Against: PH200901 (baseline law, regime of islands) and VN198203 (baseline statement) are declarative, but neither draws territorial-sea baselines around a disputed offshore feature.",
+    "fldKc2iU5ksoa0hLI": "medium",
+    "fldwl7ABRAv6LyFpD": "AUDIT-20261201",
+    "fldfqbvxrV0gWXnOT": "undecided"
+   }
+  },
+  {
+   "fields": {
+    "fldxVoT40U6c8YjJR": "AUDIT-20261201:TW199901:subregions",
+    "fldAWlqCGuzfFvQ9q": "move",
+    "fldEueixqATojA8MX": "TW199901",
+    "fldlegw6Hok3Vffx8": "TW",
+    "fldj3fzMuJeAg0Nrs": "1999",
+    "fldk6Brf934jWJoi4": "subregions",
+    "fldIzgxZucsqyZ67L": "4",
+    "fldUCuBtMUeU5AMG8": "4, 5, 6, 7, 8",
+    "fld3FUpxOvRcPS3jn": "Scarborough Shoal (15.15N 117.75E) tests inside polygon 4, which is kept; the Pratas lie outside all ten. The same order declares every Spratly feature inside the U-shaped line ROC territory with mixed baselines to follow, so the act also bears on the four Spratly sub-regions, as Chubb coded like baseline acts.",
+    "fldLNKEDNLcHZGvvr": "「在我國傳統 U 形線內之南沙群島全部島礁均為我國領土」 https://chinaus-icas.org/wp-content/uploads/2019/08/Taiwans-Straight-Baseline-Claim.pdf",
+    "fldAeztfk1EYEofB7": "PH200901 (baseline law naming Kalayaan and Scarborough): 4, 5, 6, 7, 8. VN198203 (baseline statement, Paracel and Spratly baselines deferred): 2, 5, 6, 7, 8.",
+    "fldKc2iU5ksoa0hLI": "medium",
+    "fldwl7ABRAv6LyFpD": "AUDIT-20261201",
+    "fldfqbvxrV0gWXnOT": "undecided"
+   }
+  },
+  {
+   "fields": {
+    "fldxVoT40U6c8YjJR": "AUDIT-20261201:TW199901:ongoing_through",
+    "fldAWlqCGuzfFvQ9q": "move",
+    "fldEueixqATojA8MX": "TW199901",
+    "fldlegw6Hok3Vffx8": "TW",
+    "fldj3fzMuJeAg0Nrs": "1999",
+    "fldk6Brf934jWJoi4": "ongoing_through",
+    "fldIzgxZucsqyZ67L": "1999",
+    "fldUCuBtMUeU5AMG8": "2009",
+    "fld3FUpxOvRcPS3jn": "Rules §K: do not leave ongoing_through at the move's year for an arrangement plainly still in force. The source reproduces the 1999 order as amended and re-announced on 18 November 2009 with the same Pratas, Huangyan Dao and Spratly provisions, so the baselines ran at least to 2009; they have not been withdrawn since, and the maintainer may wish to carry the year further.",
+    "fldLNKEDNLcHZGvvr": "「中華民國 98 年 11 月 18 日行政院院臺建字第 0980097355 號令修正」 https://chinaus-icas.org/wp-content/uploads/2019/08/Taiwans-Straight-Baseline-Claim.pdf",
+    "fldAeztfk1EYEofB7": "CN199602 baselines: ongoing through 2015 (the end of Chubb's series).",
+    "fldKc2iU5ksoa0hLI": "medium",
+    "fldwl7ABRAv6LyFpD": "AUDIT-20261201",
+    "fldfqbvxrV0gWXnOT": "undecided"
+   }
+  },
+  {
+   "fields": {
+    "fldxVoT40U6c8YjJR": "AUDIT-20261201:TW200001:subregions",
+    "fldAWlqCGuzfFvQ9q": "move",
+    "fldEueixqATojA8MX": "TW200001",
+    "fldlegw6Hok3Vffx8": "TW",
+    "fldj3fzMuJeAg0Nrs": "2000",
+    "fldk6Brf934jWJoi4": "subregions",
+    "fldIzgxZucsqyZ67L": "4",
+    "fldUCuBtMUeU5AMG8": "5",
+    "fld3FUpxOvRcPS3jn": "No event of the move lies in polygon 4. Tested against mavd_subregions.geojson: Taiping Island (10.375N 114.36667E, ev-17f5914086) falls in polygon 5; the Pratas (ev-3a2b87b7bd, about 20.70N 116.72E) fall in none. Under the 2026-12-08 ruling the move keeps a sub-region because one event is inside a polygon, and that polygon is 5. (Not covered by pratas-sweep, which took only all-Pratas moves.)",
+    "fldLNKEDNLcHZGvvr": "「89 年 2 月 1 日，行政院海岸巡防署接防南沙太平島，並成立「南沙指揮部」。」 https://www.cga.gov.tw/GipOpen/wSite/public/Attachment/f1386835266360.pdf",
+    "fldAeztfk1EYEofB7": "none comparable",
+    "fldKc2iU5ksoa0hLI": "high",
+    "fldwl7ABRAv6LyFpD": "AUDIT-20261201",
+    "fldfqbvxrV0gWXnOT": "undecided"
+   }
+  },
+  {
+   "fields": {
+    "fldxVoT40U6c8YjJR": "AUDIT-20261201:TW200001:dyads",
+    "fldAWlqCGuzfFvQ9q": "move",
+    "fldEueixqATojA8MX": "TW200001",
+    "fldlegw6Hok3Vffx8": "TW",
+    "fldj3fzMuJeAg0Nrs": "2000",
+    "fldk6Brf934jWJoi4": "dyads",
+    "fldIzgxZucsqyZ67L": "RC",
+    "fldUCuBtMUeU5AMG8": "RC RP RV",
+    "fld3FUpxOvRcPS3jn": "RC fits the Pratas half only. The move also holds the Coast Guard's takeover of Taiping Island, and rules §I say an act in the Spratly outposts implicates P and V ('a Taiwanese act regarding Itu Aba implicates C, P and V'). This is not the pending RA question: the current value has no dyad at all for the Taiping event.",
+    "fldLNKEDNLcHZGvvr": "\"the Coast Guard Administration (CGA) took over defense of Taiping Island\" https://english.president.gov.tw/NEWS/4832",
+    "fldAeztfk1EYEofB7": "PH200103 and PH200801 (Philippine acts in its Spratly outposts): PC PV PR.",
+    "fldKc2iU5ksoa0hLI": "medium",
+    "fldwl7ABRAv6LyFpD": "AUDIT-20261201",
+    "fldfqbvxrV0gWXnOT": "undecided"
+   }
+  },
+  {
+   "fields": {
+    "fldxVoT40U6c8YjJR": "AUDIT-20261201:TW200001:description",
+    "fldAWlqCGuzfFvQ9q": "move",
+    "fldEueixqATojA8MX": "TW200001",
+    "fldlegw6Hok3Vffx8": "TW",
+    "fldj3fzMuJeAg0Nrs": "2000",
+    "fldk6Brf934jWJoi4": "description",
+    "fldIzgxZucsqyZ67L": "On 1 February 2000 the newly created Coast Guard Administration (CGA) set up its Dongsha Command (東沙指揮部) and took over the garrison of Dongsha (Pratas) Island from the armed forces; the CGA later added radar and used its vessels to drive off boats fishing illegally in the atoll's waters.",
+    "fldUCuBtMUeU5AMG8": "On 1 February 2000 the newly created Coast Guard Administration (CGA) took over the garrisons of Dongsha (Pratas) Island and Taiping Island (Itu Aba) from the armed forces, setting up its Dongsha Command (東沙指揮部) and, on Taiping, its Nansha Command (南沙指揮部, 16 February by the Control Yuan's account); on the Pratas the CGA later added radar and used its vessels to drive off boats fishing illegally in the atoll's waters.",
+    "fld3FUpxOvRcPS3jn": "The description repeats the Pratas event only and omits the move's second accepted event, the takeover of Taiping Island, on which the move's sub-region (5) and its P and V dyads rest. Rules, checklist 11: description written from the sources.",
+    "fldLNKEDNLcHZGvvr": "「接管原由軍方駐守之東沙島、太帄島」 https://cybsbox.cy.gov.tw/CYBSBoxSSL/edoc/download/38766 ; 「海巡署成立「東沙指揮部」駐守東沙島」 https://www.cga.gov.tw/GipOpen/wSite/public/Attachment/f1386835858418.pdf",
+    "fldAeztfk1EYEofB7": "none comparable",
+    "fldKc2iU5ksoa0hLI": "medium",
+    "fldwl7ABRAv6LyFpD": "AUDIT-20261201",
+    "fldfqbvxrV0gWXnOT": "undecided"
+   }
+  },
+  {
+   "fields": {
+    "fldxVoT40U6c8YjJR": "AUDIT-20261201:TW200001:ongoing_through",
+    "fldAWlqCGuzfFvQ9q": "move",
+    "fldEueixqATojA8MX": "TW200001",
+    "fldlegw6Hok3Vffx8": "TW",
+    "fldj3fzMuJeAg0Nrs": "2000",
+    "fldk6Brf934jWJoi4": "ongoing_through",
+    "fldIzgxZucsqyZ67L": "2000",
+    "fldUCuBtMUeU5AMG8": "2016",
+    "fld3FUpxOvRcPS3jn": "Rules §K: an administrative arrangement plainly still in force is not left at its own year. The coast guard garrison that replaced the marines in 2000 was still the arrangement on Taiping when President Ma described it on 28 January 2016, the latest dated source on the record; the undated CGA pages describe the same commands as current. No chain-sweep finding exists for this move.",
+    "fldLNKEDNLcHZGvvr": "\"in 2000, the Coast Guard Administration (CGA) took over defense of Taiping Island\" https://english.president.gov.tw/NEWS/4832 (28 January 2016)",
+    "fldAeztfk1EYEofB7": "PH200103 (civilians settled on Thitu, an arrangement): ongoing through 2015.",
+    "fldKc2iU5ksoa0hLI": "medium",
+    "fldwl7ABRAv6LyFpD": "AUDIT-20261201",
+    "fldfqbvxrV0gWXnOT": "undecided"
+   }
+  },
+  {
+   "fields": {
+    "fldxVoT40U6c8YjJR": "AUDIT-20261201:ev-b5af29b0b4:source:5c1a1354",
+    "fldAWlqCGuzfFvQ9q": "event",
+    "fldEueixqATojA8MX": "ev-b5af29b0b4",
+    "fldlegw6Hok3Vffx8": "TW",
+    "fldj3fzMuJeAg0Nrs": "1999",
+    "fldk6Brf934jWJoi4": "source",
+    "fldIzgxZucsqyZ67L": "https://cybsbox.cy.gov.tw/CYBSBoxSSL/edoc/download/38766",
+    "fldUCuBtMUeU5AMG8": "https://www.cga.gov.tw/GipOpen/wSite/public/Attachment/f1386835858418.pdf | 轄區特色-東沙 | Coast Guard Administration (海巡署) | | zh-Hant | 當時高雄市長謝長廷至島上漁民服務站掛上",
+    "fld3FUpxOvRcPS3jn": "Official text of the agency that garrisons the island; independent of the Control Yuan report. It adds the mayor's name, Hsieh Chang-ting (謝長廷), which the cited source omits (the suggestion's guess of Wu Den-yih was wrong: Hsieh took office in December 1998), with the same month and plate address.",
+    "fldLNKEDNLcHZGvvr": "https://www.cga.gov.tw/GipOpen/wSite/public/Attachment/f1386835858418.pdf (see excerpt)",
+    "fldKc2iU5ksoa0hLI": "high",
+    "fldwl7ABRAv6LyFpD": "AUDIT-20261201",
+    "fldfqbvxrV0gWXnOT": "undecided"
+   }
+  },
+  {
+   "fields": {
+    "fldxVoT40U6c8YjJR": "AUDIT-20261201:ev-b5af29b0b4:source:4720204d",
+    "fldAWlqCGuzfFvQ9q": "event",
+    "fldEueixqATojA8MX": "ev-b5af29b0b4",
+    "fldlegw6Hok3Vffx8": "TW",
+    "fldj3fzMuJeAg0Nrs": "1999",
+    "fldk6Brf934jWJoi4": "source",
+    "fldIzgxZucsqyZ67L": "https://cybsbox.cy.gov.tw/CYBSBoxSSL/edoc/download/38766",
+    "fldUCuBtMUeU5AMG8": "https://www.businesstoday.com.tw/article/category/183027/post/199905200012/ | 東沙島的美 謝長廷最知道 P.96 | 今周刊 (Business Today) | 1999-05-20 | zh-Hant | 設立「高雄市旗津區中興里十八鄰三十一號」門牌",
+    "fld3FUpxOvRcPS3jn": "Contemporaneous report in a national weekly, published 20 May 1999, the month of the act: Mayor Hsieh Chang-ting took a 52-member delegation to Dongsha by charter flight and set up the Qijin District house-number plate at the fishermen's service office. It confirms the month and the actor from outside government; a weekly magazine rather than a newspaper of record, hence medium.",
+    "fldLNKEDNLcHZGvvr": "https://www.businesstoday.com.tw/article/category/183027/post/199905200012/ (see excerpt)",
+    "fldKc2iU5ksoa0hLI": "medium",
+    "fldwl7ABRAv6LyFpD": "AUDIT-20261201",
+    "fldfqbvxrV0gWXnOT": "undecided"
+   }
+  }
+ ],
+ [
+  {
+   "fields": {
+    "fldxVoT40U6c8YjJR": "AUDIT-20261201:MY199202:dyads",
+    "fldAWlqCGuzfFvQ9q": "move",
+    "fldEueixqATojA8MX": "MY199202",
+    "fldlegw6Hok3Vffx8": "MY",
+    "fldj3fzMuJeAg0Nrs": "1992",
+    "fldk6Brf934jWJoi4": "dyads",
+    "fldIzgxZucsqyZ67L": "MC",
+    "fldUCuBtMUeU5AMG8": "MC MV MP",
+    "fld3FUpxOvRcPS3jn": "Rule I: write 'every state whose claim the act impinges on'. The move's own statements reject the claims of other countries in the plural, China included (28 April, 11 May), and 'all' other countries' claims to the area of the 1979 map (27 and 29 July); that area's features (Swallow, Mariveles, Ardasier and others) are also claimed by Vietnam and, inside the Kalayaan polygon, by the Philippines. The sibling moves of 1992 on Swallow Reef carry MV, and MY199401 on Mariveles carries MV MP. R is left out, following the guide's practice of not adding R to a general statement; the maintainer may add it. Judged from the record's Hansard excerpts: the Hansard pages could not be read (two refused, two truncated before the answer).",
+    "fldLNKEDNLcHZGvvr": "'menolak tuntutan hakmilik dan kedaulatan negara-negara lain, termasuk tuntutan negeri China' https://hansard.parlimen.gov.my/ms-MY/hansard/dewan-rakyat/1992-04-28 ; 'Malaysia menolak semua tuntutan negara-negara lain ke atas wilayahnya di Laut China Selatan' https://hansard.parlimen.gov.my/ms-MY/hansard/dewan-rakyat/1992-07-27",
+    "fldAeztfk1EYEofB7": "PH199201 (declarative warning that the Philippines will fight for its Spratly claims): PC PV PM PR, every rival claimant, not only the one that prompted it.",
+    "fldKc2iU5ksoa0hLI": "medium",
+    "fldwl7ABRAv6LyFpD": "AUDIT-20261201",
+    "fldfqbvxrV0gWXnOT": "undecided"
+   }
+  },
+  {
+   "fields": {
+    "fldxVoT40U6c8YjJR": "AUDIT-20261201:MY199501:issues",
+    "fldAWlqCGuzfFvQ9q": "move",
+    "fldEueixqATojA8MX": "MY199501",
+    "fldlegw6Hok3Vffx8": "MY",
+    "fldj3fzMuJeAg0Nrs": "1995",
+    "fldk6Brf934jWJoi4": "issues",
+    "fldIzgxZucsqyZ67L": "military, fisheries",
+    "fldUCuBtMUeU5AMG8": "military, administrative, fisheries",
+    "fld3FUpxOvRcPS3jn": "Rule H: tick every issue that applies; administrative is 'the state's civilian administrative capacities over the area'. Naval fire on a foreign fishing boat in waters Malaysia claims is on-water enforcement of jurisdiction, which Chubb's like cases code administrative alongside military (and fisheries).",
+    "fldLNKEDNLcHZGvvr": "'was fired upon by Malaysian naval vessels in waters claimed by Kuala Lumpur' https://rsis.edu.sg/wp-content/uploads/2023/02/MN05-The-South-China-Sea-Dispute-in-Philippine-Foreign-Policy.pdf",
+    "fldAeztfk1EYEofB7": "PH199704 (navy warning shots at a Chinese fishing vessel, 1997): administrative, military. PH199901 (navy sinkings of PRC trawlers, 1999): administrative, fisheries, military. PH200001 (shots fired at Scarborough): administrative, military.",
+    "fldKc2iU5ksoa0hLI": "low",
+    "fldwl7ABRAv6LyFpD": "AUDIT-20261201",
+    "fldfqbvxrV0gWXnOT": "undecided"
+   }
+  },
+  {
+   "fields": {
+    "fldxVoT40U6c8YjJR": "AUDIT-20261201:ID199401:domains",
+    "fldAWlqCGuzfFvQ9q": "move",
+    "fldEueixqATojA8MX": "ID199401",
+    "fldlegw6Hok3Vffx8": "ID",
+    "fldj3fzMuJeAg0Nrs": "1994",
+    "fldk6Brf934jWJoi4": "domains",
+    "fldIzgxZucsqyZ67L": "domestic, physical",
+    "fldUCuBtMUeU5AMG8": "diplomatic",
+    "fld3FUpxOvRcPS3jn": "The act is the signing of an agreement with a foreign company, in Jakarta, not work at the field. The guide lists 'signing agreements with third parties over resource development' among the non-physical demonstrative acts, and the diplomatic domain covers acts 'in cooperation with foreign actors' that take place outside the disputed area. Nothing in the sources shows activity at D-Alpha in 1994 (the accord cleared the way for a study), and nothing is aimed at the home population.",
+    "fldLNKEDNLcHZGvvr": "NYT/IHT excerpt in the record: 'signed an agreement with Indonesia to proceed' (https://www.nytimes.com/1994/11/17/business/worldbusiness/17iht-gas.html, not openable, judged from excerpt); OGJ 21 Nov 1994: accord 'clears the way for a study' (https://www.ogj.com/home/article/17211477/exxon-unit-plans-big-indonesian-lng-export-project)",
+    "fldAeztfk1EYEofB7": "CN199203 (1992 award of the WAB-21 concession to Crestone): demonstrative, domain diplomatic only, issue energy.",
+    "fldKc2iU5ksoa0hLI": "medium",
+    "fldwl7ABRAv6LyFpD": "AUDIT-20261201",
+    "fldfqbvxrV0gWXnOT": "undecided"
+   }
+  },
+  {
+   "fields": {
+    "fldxVoT40U6c8YjJR": "AUDIT-20261201:ev-7fd58a53ba:place",
+    "fldAWlqCGuzfFvQ9q": "event",
+    "fldEueixqATojA8MX": "ev-7fd58a53ba",
+    "fldlegw6Hok3Vffx8": "ID",
+    "fldj3fzMuJeAg0Nrs": "1994",
+    "fldk6Brf934jWJoi4": "place",
+    "fldIzgxZucsqyZ67L": "Natuna D-Alpha gas field (East Natuna), South China Sea |  |  | subregion | 10",
+    "fldUCuBtMUeU5AMG8": "Natuna D-Alpha gas field (East Natuna), South China Sea | 4.91490 | 109.05100 | feature | 10",
+    "fld3FUpxOvRcPS3jn": "Placement is a lookup, a feature name over a guess (guide J). The event names a gazetteer feature (east-natuna-field, alias 'Natuna D-Alpha', gazetteer_extra.csv); its coordinates 4.9149 N, 109.051 E were tested against mavd_subregions.geojson and fall inside polygon 10, so the sub-region stands and the precision is feature.",
+    "fldLNKEDNLcHZGvvr": "data/reference/gazetteer_extra.csv: east-natuna-field, 4.91490, 109.05100; point-in-polygon test: Location_Number 10 (Far South).",
+    "fldAeztfk1EYEofB7": "none comparable",
+    "fldKc2iU5ksoa0hLI": "medium",
+    "fldwl7ABRAv6LyFpD": "AUDIT-20261201",
+    "fldfqbvxrV0gWXnOT": "undecided"
+   }
+  },
+  {
+   "fields": {
+    "fldxVoT40U6c8YjJR": "AUDIT-20261201:ev-7fd58a53ba:source:758d9867",
+    "fldAWlqCGuzfFvQ9q": "event",
+    "fldEueixqATojA8MX": "ev-7fd58a53ba",
+    "fldlegw6Hok3Vffx8": "ID",
+    "fldj3fzMuJeAg0Nrs": "1994",
+    "fldk6Brf934jWJoi4": "source",
+    "fldIzgxZucsqyZ67L": "https://www.nytimes.com/1994/11/17/business/worldbusiness/17iht-gas.html",
+    "fldUCuBtMUeU5AMG8": "https://www.ogj.com/home/article/17211477/exxon-unit-plans-big-indonesian-lng-export-project | EXXON UNIT PLANS BIG INDONESIAN LNG EXPORT PROJECT | Oil & Gas Journal | 1994-11-21 | en | Exxon Corp. last week disclosed an agreement",
+    "fld3FUpxOvRcPS3jn": "The event rests on one source, which could not be opened in this audit. The Oil & Gas Journal, the industry's journal of record, reported the same accord within the week (issue of 21 Nov 1994): the parties (Esso Exploration & Production Natuna and Pertamina), the field's position in the southern South China Sea about 800 miles north of Jakarta, the cost of up to $40 billion, and that the accord clears the way for a study rather than starting work at the field.",
+    "fldLNKEDNLcHZGvvr": "https://www.ogj.com/home/article/17211477/exxon-unit-plans-big-indonesian-lng-export-project : see excerpt",
+    "fldKc2iU5ksoa0hLI": "medium",
+    "fldwl7ABRAv6LyFpD": "AUDIT-20261201",
+    "fldfqbvxrV0gWXnOT": "undecided"
+   }
+  },
+  {
+   "fields": {
+    "fldxVoT40U6c8YjJR": "AUDIT-20261201:ID199301:issues",
+    "fldAWlqCGuzfFvQ9q": "move",
+    "fldEueixqATojA8MX": "ID199301",
+    "fldlegw6Hok3Vffx8": "ID",
+    "fldj3fzMuJeAg0Nrs": "1993",
+    "fldk6Brf934jWJoi4": "issues",
+    "fldIzgxZucsqyZ67L": "administrative, politics",
+    "fldUCuBtMUeU5AMG8": "politics",
+    "fld3FUpxOvRcPS3jn": "The administrative issue is 'the state's civilian administrative capacities over the area'. A diplomatic note asking China to clarify its map changes nothing in Indonesia's administration of the Natuna waters; it bears on the politics of the dispute only. ID199501, the 1995 public statements about the same note, is coded politics alone.",
+    "fldLNKEDNLcHZGvvr": "FBIS/ANTARA excerpt in the record: 'We submitted the diplomatic note soon after a Chinese delegate distributed a maritime map' (archive.org FBIS-EAS-95-069, not openable, judged from excerpt)",
+    "fldAeztfk1EYEofB7": "PH199302 (Romulo's 1993 statement calling out China) and PH199203: declarative, diplomatic, issue politics only.",
+    "fldKc2iU5ksoa0hLI": "medium",
+    "fldwl7ABRAv6LyFpD": "AUDIT-20261201",
+    "fldfqbvxrV0gWXnOT": "undecided"
+   }
+  },
+  {
+   "fields": {
+    "fldxVoT40U6c8YjJR": "AUDIT-20261201:ID199302:subregions",
+    "fldAWlqCGuzfFvQ9q": "move",
+    "fldEueixqATojA8MX": "ID199302",
+    "fldlegw6Hok3Vffx8": "ID",
+    "fldj3fzMuJeAg0Nrs": "1993",
+    "fldk6Brf934jWJoi4": "subregions",
+    "fldIzgxZucsqyZ67L": "10",
+    "fldUCuBtMUeU5AMG8": "none",
+    "fld3FUpxOvRcPS3jn": "Maintainer's ruling of 2026-12-08: a move whose accepted events all lie outside the ten sub-regions has none, and in the Natuna area Natuna Besar itself is outside polygon 10. The move's only event is the resettlement of families on the Natuna Islands, an act on land; the gazetteer feature it names (natuna-islands, 3.9 N, 108.1 E; natuna-besar, 3.91659 N, 108.20204 E) was tested against mavd_subregions.geojson and lies outside all ten polygons (polygon 10 begins at about 108.35 E).",
+    "fldLNKEDNLcHZGvvr": "data/reference/gazetteer_extra.csv: natuna-islands 3.90000, 108.10000; point-in-polygon test: in none of the ten. Storey excerpt in the record: '3,000 families would be resettled on the Natuna Islands'.",
+    "fldAeztfk1EYEofB7": "none comparable",
+    "fldKc2iU5ksoa0hLI": "medium",
+    "fldwl7ABRAv6LyFpD": "AUDIT-20261201",
+    "fldfqbvxrV0gWXnOT": "undecided"
+   }
+  },
+  {
+   "fields": {
+    "fldxVoT40U6c8YjJR": "AUDIT-20261201:ev-502251531b:place",
+    "fldAWlqCGuzfFvQ9q": "event",
+    "fldEueixqATojA8MX": "ev-502251531b",
+    "fldlegw6Hok3Vffx8": "ID",
+    "fldj3fzMuJeAg0Nrs": "1993",
+    "fldk6Brf934jWJoi4": "place",
+    "fldIzgxZucsqyZ67L": "Natuna Islands |  |  | subregion | 10",
+    "fldUCuBtMUeU5AMG8": "Natuna Islands | 3.90000 | 108.10000 | feature |",
+    "fld3FUpxOvRcPS3jn": "Follows the subregions finding on ID199302 (ruling of 2026-12-08): the resettlement is on the islands themselves, a gazetteer feature (natuna-islands) whose coordinates lie outside all ten polygons, so the event carries no sub-region; the precision is feature, with the gazetteer's coordinates.",
+    "fldLNKEDNLcHZGvvr": "data/reference/gazetteer_extra.csv: natuna-islands 3.90000, 108.10000; point-in-polygon test against mavd_subregions.geojson: in none.",
+    "fldAeztfk1EYEofB7": "none comparable",
+    "fldKc2iU5ksoa0hLI": "medium",
+    "fldwl7ABRAv6LyFpD": "AUDIT-20261201",
+    "fldfqbvxrV0gWXnOT": "undecided"
+   }
+  },
+  {
+   "fields": {
+    "fldxVoT40U6c8YjJR": "AUDIT-20261201:ID199302:dyads",
+    "fldAWlqCGuzfFvQ9q": "move",
+    "fldEueixqATojA8MX": "ID199302",
+    "fldlegw6Hok3Vffx8": "ID",
+    "fldj3fzMuJeAg0Nrs": "1993",
+    "fldk6Brf934jWJoi4": "dyads",
+    "fldIzgxZucsqyZ67L": "IU",
+    "fldUCuBtMUeU5AMG8": "IA",
+    "fld3FUpxOvRcPS3jn": "Guide I: 'Don't use U for \"no particular target\" — that is A; reserve U for the US'. The resettlement was reported as protecting the islands from would-be rival claimants, none named (and it was announced in May 1993, before the Chinese map at Surabaya in August); nothing in it concerns the United States. States at large is A.",
+    "fldLNKEDNLcHZGvvr": "Move description, after Storey (2000) citing Reuters 15 May 1993: 'to help protect the islands from would-be rival claimants' (source URL over 250 characters, not fetched; judged from excerpt)",
+    "fldAeztfk1EYEofB7": "CN199601 (rules with implications for states at large): dyad CA; PH199203, PH199801: PA.",
+    "fldKc2iU5ksoa0hLI": "medium",
+    "fldwl7ABRAv6LyFpD": "AUDIT-20261201",
+    "fldfqbvxrV0gWXnOT": "undecided"
+   }
+  },
+  {
+   "fields": {
+    "fldxVoT40U6c8YjJR": "AUDIT-20261201:ID199502:intensification_criterion",
+    "fldAWlqCGuzfFvQ9q": "move",
+    "fldEueixqATojA8MX": "ID199502",
+    "fldlegw6Hok3Vffx8": "ID",
+    "fldj3fzMuJeAg0Nrs": "1995",
+    "fldk6Brf934jWJoi4": "intensification_criterion",
+    "fldIzgxZucsqyZ67L": "novelty",
+    "fldUCuBtMUeU5AMG8": "frequency",
+    "fld3FUpxOvRcPS3jn": "Frequency is behaviour 'more frequent than in previous time periods, for example an increase in patrol activity'; novelty is 'a new method'. The source reports no new method: the Air Force chief said air patrols had 'lately intensified', which is a stated comparison with the earlier level, and military presence around the Natunas was already a practice (ID199303, the 1993 exercise, open through 1994). The statements of readiness grouped with it are not a new method either.",
+    "fldLNKEDNLcHZGvvr": "Suara Karya excerpt in the record: 'the Indonesian Air Force has lately intensified surveillance' (archive.org FBIS-EAS-95-071, not openable, judged from excerpt)",
+    "fldAeztfk1EYEofB7": "none comparable in the set; the guide's own example of frequency is 'an increase in patrol activity'.",
+    "fldKc2iU5ksoa0hLI": "medium",
+    "fldwl7ABRAv6LyFpD": "AUDIT-20261201",
+    "fldfqbvxrV0gWXnOT": "undecided"
+   }
+  }
+ ],
+ [
+  {
+   "fields": {
+    "fldxVoT40U6c8YjJR": "AUDIT-20261201:ID199502:domains",
+    "fldAWlqCGuzfFvQ9q": "move",
+    "fldEueixqATojA8MX": "ID199502",
+    "fldlegw6Hok3Vffx8": "ID",
+    "fldj3fzMuJeAg0Nrs": "1995",
+    "fldk6Brf934jWJoi4": "domains",
+    "fldIzgxZucsqyZ67L": "physical",
+    "fldUCuBtMUeU5AMG8": "domestic, physical",
+    "fld3FUpxOvRcPS3jn": "Domains are non-exclusive. Two of the move's three events are statements by the armed forces commander at home: to the House's Commission I on 20 February and to the press in Surabaya on 30 May, on ABRI's readiness to defend Indonesian territory. That is the domestic domain (acts 'aimed at the home population'); only the air patrols are physical.",
+    "fldLNKEDNLcHZGvvr": "RRI excerpts in the record: 'ABRI is ready to face any eventuality' (FBIS-EAS-95-034); 'it is therefore ABRI's duty to defend it' (FBIS-EAS-95-104); neither page openable, judged from excerpts",
+    "fldAeztfk1EYEofB7": "PH199201 (Chief of Staff Abadia warns the Philippines will fight for its claims): domains domestic, diplomatic.",
+    "fldKc2iU5ksoa0hLI": "low",
+    "fldwl7ABRAv6LyFpD": "AUDIT-20261201",
+    "fldfqbvxrV0gWXnOT": "undecided"
+   }
+  },
+  {
+   "fields": {
+    "fldxVoT40U6c8YjJR": "AUDIT-20261201:ev-254f046a37:place",
+    "fldAWlqCGuzfFvQ9q": "event",
+    "fldEueixqATojA8MX": "ev-254f046a37",
+    "fldlegw6Hok3Vffx8": "ID",
+    "fldj3fzMuJeAg0Nrs": "1995",
+    "fldk6Brf934jWJoi4": "place",
+    "fldIzgxZucsqyZ67L": "South China Sea |  |  | feature | 10",
+    "fldUCuBtMUeU5AMG8": "South China Sea | | | subregion | 10",
+    "fld3FUpxOvRcPS3jn": "'South China Sea' is not a feature and has no gazetteer point; the statement to Commission I names no place more exact than the sea, so the precision cannot be feature. The move's other events carry 'subregion'; the sub-region is kept because the event is unlocated and the move's patrols concern the Natuna waters.",
+    "fldLNKEDNLcHZGvvr": "Record's own location_name 'South China Sea' and excerpt: 'if the dispute has any impact on Indonesia's sovereignty' (FBIS-EAS-95-034, not openable)",
+    "fldAeztfk1EYEofB7": "none comparable",
+    "fldKc2iU5ksoa0hLI": "medium",
+    "fldwl7ABRAv6LyFpD": "AUDIT-20261201",
+    "fldfqbvxrV0gWXnOT": "undecided"
+   }
+  },
+  {
+   "fields": {
+    "fldxVoT40U6c8YjJR": "AUDIT-20261201:TW199301:subregions",
+    "fldAWlqCGuzfFvQ9q": "move",
+    "fldEueixqATojA8MX": "TW199301",
+    "fldlegw6Hok3Vffx8": "TW",
+    "fldj3fzMuJeAg0Nrs": "1993",
+    "fldk6Brf934jWJoi4": "subregions",
+    "fldIzgxZucsqyZ67L": "4",
+    "fldUCuBtMUeU5AMG8": "2, 3, 4, 5, 6, 7, 8, 9, 10",
+    "fld3FUpxOvRcPS3jn": "Rule J: tick each sub-region the acts fall in; a general declarative may have none. The Guidelines claim the Pratas, Macclesfield Bank, Paracels, Spratlys and all waters inside the historic-waters line; nothing singles out polygon 4 (Central E), and none of the three events is located there. `none` is not available because the events are unlocated (ruling of 2026-12-08), so the move should carry the same line-wide set as the like cases in the chunk: TW199101 (historic-waters claim at Bandung) and TW199204 (South China Sea Task Force), both 2-10.",
+    "fldLNKEDNLcHZGvvr": "Control Yuan report: \"南海歷史性水域界線內之海域為我國管轄之海域\" (https://cybsbox.cy.gov.tw/CYBSBoxSSL/edoc/download/38766)",
+    "fldAeztfk1EYEofB7": "none comparable in the comparison set (all demonstrative); the project's own like cases TW199101 and TW199204 carry 2-10.",
+    "fldKc2iU5ksoa0hLI": "medium",
+    "fldwl7ABRAv6LyFpD": "AUDIT-20261201",
+    "fldfqbvxrV0gWXnOT": "undecided"
+   }
+  },
+  {
+   "fields": {
+    "fldxVoT40U6c8YjJR": "AUDIT-20261201:TW199301:ongoing_through",
+    "fldAWlqCGuzfFvQ9q": "move",
+    "fldEueixqATojA8MX": "TW199301",
+    "fldlegw6Hok3Vffx8": "TW",
+    "fldj3fzMuJeAg0Nrs": "1993",
+    "fldk6Brf934jWJoi4": "ongoing_through",
+    "fldIzgxZucsqyZ67L": "1994",
+    "fldUCuBtMUeU5AMG8": "2005",
+    "fld3FUpxOvRcPS3jn": "Rule K: a law or administrative arrangement plainly still in force is not left at the move's year; such acts \"remain in place until abolished or abandoned\". The move's own source (already cited on ev-ca42aa19a0) says the Guidelines, their implementation table and the Task Force charter ceased to apply on 15 December 2005 (ROC year 94); the claim they state therefore ran through 2005, not 1994.",
+    "fldLNKEDNLcHZGvvr": "Control Yuan report: \"於 94 年 12 月 15 日停止適用\" (https://cybsbox.cy.gov.tw/CYBSBoxSSL/edoc/download/38766)",
+    "fldAeztfk1EYEofB7": "none comparable in the comparison set; Chubb's rule that declarative acts \"typically stay in effect in perpetuity unless actively renounced\" [IS].",
+    "fldKc2iU5ksoa0hLI": "high",
+    "fldwl7ABRAv6LyFpD": "AUDIT-20261201",
+    "fldfqbvxrV0gWXnOT": "undecided"
+   }
+  },
+  {
+   "fields": {
+    "fldxVoT40U6c8YjJR": "AUDIT-20261201:TW199401:domains",
+    "fldAWlqCGuzfFvQ9q": "move",
+    "fldEueixqATojA8MX": "TW199401",
+    "fldlegw6Hok3Vffx8": "TW",
+    "fldj3fzMuJeAg0Nrs": "1994",
+    "fldk6Brf934jWJoi4": "domains",
+    "fldIzgxZucsqyZ67L": "domestic",
+    "fldUCuBtMUeU5AMG8": "domestic, physical",
+    "fld3FUpxOvRcPS3jn": "Rule H: physical is \"real-world actions undertaken in the geography that is subject to the dispute\". The move is typed demonstrative and its events include a state vessel sampling water, plankton and fish around Taiping Island on 21-23 April 1994 (ev-a7dc0e9405) and land surveys carried out on Taiping; those are acts in the disputed geography, so physical applies beside domestic. The PCA annex did not open; judged from the record's excerpt and from Dzurek, who records Vietnam's May 1994 accusation about the surveys.",
+    "fldLNKEDNLcHZGvvr": "Record excerpt (PCA Annex 900): \"departing on April 15, Year 83 of the Republic [1994] to Taiping Island sea region\"; Dzurek: Vietnam accused the PRC and Taiwan of coordinating Spratly surveys (https://dur.ac.uk/media/durham-university/research-/research-centres/ibru-centre-for-borders-research/maps-and-databases/publications-database/Maritime-Briefings-(Vol.-2-no.-1).pdf)",
+    "fldAeztfk1EYEofB7": "CN198902 (CAS comprehensive surveys, 1989): demonstrative, physical.",
+    "fldKc2iU5ksoa0hLI": "medium",
+    "fldwl7ABRAv6LyFpD": "AUDIT-20261201",
+    "fldfqbvxrV0gWXnOT": "undecided"
+   }
+  },
+  {
+   "fields": {
+    "fldxVoT40U6c8YjJR": "AUDIT-20261201:TW199401:issues",
+    "fldAWlqCGuzfFvQ9q": "move",
+    "fldEueixqATojA8MX": "TW199401",
+    "fldlegw6Hok3Vffx8": "TW",
+    "fldj3fzMuJeAg0Nrs": "1994",
+    "fldk6Brf934jWJoi4": "issues",
+    "fldIzgxZucsqyZ67L": "administrative",
+    "fldUCuBtMUeU5AMG8": "administrative, fisheries",
+    "fld3FUpxOvRcPS3jn": "Rule H: tick every issue that applies. ev-a7dc0e9405 is a Council of Agriculture fishery training vessel surveying water quality, plankton and fish in Taiping waters: a fisheries-resource survey, so fisheries applies beside administrative. Judged from the record's excerpt (PCA annex did not open).",
+    "fldLNKEDNLcHZGvvr": "Record summary and excerpt of ev-a7dc0e9405 (PCA Annex 900, Council of Agriculture, 'Fishery Training No. 2').",
+    "fldAeztfk1EYEofB7": "CN198902 (CAS surveys, 1989): issues administrative, energy, fisheries.",
+    "fldKc2iU5ksoa0hLI": "low",
+    "fldwl7ABRAv6LyFpD": "AUDIT-20261201",
+    "fldfqbvxrV0gWXnOT": "undecided"
+   }
+  },
+  {
+   "fields": {
+    "fldxVoT40U6c8YjJR": "AUDIT-20261201:TW199401:description",
+    "fldAWlqCGuzfFvQ9q": "move",
+    "fldEueixqATojA8MX": "TW199401",
+    "fldlegw6Hok3Vffx8": "TW",
+    "fldj3fzMuJeAg0Nrs": "1994",
+    "fldk6Brf934jWJoi4": "description",
+    "fldIzgxZucsqyZ67L": "In 1994, under the South China Sea Policy Guidelines' implementation plan, the government completed land surveys and land registration of Dongsha (Pratas) Island and Taiping Island.",
+    "fldUCuBtMUeU5AMG8": "In 1994, under the South China Sea Policy Guidelines' implementation plan, the government completed land surveys and land registration of Dongsha (Pratas) Island and Taiping Island; from 15 April the Council of Agriculture sent the training vessel 'Fishery Training No. 2' to survey water quality, plankton and fish around Taiping Island (sampling there on 21-23 April), which Vietnam protested in May as coordinated with PRC surveys; and around 17 October the Ministry of Transportation and Communications announced that it would equip the weather station on Itu Aba, saying Taiwan would never renounce its sovereignty claim.",
+    "fld3FUpxOvRcPS3jn": "Checklist 11: the description is written from the sources with the intensification named. The move holds three events (land registration, the April fishery and water survey, the October weather-station announcement) but its description gives only the first, so the physical survey that makes the move demonstrative in the physical domain is invisible in the move record.",
+    "fldLNKEDNLcHZGvvr": "Control Yuan: \"83 年辦竣東沙島及太帄島之土地測量與登記\" (https://cybsbox.cy.gov.tw/CYBSBoxSSL/edoc/download/38766); Dzurek: \"Taiwan would never renounce its claim of sovereignty\" (https://dur.ac.uk/media/durham-university/research-/research-centres/ibru-centre-for-borders-research/maps-and-databases/publications-database/Maritime-Briefings-(Vol.-2-no.-1).pdf)",
+    "fldAeztfk1EYEofB7": "none comparable",
+    "fldKc2iU5ksoa0hLI": "medium",
+    "fldwl7ABRAv6LyFpD": "AUDIT-20261201",
+    "fldfqbvxrV0gWXnOT": "undecided"
+   }
+  },
+  {
+   "fields": {
+    "fldxVoT40U6c8YjJR": "AUDIT-20261201:TW199503:subregions",
+    "fldAWlqCGuzfFvQ9q": "move",
+    "fldEueixqATojA8MX": "TW199503",
+    "fldlegw6Hok3Vffx8": "TW",
+    "fldj3fzMuJeAg0Nrs": "1995",
+    "fldk6Brf934jWJoi4": "subregions",
+    "fldIzgxZucsqyZ67L": "4",
+    "fldUCuBtMUeU5AMG8": "5",
+    "fld3FUpxOvRcPS3jn": "Rule J: tick the sub-regions the acts fall in; do not put Pratas in a polygon it is not in. The announced patrol was to the ROC-held Spratlys (Taiping Island, which tests inside polygon 5) and the Pratas (outside all ten polygons); the boats in fact reached only the Pratas. Nothing in the move lies in polygon 4 (Central E: Macclesfield, Scarborough). `none` is not available because the event is unlocated (ruling of 2026-12-08), so the sub-region should be that of the announced Spratly destination, 5.",
+    "fldLNKEDNLcHZGvvr": "Dzurek: \"they would send patrol boats to the Spratlys\" (https://dur.ac.uk/media/durham-university/research-/research-centres/ibru-centre-for-borders-research/maps-and-databases/publications-database/Maritime-Briefings-(Vol.-2-no.-1).pdf); geojson test: Taiping 10.375 N 114.36667 E in polygon 5, Pratas 20.70 N 116.72 E in none.",
+    "fldAeztfk1EYEofB7": "none comparable",
+    "fldKc2iU5ksoa0hLI": "low",
+    "fldwl7ABRAv6LyFpD": "AUDIT-20261201",
+    "fldfqbvxrV0gWXnOT": "undecided"
+   }
+  }
  ]
 ]

@@ -1,0 +1,112 @@
+[
+ {
+  "kind": "move",
+  "id": "ID199901",
+  "field": "type",
+  "current": "demonstrative",
+  "proposed": "declarative",
+  "reasoning": "Binding ruling (rules §G): a reorganisation of the administrative units governing the islands is a 'change in domestic administrative arrangements', declarative. Law 53/1999 only splits Natuna Regency from Riau Islands Regency, one of eight new units in Riau; the text creates no presence on the ground. The move's domain is domestic only, which fits declarative.",
+  "evidence": "'Ibukota Kabupaten Natuna berkedudukan di Ranai.' https://jdih.kemenkeu.go.id/api/download/fulltext/1999/53TAHUN1999UU.htm",
+  "chubb": "CN201206 (Sansha City established, 2012): declarative, domestic, administrative/politics. PH197802 (PD 1596, Kalayaan) is demonstrative, but it annexed territory; the Natuna law does not.",
+  "confidence": "high"
+ },
+ {
+  "kind": "move",
+  "id": "ID199901",
+  "field": "dyads",
+  "current": "IU",
+  "proposed": "IC",
+  "reasoning": "Rules §I: U is reserved for the US (or the unclear); 'no particular target' is A. The law has nothing to do with the US. The claim an act on the Natuna group bears on is China's nine-dash line, as coded for the like administrative act ID199603 (IC) and the baselines ID199801 (IC IV). The law names no state, so IA is the alternative reading.",
+  "evidence": "Borders of the regency: 'sebelah utara dengan Laut Cina Selatan' https://jdih.kemenkeu.go.id/api/download/fulltext/1999/53TAHUN1999UU.htm",
+  "chubb": "CN201206 (Sansha City): CV CA, never U for a domestic administrative act.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "move",
+  "id": "ID199603",
+  "field": "type",
+  "current": "demonstrative",
+  "proposed": "declarative",
+  "reasoning": "Rules §G: an administrative act with no presence attached is declarative; it is demonstrative only when it manifests jurisdiction on the ground (court case, post office, resettlement). Keppres 71/1996 designates Natuna Island a development zone on paper; the source shows no construction or settlement. Domain is domestic only.",
+  "evidence": "'Pulau Natuna ditetapkan sebagai kawasan pengembangan ekonomi terpadu' https://peraturan.go.id/files/kp71-1996.pdf",
+  "chubb": "CN201206 (Sansha City) and CN198302 (naming of 287 features): declarative, domestic, administrative.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "move",
+  "id": "ID199603",
+  "field": "subregions",
+  "current": "10",
+  "proposed": "none",
+  "reasoning": "Maintainer's ruling of 2026-12-08: Natuna Besar itself is outside polygon 10; a move whose accepted events all lie outside has no sub-region. The only event is a decree on Pulau Natuna (Natuna Besar, gazetteer natuna-besar 3.91659, 108.20204), which tests outside all ten polygons.",
+  "evidence": "'meliputi seluruh wilayah Pulau Natuna dan pulau-pulau di sekitarnya' https://peraturan.go.id/files/kp71-1996.pdf",
+  "chubb": "none comparable",
+  "confidence": "medium"
+ },
+ {
+  "kind": "event",
+  "id": "ev-83b3419890",
+  "field": "place",
+  "current": "Pulau Natuna |  |  | subregion | 10",
+  "proposed": "Natuna Besar | 3.91659 | 108.20204 | feature | ",
+  "reasoning": "The decree names one island, Pulau Natuna, which is the gazetteer's Natuna Besar; its point tests outside all ten polygons of mavd_subregions.geojson, and the 2026-12-08 ruling places Natuna Besar outside polygon 10. Precision is the feature, not a sub-region.",
+  "evidence": "'Pulau Natuna ditetapkan sebagai kawasan pengembangan ekonomi terpadu' https://peraturan.go.id/files/kp71-1996.pdf",
+  "chubb": "none comparable",
+  "confidence": "medium"
+ },
+ {
+  "kind": "move",
+  "id": "ID200402",
+  "field": "subregions",
+  "current": "10",
+  "proposed": "none",
+  "reasoning": "Rules §J: do not put a place in a polygon it is not in. The only event is a handover at Pontianak of boats seized in West Kalimantan waters. Pontianak tests outside all ten polygons, and polygon 10 does not reach south of 3.09 N, while West Kalimantan's coast ends near 2.1 N. The source names neither Natuna nor the nine-dash line.",
+  "evidence": "'hasil tangkapan jajaran TNI AL di perairan Kalbar' https://www.liputan6.com/news/read/75423/belasan-kapal-asing-tangkapan-diserahkan-ke-nelayan",
+  "chubb": "none comparable",
+  "confidence": "medium"
+ },
+ {
+  "kind": "event",
+  "id": "ev-cdd40a3eca",
+  "field": "place",
+  "current": "Pontianak; West Kalimantan waters |  |  | feature | 10",
+  "proposed": "Pontianak | -0.02 | 109.34 | feature | ",
+  "reasoning": "The coded act, the handover, took place at Pontianak; the city (about 0.02 S, 109.34 E; not in the gazetteer, the position is the city's general one) tests outside all ten polygons. The seizures are placed only in 'perairan Kalbar', which lies south of polygon 10's southern edge (3.09 N).",
+  "evidence": "'hasil tangkapan jajaran TNI AL di perairan Kalbar' https://www.liputan6.com/news/read/75423/belasan-kapal-asing-tangkapan-diserahkan-ke-nelayan",
+  "chubb": "none comparable",
+  "confidence": "medium"
+ },
+ {
+  "kind": "move",
+  "id": "ID200402",
+  "field": "withdraw",
+  "current": "accepted",
+  "proposed": "withdraw",
+  "reasoning": "Act test, rules §D(4): the act must concern the South China Sea claim. The boats were seized in West Kalimantan waters, undisputed Indonesian waters south of the Natuna area; the source does not say how many were Vietnamese, nor names Natuna. Giving court-confiscated boats to local fishermen is a domestic disposal of forfeited property, not an act against a rival claim.",
+  "evidence": "'hasil tangkapan jajaran TNI AL di perairan Kalbar' https://www.liputan6.com/news/read/75423/belasan-kapal-asing-tangkapan-diserahkan-ke-nelayan",
+  "chubb": "Chubb's fisheries-enforcement moves (PH199702, PH200101, CN200403) are all at disputed features or waters: Scarborough, Spratlys, Paracels.",
+  "confidence": "low"
+ },
+ {
+  "kind": "event",
+  "id": "ev-59b17deec7",
+  "field": "date",
+  "current": "2001-05-01 | 2001-05-10 | month",
+  "proposed": "2001-05-01 | 2001-09-04 | month",
+  "reasoning": "The summary and the move's description include the early-September seizure of 11 boats in the Karimata Strait, reported by the record's second source on 4 September 2001; the event's date range stops at the first report (10 May) and should cover the acts it describes.",
+  "evidence": "'menangkap 11 kapal ikan asing berbendera Thailand dan Vietnam' https://www.liputan6.com/news/read/19317/belasan-kapal-ikan-asing-ditangkap-di-selat-karimata (record's excerpt, page not opened)",
+  "chubb": "none comparable",
+  "confidence": "medium"
+ },
+ {
+  "kind": "event",
+  "id": "ev-4d5b0cdec2",
+  "field": "source",
+  "current": "https://jdih.kemenkeu.go.id/api/download/fulltext/1999/53TAHUN1999UU.htm",
+  "proposed": "https://peraturan.go.id/files/uu53-1999.pdf | Undang-Undang Republik Indonesia Nomor 53 Tahun 1999 tentang Pembentukan Kabupaten Pelalawan, Kabupaten Rokan Hulu, Kabupaten Rokan Hilir, Kabupaten Siak, Kabupaten Karimun, Kabupaten Natuna, Kabupaten Kuantan Singingi, dan Kota Batam | peraturan.go.id (Kementerian Hukum) | 1999-10-04 | id | Ibukota Kabupaten Natuna berkedudukan di Ranai",
+  "reasoning": "Official text of the law on the Ministry of Law's regulations database, a second official copy beside the Finance Ministry's. It carries the enactment line (Jakarta, 4 October 1999) that supports the event's date, and the article seating the new regency at Ranai.",
+  "evidence": "https://peraturan.go.id/files/uu53-1999.pdf see excerpt",
+  "chubb": "",
+  "confidence": "high"
+ }
+]
