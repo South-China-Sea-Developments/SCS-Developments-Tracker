@@ -232,7 +232,7 @@ def test_a_landmark_places_nothing_unless_it_is_near():
 
 
 def test_places_outside_the_ten_resolve_and_fall_in_no_polygon():
-    # guide §D: the Indonesian sinking and basing sites of ID201501/ID201502 lie outside every sub-region
+    # guide §J: the Indonesian sinking and basing sites of ID201501/ID201502 lie outside every polygon (they take the nearest, 10)
     for text, fid in [("Off Pontianak, West Kalimantan", "pontianak"), ("Waters off Batam; seized off Anambas", "batam"),
                       ("Tarempa (Anambas), Ranai (Natuna)", "tarempa"), ("off Tanjung Pedas, Anambas", "anambas-islands"),
                       ("Sekatung Island, Natuna", "sekatung-island")]:
