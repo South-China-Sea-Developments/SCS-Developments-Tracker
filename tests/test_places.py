@@ -33,6 +33,10 @@ CODER_OVERRIDES = {
     "ev-d1c89a64f7": "Block ND2 (Lala-1), 'beyond 200 nm off Sabah' but in the Malaysia-Viet Nam Defined Area: coded 9 (2026-11-27)",
     "ev-cae2a725dd": "Blocks ND1/ND2, the West Capella drilling site, 'off Sabah': coded 9 (2026-11-27)",
     "ev-af5f71757f": "Viet Nam's note defending its central-area (VNM-C) shelf submission; the place text also names the Paracels and Spratlys: coded 3 like ev-5f77c68ada (re-review, 2026-12-09)",
+    "ev-42478fa105": "Tuna Block, about 140 nm north of Natuna Besar (near 6.3N, north of polygon 10's 6.0N edge): coded 9 at the maintainer's re-review (2026-12-09)",
+    "ev-b7895e69d6": "Tuna Block, about 140 nm north of Natuna Besar (near 6.3N, north of polygon 10's 6.0N edge): coded 9 at the maintainer's re-review (2026-12-09)",
+    "ev-d58dd0d126": "Tuna Block, about 140 nm north of Natuna Besar (near 6.3N, north of polygon 10's 6.0N edge): coded 9 at the maintainer's re-review (2026-12-09)",
+    "ev-e75b9338a8": "Tuna Block, about 140 nm north of Natuna Besar (near 6.3N, north of polygon 10's 6.0N edge): coded 9 at the maintainer's re-review (2026-12-09)",
 }
 
 
