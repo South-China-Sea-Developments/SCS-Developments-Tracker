@@ -12145,5 +12145,25 @@
     "fldfqbvxrV0gWXnOT": "undecided"
    }
   }
+ ],
+ [
+  {
+   "fields": {
+    "fldxVoT40U6c8YjJR": "AUDIT-20261201:ID201501:subregions",
+    "fldAWlqCGuzfFvQ9q": "move",
+    "fldEueixqATojA8MX": "ID201501",
+    "fldlegw6Hok3Vffx8": "ID",
+    "fldj3fzMuJeAg0Nrs": "2015",
+    "fldk6Brf934jWJoi4": "subregions",
+    "fldIzgxZucsqyZ67L": "10",
+    "fldUCuBtMUeU5AMG8": "none",
+    "fld3FUpxOvRcPS3jn": "Ruling of 2026-12-08: a move whose accepted events all lie outside the ten sub-regions has none. The coded acts are the sinkings, and every sinking site tests outside all ten polygons of mavd_subregions.geojson: Pontianak (0.0N 109.33E), Lemukutan (0.77N 108.71E), Tarempa (3.2N 106.18E, clearly west of polygon 10), Ranai (on Natuna Besar, 3.95N 108.38E), Batam (1.05N 104.03E). The seizures behind them (Natuna/Anambas EEZ) are not the coded act and are unlocated; if the maintainer reads the move by where the boats were caught, 10 stays. Held back until the gazetteer could place the sites; filed after #210 (2026-12-09). Taken with the three event place findings of the same move, the sitting validates.",
+    "fldLNKEDNLcHZGvvr": "Sites per the records: 'six off Pontianak' (https://www.thejakartapost.com/news/2015/05/21/nation-marks-awakening-day-sinks-big-chinese-boat.html); ANTARA pages not reachable, sites taken from the records' place fields and excerpts.",
+    "fldAeztfk1EYEofB7": "none comparable (Chubb coded no destruction of seized boats in port; CN201004, CN201304 are at-sea incidents in 10)",
+    "fldKc2iU5ksoa0hLI": "medium",
+    "fldwl7ABRAv6LyFpD": "AUDIT-20261201",
+    "fldfqbvxrV0gWXnOT": "undecided"
+   }
+  }
  ]
 ]

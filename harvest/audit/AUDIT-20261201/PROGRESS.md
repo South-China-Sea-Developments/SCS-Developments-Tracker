@@ -17,10 +17,10 @@ changes), and the rows are sent to the Re-review table at once (maintainer's ins
 
 - Work list: 1,737 records (323 project moves, 532 accepted events, 882 rejected or merged events) in 190
   claimant-year packets (`docs/audit-kit/make_packets.py`).
-- Reviewed so far: 1601 records; 682 findings: 466 on the coding and 216 proposed sources
-  ({'high': 225, 'low': 67, 'medium': 390}; by field {'source': 216, 'dyads': 71, 'ongoing_through': 71, 'place': 65, 'subregions': 58, 'decision': 44, 'issues': 33, 'description': 30, 'domains': 23, 'type': 21, 'date': 17, 'summary': 15, 'withdraw': 13, 'intensification_criterion': 4, 'move': 1}),
+- Reviewed so far: 1601 records; 683 findings: 467 on the coding and 216 proposed sources
+  ({'high': 225, 'low': 67, 'medium': 391}; by field {'source': 216, 'dyads': 71, 'ongoing_through': 71, 'place': 65, 'subregions': 59, 'decision': 44, 'issues': 33, 'description': 30, 'domains': 23, 'type': 21, 'date': 17, 'summary': 15, 'withdraw': 13, 'intensification_criterion': 4, 'move': 1}),
   every one accepted by `python -m pipeline.rereview rows`. Raw findings and tallies per job: `parts/`.
-- Rows in the Re-review table: 682 (batches 0–75), compared field by field with `batches.json`
+- Rows in the Re-review table: 683 (batches 0–76), compared field by field with `batches.json`
   after sending (`kit/verify_rows.py`).
 - Whole packets done under the first (full-size) brief: CN-2026, ID-2024, ID-2025, ID-2026, MY-2025, MY-2026,
   PH-2026, TW-2025, TW-2026, VN-2026, CN-2025, PH-2025. CN-2025 and PH-2025 were stopped after writing their
@@ -56,8 +56,9 @@ changes), and the rows are sent to the Re-review table at once (maintainer's ins
   place names). `kit/pratas_sweep.py` filed `subregions -> none` for the 13 project moves whose events are all at
   Pratas (job `pratas-sweep`, batches 43-44; applied together they validate). Natuna is left to the reviewers:
   polygon 10 is drawn around the nine-dash line's overlap with Indonesia's EEZ, so only Natuna Besar and waters
-  clearly west of it are outside (brief updated). MY201901 (off the Peninsula) and ID201501 (off Pontianak, Batam; finding held back in its tally) need
-  located events first. Before filing, each sitting is applied as if taken to a scratch copy and validated
+  clearly west of it are outside (brief updated). MY201901 (off the Peninsula) and ID201501 needed located events first. #210 (merged 2026-12-09) added Sekatung, the Anambas Islands,
+  Tarempa, Pontianak and Batam to the gazetteer; ID201501 `subregions -> none` was then filed (job `id201501-none`, batch 76;
+  simulated with its event findings, 0 errors). MY201901 still has a sea-wide event, so it is left to the maintainer. Before filing, each sitting is applied as if taken to a scratch copy and validated
   (`kit/simulate.py`), so no finding can block a sitting. The six
   Tuna-block findings of ID-2023-m1 (10 -> 9) are doubtful: the block is in 10 or outside, most likely.
 - Catch-up done 2026-12-08 on Opus 5.5 (jobs `catchup-a1`..`a6` for the 79 single-source accepted or merged events
