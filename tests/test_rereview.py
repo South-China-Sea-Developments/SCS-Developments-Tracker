@@ -233,8 +233,10 @@ def test_a_source_finding_is_refused_for_a_rejected_event_a_repeated_url_or_a_ma
     assert any("already cites" in x for x in errors) and any("only to accepted or merged" in x for x in errors)
 
 
-def test_subregions_none_reads_and_renders(data):
+def test_subregions_none_is_refused(data):
+    """Every move carries at least one sub-region, as all of Chubb's do; a place outside the ten takes the
+    nearest (maintainer, 2026-12-09, undoing the 'none' of 2026-12-08)."""
     m = next(r for r in table(data, "moves") if r["coded_by"] == "project")
-    flags = rereview.parse("move", "subregions", "none", {m["move_id"]: m}, m)
-    assert set(flags.values()) == {"0"} and len(flags) == 10
-    assert rereview.render("move", {**m, **flags}, "subregions") == "none"
+    with pytest.raises(rereview.FindingError):
+        rereview.parse("move", "subregions", "none", {m["move_id"]: m}, m)
+

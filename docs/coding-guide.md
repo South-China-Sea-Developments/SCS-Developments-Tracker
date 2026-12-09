@@ -216,9 +216,9 @@ Channel, not the Sulu or Arafura Seas)?
 **Why.** The definition is the filter [IS, *Assertiveness as a variable*]; the exclusions are deliberate
 (§I.4).
 **Here.** The brief's "What counts as an event" paragraph is this test in compiler form. The sub-region
-field (ten polygons, `data/reference/mavd_subregions.geojson`) is the geographic test; the Natuna waters
-and Pratas lie outside the ten polygons but inside the dispute, so an event there carries no sub-region
-and still counts.
+field (ten polygons, `data/reference/mavd_subregions.geojson`) records where the act bears; the Natuna
+waters and Pratas lie outside the ten polygons but inside the dispute, so an act there counts and takes the
+nearest sub-region (§J).
 **Don't.** Don't code a private company, a fishing cooperative or a professional association as the
 state unless the state sanctioned the act. Don't code a non-claimant's act (a US transit, an Australian
 flight) — but do code the claimant's *statement* about it if the statement asserts the claim (China's
@@ -392,8 +392,10 @@ you must, the unclear), and say which in the note.
 
 ### J. Sub-regions
 
-**Do.** Tick each of the ten sub-regions the move's acts fall in; a declarative move about the claim in
-general may have none.
+**Do.** Tick each of the ten sub-regions the move's acts fall in; every move has at least one. A
+declarative move about the claim in general takes the sub-regions the claim covers. An act outside the ten
+polygons takes the nearest: Pratas 4 (Central-East), Natuna Besar, the Anambas and the Indonesian coast 10
+(Far South).
 **Why.** "Pinning assertive state activities to specific geographic coordinates is a challenge … many
 real-world assertive behaviors … take place over an expanse of sea rather than at a single point. In
 addition, many assertive behaviors in the declarative type pertain to the state's claims in general"
@@ -402,7 +404,10 @@ and state claims".
 **Here.** Sub-region at move level is a coding; at event level, placement is a *lookup* — coordinates
 over a feature name over an extractor's guess (gazetteer, spec amendment ticket 08) — and the validator
 checks that a stated sub-region is the one the coordinates fall in.
-**Don't.** Don't invent coordinates. Don't put the Natuna waters or Pratas in a polygon they are not in.
+**Don't.** Don't invent coordinates, and don't move a place's coordinates into a polygon: the sub-region
+field carries the nearest one, the coordinates stay where the place is. Don't leave a move without a
+sub-region: Chubb gives one to every move he codes, his purely declarative ones included, and calls the ten
+polygons approximate [SR99, p. 32, fig. 15].
 
 ### K. Duration: ongoing, intensified further, or diminished
 
@@ -575,7 +580,7 @@ suggestions. Don't change a rule to fit a hard case without recording the rule c
    control of a possession change or was violence used (force)?
 7. Domains and issues ticked; physical ⇒ at least demonstrative; a statement is never physical.
 8. Dyads actor-first, every claim impinged on; A for states in general, U for the US.
-9. Sub-regions where the acts happened; none is allowed for a general declarative.
+9. Sub-regions where the acts happened, at least one; outside the ten, the nearest.
 10. `ongoing_through` set with the duration rule; last year's open moves re-checked for continuation or
     diminishment.
 11. Description written from the sources, with the intensification named and the sources inline.

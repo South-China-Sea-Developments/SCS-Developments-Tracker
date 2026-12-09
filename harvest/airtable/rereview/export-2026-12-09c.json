@@ -1,0 +1,787 @@
+{
+ "records": [
+  {
+   "id": "recfL4otbJvpCQ38r",
+   "cellValuesByFieldId": {
+    "fldxVoT40U6c8YjJR": "AUDIT-20261201-R2:ev-83b3419890:place",
+    "fldAWlqCGuzfFvQ9q": {
+     "name": "event"
+    },
+    "fldEueixqATojA8MX": "ev-83b3419890",
+    "fldlegw6Hok3Vffx8": {
+     "name": "ID"
+    },
+    "fldj3fzMuJeAg0Nrs": "1996",
+    "fldk6Brf934jWJoi4": {
+     "name": "place"
+    },
+    "fldIzgxZucsqyZ67L": "Natuna Besar | 3.91659 | 108.20204 | feature | ",
+    "fldUCuBtMUeU5AMG8": "Natuna Besar | 3.91659 | 108.20204 | feature | 10",
+    "fld3FUpxOvRcPS3jn": "Maintainer's ruling of 2026-12-09: a place outside the ten polygons takes the nearest one. The event lies outside all ten by its coordinates (3.91659, 108.20204); the nearest is 10 Far South, about 93 km away. The 2026-12-08 rule had cleared its sub-region. Coordinates are unchanged; only the sub-region is added. Mechanical finding.",
+    "fldLNKEDNLcHZGvvr": "Natuna Besar: nearest polygon 10 (Far South), 93 km (data/reference/mavd_subregions.geojson)",
+    "fldAeztfk1EYEofB7": "SR99 presents its ten-subregion map as approximate, and every one of Chubb's 358 coded moves carries at least one sub-region, his purely declarative moves included; he describes the Far South as the area off Borneo and the Natuna Islands.",
+    "fldKc2iU5ksoa0hLI": {
+     "name": "high"
+    },
+    "fldwl7ABRAv6LyFpD": "AUDIT-20261201-R2",
+    "fldfqbvxrV0gWXnOT": {
+     "name": "take"
+    }
+   }
+  },
+  {
+   "id": "rec1tYkTgxHLS2oRn",
+   "cellValuesByFieldId": {
+    "fldxVoT40U6c8YjJR": "AUDIT-20261201-R2:ev-502251531b:place",
+    "fldAWlqCGuzfFvQ9q": {
+     "name": "event"
+    },
+    "fldEueixqATojA8MX": "ev-502251531b",
+    "fldlegw6Hok3Vffx8": {
+     "name": "ID"
+    },
+    "fldj3fzMuJeAg0Nrs": "1993",
+    "fldk6Brf934jWJoi4": {
+     "name": "place"
+    },
+    "fldIzgxZucsqyZ67L": "Natuna Islands | 3.90000 | 108.10000 | feature | ",
+    "fldUCuBtMUeU5AMG8": "Natuna Islands | 3.90000 | 108.10000 | feature | 10",
+    "fld3FUpxOvRcPS3jn": "Maintainer's ruling of 2026-12-09: a place outside the ten polygons takes the nearest one. The event lies outside all ten by its coordinates (3.9, 108.1); the nearest is 10 Far South, about 104 km away. The 2026-12-08 rule had cleared its sub-region. Coordinates are unchanged; only the sub-region is added. Mechanical finding.",
+    "fldLNKEDNLcHZGvvr": "Natuna Islands: nearest polygon 10 (Far South), 104 km (data/reference/mavd_subregions.geojson)",
+    "fldAeztfk1EYEofB7": "SR99 presents its ten-subregion map as approximate, and every one of Chubb's 358 coded moves carries at least one sub-region, his purely declarative moves included; he describes the Far South as the area off Borneo and the Natuna Islands.",
+    "fldKc2iU5ksoa0hLI": {
+     "name": "high"
+    },
+    "fldwl7ABRAv6LyFpD": "AUDIT-20261201-R2",
+    "fldfqbvxrV0gWXnOT": {
+     "name": "take"
+    }
+   }
+  },
+  {
+   "id": "reciHjmWbdSlqlB5D",
+   "cellValuesByFieldId": {
+    "fldxVoT40U6c8YjJR": "AUDIT-20261201-R2:ev-7887a06047:place",
+    "fldAWlqCGuzfFvQ9q": {
+     "name": "event"
+    },
+    "fldEueixqATojA8MX": "ev-7887a06047",
+    "fldlegw6Hok3Vffx8": {
+     "name": "ID"
+    },
+    "fldj3fzMuJeAg0Nrs": "2008",
+    "fldk6Brf934jWJoi4": {
+     "name": "place"
+    },
+    "fldIzgxZucsqyZ67L": "Sengiap beach and Ranai air base, Natuna Besar | 3.91659 | 108.20204 | feature | ",
+    "fldUCuBtMUeU5AMG8": "Sengiap beach and Ranai air base, Natuna Besar | 3.91659 | 108.20204 | feature | 10",
+    "fld3FUpxOvRcPS3jn": "Maintainer's ruling of 2026-12-09: a place outside the ten polygons takes the nearest one. The event lies outside all ten by its coordinates (3.91659, 108.20204); the nearest is 10 Far South, about 93 km away. The 2026-12-08 rule had cleared its sub-region. Coordinates are unchanged; only the sub-region is added. Mechanical finding.",
+    "fldLNKEDNLcHZGvvr": "Sengiap beach and Ranai air base, Natuna Besar: nearest polygon 10 (Far South), 93 km (data/reference/mavd_subregions.geojson)",
+    "fldAeztfk1EYEofB7": "SR99 presents its ten-subregion map as approximate, and every one of Chubb's 358 coded moves carries at least one sub-region, his purely declarative moves included; he describes the Far South as the area off Borneo and the Natuna Islands.",
+    "fldKc2iU5ksoa0hLI": {
+     "name": "high"
+    },
+    "fldwl7ABRAv6LyFpD": "AUDIT-20261201-R2",
+    "fldfqbvxrV0gWXnOT": {
+     "name": "take"
+    }
+   }
+  },
+  {
+   "id": "recUNqVNBGZqeDcFD",
+   "cellValuesByFieldId": {
+    "fldxVoT40U6c8YjJR": "AUDIT-20261201-R2:ev-499f08d5bc:place",
+    "fldAWlqCGuzfFvQ9q": {
+     "name": "event"
+    },
+    "fldEueixqATojA8MX": "ev-499f08d5bc",
+    "fldlegw6Hok3Vffx8": {
+     "name": "ID"
+    },
+    "fldj3fzMuJeAg0Nrs": "2014",
+    "fldk6Brf934jWJoi4": {
+     "name": "place"
+    },
+    "fldIzgxZucsqyZ67L": "Tanjung Pedas, Anambas Islands, Riau Islands |  |  | feature | ",
+    "fldUCuBtMUeU5AMG8": "Tanjung Pedas, Anambas Islands, Riau Islands | | | feature | 10",
+    "fld3FUpxOvRcPS3jn": "Maintainer's ruling of 2026-12-09: a place outside the ten polygons takes the nearest one. The event lies outside all ten by the gazetteer feature its place names, Anambas Islands (3.1, 105.66667); the nearest is 10 Far South, about 387 km away. The 2026-12-08 rule had cleared its sub-region. Coordinates are unchanged; only the sub-region is added. Mechanical finding.",
+    "fldLNKEDNLcHZGvvr": "Tanjung Pedas, Anambas Islands, Riau Islands: nearest polygon 10 (Far South), 387 km (data/reference/mavd_subregions.geojson)",
+    "fldAeztfk1EYEofB7": "SR99 presents its ten-subregion map as approximate, and every one of Chubb's 358 coded moves carries at least one sub-region, his purely declarative moves included; he describes the Far South as the area off Borneo and the Natuna Islands.",
+    "fldKc2iU5ksoa0hLI": {
+     "name": "high"
+    },
+    "fldwl7ABRAv6LyFpD": "AUDIT-20261201-R2",
+    "fldfqbvxrV0gWXnOT": {
+     "name": "take"
+    }
+   }
+  },
+  {
+   "id": "recjX5n8CWw4gHcGt",
+   "cellValuesByFieldId": {
+    "fldxVoT40U6c8YjJR": "AUDIT-20261201-R2:ev-a4f944dc5e:place",
+    "fldAWlqCGuzfFvQ9q": {
+     "name": "event"
+    },
+    "fldEueixqATojA8MX": "ev-a4f944dc5e",
+    "fldlegw6Hok3Vffx8": {
+     "name": "ID"
+    },
+    "fldj3fzMuJeAg0Nrs": "2015",
+    "fldk6Brf934jWJoi4": {
+     "name": "place"
+    },
+    "fldIzgxZucsqyZ67L": "Off Pontianak, West Kalimantan (and other sites nationwide) |  |  | feature | ",
+    "fldUCuBtMUeU5AMG8": "Off Pontianak, West Kalimantan (and other sites nationwide) | | | feature | 10",
+    "fld3FUpxOvRcPS3jn": "Maintainer's ruling of 2026-12-09: a place outside the ten polygons takes the nearest one. The event lies outside all ten by the gazetteer feature its place names, Pontianak (-0.03194, 109.325); the nearest is 10 Far South, about 375 km away. The 2026-12-08 rule had cleared its sub-region. Coordinates are unchanged; only the sub-region is added. Mechanical finding.",
+    "fldLNKEDNLcHZGvvr": "Off Pontianak, West Kalimantan (and other sites nationwide): nearest polygon 10 (Far South), 375 km (data/reference/mavd_subregions.geojson)",
+    "fldAeztfk1EYEofB7": "SR99 presents its ten-subregion map as approximate, and every one of Chubb's 358 coded moves carries at least one sub-region, his purely declarative moves included; he describes the Far South as the area off Borneo and the Natuna Islands.",
+    "fldKc2iU5ksoa0hLI": {
+     "name": "high"
+    },
+    "fldwl7ABRAv6LyFpD": "AUDIT-20261201-R2",
+    "fldfqbvxrV0gWXnOT": {
+     "name": "take"
+    }
+   }
+  },
+  {
+   "id": "recYTdmFskOe8ZcGR",
+   "cellValuesByFieldId": {
+    "fldxVoT40U6c8YjJR": "AUDIT-20261201-R2:ev-169a8b7241:place",
+    "fldAWlqCGuzfFvQ9q": {
+     "name": "event"
+    },
+    "fldEueixqATojA8MX": "ev-169a8b7241",
+    "fldlegw6Hok3Vffx8": {
+     "name": "ID"
+    },
+    "fldj3fzMuJeAg0Nrs": "2015",
+    "fldk6Brf934jWJoi4": {
+     "name": "place"
+    },
+    "fldIzgxZucsqyZ67L": "Tarempa (Anambas, 03°12'N 106°11'E), Ranai (Natuna), Pontianak and Lemukutan Island (West Kalimantan) |  |  | subregion | ",
+    "fldUCuBtMUeU5AMG8": "Tarempa (Anambas, 03°12'N 106°11'E), Ranai (Natuna), Pontianak and Lemukutan Island (West Kalimantan) | | | subregion | 10",
+    "fld3FUpxOvRcPS3jn": "Maintainer's ruling of 2026-12-09: a place outside the ten polygons takes the nearest one. The event lies outside all ten by the gazetteer feature its place names, Tarempa (3.21817, 106.219); the nearest is 10 Far South, about 325 km away. The 2026-12-08 rule had cleared its sub-region. Coordinates are unchanged; only the sub-region is added. Mechanical finding.",
+    "fldLNKEDNLcHZGvvr": "Tarempa (Anambas, 03°12'N 106°11'E), Ranai (Natuna), Pontianak and Lemukutan Island (West Kalimantan): nearest polygon 10 (Far South), 325 km (data/reference/mavd_subregions.geojson)",
+    "fldAeztfk1EYEofB7": "SR99 presents its ten-subregion map as approximate, and every one of Chubb's 358 coded moves carries at least one sub-region, his purely declarative moves included; he describes the Far South as the area off Borneo and the Natuna Islands.",
+    "fldKc2iU5ksoa0hLI": {
+     "name": "high"
+    },
+    "fldwl7ABRAv6LyFpD": "AUDIT-20261201-R2",
+    "fldfqbvxrV0gWXnOT": {
+     "name": "take"
+    }
+   }
+  },
+  {
+   "id": "recGj0P7pcZWzuhcb",
+   "cellValuesByFieldId": {
+    "fldxVoT40U6c8YjJR": "AUDIT-20261201-R2:ev-35e97bc7d1:place",
+    "fldAWlqCGuzfFvQ9q": {
+     "name": "event"
+    },
+    "fldEueixqATojA8MX": "ev-35e97bc7d1",
+    "fldlegw6Hok3Vffx8": {
+     "name": "ID"
+    },
+    "fldj3fzMuJeAg0Nrs": "2015",
+    "fldk6Brf934jWJoi4": {
+     "name": "place"
+    },
+    "fldIzgxZucsqyZ67L": "Natuna Besar (TNI base) | 3.91659 | 108.20204 | feature | ",
+    "fldUCuBtMUeU5AMG8": "Natuna Besar (TNI base) | 3.91659 | 108.20204 | feature | 10",
+    "fld3FUpxOvRcPS3jn": "Maintainer's ruling of 2026-12-09: a place outside the ten polygons takes the nearest one. The event lies outside all ten by its coordinates (3.91659, 108.20204); the nearest is 10 Far South, about 93 km away. The 2026-12-08 rule had cleared its sub-region. Coordinates are unchanged; only the sub-region is added. Mechanical finding.",
+    "fldLNKEDNLcHZGvvr": "Natuna Besar (TNI base): nearest polygon 10 (Far South), 93 km (data/reference/mavd_subregions.geojson)",
+    "fldAeztfk1EYEofB7": "SR99 presents its ten-subregion map as approximate, and every one of Chubb's 358 coded moves carries at least one sub-region, his purely declarative moves included; he describes the Far South as the area off Borneo and the Natuna Islands.",
+    "fldKc2iU5ksoa0hLI": {
+     "name": "high"
+    },
+    "fldwl7ABRAv6LyFpD": "AUDIT-20261201-R2",
+    "fldfqbvxrV0gWXnOT": {
+     "name": "take"
+    }
+   }
+  },
+  {
+   "id": "recirC3t62OXGObbE",
+   "cellValuesByFieldId": {
+    "fldxVoT40U6c8YjJR": "AUDIT-20261201-R2:ev-acee3a30bb:place",
+    "fldAWlqCGuzfFvQ9q": {
+     "name": "event"
+    },
+    "fldEueixqATojA8MX": "ev-acee3a30bb",
+    "fldlegw6Hok3Vffx8": {
+     "name": "ID"
+    },
+    "fldj3fzMuJeAg0Nrs": "2015",
+    "fldk6Brf934jWJoi4": {
+     "name": "place"
+    },
+    "fldIzgxZucsqyZ67L": "Pontianak (Sungai Rengas) and Batam waters |  |  | feature | ",
+    "fldUCuBtMUeU5AMG8": "Pontianak (Sungai Rengas) and Batam waters | | | feature | 10",
+    "fld3FUpxOvRcPS3jn": "Maintainer's ruling of 2026-12-09: a place outside the ten polygons takes the nearest one. The event lies outside all ten by the gazetteer feature its place names, Pontianak (-0.03194, 109.325); the nearest is 10 Far South, about 375 km away. The 2026-12-08 rule had cleared its sub-region. Coordinates are unchanged; only the sub-region is added. Mechanical finding.",
+    "fldLNKEDNLcHZGvvr": "Pontianak (Sungai Rengas) and Batam waters: nearest polygon 10 (Far South), 375 km (data/reference/mavd_subregions.geojson)",
+    "fldAeztfk1EYEofB7": "SR99 presents its ten-subregion map as approximate, and every one of Chubb's 358 coded moves carries at least one sub-region, his purely declarative moves included; he describes the Far South as the area off Borneo and the Natuna Islands.",
+    "fldKc2iU5ksoa0hLI": {
+     "name": "high"
+    },
+    "fldwl7ABRAv6LyFpD": "AUDIT-20261201-R2",
+    "fldfqbvxrV0gWXnOT": {
+     "name": "take"
+    }
+   }
+  },
+  {
+   "id": "recrJhCOAVXmchW5Y",
+   "cellValuesByFieldId": {
+    "fldxVoT40U6c8YjJR": "AUDIT-20261201-R2:ev-b089ffb9bc:place",
+    "fldAWlqCGuzfFvQ9q": {
+     "name": "event"
+    },
+    "fldEueixqATojA8MX": "ev-b089ffb9bc",
+    "fldlegw6Hok3Vffx8": {
+     "name": "ID"
+    },
+    "fldj3fzMuJeAg0Nrs": "2016",
+    "fldk6Brf934jWJoi4": {
+     "name": "place"
+    },
+    "fldIzgxZucsqyZ67L": "Natuna (Ranai airbase) |  |  | feature | ",
+    "fldUCuBtMUeU5AMG8": "Natuna (Ranai airbase) | | | feature | 10",
+    "fld3FUpxOvRcPS3jn": "Maintainer's ruling of 2026-12-09: a place outside the ten polygons takes the nearest one. The event lies outside all ten by the gazetteer feature its place names, Natuna Islands (3.9, 108.1); the nearest is 10 Far South, about 104 km away. The 2026-12-08 rule had cleared its sub-region. Coordinates are unchanged; only the sub-region is added. Mechanical finding.",
+    "fldLNKEDNLcHZGvvr": "Natuna (Ranai airbase): nearest polygon 10 (Far South), 104 km (data/reference/mavd_subregions.geojson)",
+    "fldAeztfk1EYEofB7": "SR99 presents its ten-subregion map as approximate, and every one of Chubb's 358 coded moves carries at least one sub-region, his purely declarative moves included; he describes the Far South as the area off Borneo and the Natuna Islands.",
+    "fldKc2iU5ksoa0hLI": {
+     "name": "high"
+    },
+    "fldwl7ABRAv6LyFpD": "AUDIT-20261201-R2",
+    "fldfqbvxrV0gWXnOT": {
+     "name": "take"
+    }
+   }
+  },
+  {
+   "id": "rec7SN60skiOeCBHq",
+   "cellValuesByFieldId": {
+    "fldxVoT40U6c8YjJR": "AUDIT-20261201-R2:ev-d11db7990b:place",
+    "fldAWlqCGuzfFvQ9q": {
+     "name": "event"
+    },
+    "fldEueixqATojA8MX": "ev-d11db7990b",
+    "fldlegw6Hok3Vffx8": {
+     "name": "ID"
+    },
+    "fldj3fzMuJeAg0Nrs": "2018",
+    "fldk6Brf934jWJoi4": {
+     "name": "place"
+    },
+    "fldIzgxZucsqyZ67L": "Selat Lampa, Natuna Besar Island |  |  | feature | ",
+    "fldUCuBtMUeU5AMG8": "Selat Lampa, Natuna Besar Island | | | feature | 10",
+    "fld3FUpxOvRcPS3jn": "Maintainer's ruling of 2026-12-09: a place outside the ten polygons takes the nearest one. The event lies outside all ten by the gazetteer feature its place names, Natuna Besar (3.91659, 108.20204); the nearest is 10 Far South, about 93 km away. The 2026-12-08 rule had cleared its sub-region. Coordinates are unchanged; only the sub-region is added. Mechanical finding.",
+    "fldLNKEDNLcHZGvvr": "Selat Lampa, Natuna Besar Island: nearest polygon 10 (Far South), 93 km (data/reference/mavd_subregions.geojson)",
+    "fldAeztfk1EYEofB7": "SR99 presents its ten-subregion map as approximate, and every one of Chubb's 358 coded moves carries at least one sub-region, his purely declarative moves included; he describes the Far South as the area off Borneo and the Natuna Islands.",
+    "fldKc2iU5ksoa0hLI": {
+     "name": "high"
+    },
+    "fldwl7ABRAv6LyFpD": "AUDIT-20261201-R2",
+    "fldfqbvxrV0gWXnOT": {
+     "name": "take"
+    }
+   }
+  },
+  {
+   "id": "recnKIQOo4LGrQHee",
+   "cellValuesByFieldId": {
+    "fldxVoT40U6c8YjJR": "AUDIT-20261201-R2:ID199302:subregions",
+    "fldAWlqCGuzfFvQ9q": {
+     "name": "move"
+    },
+    "fldEueixqATojA8MX": "ID199302",
+    "fldlegw6Hok3Vffx8": {
+     "name": "ID"
+    },
+    "fldj3fzMuJeAg0Nrs": "1993",
+    "fldk6Brf934jWJoi4": {
+     "name": "subregions"
+    },
+    "fldIzgxZucsqyZ67L": "none",
+    "fldUCuBtMUeU5AMG8": "10",
+    "fld3FUpxOvRcPS3jn": "Maintainer's ruling of 2026-12-09: every move carries at least one sub-region, as all of Chubb's do; a place outside the ten polygons takes the nearest one. This undoes the 'none' of the 2026-12-08 rule (#209). Mechanical finding.",
+    "fldLNKEDNLcHZGvvr": "ev-502251531b: nearest 10 Far South, 104 km",
+    "fldAeztfk1EYEofB7": "SR99 presents its ten-subregion map as approximate, and every one of Chubb's 358 coded moves carries at least one sub-region, his purely declarative moves included; he describes the Far South as the area off Borneo and the Natuna Islands.",
+    "fldKc2iU5ksoa0hLI": {
+     "name": "high"
+    },
+    "fldwl7ABRAv6LyFpD": "AUDIT-20261201-R2",
+    "fldfqbvxrV0gWXnOT": {
+     "name": "take"
+    }
+   }
+  },
+  {
+   "id": "recvOn5opNDE9iZzn",
+   "cellValuesByFieldId": {
+    "fldxVoT40U6c8YjJR": "AUDIT-20261201-R2:ID200803:subregions",
+    "fldAWlqCGuzfFvQ9q": {
+     "name": "move"
+    },
+    "fldEueixqATojA8MX": "ID200803",
+    "fldlegw6Hok3Vffx8": {
+     "name": "ID"
+    },
+    "fldj3fzMuJeAg0Nrs": "2008",
+    "fldk6Brf934jWJoi4": {
+     "name": "subregions"
+    },
+    "fldIzgxZucsqyZ67L": "none",
+    "fldUCuBtMUeU5AMG8": "10",
+    "fld3FUpxOvRcPS3jn": "Maintainer's ruling of 2026-12-09: every move carries at least one sub-region, as all of Chubb's do; a place outside the ten polygons takes the nearest one. This undoes the 'none' of the 2026-12-08 rule (#209). Mechanical finding.",
+    "fldLNKEDNLcHZGvvr": "ev-7887a06047: nearest 10 Far South, 93 km",
+    "fldAeztfk1EYEofB7": "SR99 presents its ten-subregion map as approximate, and every one of Chubb's 358 coded moves carries at least one sub-region, his purely declarative moves included; he describes the Far South as the area off Borneo and the Natuna Islands.",
+    "fldKc2iU5ksoa0hLI": {
+     "name": "high"
+    },
+    "fldwl7ABRAv6LyFpD": "AUDIT-20261201-R2",
+    "fldfqbvxrV0gWXnOT": {
+     "name": "take"
+    }
+   }
+  },
+  {
+   "id": "rec8RPxx03NX39D9T",
+   "cellValuesByFieldId": {
+    "fldxVoT40U6c8YjJR": "AUDIT-20261201-R2:ID201501:subregions",
+    "fldAWlqCGuzfFvQ9q": {
+     "name": "move"
+    },
+    "fldEueixqATojA8MX": "ID201501",
+    "fldlegw6Hok3Vffx8": {
+     "name": "ID"
+    },
+    "fldj3fzMuJeAg0Nrs": "2015",
+    "fldk6Brf934jWJoi4": {
+     "name": "subregions"
+    },
+    "fldIzgxZucsqyZ67L": "none",
+    "fldUCuBtMUeU5AMG8": "10",
+    "fld3FUpxOvRcPS3jn": "Maintainer's ruling of 2026-12-09: every move carries at least one sub-region, as all of Chubb's do; a place outside the ten polygons takes the nearest one. This undoes the 'none' of the 2026-12-08 rule (#209). Mechanical finding.",
+    "fldLNKEDNLcHZGvvr": "ev-a4f944dc5e: nearest 10 Far South, 375 km; ev-169a8b7241: nearest 10 Far South, 325 km; ev-acee3a30bb: nearest 10 Far South, 375 km; ev-872229c888: nearest 10 Far South, 649 km",
+    "fldAeztfk1EYEofB7": "SR99 presents its ten-subregion map as approximate, and every one of Chubb's 358 coded moves carries at least one sub-region, his purely declarative moves included; he describes the Far South as the area off Borneo and the Natuna Islands.",
+    "fldKc2iU5ksoa0hLI": {
+     "name": "high"
+    },
+    "fldwl7ABRAv6LyFpD": "AUDIT-20261201-R2",
+    "fldfqbvxrV0gWXnOT": {
+     "name": "take"
+    }
+   }
+  },
+  {
+   "id": "recRPDdRCpRzbzqXz",
+   "cellValuesByFieldId": {
+    "fldxVoT40U6c8YjJR": "AUDIT-20261201-R2:ID199603:subregions",
+    "fldAWlqCGuzfFvQ9q": {
+     "name": "move"
+    },
+    "fldEueixqATojA8MX": "ID199603",
+    "fldlegw6Hok3Vffx8": {
+     "name": "ID"
+    },
+    "fldj3fzMuJeAg0Nrs": "1996",
+    "fldk6Brf934jWJoi4": {
+     "name": "subregions"
+    },
+    "fldIzgxZucsqyZ67L": "none",
+    "fldUCuBtMUeU5AMG8": "10",
+    "fld3FUpxOvRcPS3jn": "Maintainer's ruling of 2026-12-09: every move carries at least one sub-region, as all of Chubb's do; a place outside the ten polygons takes the nearest one. This undoes the 'none' of the 2026-12-08 rule (#209). Mechanical finding.",
+    "fldLNKEDNLcHZGvvr": "ev-83b3419890: nearest 10 Far South, 93 km",
+    "fldAeztfk1EYEofB7": "SR99 presents its ten-subregion map as approximate, and every one of Chubb's 358 coded moves carries at least one sub-region, his purely declarative moves included; he describes the Far South as the area off Borneo and the Natuna Islands.",
+    "fldKc2iU5ksoa0hLI": {
+     "name": "high"
+    },
+    "fldwl7ABRAv6LyFpD": "AUDIT-20261201-R2",
+    "fldfqbvxrV0gWXnOT": {
+     "name": "take"
+    }
+   }
+  },
+  {
+   "id": "recSzToDURdlZdgXT",
+   "cellValuesByFieldId": {
+    "fldxVoT40U6c8YjJR": "AUDIT-20261201-R2:TW197601:subregions",
+    "fldAWlqCGuzfFvQ9q": {
+     "name": "move"
+    },
+    "fldEueixqATojA8MX": "TW197601",
+    "fldlegw6Hok3Vffx8": {
+     "name": "TW"
+    },
+    "fldj3fzMuJeAg0Nrs": "1976",
+    "fldk6Brf934jWJoi4": {
+     "name": "subregions"
+    },
+    "fldIzgxZucsqyZ67L": "none",
+    "fldUCuBtMUeU5AMG8": "4",
+    "fld3FUpxOvRcPS3jn": "Maintainer's ruling of 2026-12-09: every move carries at least one sub-region, as all of Chubb's do; a place outside the ten polygons takes the nearest one. This undoes the 'none' of the 2026-12-08 rule (#209). Mechanical finding.",
+    "fldLNKEDNLcHZGvvr": "ev-ae2fb3fb40: nearest 4 Central E, 292 km",
+    "fldAeztfk1EYEofB7": "SR99 presents its ten-subregion map as approximate, and every one of Chubb's 358 coded moves carries at least one sub-region, his purely declarative moves included; he describes the Far South as the area off Borneo and the Natuna Islands.",
+    "fldKc2iU5ksoa0hLI": {
+     "name": "high"
+    },
+    "fldwl7ABRAv6LyFpD": "AUDIT-20261201-R2",
+    "fldfqbvxrV0gWXnOT": {
+     "name": "take"
+    }
+   }
+  },
+  {
+   "id": "recu0a7539rByPsje",
+   "cellValuesByFieldId": {
+    "fldxVoT40U6c8YjJR": "AUDIT-20261201-R2:TW197901:subregions",
+    "fldAWlqCGuzfFvQ9q": {
+     "name": "move"
+    },
+    "fldEueixqATojA8MX": "TW197901",
+    "fldlegw6Hok3Vffx8": {
+     "name": "TW"
+    },
+    "fldj3fzMuJeAg0Nrs": "1979",
+    "fldk6Brf934jWJoi4": {
+     "name": "subregions"
+    },
+    "fldIzgxZucsqyZ67L": "none",
+    "fldUCuBtMUeU5AMG8": "4",
+    "fld3FUpxOvRcPS3jn": "Maintainer's ruling of 2026-12-09: every move carries at least one sub-region, as all of Chubb's do; a place outside the ten polygons takes the nearest one. This undoes the 'none' of the 2026-12-08 rule (#209). Mechanical finding.",
+    "fldLNKEDNLcHZGvvr": "ev-4b2e001dec: nearest 4 Central E, 292 km",
+    "fldAeztfk1EYEofB7": "SR99 presents its ten-subregion map as approximate, and every one of Chubb's 358 coded moves carries at least one sub-region, his purely declarative moves included; he describes the Far South as the area off Borneo and the Natuna Islands.",
+    "fldKc2iU5ksoa0hLI": {
+     "name": "high"
+    },
+    "fldwl7ABRAv6LyFpD": "AUDIT-20261201-R2",
+    "fldfqbvxrV0gWXnOT": {
+     "name": "take"
+    }
+   }
+  },
+  {
+   "id": "recdvOUYXSWZu3Xqa",
+   "cellValuesByFieldId": {
+    "fldxVoT40U6c8YjJR": "AUDIT-20261201-R2:TW198901:subregions",
+    "fldAWlqCGuzfFvQ9q": {
+     "name": "move"
+    },
+    "fldEueixqATojA8MX": "TW198901",
+    "fldlegw6Hok3Vffx8": {
+     "name": "TW"
+    },
+    "fldj3fzMuJeAg0Nrs": "1989",
+    "fldk6Brf934jWJoi4": {
+     "name": "subregions"
+    },
+    "fldIzgxZucsqyZ67L": "none",
+    "fldUCuBtMUeU5AMG8": "4",
+    "fld3FUpxOvRcPS3jn": "Maintainer's ruling of 2026-12-09: every move carries at least one sub-region, as all of Chubb's do; a place outside the ten polygons takes the nearest one. This undoes the 'none' of the 2026-12-08 rule (#209). Mechanical finding.",
+    "fldLNKEDNLcHZGvvr": "ev-3c246a4303: nearest 4 Central E, 292 km",
+    "fldAeztfk1EYEofB7": "SR99 presents its ten-subregion map as approximate, and every one of Chubb's 358 coded moves carries at least one sub-region, his purely declarative moves included; he describes the Far South as the area off Borneo and the Natuna Islands.",
+    "fldKc2iU5ksoa0hLI": {
+     "name": "high"
+    },
+    "fldwl7ABRAv6LyFpD": "AUDIT-20261201-R2",
+    "fldfqbvxrV0gWXnOT": {
+     "name": "take"
+    }
+   }
+  },
+  {
+   "id": "recUK9rA8KaSCLgJQ",
+   "cellValuesByFieldId": {
+    "fldxVoT40U6c8YjJR": "AUDIT-20261201-R2:TW199102:subregions",
+    "fldAWlqCGuzfFvQ9q": {
+     "name": "move"
+    },
+    "fldEueixqATojA8MX": "TW199102",
+    "fldlegw6Hok3Vffx8": {
+     "name": "TW"
+    },
+    "fldj3fzMuJeAg0Nrs": "1991",
+    "fldk6Brf934jWJoi4": {
+     "name": "subregions"
+    },
+    "fldIzgxZucsqyZ67L": "none",
+    "fldUCuBtMUeU5AMG8": "4",
+    "fld3FUpxOvRcPS3jn": "Maintainer's ruling of 2026-12-09: every move carries at least one sub-region, as all of Chubb's do; a place outside the ten polygons takes the nearest one. This undoes the 'none' of the 2026-12-08 rule (#209). Mechanical finding.",
+    "fldLNKEDNLcHZGvvr": "ev-01399e569c: nearest 4 Central E, 292 km",
+    "fldAeztfk1EYEofB7": "SR99 presents its ten-subregion map as approximate, and every one of Chubb's 358 coded moves carries at least one sub-region, his purely declarative moves included; he describes the Far South as the area off Borneo and the Natuna Islands.",
+    "fldKc2iU5ksoa0hLI": {
+     "name": "high"
+    },
+    "fldwl7ABRAv6LyFpD": "AUDIT-20261201-R2",
+    "fldfqbvxrV0gWXnOT": {
+     "name": "take"
+    }
+   }
+  },
+  {
+   "id": "recXws1wzD8RR5PbU",
+   "cellValuesByFieldId": {
+    "fldxVoT40U6c8YjJR": "AUDIT-20261201-R2:TW199203:subregions",
+    "fldAWlqCGuzfFvQ9q": {
+     "name": "move"
+    },
+    "fldEueixqATojA8MX": "TW199203",
+    "fldlegw6Hok3Vffx8": {
+     "name": "TW"
+    },
+    "fldj3fzMuJeAg0Nrs": "1992",
+    "fldk6Brf934jWJoi4": {
+     "name": "subregions"
+    },
+    "fldIzgxZucsqyZ67L": "none",
+    "fldUCuBtMUeU5AMG8": "4",
+    "fld3FUpxOvRcPS3jn": "Maintainer's ruling of 2026-12-09: every move carries at least one sub-region, as all of Chubb's do; a place outside the ten polygons takes the nearest one. This undoes the 'none' of the 2026-12-08 rule (#209). Mechanical finding.",
+    "fldLNKEDNLcHZGvvr": "ev-2fa81fe86c: nearest 4 Central E, 292 km",
+    "fldAeztfk1EYEofB7": "SR99 presents its ten-subregion map as approximate, and every one of Chubb's 358 coded moves carries at least one sub-region, his purely declarative moves included; he describes the Far South as the area off Borneo and the Natuna Islands.",
+    "fldKc2iU5ksoa0hLI": {
+     "name": "high"
+    },
+    "fldwl7ABRAv6LyFpD": "AUDIT-20261201-R2",
+    "fldfqbvxrV0gWXnOT": {
+     "name": "take"
+    }
+   }
+  },
+  {
+   "id": "recntbaJ2f0ZF6JUV",
+   "cellValuesByFieldId": {
+    "fldxVoT40U6c8YjJR": "AUDIT-20261201-R2:TW199902:subregions",
+    "fldAWlqCGuzfFvQ9q": {
+     "name": "move"
+    },
+    "fldEueixqATojA8MX": "TW199902",
+    "fldlegw6Hok3Vffx8": {
+     "name": "TW"
+    },
+    "fldj3fzMuJeAg0Nrs": "1999",
+    "fldk6Brf934jWJoi4": {
+     "name": "subregions"
+    },
+    "fldIzgxZucsqyZ67L": "none",
+    "fldUCuBtMUeU5AMG8": "4",
+    "fld3FUpxOvRcPS3jn": "Maintainer's ruling of 2026-12-09: every move carries at least one sub-region, as all of Chubb's do; a place outside the ten polygons takes the nearest one. This undoes the 'none' of the 2026-12-08 rule (#209). Mechanical finding.",
+    "fldLNKEDNLcHZGvvr": "ev-b5af29b0b4: nearest 4 Central E, 292 km",
+    "fldAeztfk1EYEofB7": "SR99 presents its ten-subregion map as approximate, and every one of Chubb's 358 coded moves carries at least one sub-region, his purely declarative moves included; he describes the Far South as the area off Borneo and the Natuna Islands.",
+    "fldKc2iU5ksoa0hLI": {
+     "name": "high"
+    },
+    "fldwl7ABRAv6LyFpD": "AUDIT-20261201-R2",
+    "fldfqbvxrV0gWXnOT": {
+     "name": "take"
+    }
+   }
+  },
+  {
+   "id": "reczcF0qvIpvadlf5",
+   "cellValuesByFieldId": {
+    "fldxVoT40U6c8YjJR": "AUDIT-20261201-R2:TW200501:subregions",
+    "fldAWlqCGuzfFvQ9q": {
+     "name": "move"
+    },
+    "fldEueixqATojA8MX": "TW200501",
+    "fldlegw6Hok3Vffx8": {
+     "name": "TW"
+    },
+    "fldj3fzMuJeAg0Nrs": "2005",
+    "fldk6Brf934jWJoi4": {
+     "name": "subregions"
+    },
+    "fldIzgxZucsqyZ67L": "none",
+    "fldUCuBtMUeU5AMG8": "4",
+    "fld3FUpxOvRcPS3jn": "Maintainer's ruling of 2026-12-09: every move carries at least one sub-region, as all of Chubb's do; a place outside the ten polygons takes the nearest one. This undoes the 'none' of the 2026-12-08 rule (#209). Mechanical finding.",
+    "fldLNKEDNLcHZGvvr": "ev-5058d48b9b: nearest 4 Central E, 292 km; ev-5983888b99: nearest 4 Central E, 292 km; ev-bd245f9ba6: nearest 4 Central E, 292 km; ev-bc20dbd663: nearest 4 Central E, 292 km",
+    "fldAeztfk1EYEofB7": "SR99 presents its ten-subregion map as approximate, and every one of Chubb's 358 coded moves carries at least one sub-region, his purely declarative moves included; he describes the Far South as the area off Borneo and the Natuna Islands.",
+    "fldKc2iU5ksoa0hLI": {
+     "name": "high"
+    },
+    "fldwl7ABRAv6LyFpD": "AUDIT-20261201-R2",
+    "fldfqbvxrV0gWXnOT": {
+     "name": "take"
+    }
+   }
+  },
+  {
+   "id": "recVTAA067V4BH3Mx",
+   "cellValuesByFieldId": {
+    "fldxVoT40U6c8YjJR": "AUDIT-20261201-R2:TW201603:subregions",
+    "fldAWlqCGuzfFvQ9q": {
+     "name": "move"
+    },
+    "fldEueixqATojA8MX": "TW201603",
+    "fldlegw6Hok3Vffx8": {
+     "name": "TW"
+    },
+    "fldj3fzMuJeAg0Nrs": "2016",
+    "fldk6Brf934jWJoi4": {
+     "name": "subregions"
+    },
+    "fldIzgxZucsqyZ67L": "none",
+    "fldUCuBtMUeU5AMG8": "4",
+    "fld3FUpxOvRcPS3jn": "Maintainer's ruling of 2026-12-09: every move carries at least one sub-region, as all of Chubb's do; a place outside the ten polygons takes the nearest one. This undoes the 'none' of the 2026-12-08 rule (#209). Mechanical finding.",
+    "fldLNKEDNLcHZGvvr": "ev-8666c321f6: nearest 4 Central E, 292 km",
+    "fldAeztfk1EYEofB7": "SR99 presents its ten-subregion map as approximate, and every one of Chubb's 358 coded moves carries at least one sub-region, his purely declarative moves included; he describes the Far South as the area off Borneo and the Natuna Islands.",
+    "fldKc2iU5ksoa0hLI": {
+     "name": "high"
+    },
+    "fldwl7ABRAv6LyFpD": "AUDIT-20261201-R2",
+    "fldfqbvxrV0gWXnOT": {
+     "name": "take"
+    }
+   }
+  },
+  {
+   "id": "rechDuMsj2cby1sik",
+   "cellValuesByFieldId": {
+    "fldxVoT40U6c8YjJR": "AUDIT-20261201-R2:TW202001:subregions",
+    "fldAWlqCGuzfFvQ9q": {
+     "name": "move"
+    },
+    "fldEueixqATojA8MX": "TW202001",
+    "fldlegw6Hok3Vffx8": {
+     "name": "TW"
+    },
+    "fldj3fzMuJeAg0Nrs": "2020",
+    "fldk6Brf934jWJoi4": {
+     "name": "subregions"
+    },
+    "fldIzgxZucsqyZ67L": "none",
+    "fldUCuBtMUeU5AMG8": "4",
+    "fld3FUpxOvRcPS3jn": "Maintainer's ruling of 2026-12-09: every move carries at least one sub-region, as all of Chubb's do; a place outside the ten polygons takes the nearest one. This undoes the 'none' of the 2026-12-08 rule (#209). Mechanical finding.",
+    "fldLNKEDNLcHZGvvr": "ev-a831186d56: nearest 4 Central E, 292 km; ev-2d967b5f45: nearest 4 Central E, 292 km; ev-4ec529f469: nearest 4 Central E, 292 km",
+    "fldAeztfk1EYEofB7": "SR99 presents its ten-subregion map as approximate, and every one of Chubb's 358 coded moves carries at least one sub-region, his purely declarative moves included; he describes the Far South as the area off Borneo and the Natuna Islands.",
+    "fldKc2iU5ksoa0hLI": {
+     "name": "high"
+    },
+    "fldwl7ABRAv6LyFpD": "AUDIT-20261201-R2",
+    "fldfqbvxrV0gWXnOT": {
+     "name": "take"
+    }
+   }
+  },
+  {
+   "id": "rec2O5bO79hzPPnYI",
+   "cellValuesByFieldId": {
+    "fldxVoT40U6c8YjJR": "AUDIT-20261201-R2:TW202102:subregions",
+    "fldAWlqCGuzfFvQ9q": {
+     "name": "move"
+    },
+    "fldEueixqATojA8MX": "TW202102",
+    "fldlegw6Hok3Vffx8": {
+     "name": "TW"
+    },
+    "fldj3fzMuJeAg0Nrs": "2021",
+    "fldk6Brf934jWJoi4": {
+     "name": "subregions"
+    },
+    "fldIzgxZucsqyZ67L": "none",
+    "fldUCuBtMUeU5AMG8": "4",
+    "fld3FUpxOvRcPS3jn": "Maintainer's ruling of 2026-12-09: every move carries at least one sub-region, as all of Chubb's do; a place outside the ten polygons takes the nearest one. This undoes the 'none' of the 2026-12-08 rule (#209). Mechanical finding.",
+    "fldLNKEDNLcHZGvvr": "ev-39b669370d: nearest 4 Central E, 292 km",
+    "fldAeztfk1EYEofB7": "SR99 presents its ten-subregion map as approximate, and every one of Chubb's 358 coded moves carries at least one sub-region, his purely declarative moves included; he describes the Far South as the area off Borneo and the Natuna Islands.",
+    "fldKc2iU5ksoa0hLI": {
+     "name": "high"
+    },
+    "fldwl7ABRAv6LyFpD": "AUDIT-20261201-R2",
+    "fldfqbvxrV0gWXnOT": {
+     "name": "take"
+    }
+   }
+  },
+  {
+   "id": "recRvmK8wy8xL4l4S",
+   "cellValuesByFieldId": {
+    "fldxVoT40U6c8YjJR": "AUDIT-20261201-R2:TW202301:subregions",
+    "fldAWlqCGuzfFvQ9q": {
+     "name": "move"
+    },
+    "fldEueixqATojA8MX": "TW202301",
+    "fldlegw6Hok3Vffx8": {
+     "name": "TW"
+    },
+    "fldj3fzMuJeAg0Nrs": "2023",
+    "fldk6Brf934jWJoi4": {
+     "name": "subregions"
+    },
+    "fldIzgxZucsqyZ67L": "none",
+    "fldUCuBtMUeU5AMG8": "4",
+    "fld3FUpxOvRcPS3jn": "Maintainer's ruling of 2026-12-09: every move carries at least one sub-region, as all of Chubb's do; a place outside the ten polygons takes the nearest one. This undoes the 'none' of the 2026-12-08 rule (#209). Mechanical finding.",
+    "fldLNKEDNLcHZGvvr": "ev-1cbd802dd7: nearest 4 Central E, 292 km",
+    "fldAeztfk1EYEofB7": "SR99 presents its ten-subregion map as approximate, and every one of Chubb's 358 coded moves carries at least one sub-region, his purely declarative moves included; he describes the Far South as the area off Borneo and the Natuna Islands.",
+    "fldKc2iU5ksoa0hLI": {
+     "name": "high"
+    },
+    "fldwl7ABRAv6LyFpD": "AUDIT-20261201-R2",
+    "fldfqbvxrV0gWXnOT": {
+     "name": "take"
+    }
+   }
+  },
+  {
+   "id": "recFj6G7TaOQ2IJpk",
+   "cellValuesByFieldId": {
+    "fldxVoT40U6c8YjJR": "AUDIT-20261201-R2:TW202501:subregions",
+    "fldAWlqCGuzfFvQ9q": {
+     "name": "move"
+    },
+    "fldEueixqATojA8MX": "TW202501",
+    "fldlegw6Hok3Vffx8": {
+     "name": "TW"
+    },
+    "fldj3fzMuJeAg0Nrs": "2025",
+    "fldk6Brf934jWJoi4": {
+     "name": "subregions"
+    },
+    "fldIzgxZucsqyZ67L": "none",
+    "fldUCuBtMUeU5AMG8": "4",
+    "fld3FUpxOvRcPS3jn": "Maintainer's ruling of 2026-12-09: every move carries at least one sub-region, as all of Chubb's do; a place outside the ten polygons takes the nearest one. This undoes the 'none' of the 2026-12-08 rule (#209). Mechanical finding.",
+    "fldLNKEDNLcHZGvvr": "ev-80e8827849: nearest 4 Central E, 292 km; ev-c79953a24d: nearest 4 Central E, 292 km; ev-6bed3c3961: nearest 4 Central E, 292 km; ev-65da279cd9: nearest 4 Central E, 292 km",
+    "fldAeztfk1EYEofB7": "SR99 presents its ten-subregion map as approximate, and every one of Chubb's 358 coded moves carries at least one sub-region, his purely declarative moves included; he describes the Far South as the area off Borneo and the Natuna Islands.",
+    "fldKc2iU5ksoa0hLI": {
+     "name": "high"
+    },
+    "fldwl7ABRAv6LyFpD": "AUDIT-20261201-R2",
+    "fldfqbvxrV0gWXnOT": {
+     "name": "take"
+    }
+   }
+  },
+  {
+   "id": "recVZ0NdUV7tBdedp",
+   "cellValuesByFieldId": {
+    "fldxVoT40U6c8YjJR": "AUDIT-20261201-R2:TW202602:subregions",
+    "fldAWlqCGuzfFvQ9q": {
+     "name": "move"
+    },
+    "fldEueixqATojA8MX": "TW202602",
+    "fldlegw6Hok3Vffx8": {
+     "name": "TW"
+    },
+    "fldj3fzMuJeAg0Nrs": "2026",
+    "fldk6Brf934jWJoi4": {
+     "name": "subregions"
+    },
+    "fldIzgxZucsqyZ67L": "none",
+    "fldUCuBtMUeU5AMG8": "4",
+    "fld3FUpxOvRcPS3jn": "Maintainer's ruling of 2026-12-09: every move carries at least one sub-region, as all of Chubb's do; a place outside the ten polygons takes the nearest one. This undoes the 'none' of the 2026-12-08 rule (#209). Mechanical finding.",
+    "fldLNKEDNLcHZGvvr": "ev-01ecb01378: nearest 4 Central E, 292 km",
+    "fldAeztfk1EYEofB7": "SR99 presents its ten-subregion map as approximate, and every one of Chubb's 358 coded moves carries at least one sub-region, his purely declarative moves included; he describes the Far South as the area off Borneo and the Natuna Islands.",
+    "fldKc2iU5ksoa0hLI": {
+     "name": "high"
+    },
+    "fldwl7ABRAv6LyFpD": "AUDIT-20261201-R2",
+    "fldfqbvxrV0gWXnOT": {
+     "name": "take"
+    }
+   }
+  }
+ ]
+}
