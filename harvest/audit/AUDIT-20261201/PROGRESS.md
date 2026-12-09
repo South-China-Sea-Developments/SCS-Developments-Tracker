@@ -126,3 +126,13 @@ those moves take `none`.
   reasoning, and only flagged records reach him. Ruled 2026-12-09: the confidence score is measured with the later
   human reviewers only, coding a sample blind (audit value hidden), flagged and unflagged records alike; not by the
   maintainer.
+
+## Sub-regions: the 2026-12-08 "none" withdrawn (2026-12-09)
+The "no sub-region" reading came from this project's guide (§D, *Here*), not from Chubb: all 358 of his coded
+moves carry at least one sub-region, his 91 purely declarative ones included, and he calls the polygons
+approximate. The maintainer ruled on 2026-12-09 to follow Chubb: every move has a sub-region, and a place outside
+the ten takes the nearest (Pratas 4; Natuna Besar, the Anambas, the Indonesian coast 10). `kit/nearest_sweep.py`
+filed 27 findings under the id AUDIT-20261201-R2 (17 moves from none, 10 events whose sub-region a sitting had
+cleared; batches 77-78; simulated, 0 errors). PR #213 (draft) restores the rule in the validator, the re-review
+checker, the guide and the spec; it merges after the sitting that applies R2. The reviewer brief and rules copy
+now say "the nearest", never "none". Other events without a sub-region of their own need nothing: they count on their move's.

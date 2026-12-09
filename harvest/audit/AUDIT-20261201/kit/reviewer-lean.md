@@ -29,14 +29,10 @@ fields exactly as the checker renders them.
 
 Test each record:
 - **Place** (test coordinates against `data/reference/mavd_subregions.geojson`; never propose a sub-region
-  from an assumed position. Maintainer's ruling of 2026-12-08: a move whose accepted events
-  all lie outside the ten sub-regions has none; propose `subregions` `none` and, for each of its events that
-  carries a sub-region, a `place` finding clearing it. Pratas lies wholly outside. For the Natuna area, only
-  Natuna Besar itself and waters clearly west of polygon 10 are outside: polygon 10 is drawn around the
-  nine-dash line's overlap with Indonesia's EEZ, so an intrusion inside the line there is in 10. Propose `none` only
-  when every accepted event has coordinates, or names a gazetteer feature, lying outside all ten polygons:
-  the validator cannot confirm anything else, and the finding would block a sitting. A move with any event
-  inside a polygon, or merely unlocated, keeps a sub-region): feature, coordinates, precision, sub-region (1 Tonkin, 2 Paracels, 3 central west, 4 central
+  from an assumed position. Maintainer's ruling of 2026-12-09, withdrawing that of 2026-12-08: every move
+  carries at least one sub-region, as all of Chubb's do; a place outside the ten polygons takes the nearest:
+  Pratas 4, Natuna Besar, the Anambas and the Indonesian coast 10. Never propose `none`, never clear an
+  event's sub-region because it lies outside the ten, and never move coordinates into a polygon): feature, coordinates, precision, sub-region (1 Tonkin, 2 Paracels, 3 central west, 4 central
   east, 5–8 Spratly NW/NE/SE/SW, 9 Nam Con Son, 10 far south); a move's sub-regions against its events.
 - **The decision** and its review note against the sources and the rules, and against like cases in the chunk.
 - **Type**, then **domains**, **issues**, **dyads**.
