@@ -229,3 +229,14 @@ def test_a_landmark_places_nothing_unless_it_is_near():
     assert names("about 800 yards west of Thitu Island") == ["Thitu Island"]
     assert names("CCG ships off Second Thomas Shoal") == ["Second Thomas Shoal"]
     assert names("Chinese vessels near Scarborough Shoal") == ["Scarborough Shoal"]
+
+
+def test_places_outside_the_ten_resolve_and_fall_in_no_polygon():
+    # guide §D: the Indonesian sinking and basing sites of ID201501/ID201502 lie outside every sub-region
+    for text, fid in [("Off Pontianak, West Kalimantan", "pontianak"), ("Waters off Batam; seized off Anambas", "batam"),
+                      ("Tarempa (Anambas), Ranai (Natuna)", "tarempa"), ("off Tanjung Pedas, Anambas", "anambas-islands"),
+                      ("Sekatung Island, Natuna", "sekatung-island")]:
+        feat = g.resolve(text)
+        assert feat and feat["feature_id"] == fid, text
+        assert g.subregion_of(feat["lat"], feat["lon"]) is None, text
+    assert g.resolve("Jakarta (Istana Negara)") is None   # where a statement is made is not where the contest is
