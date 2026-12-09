@@ -38,7 +38,7 @@ FEATURE_WORDS = re.compile(r"\b(reefs?|shoals?|banks?|islands?|islets?|rocks?|ca
                            r"hoang sa|truong sa|kalayaan|panatag|masinloc|"
                            # one-word names of single features, distinctive in this sea (ticket 34)
                            r"thitu|pag-?asa|triton|panata|"
-                           # one-word places outside the ten sub-regions, so a move there can show it has none (guide §D)
+                           # one-word places outside the ten sub-regions, so their events are placed (guide §J)
                            r"anambas|tarempa|terempa|sekatung|pontianak|batam)\b", re.I)
 MIN_CJK = 3
 
