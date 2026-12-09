@@ -2474,6 +2474,45 @@
    }
   },
   {
+   "id": "recehqJgATChiHEUi",
+   "createdTime": "2026-12-02T17:26:47.000Z",
+   "cellValuesByFieldId": {
+    "fld3FUpxOvRcPS3jn": "The date is the publication day of AMTI's report, at day precision, for landfill done over about six months (November 2023 to the May 2024 imagery). Its sister event ev-db430aff42 is dated by the period its report covers, at month precision; this one should be dated the same way. If the validator needs the start inside the move's year, 2024-01-01 at month precision is the fallback.",
+    "fldAWlqCGuzfFvQ9q": {
+     "id": "sel7eeJY6pZEqinew",
+     "name": "event",
+     "color": "tealLight2"
+    },
+    "fldAeztfk1EYEofB7": "none comparable",
+    "fldEueixqATojA8MX": "ev-217cb2b82a",
+    "fldIzgxZucsqyZ67L": "2024-06-07 | 2024-06-07 | day",
+    "fldKc2iU5ksoa0hLI": {
+     "id": "selxOt59Xd40DQ6cz",
+     "name": "low",
+     "color": "grayLight2"
+    },
+    "fldLNKEDNLcHZGvvr": "AMTI, 7 June 2024: 692 acres created \"since November 2023\"; Barque Canada \"nearly doubling over the last six months\". https://amti.csis.org/hanoi-in-high-gear-vietnams-spratly-expansion-accelerates/",
+    "fldUCuBtMUeU5AMG8": "2023-11-01 | 2024-05-31 | month",
+    "fldfqbvxrV0gWXnOT": {
+     "name": "edit"
+    },
+    "fldj3fzMuJeAg0Nrs": 2024,
+    "fldk6Brf934jWJoi4": {
+     "id": "selKtjfW7LedTFKZy",
+     "name": "date",
+     "color": "grayLight2"
+    },
+    "fldlegw6Hok3Vffx8": {
+     "id": "selISxTPKZJVXr1vv",
+     "name": "VN",
+     "color": "grayLight2"
+    },
+    "fldwl7ABRAv6LyFpD": "AUDIT-20261201",
+    "fldxVoT40U6c8YjJR": "AUDIT-20261201:ev-217cb2b82a:date",
+    "fldy6B7Cc2LYLqMD3": "2024-01-01 | 2024-05-31 | month"
+   }
+  },
+  {
    "id": "recf6aLzYGiPSPSjM",
    "createdTime": "2026-12-08T22:20:32.000Z",
    "cellValuesByFieldId": {

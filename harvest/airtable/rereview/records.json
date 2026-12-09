@@ -6357,6 +6357,25 @@
    "finding": "AUDIT-20261201:ev-1e821d32ea:source:60e672cc"
   },
   {
+   "airtable_id": "recehqJgATChiHEUi",
+   "archived_on": "2026-12-09",
+   "reasoning": "The date is the publication day of AMTI's report, at day precision, for landfill done over about six months (November 2023 to the May 2024 imagery). Its sister event ev-db430aff42 is dated by the period its report covers, at month precision; this one should be dated the same way. If the validator needs the start inside the move's year, 2024-01-01 at month precision is the fallback.",
+   "kind": "event",
+   "chubb": "none comparable",
+   "record": "ev-217cb2b82a",
+   "current": "2024-06-07 | 2024-06-07 | day",
+   "confidence": "low",
+   "evidence": "AMTI, 7 June 2024: 692 acres created \"since November 2023\"; Barque Canada \"nearly doubling over the last six months\". https://amti.csis.org/hanoi-in-high-gear-vietnams-spratly-expansion-accelerates/",
+   "proposed": "2023-11-01 | 2024-05-31 | month",
+   "decision": "edit",
+   "year": 2024,
+   "field": "date",
+   "claimant": "VN",
+   "audit": "AUDIT-20261201",
+   "finding": "AUDIT-20261201:ev-217cb2b82a:date",
+   "your_value": "2024-01-01 | 2024-05-31 | month"
+  },
+  {
    "airtable_id": "recpSIJoV5usMKyme",
    "archived_on": "2026-12-09",
    "reasoning": "Established news organisation reporting the AMTI findings (692 acres, Barque Canada Reef 238 to 412 acres) and adding reactions not in the AMTI report: no immediate Vietnamese government response and a comment from PCG spokesman Jay Tarriela.",
