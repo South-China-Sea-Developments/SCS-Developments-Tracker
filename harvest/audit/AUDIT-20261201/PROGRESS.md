@@ -114,3 +114,15 @@ those moves take `none`.
 4. After each sitting: `python harvest/audit/AUDIT-20261201/kit/file_parts.py`, send the new batches, check
    them with `kit/verify_rows.py`, update `pushed.txt`. When every job is done: write
    `docs/notes/audit-AUDIT-20261201.md`, open the pull request, push the first rows (audit prompt §3–5).
+
+## Sitting of 2026-12-09 (#211) and the agreement score
+- 599 answered rows exported; applied 571, kept 4, skipped 17 (2 *edit* without a value: ev-a324c22be9, ev-83dfd5ce00;
+  15 moot, their move withdrawn or event rejected earlier in the same sitting). 575 rows cleared. Held back at the
+  maintainer's request and set to undecided with a note: the six Tuna-block sub-region rows (ID202101, ID202301,
+  ev-b7895e69d6, ev-e75b9338a8, ev-42478fa105, ev-d58dd0d126); also ev-217cb2b82a date (taken, it fails EVENT_MOVE).
+  ev-af5f71757f (coded 3, VNM-C submission) added to tests/test_places.py CODER_OVERRIDES.
+- Agreement with the audit, both sittings (620 rows): 98.7% taken (high 100%, medium 99%, low 91%); every
+  disagreement is a `decision` (reconsider) row. Not an accuracy measure: the maintainer saw the proposal and its
+  reasoning, and only flagged records reach him. Ruled 2026-12-09: the confidence score is measured with the later
+  human reviewers only, coding a sample blind (audit value hidden), flagged and unflagged records alike; not by the
+  maintainer.
