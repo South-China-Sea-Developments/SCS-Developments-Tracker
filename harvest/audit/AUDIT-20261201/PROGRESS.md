@@ -1,6 +1,8 @@
 # AUDIT-20261201 — progress (work in progress)
 
-Fable limit reached 2026-12-08 16:50 during ID-1993-m1 (nothing filed from it; rerun it from the start); resets 2026-12-13 15:00 ET.
+ID-1993-m1 rerun on Fable 2026-12-13 after the reset: 15 records, 6 findings (batch 79; ID198301 ongoing_through filed
+under AUDIT-20261201-R2, an earlier chain-sweep finding having used its id). WebFetch now refuses a first fetch of a
+URL no search has listed (PROVENANCE_REQUIRED): reviewers search first, then fetch.
 
 Review is paced in small sittings to limit model allowance (maintainer's instruction, 2026-12-02): one
 reviewer at a time, five jobs a sitting, then stop and report. A sitting runs only when the maintainer asks for it in a
@@ -17,20 +19,20 @@ changes), and the rows are sent to the Re-review table at once (maintainer's ins
 
 - Work list: 1,737 records (323 project moves, 532 accepted events, 882 rejected or merged events) in 190
   claimant-year packets (`docs/audit-kit/make_packets.py`).
-- Reviewed so far: 1601 records; 683 findings: 467 on the coding and 216 proposed sources
-  ({'high': 225, 'low': 67, 'medium': 391}; by field {'source': 216, 'dyads': 71, 'ongoing_through': 71, 'place': 65, 'subregions': 59, 'decision': 44, 'issues': 33, 'description': 30, 'domains': 23, 'type': 21, 'date': 17, 'summary': 15, 'withdraw': 13, 'intensification_criterion': 4, 'move': 1}),
+- Reviewed so far: 1616 records; 716 findings: 499 on the coding and 217 proposed sources
+  ({'high': 252, 'low': 68, 'medium': 396}; by field {'source': 217, 'subregions': 76, 'place': 75, 'ongoing_through': 73, 'dyads': 72, 'decision': 44, 'issues': 33, 'description': 30, 'domains': 24, 'type': 21, 'date': 18, 'summary': 15, 'withdraw': 13, 'intensification_criterion': 4, 'move': 1}),
   every one accepted by `python -m pipeline.rereview rows`. Raw findings and tallies per job: `parts/`.
-- Rows in the Re-review table: 683 (batches 0–76), compared field by field with `batches.json`
+- Rows in the Re-review table: 716 (batches 0–79), compared field by field with `batches.json`
   after sending (`kit/verify_rows.py`).
 - Whole packets done under the first (full-size) brief: CN-2026, ID-2024, ID-2025, ID-2026, MY-2025, MY-2026,
   PH-2026, TW-2025, TW-2026, VN-2026, CN-2025, PH-2025. CN-2025 and PH-2025 were stopped after writing their
   findings and before their tallies: their unreachable sources are not recorded.
-- Jobs done under the lean brief: VN-2025-a, VN-2025-r1, CN-2024-m1, CN-2024-m2, CN-2024-r1, MY-2024-m1, MY-2024-r1, PH-2024-m1, PH-2024-m2, PH-2024-r1, TW-2024-m1, TW-2024-r1, VN-2024-m1, BN-2023-m1, CN-2023-m1, ID-2023-m1, ID-2023-r1, PH-2023-m1, PH-2023-r1, VN-2023-m1, VN-2023-r1, CN-2022-m1, CN-2022-r1, CN-2021-m1, MY-2021-m1, PH-2021-m1, VN-2021-r1, BN-2020-r1, MY-2020-r1, PH-2020-r1, TW-2020-r1, CN-2019-m1, CN-2019-r1, ID-2019-m1, MY-2019-m1, PH-2019-m1, VN-2019-m1, VN-2019-m2, VN-2019-r1, CN-2018-m1, PH-2018-m1, PH-2018-r1, CN-2017-m1, VN-2017-r1, CN-2016-m1, CN-2016-m2, CN-2016-r1, ID-2016-m1, ID-2016-r1, PH-2016-m1, TW-2016-m1, TW-2016-m2, TW-2016-r1, VN-2016-m1, VN-2016-r1, ID-2015-m1, ID-2014-m1, MY-2014-r1, MY-2013-m1, TW-2013-m1, ID-2011-r1, TW-2011-m1, TW-2011-r1, ID-2009-m1, MY-2008-m1, TW-2005-m1, ID-2004-m1, TW-2003-m1, MY-1999-m1, MY-1998-r1, ID-1997-r1, ID-1995-m1, TW-1995-m1, TW-1993-r1. The `-r` jobs done before
+- Jobs done under the lean brief: VN-2025-a, VN-2025-r1, CN-2024-m1, CN-2024-m2, CN-2024-r1, MY-2024-m1, MY-2024-r1, PH-2024-m1, PH-2024-m2, PH-2024-r1, TW-2024-m1, TW-2024-r1, VN-2024-m1, BN-2023-m1, CN-2023-m1, ID-2023-m1, ID-2023-r1, PH-2023-m1, PH-2023-r1, VN-2023-m1, VN-2023-r1, CN-2022-m1, CN-2022-r1, CN-2021-m1, MY-2021-m1, PH-2021-m1, VN-2021-r1, BN-2020-r1, MY-2020-r1, PH-2020-r1, TW-2020-r1, CN-2019-m1, CN-2019-r1, ID-2019-m1, MY-2019-m1, PH-2019-m1, VN-2019-m1, VN-2019-m2, VN-2019-r1, CN-2018-m1, PH-2018-m1, PH-2018-r1, CN-2017-m1, VN-2017-r1, CN-2016-m1, CN-2016-m2, CN-2016-r1, ID-2016-m1, ID-2016-r1, PH-2016-m1, TW-2016-m1, TW-2016-m2, TW-2016-r1, VN-2016-m1, VN-2016-r1, ID-2015-m1, ID-2014-m1, MY-2014-r1, MY-2013-m1, TW-2013-m1, ID-2011-r1, TW-2011-m1, TW-2011-r1, ID-2009-m1, MY-2008-m1, TW-2005-m1, ID-2004-m1, TW-2003-m1, MY-1999-m1, MY-1998-r1, ID-1997-r1, ID-1995-m1, TW-1995-m1, ID-1993-m1, TW-1993-r1. The `-r` jobs done before
   2026-12-02 12:40 (VN-2025-r1, CN-2024-r1, MY-2024-r1, PH-2024-r1) and the `-m` jobs before it did not have the
   same years' other project moves in their reference list (two reviewers looked them up in `data/moves.csv`);
   the planner now adds them.
-- Jobs left: 11 (136 records), in the order of `kit/chunks.json`;
-  next: ID-1993-m1, MY-1992-m1, TW-1992-m1, TW-1989-m1, MY-1986-m1, MY-1980-m1.
+- Jobs left: 10 (121 records), in the order of `kit/chunks.json`;
+  next: MY-1992-m1, TW-1992-m1, TW-1989-m1, MY-1986-m1, MY-1980-m1, TW-1980-m1.
 
 ## Sources (requirement added 2026-12-03, #197)
 - `main` is merged into this branch, so `pipeline/rereview.py` takes `source` findings. The brief
