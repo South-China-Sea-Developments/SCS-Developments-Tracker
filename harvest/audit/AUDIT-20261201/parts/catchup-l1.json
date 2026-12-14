@@ -1,0 +1,46 @@
+[
+ {
+  "kind": "event",
+  "id": "ev-6423cf1f68",
+  "field": "source",
+  "current": "https://www.antaranews.com/berita/365787/diduga-mencuri-ikan-4-kapal-malaysia-ditangkap-kapal-pengawas-kkp",
+  "proposed": "https://en.antaranews.com/news/88054/homepage-v2.html | Four Malaysian Fishing Vessels Arrested by the MMFA's Patrol Boats on Illegal Fishing Accusation | ANTARA News (English) | 2013-03-28 | en | monitoring boats have caught four Malaysian-flagged fishing vessels",
+  "reasoning": "ANTARA's English service (national news agency) reports the same seizure: Hiu 003 caught three Malaysian-flagged boats in the Indonesian EEZ off Natuna on 21 March 2013 under Bakorkamla operational control, a fourth was detained on 24 March, all taken to the Batam PSDKP unit. Gives an English counterpart to the Indonesian-only source.",
+  "evidence": "https://en.antaranews.com/news/88054/homepage-v2.html - see excerpt",
+  "chubb": "",
+  "confidence": "high"
+ },
+ {
+  "kind": "event",
+  "id": "ev-1b7562aeac",
+  "field": "source",
+  "current": "https://www.antaranews.com/berita/424961/indonesia-pernah-sampaikan-keberatan-atas-peta-natuna",
+  "proposed": "https://www.thejakartapost.com/news/2014/04/09/indonesia-south-china-sea-and-11109-dashed-lines | Indonesia, South China Sea and the 11/10/9-dashed lines | The Jakarta Post | 2014-04-09 | en | Marty Natalegawa reiterated Indonesia's rejection of the legality of the map on March 19",
+  "reasoning": "Signed commentary in The Jakarta Post (Indonesian newspaper of record) by the Indonesian diplomat Arif Havas Oegroseno; it states that Foreign Minister Natalegawa reiterated the rejection of the dashed-line map's legality on 19 March 2014 and recalls Indonesia's 8 July 2010 note to the UN Secretary-General, matching the event. English counterpart to the Indonesian-only ANTARA source.",
+  "evidence": "https://www.thejakartapost.com/news/2014/04/09/indonesia-south-china-sea-and-11109-dashed-lines - see excerpt",
+  "chubb": "",
+  "confidence": "medium"
+ },
+ {
+  "kind": "event",
+  "id": "ev-cbc293875b",
+  "field": "source",
+  "current": "https://www.antaranews.com/berita/511046/kasal-resmikan-lantamal-xii-pontianak ; https://www.antaranews.com/berita/505960/pangkalan-tni-al-pontianak-segera-ditingkatkan-statusnya",
+  "proposed": "https://en.antaranews.com/news/99863/homepage-v2.html | Navy base in Pontianak promoted into main navy base | ANTARA News (English) | 2015-08-07 | en | Navy Chief of Staff Admiral Ade Supandi on Friday inaugurated the change",
+  "reasoning": "ANTARA's English service (national news agency) reports Adm. Ade Supandi's inauguration on Friday 7 August 2015 of the Pontianak base's upgrade to Main Naval Base XII, with more warships, aircraft, marines and 1,300 personnel, citing South China Sea tension and illegal fishing. English counterpart to the Indonesian-only sources.",
+  "evidence": "https://en.antaranews.com/news/99863/homepage-v2.html - see excerpt",
+  "chubb": "",
+  "confidence": "high"
+ },
+ {
+  "kind": "event",
+  "id": "ev-35e97bc7d1",
+  "field": "source",
+  "current": "https://www.antaranews.com/berita/519437/dpr-setujui-rp450-miliar-antisipasi-ketegangan-lcs ; https://www.cnnindonesia.com/nasional/20151004152451-20-82681/geliat-tni-membangun-armada-maritim-jokowi/",
+  "proposed": "https://en.antaranews.com/news/100608/homepage-v2.html | House approves Rp450 billion allocated for South China sea anticipatory measures | ANTARA News (English) | 2015-09-22 | en | Commission I, overseeing defense, has approved allocation of Rp450 billion",
+  "reasoning": "ANTARA's English service (national news agency) reports that House Commission I, after meeting the Defence Ministry on Monday (21 September 2015), approved Rp450 billion to strengthen the TNI base on Natuna in anticipation of South China Sea conflict, quoting chairman Mahfudz Siddiq. English counterpart to the Indonesian-only sources.",
+  "evidence": "https://en.antaranews.com/news/100608/homepage-v2.html - see excerpt",
+  "chubb": "",
+  "confidence": "high"
+ }
+]

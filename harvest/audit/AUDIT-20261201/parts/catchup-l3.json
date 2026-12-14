@@ -1,0 +1,57 @@
+[
+ {
+  "kind": "event",
+  "id": "ev-4d5b0cdec2",
+  "field": "source",
+  "current": "https://jdih.kemenkeu.go.id/api/download/fulltext/1999/53TAHUN1999UU.htm ; https://peraturan.go.id/files/uu53-1999.pdf",
+  "proposed": "https://setda.natunakab.go.id/?p=9652 | Natuna Regency Government Holds 24th Anniversary Commemoration Ceremony in 2023 | Sekretariat Daerah Kabupaten Natuna (Natuna Regency Government) | 2023-10-17 | en | based on Law No. 53 of 1999 from the expansion of Riau Islands Regency",
+  "reasoning": "Official English page of the Natuna Regency Government stating that the regency was formed under Law No. 53 of 1999 by splitting from Riau Islands Regency; gives English readers a check on the Indonesian statute. Note: the page says the law was passed on 12 October 1999, whereas the record (from the statute) dates it 4 October 1999; the statute remains authoritative for the date.",
+  "evidence": "https://setda.natunakab.go.id/?p=9652 - see excerpt",
+  "chubb": "",
+  "confidence": "high"
+ },
+ {
+  "kind": "event",
+  "id": "ev-e1c4590f45",
+  "field": "source",
+  "current": "https://setkab.go.id/presiden-jokowi-resmi-bentuk-badan-keamanan-laut/ ; https://www.antaranews.com/berita/469474/tni-al-hibahkan-kapal-patroli-ke-bakamla",
+  "proposed": "https://setkab.go.id/en/president-jokowi-officially-established-the-maritime-security-agency/ | President Jokowi Officially Established the Maritime Security Agency | Sekretariat Kabinet RI | 2014-12-16 | en | President Jokowi officially announces the Maritime Security Agency (BAKAMLA)",
+  "reasoning": "Cabinet Secretariat's official English release reporting that President Jokowi announced Bakamla on Nusantara Day, 15 December 2014, in Kotabaru, under Presidential Regulation 178 of 2014; English counterpart to the Indonesian setkab source.",
+  "evidence": "https://setkab.go.id/en/president-jokowi-officially-established-the-maritime-security-agency/ - see excerpt",
+  "chubb": "",
+  "confidence": "high"
+ },
+ {
+  "kind": "event",
+  "id": "ev-872229c888",
+  "field": "source",
+  "current": "https://www.antaranews.com/berita/526726/enam-kapal-vietnam-ditenggelamkan ; https://www.jawapos.com/berita-sekitar-anda/01200285/kkp-kembali-tenggelamkan-6-kapal-ikan-asing",
+  "proposed": "https://en.republika.co.id/berita/nx4p8m317/in-a-year-107-illegal-fishing-vessels-sunk | In a year, 107 illegal fishing vessels sunk | Republika | 2015-11-01 | en | With the sinking of six vessels in Batam today",
+  "reasoning": "English service of the national daily Republika quoting the fisheries ministry's Director General Asep Burhanudin on the sinking of six vessels in Batam on 31 October 2015 (the 107th sunk since October 2014). It does not state the boats' nationality, so the Vietnamese flag rests on the existing Indonesian sources.",
+  "evidence": "https://en.republika.co.id/berita/nx4p8m317/in-a-year-107-illegal-fishing-vessels-sunk - see excerpt",
+  "chubb": "",
+  "confidence": "medium"
+ },
+ {
+  "kind": "event",
+  "id": "ev-24cd4032fd",
+  "field": "source",
+  "current": "https://hansard.parlimen.gov.my/ms-MY/hansard/dewan-rakyat/2009-03-24 ; https://hansard.parlimen.gov.my/ms-MY/hansard/dewan-negara/2009-04-08",
+  "proposed": "https://faolex.fao.org/docs/pdf/mal91569.pdf | Continental Shelf (Amendment) Act 2009 (Act A1351) | Government of Malaysia, via FAOLEX (FAO) | 2009-04-30 | en | except with the express consent of Malaysia",
+  "reasoning": "Official English text of the Act that the Bill passed by the Dewan Rakyat on 24 March 2009 became (gazetted 30 April 2009, in force 1 May 2009); it contains the express-consent provision and the shelf-beyond-200-nm rules the record describes, so an English reader can check the substance of the bill.",
+  "evidence": "https://faolex.fao.org/docs/pdf/mal91569.pdf - see excerpt",
+  "chubb": "",
+  "confidence": "medium"
+ },
+ {
+  "kind": "event",
+  "id": "ev-73c2ddaf62",
+  "field": "source",
+  "current": "https://www.rfa.org/vietnamese/news/vietnamnews/vietnam-s-fisheries-surveillance-ship-closely-follows-chinese-survey-ship-in-eez-05102023113455.html",
+  "proposed": "https://maritime-executive.com/article/fleet-of-chinese-gov-t-vessels-loiters-in-vietnamese-gas-lease-block | Fleet of Chinese Gov't Vessels Loiters in Vietnamese Gas Lease Block | The Maritime Executive | 2023-05-10 | en | Vietnam dispatched a fisheries surveillance ship, the Kiem Ngu 414, to monitor their transit",
+  "reasoning": "Established maritime news publication reporting the same day that Vietnam sent Kiem Ngu 414 to monitor Xiang Yang Hong 10 and its escort (CCG 4303 and 5305, at least seven militia trawlers) about 120 nm off Con Dao; English account of the act. It draws on RFA and does not mention KN 475, so medium confidence.",
+  "evidence": "https://maritime-executive.com/article/fleet-of-chinese-gov-t-vessels-loiters-in-vietnamese-gas-lease-block - see excerpt",
+  "chubb": "",
+  "confidence": "medium"
+ }
+]

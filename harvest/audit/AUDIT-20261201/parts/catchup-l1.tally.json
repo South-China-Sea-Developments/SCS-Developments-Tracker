@@ -1,0 +1,25 @@
+{
+ "records_reviewed": 14,
+ "events": 14,
+ "reviewer_model": "claude-opus-5-5",
+ "findings_by_field": {
+  "source": 4
+ },
+ "sources_unreachable": [
+  "https://www.upi.com/Business_News/Security-Industry/2009/09/11/Malaysia-set-to-take-second-sub-in-March/UPI-33381252722319/"
+ ],
+ "left_without_en_zh": [
+  "ev-934fda52f2",
+  "ev-59b17deec7",
+  "ev-e5f5cfa5e2",
+  "ev-72d1ab239f",
+  "ev-9d3d030a01",
+  "ev-75acd56f14",
+  "ev-5308c6f3a6",
+  "ev-9ff49813c4",
+  "ev-53b042614e",
+  "ev-fe1ec8c654"
+ ],
+ "left_single_source": [],
+ "notes": "No English or Chinese text of Indonesia's Law 1/1973 or Law 43/2008 found (UN DOALOS Indonesia file lists neither; hukumonline English explainer gives no enactment act/date and was not proposed). No English report found for the 2001 Operasi Karimata seizures. Malaysian Hansard events (1980, 1988, 1992, 2006 cabinet decision) have no English report describing the same statement; ICS UM, RSIS, Army War College papers checked do not describe them. 2009 submarine arrival at Sepanggar: only pre-arrival or Port Klang reports found (Malaysiakini, RSIS). 2015 Shahidan Dewan Negara answer: AMTI (Elina Noor, 2016-01-08) mentions markers replaced by ones in a 'foreign language' per parliamentary proceedings but not Shahidan or the date, so not proposed. Jakarta Post item for ev-1b7562aeac is a signed commentary by an Indonesian diplomat (confidence medium)."
+}

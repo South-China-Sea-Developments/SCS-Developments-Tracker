@@ -1,0 +1,24 @@
+{
+ "records_reviewed": 14,
+ "events": 14,
+ "reviewer_model": "claude-opus-5-5",
+ "findings_by_field": {
+  "source": 5
+ },
+ "sources_unreachable": [
+  "https://covid-19.chinadaily.com.cn/regional/2009-07/08/content_8397925.htm"
+ ],
+ "left_without_en_zh": [
+  "ev-7887a06047",
+  "ev-2d42351825",
+  "ev-4c7703f020",
+  "ev-011cac594b",
+  "ev-ca5affa1a7",
+  "ev-bf789d0b90",
+  "ev-d8796cd77e",
+  "ev-e08811c3b7",
+  "ev-497b14cfd4"
+ ],
+ "left_single_source": [],
+ "notes": "catchup-l3: 14 events, 5 English sources proposed (Natuna Regency gov page, setkab EN, Republika EN, FAOLEX Act A1351, Maritime Executive). No English/Chinese source describing the same act found for 9 events. ev-7887a06047: Jakarta Post 2008 preview (no date on page) describes only the planned exercise; Antara EN 84313 is the 2012 Kilat exercise. ev-2d42351825: China Daily 2009-07-08 page is a 404; huanqiu covers the 25 June MFA demand, not Sudrajat. ev-011cac594b: Republika EN 17 Sep 2015 and Antara EN 21 Sep 2015 cover Ryamizard's Natuna drone plans but not Sekatung, and no excerpt under 15 words shows the drone announcement. ev-872229c888 Republika source does not state nationality. ev-4d5b0cdec2: proposed page dates the law 12 Oct 1999 vs record 4 Oct. Malaysian Hansard events (1980, 1983, 1991, 1999, 2015): Lai/Kuik/Amy (IJCS 2021), NST 2019, Lim (Asian Studies 2000), Malaysiakini and Straits Times NLB issue pages checked; none describes the specific act."
+}

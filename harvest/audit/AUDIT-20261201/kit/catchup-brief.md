@@ -47,6 +47,23 @@ the URL and "see excerpt" rather than quoting the page a second time.
   not open, is not authoritative, or is already among the event's sources. Each excerpt must be confirmed
   verbatim with a second fetch.
 
+## `catchup-l*` jobs: an English or Chinese source for every event (maintainer, 2026-12-14)
+Each event in `events` has sources only in another language (Indonesian, Malay, Vietnamese, Japanese), so a
+reader cannot check it without a translator. Find **one** authoritative source in **English** (preferred) or
+**Chinese** that reports the same act, and propose it as a `source` finding; it is **added** beside the
+existing source, which stays (it is often the primary record: the law, the minister's words in Parliament).
+Good places to look: for a law or proclamation, the UN law-of-the-sea site (un.org/depts/los), FAOLEX,
+ASEAN or government English pages; for a statement in Parliament or a ministry, Bernama, The Star, New
+Straits Times, Malay Mail, The Jakarta Post, Jakarta Globe, ANTARA's English service, Reuters/AP/AFP, and
+peer-reviewed or institute work in English (ISEAS, AMTI/CSIS, RSIS, ICS UM, journals) that describes the act.
+The page must describe the same act (who, what, when), not only the topic. Excerpt verbatim, in the page's
+language, under 15 words, confirmed by a second fetch. If nothing authoritative in English or Chinese turns
+up, propose nothing and list the event in the tally under `left_without_en_zh`.
+WebFetch refuses a first fetch of a URL no web search has listed (PROVENANCE_REQUIRED): search first, then
+fetch the URL the search lists.
+Tally for these jobs: `{"records_reviewed": N, "events": N, "reviewer_model": "claude-opus-5-5",
+"findings_by_field": {"source": N}, "sources_unreachable": [urls], "left_without_en_zh": [ids], "notes": "..."}`.
+
 ## Output (for job `<ID>`)
 - `/tmp/audit/findings/<ID>.json`: the list of `source` findings (`[]` if none), in the form above.
 - `/tmp/audit/findings/<ID>.tally.json`: `{"records_reviewed": N, "events": N, "reviewer_model": "claude-opus-5-5",
