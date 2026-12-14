@@ -1,0 +1,9 @@
+{
+ "records_reviewed": 13,
+ "events": 13,
+ "reviewer_model": "claude-opus-5-5",
+ "findings_by_field": {"source": 6},
+ "sources_unreachable": [],
+ "left_single_source": ["ev-9a3bba41b6", "ev-59b17deec7", "ev-9ff49813c4", "ev-7a919138c8", "ev-5058d48b9b", "ev-a01d7e2cd3", "ev-5a58916c07"],
+ "notes": "Six second-originator sources proposed, each excerpt confirmed verbatim by a second fetch. ev-90f5dfda84 is in Indonesian (JPNN) because no independent English/Chinese account was found; a blog repost was not used. ev-c145c8cc46: AFP-sourced Inquirer report confirms the navy shadowing the CCG ship but does not name the corvette or 3 June date (medium). ev-26aeb5a373: Tempo page shows a placeholder date, so pub_date is empty. Left single source: the three AMTI satellite/AIS analyses (ev-9a3bba41b6, ev-a01d7e2cd3, ev-5a58916c07), where news coverage only cites AMTI; ev-59b17deec7 (2001 Kalbar police operation, no other outlet found); ev-9ff49813c4 (12 April 2006 Cabinet decision, only in Hansard); ev-7a919138c8 (FAOLEX lists the 2022 Baselines Order, but not the UN deposit itself, so it is a different act); ev-5058d48b9b (Feb 2005 Pratas scuffle, Taipei Times page found did not describe it). The pipeline check refused none of the 6 findings."
+}

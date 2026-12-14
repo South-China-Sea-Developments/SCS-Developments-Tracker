@@ -1,0 +1,21 @@
+{
+ "records_reviewed": 13,
+ "events": 13,
+ "reviewer_model": "claude-opus-5-5",
+ "findings_by_field": {
+  "source": 6
+ },
+ "sources_unreachable": [
+  "https://www.thejakartapost.com/seasia/2016/04/04/vietnam-seizes-chinese-vessel-for-intruding-its-waters"
+ ],
+ "left_single_source": [
+  "ev-6423cf1f68",
+  "ev-4e92c6e045",
+  "ev-fbc674a7d4",
+  "ev-11528739e7",
+  "ev-ec9049d621",
+  "ev-0416376333",
+  "ev-f6b48b3f69"
+ ],
+ "notes": "13 single-originator events searched; 6 source findings on 6 events, each excerpt confirmed verbatim by a second fetch. Left single-source: ev-6423cf1f68 (Kontan 2013-03-28 found but it is in Indonesian and rests on the same KKP/PSDKP press release as the ANTARA copy); ev-4e92c6e045 (ANTARA EN 103813 and setkab pages checked: no Retno statement on the traditional fishing zone); ev-fbc674a7d4 (ISEAS, VOA, Dhaka Tribune checked: none reports the 12 June 2020 note, Dhaka Tribune relays BenarNews, the same originator); ev-11528739e7 (IPS 2004-04-05 and Jamestown checked: no Yu Cheng-hsien statement); ev-ec9049d621 (Focus Taiwan 201205050008 is only the advance notice, paywalled; nothing else); ev-0416376333 (LTN, Taipei Times, CNA pages checked: none describes the December 2016 demonstration); ev-f6b48b3f69 (RFA 2022-12-15 relies on AMTI imagery and does not name Discovery Great Reef). ev-3f0b4a8af5: The Diplomat proposed at medium confidence as it is the primary imagery analysis Malaysiakini appears to relay. ev-80d08318c0: record date_start 2026-11-01 and its move description (Xiang Yang Hong 33, Iroquois Reef) do not match the Ilocos act (Tan Suo Er Hao, entered EEZ 26 Nov 2026) - worth a look."
+}

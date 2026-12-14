@@ -1,0 +1,21 @@
+{
+ "records_reviewed": 13,
+ "events": 13,
+ "reviewer_model": "claude-opus-5-5",
+ "findings_by_field": {
+  "source": 8
+ },
+ "sources_unreachable": [
+  "https://www.roc-taiwan.org/jp_ja/post/5653.html",
+  "https://news.ltn.com.tw/news/politics/paper/1604635",
+  "https://naharnet.com/stories/en/128380-taiwan-stages-largest-drill-since-2000-in-spratlys"
+ ],
+ "left_single_source": [
+  "ev-afeff529de",
+  "ev-8356b4f7df",
+  "ev-cc57294efc",
+  "ev-1cbd802dd7",
+  "ev-af5f71757f"
+ ],
+ "notes": "ev-cc57294efc: Jamestown China Brief (2014) reports KD Perak but cites The Strategist April 2013 (the existing source), so it was not proposed. ev-8356b4f7df: China Daily/Xinhua cover the seizure and China's protest, not Aji Sularso's reply. ev-afeff529de: CCG 5403 appears only on Defence Security Asia pages. ev-af5f71757f: no independent report of Note 174/CH-2024 found. ev-1cbd802dd7: the Liberty Times candidate did not open, and the shared web-search budget ran out before another search could be made. Findings with medium confidence are explained in their reasoning."
+}

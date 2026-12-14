@@ -1,0 +1,57 @@
+[
+ {
+  "kind": "event",
+  "id": "ev-8015e97f95",
+  "field": "source",
+  "current": "https://philstar.com/headlines/2021/04/09/2089982/chinese-missile-boats-drive-away-filipino-tv-crew-west-philippine-sea",
+  "proposed": "https://abs-cbn.com/news/04/09/21/filipino-vessel-chased-down-by-2-chinese-missile-attack-craft-in-west-ph-sea | Filipino vessel chased down by 2 Chinese missile attack craft in West PH Sea | ABS-CBN News | 2021-04-09 | en | a radio message from the China Coast Guard asking for them to identify themselves",
+  "reasoning": "ABS-CBN News, a national Philippine broadcaster, reporting first-hand (byline Chiara Zambrano, whose crew was on the boat); a different originator from Philstar. It describes the CCG radio challenge four miles from Ayungin Shoal, about 90 nm from Palawan, and the chase by two Houbei-class missile fast attack craft on 8 April 2021.",
+  "evidence": "https://abs-cbn.com/news/04/09/21/filipino-vessel-chased-down-by-2-chinese-missile-attack-craft-in-west-ph-sea - see excerpt",
+  "chubb": "",
+  "confidence": "high"
+ },
+ {
+  "kind": "event",
+  "id": "ev-5139a4a038",
+  "field": "source",
+  "current": "https://english.news.cn/20260801/b0ea8ece30a245719aa0217843bd5025/c.html ; https://www.news.cn/politics/20260801/e1fd357c99c64784a1d9d4eef9d19bbd/c.html",
+  "proposed": "https://www.globaltimes.cn/page/202608/1367305.shtml | China issues measures for Huangyan Dao reserve prohibiting unauthorized fishing, coral reef exploitation; move marks concrete implementation of lawful marine ecological protection efforts: expert | Global Times | 2026-08-01 | en | The measures were jointly issued by the Ministry of Natural Resources",
+  "reasoning": "Global Times staff report based on a document it obtained from the Ministry of Natural Resources, not a reprint of Xinhua (Xinhua is credited only for a photo). It reports the 16-article measures, the four issuing bodies (MNR, NFGA, China Coast Guard, Hainan government) and the bans on unapproved fishing, mining and coral or giant-clam extraction.",
+  "evidence": "https://www.globaltimes.cn/page/202608/1367305.shtml - see excerpt",
+  "chubb": "",
+  "confidence": "high"
+ },
+ {
+  "kind": "event",
+  "id": "ev-fe9e0db5e6",
+  "field": "source",
+  "current": "https://www.thejakartapost.com/seasia/2019/02/27/ri-slams-vietnam-for-disrupting-arrests.html",
+  "proposed": "https://ekonomi.bisnis.com/read/20190226/99/893335/menteri-susi-geram-penangkapan-kapal-ikan-vietnam-dihalangi | Menteri Susi Geram Penangkapan Kapal Ikan Vietnam Dihalangi | Bisnis.com (Bisnis Indonesia) | 2019-02-26 | id | Pemerintah Indonesia mengecam keras tindakan kapal milik Vietnam yang berupaya merintangi proses penangkapan",
+  "reasoning": "Bisnis Indonesia, a national daily, independently reports Fisheries Minister Susi Pudjiastuti's press conference in Bandung on the evening of 25 February 2019 condemning the obstruction by Vietnamese Fisheries Resources Surveillance vessels (Kiem Ngu 2142124 and 214263) of KRI TOM-357's seizure of four Vietnamese boats on 24 February. It covers the Susi part of the event's summary, not the Foreign Ministry's regret of 26 February. In Indonesian because no English or Chinese independent account could be reached.",
+  "evidence": "https://ekonomi.bisnis.com/read/20190226/99/893335/menteri-susi-geram-penangkapan-kapal-ikan-vietnam-dihalangi - see excerpt",
+  "chubb": "",
+  "confidence": "medium"
+ },
+ {
+  "kind": "event",
+  "id": "ev-6338c1512d",
+  "field": "source",
+  "current": "https://www.un.org/depts/los/clcs_new/submissions_files/mys_12_12_2019/2020_03_06_PHL_NV_UN_001.pdf ; https://www.un.org/depts/los/clcs_new/submissions_files/submission_mys_12_12_2019.html",
+  "proposed": "https://globalnation.inquirer.net/?p=186062 | PH mission to UN asserts tribunal ruling junking China's nine-dash line claims in South China Sea | Philippine Daily Inquirer (Inquirer Global Nation) | 2020-03-10 | en | has sovereignty and jurisdiction over the Kalayaan Island Group and Bajo de Masinloc",
+  "reasoning": "Philippine Daily Inquirer (newspaper of record; byline Frances Mangosing) independently reports the Philippine Permanent Mission's note verbale of 6 March 2020 to the UN Secretary-General answering China's note on Malaysia's continental-shelf submission: China's positions inconsistent with international law, sovereignty over the KIG and Bajo de Masinloc, and the 2016 award. A different originator from the UN DOALOS posting.",
+  "evidence": "https://globalnation.inquirer.net/?p=186062 - see excerpt",
+  "chubb": "",
+  "confidence": "high"
+ },
+ {
+  "kind": "event",
+  "id": "ev-0304343be9",
+  "field": "source",
+  "current": "https://www.mofa.gov.tw/News_Content.aspx?n=96&s=73936",
+  "proposed": "https://news.ltn.com.tw/news/focus/breakingnews/1586998 | 《TAIPEI TIMES 焦點》 Ma scheduled to visit Itu Aba Island | Taipei Times (Liberty Times Net) | 2016-01-28 | en | An expert panel formed by the Council of Agriculture that toured the island",
+  "reasoning": "Taipei Times report (staff writer, with CNA) on its publisher's site; a different originator from the ROC Foreign Ministry. It reports that the Council of Agriculture expert panel toured Taiping (Itu Aba) on Friday and Saturday of the previous week (22-23 January 2016) and confirmed it qualifies as an island. It covers the survey part of the event; it does not mention the 23 January ministers' delegation.",
+  "evidence": "https://news.ltn.com.tw/news/focus/breakingnews/1586998 - see excerpt",
+  "chubb": "",
+  "confidence": "medium"
+ }
+]

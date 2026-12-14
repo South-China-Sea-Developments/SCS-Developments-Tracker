@@ -1,0 +1,68 @@
+[
+ {
+  "kind": "event",
+  "id": "ev-7141b5a4c0",
+  "field": "source",
+  "current": "https://www.mfa.gov.cn/eng/xw/fyrbt/fyrbt/202405/t20240530_11349463.html ; https://www.fmprc.gov.cn/nanhai/eng/fyrbt_1/201606/t20160624_8525522.htm",
+  "proposed": "https://newsinfo.inquirer.net/791482/china-says-indonesian-navy-shot-at-chinese-fishermen-2 | China says Indonesian navy shot at Chinese fishermen | Philippine Daily Inquirer (Associated Press) | 2016-06-20 | en | It said it had strongly protested the actions by the Indonesian navy",
+  "reasoning": "Associated Press wire report (Beijing dateline) carried by the Philippine Daily Inquirer; an originator independent of the PRC MFA transcripts already cited. It reports China's protest over the June 2016 Natuna shooting and the Foreign Ministry's claim that the boat was fishing in its traditional fishing grounds.",
+  "evidence": "https://newsinfo.inquirer.net/791482/china-says-indonesian-navy-shot-at-chinese-fishermen-2 - see excerpt",
+  "chubb": "",
+  "confidence": "high"
+ },
+ {
+  "kind": "event",
+  "id": "ev-26aeb5a373",
+  "field": "source",
+  "current": "https://www.thejakartapost.com/news/2016/06/20/indonesia-denies-injuring-chinese-crewman-in-natuna-waters-spat.html ; https://www.thejakartapost.com/news/2016/06/20/china-warns-indonesia-over-natuna-fishing-rights.html",
+  "proposed": "https://en.tempo.co/amp/781450/chinese-flagged-boat-nabbed-by-tni-for-illegal-fishing | Chinese-flagged Boat Nabbed by TNI for Illegal Fishing | Tempo.co |  | en | The Navy fired a warning shot, but they ignored it.",
+  "reasoning": "Tempo, an Indonesian national news outlet, independent of The Jakarta Post; reports KRI Imam Bonjol pursuing the Chinese-flagged boats in Natuna waters, firing a warning shot, and capturing the boat with seven crew (Navy spokesman Edi Sucipto, quoted on 20 June 2016). The page shows only a placeholder date (1 January 1970), so pub_date is left empty.",
+  "evidence": "https://en.tempo.co/amp/781450/chinese-flagged-boat-nabbed-by-tni-for-illegal-fishing - see excerpt",
+  "chubb": "",
+  "confidence": "high"
+ },
+ {
+  "kind": "event",
+  "id": "ev-90f5dfda84",
+  "field": "source",
+  "current": "https://www.antaranews.com/berita/402953/latihan-angkasa-yudha-2013-libatkan-21-pesawat-tempur ; https://www.antaranews.com/berita/402990/emb-314-super-tucano-bahu-membahu-beraksi-di-natuna",
+  "proposed": "https://www.jpnn.com/news/latihan-di-natuna-tni-izin-singapura | Latihan di Natuna, TNI Izin Singapura | JPNN.com (Jawa Pos National Network) | 2013-11-01 | id | Angkasa Yudha 2013 yang dipusatkan di Pangkalan Udara Ranai",
+  "reasoning": "JPNN, the national news network of the Jawa Pos group, independent of ANTARA; reports the culminating phase of the Air Force's Angkasa Yudha 2013 exercise at Ranai air base in Natuna on the previous day (31 October 2013), noting fighter aircraft manoeuvring over Natuna. Indonesian-language: no English or Chinese independent account was found (the only English write-up located is a blog repost).",
+  "evidence": "https://www.jpnn.com/news/latihan-di-natuna-tni-izin-singapura - see excerpt",
+  "chubb": "",
+  "confidence": "medium"
+ },
+ {
+  "kind": "event",
+  "id": "ev-c145c8cc46",
+  "field": "source",
+  "current": "https://www.malaysiakini.com/news/302507",
+  "proposed": "https://globalnation.inquirer.net/?p=124440 | Malaysia to protest over China Coast Guard 'intrusion' | Philippine Daily Inquirer | 2015-06-09 | en | We are shadowing the vessel continuously",
+  "reasoning": "Wire report (navy chief Abdul Aziz Jaafar is quoted as telling AFP) carried by the Philippine Daily Inquirer, independent of Malaysiakini/IHS Jane's; the Royal Malaysian Navy chief confirms the navy was shadowing the China Coast Guard ship near Luconia Shoals in early June 2015. It does not name KD Laksamana Hang Nadim or the 3 June date, so it corroborates the deployment rather than its details.",
+  "evidence": "https://globalnation.inquirer.net/?p=124440 - see excerpt",
+  "chubb": "",
+  "confidence": "medium"
+ },
+ {
+  "kind": "event",
+  "id": "ev-98e9928fc9",
+  "field": "source",
+  "current": "https://www.globalsecurity.org/wmd/library/news/taiwan/2012/taiwan-120724-cna01.htm ; https://www.globalsecurity.org/wmd/library/news/taiwan/2012/taiwan-120812-cna01.htm",
+  "proposed": "https://www.taipeitimes.com/News/front/archives/2012/09/05/2003541991 | Lawmaker trio inspect Taiping Island | Taipei Times | 2012-09-05 | en | the new weapons, shipped to the island on Aug. 10",
+  "reasoning": "Taipei Times staff report (Shih Hsiu-chuan), independent of CNA; reports that 40mm anti-aircraft guns and 120mm mortars called for by the legislature's 3 May resolution were shipped to Taiping Island on 10 August 2012, the guns installed and mortar emplacements under preparation.",
+  "evidence": "https://www.taipeitimes.com/News/front/archives/2012/09/05/2003541991 - see excerpt",
+  "chubb": "",
+  "confidence": "high"
+ },
+ {
+  "kind": "event",
+  "id": "ev-03169672f5",
+  "field": "source",
+  "current": "https://www.taiwannews.com.tw/en/news/3636328 ; https://www.taiwannews.com.tw/en/news/3636328",
+  "proposed": "https://www.globalsecurity.org/military/library/news/2019/02/mil-190211-cna01.htm | Taiwan takes issue with Manila's South China Sea island buildup | Central News Agency (via GlobalSecurity.org) | 2019-02-11 | en | has urged the parties concerned to halt these actions immediately",
+  "reasoning": "Central News Agency (Joseph Yeh), Taiwan's national news agency, independent of Taiwan News; reports MOFA spokesman Andrew Lee's 11 February 2019 response to Manila's work on Thitu Island, reiterating sovereignty and urging a halt. Full text read on the GlobalSecurity.org reprint (the Focus Taiwan original is paywalled).",
+  "evidence": "https://www.globalsecurity.org/military/library/news/2019/02/mil-190211-cna01.htm - see excerpt",
+  "chubb": "",
+  "confidence": "high"
+ }
+]

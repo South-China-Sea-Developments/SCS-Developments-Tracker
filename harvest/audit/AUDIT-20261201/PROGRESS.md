@@ -19,10 +19,10 @@ changes), and the rows are sent to the Re-review table at once (maintainer's ins
 
 - Work list: 1,737 records (323 project moves, 532 accepted events, 882 rejected or merged events) in 190
   claimant-year packets (`docs/audit-kit/make_packets.py`).
-- Reviewed so far: 1737 records; 787 findings: 546 on the coding and 241 proposed sources
-  ({'high': 268, 'low': 76, 'medium': 443}; by field {'source': 241, 'subregions': 85, 'dyads': 85, 'ongoing_through': 83, 'place': 79, 'decision': 45, 'issues': 34, 'description': 31, 'domains': 26, 'type': 23, 'date': 20, 'summary': 17, 'withdraw': 13, 'intensification_criterion': 4, 'move': 1}),
+- Reviewed so far: 1737 records; 827 findings: 546 on the coding and 281 proposed sources
+  ({'high': 293, 'low': 76, 'medium': 458}; by field {'source': 281, 'subregions': 85, 'dyads': 85, 'ongoing_through': 83, 'place': 79, 'decision': 45, 'issues': 34, 'description': 31, 'domains': 26, 'type': 23, 'date': 20, 'summary': 17, 'withdraw': 13, 'intensification_criterion': 4, 'move': 1}),
   every one accepted by `python -m pipeline.rereview rows`. Raw findings and tallies per job: `parts/`.
-- Rows in the Re-review table: 787 (batches 0–93), compared field by field with `batches.json`
+- Rows in the Re-review table: 827 (batches 0–97), compared field by field with `batches.json`
   after sending (`kit/verify_rows.py`).
 - Whole packets done under the first (full-size) brief: CN-2026, ID-2024, ID-2025, ID-2026, MY-2025, MY-2026,
   PH-2026, TW-2025, TW-2026, VN-2026, CN-2025, PH-2025. CN-2025 and PH-2025 were stopped after writing their
@@ -155,4 +155,13 @@ only in Indonesian, Malay, Vietnamese or Japanese (21 ID, 20 MY, 1 VN). Ruled: a
 was already filed by MY-1980-m1). 27 events have no English or Chinese source that describes the same act
 (mostly 1980-2015 Malaysian Hansard answers and Indonesian laws or ministry statements reported only in
 Indonesian): ev-934fda52f2, ev-59b17deec7, ev-e5f5cfa5e2, ev-72d1ab239f, ev-9d3d030a01, ev-75acd56f14, ev-5308c6f3a6, ev-9ff49813c4, ev-53b042614e, ev-fe1ec8c654, ev-83b3419890, ev-79ad7dc38f, ev-8356b4f7df, ev-90f5dfda84, ev-0c82302a59, ev-3564d1c46f, ev-d9859516e1, ev-b1a8db8e9c, ev-7887a06047, ev-2d42351825, ev-4c7703f020, ev-011cac594b, ev-ca5affa1a7, ev-bf789d0b90, ev-d8796cd77e, ev-e08811c3b7, ev-497b14cfd4. A validator warning, SOURCE_LANGUAGE, now flags such events (#216, merged 2026-12-14).
+
+## Independent sources (maintainer, 2026-12-14)
+Sources are counted by originator, not URL: one outlet, a wire story and its reprints, or one government's
+telegrams count once (`pipeline.validate.originator`, PR #218, SINGLE_SOURCE warning: flagged, never refused,
+since a niche act before about 2000 may have only one account). After the sitting of 2026-12-14 (#217), 157
+project events rested on one originator: 67 before 2000 (flagged only, at the maintainer's word) and 90 from 2000
+on. Jobs `catchup-s1`..`s7` (Opus) searched the 90 for a second independent source: 40 proposed and filed
+(batches 94-97; one excerpt trimmed to stay under 15 words). 50 were left single-source; the shared web-search
+budget ran out near the end of s5-s7, so a few of those were not searched to the end.
 

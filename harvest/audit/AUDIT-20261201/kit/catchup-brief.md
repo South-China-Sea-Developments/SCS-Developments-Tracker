@@ -64,6 +64,16 @@ fetch the URL the search lists.
 Tally for these jobs: `{"records_reviewed": N, "events": N, "reviewer_model": "claude-opus-5-5",
 "findings_by_field": {"source": N}, "sources_unreachable": [urls], "left_without_en_zh": [ids], "notes": "..."}`.
 
+## `catchup-s*` jobs: a second independent source (maintainer, 2026-12-14)
+Each event in `events` (all from 2000 on) rests on one independent originator, named in `originator`: its
+sources, however many, all come from one outlet, one wire story and its reprints, or one government's telegrams.
+Find **one** authoritative source from a **different originator** that reports the same act (who, what, when),
+and propose it as a `source` finding. A reprint of the same wire story, another page of the same outlet, or
+a page that only cites the existing source does not count. English or Chinese preferred; another language
+only if it is the sole independent account. If nothing turns up, propose nothing and list the event in the
+tally under `left_single_source`. WebFetch refuses a first fetch of a URL no web search has listed
+(PROVENANCE_REQUIRED): search first, then fetch the URL the search lists.
+
 ## Output (for job `<ID>`)
 - `/tmp/audit/findings/<ID>.json`: the list of `source` findings (`[]` if none), in the form above.
 - `/tmp/audit/findings/<ID>.tally.json`: `{"records_reviewed": N, "events": N, "reviewer_model": "claude-opus-5-5",
