@@ -364,18 +364,62 @@ def event_aggregates(events: list[dict], moves: list[dict]) -> dict:
     return out
 
 
+_ORIGINATOR_ALIASES = [
+    (re.compile(r"department of state|^us embassy|^us consulate"), "us department of state"),
+    (re.compile(r"fbis|foreign broadcast information service"), "fbis"),
+    (re.compile(r"ocean affairs and the law of the sea|^un doalos"), "un doalos"),
+    (re.compile(r"ministry of foreign affairs of the (people's republic of china|prc)|^china mfa"), "prc mfa"),
+    (re.compile(r"^antara"), "antara"),
+    (re.compile(r"^bernama"), "bernama"),
+    (re.compile(r"^xinhua"), "xinhua"),
+    (re.compile(r"^reuters"), "reuters"),
+    (re.compile(r"^radio free asia|^rfa\b|benarnews"), "radio free asia"),
+    (re.compile(r"^philippine news agency|^pna\b"), "philippine news agency"),
+]
+
+
+def originator(source: dict) -> str:
+    """Who stands behind a source, for counting independent sources: the publisher, with any '(via ...)' or
+    host note dropped, so that two pieces from one outlet, a wire story and its reprint through a host, or two
+    cables of one government count once; the web host stands in when no publisher is given."""
+    pub = re.sub(r"\([^)]*\)", "", (source.get("publisher") or "").lower())
+    pub = re.sub(r"\s+via\s+.*$|\s*,\s*via\s+.*$", "", pub).strip(" .,;-")
+    pub = re.sub(r"^the\s+", "", pub)
+    for pattern, name in _ORIGINATOR_ALIASES:
+        if pattern.search(pub):
+            return name
+    if pub:
+        return pub
+    host = re.sub(r"^(www|en|m|amp|edition)\.", "", (source.get("url") or "").split("//")[-1].split("/")[0].lower())
+    return host
+
+
 def warnings(data_dir: Path) -> list[str]:
-    """Checks that do not fail the run. SOURCE_LANGUAGE: every accepted or merged event should have at least one
+    """Checks that do not fail the run. SINGLE_SOURCE: an event of a project move resting on one independent source.
+    SOURCE_LANGUAGE: every accepted or merged event should have at least one
     source in English or Chinese, so that a reader can check it without a translator (maintainer, 2026-12-14).
     The original-language source stays; an English or Chinese one is added beside it."""
     _, events = _read_csv(data_dir / "events.csv")
     _, sources = _read_csv(data_dir / "sources.csv")
     readable = {s["event_id"] for s in sources if (s.get("language") or "").strip().lower()[:2] in ("en", "zh")}
     cited = {s["event_id"] for s in sources}
-    return [f"WARN: SOURCE_LANGUAGE: events {e['event_id']} ({e['move_id']}) has no English or Chinese source; "
-            "add one beside the original so it can be checked without a translator"
+    out = [f"WARN: SOURCE_LANGUAGE: events {e['event_id']} ({e['move_id']}) has no English or Chinese source; "
+           "add one beside the original so it can be checked without a translator"
+           for e in events
+           if e["status"] in ("accepted", "merged") and e["event_id"] in cited and e["event_id"] not in readable]
+    # SINGLE_SOURCE: an event of a project move that rests on one independent originator (maintainer, 2026-12-14).
+    # Flagged, not refused: a niche act before about 2000 may have only one account.
+    _, moves = _read_csv(data_dir / "moves.csv")
+    project = {m["move_id"] for m in moves if m.get("coded_by") == "project"}
+    by_event: dict[str, set] = {}
+    for s in sources:
+        by_event.setdefault(s["event_id"], set()).add(originator(s))
+    out += [f"WARN: SINGLE_SOURCE: events {e['event_id']} ({e['move_id']}, {e['date_start'][:4]}) rests on one "
+            f"independent source ({next(iter(by_event[e['event_id']]))}); add a second from another outlet if one exists"
             for e in events
-            if e["status"] in ("accepted", "merged") and e["event_id"] in cited and e["event_id"] not in readable]
+            if e["status"] in ("accepted", "merged") and e["move_id"] in project
+            and len(by_event.get(e["event_id"], ())) == 1]
+    return out
 
 
 def main(argv=None) -> int:

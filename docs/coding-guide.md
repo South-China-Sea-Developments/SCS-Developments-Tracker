@@ -194,7 +194,10 @@ ministries' releases, parliamentary records, gazettes and agency chronologies.
 why; set aside what cannot yet be confirmed rather than deleting it. Give every accepted event at least one
 source in English or Chinese, so that a reader can check it without a translator; keep the original-language
 source beside it (it is often the primary record), never in its place (maintainer, 2026-12-14; the validator
-warns, `SOURCE_LANGUAGE`).
+warns, `SOURCE_LANGUAGE`). A second source counts only if it comes from another originator: two pieces from one
+outlet, a wire story and its reprint, or two telegrams of one government are one source. An event resting on
+one independent source is flagged, not refused, since a niche act before about 2000 may have only one account
+(maintainer, 2026-12-14; the validator warns, `SINGLE_SOURCE`).
 **Why.** "Each was cross-checked with other sources where available, and considered with specific regard
 to possible motivations that could bias the source of the information. Several candidate cases from the
 main timeline were set aside pending possible future confirmation" [App, *Verification*]. Those set-aside
