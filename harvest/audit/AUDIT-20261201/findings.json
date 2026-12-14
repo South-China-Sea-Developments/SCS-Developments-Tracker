@@ -8870,5 +8870,101 @@
   "chubb": "",
   "confidence": "medium",
   "job": "TW-1989-m1"
+ },
+ {
+  "kind": "move",
+  "id": "MY198601",
+  "field": "subregions",
+  "current": "7",
+  "proposed": "7, 8",
+  "reasoning": "Rule J: tick each sub-region the move's acts fall in. The move's second event (ev-31edb3d6f9, Mariveles Reef, 7.98333 N 113.83333 E) tests inside polygon 8 (Spratly SW); Ardasier Reef tests inside 7. The move carries only 7.",
+  "evidence": "Point-in-polygon test against data/reference/mavd_subregions.geojson; event's own subregion field is 8.",
+  "chubb": "VN198701, VN197801: multi-feature occupations carry every sub-region of the features (5, 8)",
+  "confidence": "high",
+  "job": "MY-1986-m1"
+ },
+ {
+  "kind": "move",
+  "id": "MY198601",
+  "field": "description",
+  "current": "On 16 April 1986 a Royal Malaysian Navy commando team occupied Ardasier Reef (Terumbu Ubi), the largest reef of the Semarang Peninjau group, and established Station Uniform there on a barge-based outpost built by Malaysian Shipyard and Engineering, opened by Defence Minister Abdullah Ahmad Badawi.",
+  "proposed": "On 16 April 1986 a Royal Malaysian Navy commando team occupied Ardasier Reef (Terumbu Ubi), the largest reef of the Semarang Peninjau group, and established Station Uniform there on a barge-based outpost built by Malaysian Shipyard and Engineering, opened by Defence Minister Abdullah Ahmad Badawi. Malaysian Shipyard and Engineering then built Station Mike on Mariveles Reef (Terumbu Mantanani) from September 1986; the Navy chief officiated it on 3 November 1986 and the reef has been garrisoned since.",
+  "reasoning": "The description copies the lead event only; the move groups two occupations (Ardasier and Mariveles), and the second, in another sub-region, is what the scope criterion and sub-region 8 rest on.",
+  "evidence": "\"build the 60m long, 24m wide and 4.5m high Station Mike on Mariveles Reef, in September 1986\" https://nst.com.my/amp/news/nation/2019/03/465854/how-malaysias-five-naval-stations-spratlys-were-built ; \"mengawal terumbu ini sejak bulan November, 1986\" https://hansard.parlimen.gov.my/ms-MY/hansard/dewan-rakyat/1988-06-27 (excerpt)",
+  "chubb": "VN198701: one move's narrative lists each feature occupied",
+  "confidence": "medium",
+  "job": "MY-1986-m1"
+ },
+ {
+  "kind": "move",
+  "id": "MY198601",
+  "field": "ongoing_through",
+  "current": "1986",
+  "proposed": "2021",
+  "reasoning": "Rule K: a structure or arrangement plainly still in force is not left at the move's year; the record's own sources show the occupation running on. Chubb carries feature occupations to the end of his series. Proposed year is that of the latest cited source (Lai et al., Dec 2021); MY199901 (same NST source) stands at 2019.",
+  "evidence": "\"both occupied sinc e 1986\" https://nst.com.my/amp/news/nation/2019/03/465854/how-malaysias-five-naval-stations-spratlys-were-built ; features \"currently house\" RMN stations (Lai et al. 2021) https://ics.um.edu.my/img/files/Lai-Kuik-Amy.pdf",
+  "chubb": "PH198002 (Commodore Reef), VN197801, PH197801, CN199406: occupations, ongoing_through 2015 (end of Chubb's series)",
+  "confidence": "medium",
+  "job": "MY-1986-m1"
+ },
+ {
+  "kind": "move",
+  "id": "MY198301",
+  "field": "ongoing_through",
+  "current": "1983",
+  "proposed": "2021",
+  "reasoning": "Rule K: a structure or arrangement plainly still in force is not left at the move's year; the record's own sources show the occupation running on. Chubb carries feature occupations to the end of his series. Proposed year is that of the latest cited source (Lai et al., Dec 2021); MY199901 (same NST source) stands at 2019. The move's own description says the reef has been garrisoned permanently since.",
+  "evidence": "\"RMN's Station Lima at Swallow Reef (Terumbu Layang-Layang) occupied since 1983\" https://nst.com.my/amp/news/nation/2019/03/465854/how-malaysias-five-naval-stations-spratlys-were-built ; \"currently house\" https://ics.um.edu.my/img/files/Lai-Kuik-Amy.pdf",
+  "chubb": "PH198002 (Commodore Reef), VN197801, PH197801, CN199406: occupations, ongoing_through 2015 (end of Chubb's series)",
+  "confidence": "medium",
+  "job": "MY-1986-m1"
+ },
+ {
+  "kind": "move",
+  "id": "MY198401",
+  "field": "ongoing_through",
+  "current": "1984",
+  "proposed": "2021",
+  "reasoning": "Rule K: a structure plainly still in place is not left at the move's year. Station Lima, the structure this move codes, is still an RMN station in the cited 2021 article. Proposed year is that source's.",
+  "evidence": "five features \"currently house\" RMN offshore stations, Lima first https://ics.um.edu.my/img/files/Lai-Kuik-Amy.pdf ; \"occupied since 1983\" https://nst.com.my/amp/news/nation/2019/03/465854/how-malaysias-five-naval-stations-spratlys-were-built",
+  "chubb": "CN198202 (harbour built on Triton Island): demonstrative construction, ongoing_through 2015",
+  "confidence": "medium",
+  "job": "MY-1986-m1"
+ },
+ {
+  "kind": "move",
+  "id": "MY198402",
+  "field": "ongoing_through",
+  "current": "1984",
+  "proposed": "2026",
+  "reasoning": "Rule K names laws: they \"remain in place until abolished or abandoned\". The cited FAOLEX record marks Act 311 as not repealed. The record is undated, so the year is the present one and not itself sourced: low confidence.",
+  "evidence": "\"Repealed No\" https://leap.unep.org/en/countries/my/national-legislation/exclusive-economic-zone-act-1984-act-no-311",
+  "chubb": "none comparable in the comparison set (no law among them)",
+  "confidence": "low",
+  "job": "MY-1986-m1"
+ },
+ {
+  "kind": "event",
+  "id": "ev-0c82302a59",
+  "field": "summary",
+  "current": "In a written Dewan Rakyat answer of 26 July 1983, Foreign Minister Ghazali Shafie stated that Amboyna Cay had long been part of Malaysian territory on the basis of Malaysia's sovereignty over the island itself, and that Malaysia had lodged a diplomatic protest with Vietnam over its troops' occupation of the cay, which he called an encroachment on Malaysian territory.",
+  "proposed": "In a Dewan Rakyat answer of 26 July 1983, Foreign Minister Ghazali Shafie stated that Amboyna Cay had long been part of Malaysian territory on the basis of Malaysia's sovereignty over the island itself, and that Malaysia had lodged a diplomatic protest with Vietnam over its troops' occupation of the cay, which he called an encroachment on Malaysian territory.",
+  "reasoning": "The Hansard page, read past its first 100,000 characters, shows the Foreign Minister's reply as spoken in the House, not as a written answer; the quoted sentences are otherwise confirmed. Read through the fetch tool's summary, hence low confidence. The move's description carries the same wording.",
+  "evidence": "\"Kita telah membuat bantahan diplomatik kepada Vietnam terhadap pendudukan tenteranya di Pulau Kecil Amboyna\" https://hansard.parlimen.gov.my/ms-MY/hansard/dewan-rakyat/1983-07-26",
+  "chubb": "none comparable",
+  "confidence": "low",
+  "job": "MY-1986-m1"
+ },
+ {
+  "kind": "event",
+  "id": "ev-9c42da2ce6",
+  "field": "source",
+  "current": "https://ics.um.edu.my/img/files/Lai-Kuik-Amy.pdf ; https://ics.um.edu.my/img/files/Lai-Kuik-Amy.pdf",
+  "proposed": "https://www.upnm.edu.my/images/CDiSS/MALAYSIA_AND_SOUTH_CHINA_SEA_POLICY_STRATEGY_AND_RISKS.pdf | Malaysia and South China Sea: Policy, Strategy and Risks | Centre for Defence and International Security Studies, National Defence University of Malaysia (UPNM) | 2020-11 | en | officiated by the Prime Minister on the 17th of April 1984",
+  "reasoning": "The event rests on one document (the same PDF cited twice). This edited volume of Malaysia's defence university (eds. B.A. Hamzah, Adam Leong, Vivian Louis Forbes) independently gives 17 April 1984 for Station Lima, against the NST retrospective's 1986, and adds that the Prime Minister officiated the new module that day.",
+  "evidence": "https://www.upnm.edu.my/images/CDiSS/MALAYSIA_AND_SOUTH_CHINA_SEA_POLICY_STRATEGY_AND_RISKS.pdf (see excerpt)",
+  "chubb": "",
+  "confidence": "medium",
+  "job": "MY-1986-m1"
  }
 ]
