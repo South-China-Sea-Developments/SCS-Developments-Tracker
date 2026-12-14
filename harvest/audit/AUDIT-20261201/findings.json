@@ -9254,5 +9254,53 @@
   "chubb": "VN197505, a country-wide domestic oil and gas resolution, is coded VC, not VA; PH197201, CN198302 and CN198804, domestic administrative acts, name the rival claimants rather than A.",
   "confidence": "low",
   "job": "ID-1973-m1"
+ },
+ {
+  "kind": "move",
+  "id": "TW197102",
+  "field": "subregions",
+  "current": "5",
+  "proposed": "5, 6, 7, 8",
+  "reasoning": "Guide §J: a declarative move about the claim in general takes the sub-regions the claim covers. The minister's statement asserted the Spratlys as a whole, not Itu Aba alone; the event's own place is 'Spratly Islands'.",
+  "evidence": "FCO paper: told the press on 12 July that the Spratlys had been Chinese \"since time immemorial\" https://hkintexts.histsyn.com/page/1387929",
+  "chubb": "PH197104 (Marcos statement on the Spratlys, July 1971): 5,6,7,8; CN197101 (People's Daily Spratly assertion, July 1971): 5,6,7,8. PH197103 (protest about Itu Aba only): 5.",
+  "confidence": "medium",
+  "job": "TW-1973-m1"
+ },
+ {
+  "kind": "move",
+  "id": "TW197102",
+  "field": "dyads",
+  "current": "RP",
+  "proposed": "RC RP RV",
+  "reasoning": "Guide §I: a Taiwanese act regarding Itu Aba implicates C, P and V; a claim to the Spratlys as a whole bears on every claimant, not only the state that prompted it. The statement asserted the whole group and the 1946 garrison. M not added: Malaysia had no Spratly claim in 1971.",
+  "evidence": "FCO paper: told the press on 12 July that the Spratlys had been Chinese \"since time immemorial\" https://hkintexts.histsyn.com/page/1387929",
+  "chubb": "PH197104 (Spratly-wide statement, 1971): PC PV PR; CN197101: CM CP CV; VN197502: VC VP VR. PH197103 (protest addressed to Taipei): PR only.",
+  "confidence": "medium",
+  "job": "TW-1973-m1"
+ },
+ {
+  "kind": "move",
+  "id": "TW197102",
+  "field": "issues",
+  "current": "military, politics",
+  "proposed": "politics",
+  "reasoning": "Military is 'obtaining an advantage in the event of armed conflict'; a press statement of sovereignty that mentions an existing garrison changes no military position. The garrison staying is not an act of this move.",
+  "evidence": "FCO paper: told the press on 12 July that the Spratlys had been Chinese \"since time immemorial\" https://hkintexts.histsyn.com/page/1387929",
+  "chubb": "PH197103 (Philippine protests over the Taiwanese presence on Itu Aba, July 1971): politics only; PH197104: politics only. VN197403 has military, but for stated willingness to use force.",
+  "confidence": "low",
+  "job": "TW-1973-m1"
+ },
+ {
+  "kind": "move",
+  "id": "TW197101",
+  "field": "dyads",
+  "current": "RP",
+  "proposed": "RC RP RV",
+  "reasoning": "Guide §I (maintainer's ruling): a Taiwanese act regarding Itu Aba implicates C, P and V. The firing was from the fortified island in defence of the ROC's hold on it. Low confidence: the shots were aimed at Philippine craft only, and Chubb codes like firings by target.",
+  "evidence": "Yorac: the firing by Chinese artillerymen on a boat which carried former Senator https://philippinelawjournal.org/wp-content/uploads/2025/03/58PLJ042_YORAC.pdf",
+  "chubb": "VN197601 (Vietnamese forces on Southwest Cay fire on Philippine aircraft): VP only, contrary to the proposal; CN197902: CV only.",
+  "confidence": "low",
+  "job": "TW-1973-m1"
  }
 ]
