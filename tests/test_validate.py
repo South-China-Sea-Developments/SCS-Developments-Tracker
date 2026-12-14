@@ -298,3 +298,17 @@ def test_a_project_move_needs_a_subregion_even_at_pratas(good):
     edit(good, "events", lambda rows: [dict(r, subregion="4") if r["event_id"] == "ev-test202099" else r for r in rows])
     assert not [x for x in validate(good, RAW_XLSX, RAW_MAVD) if "TW202099" in x or ("ev-test202099" in x and "LOCATION" in x)]
 
+
+def test_an_event_without_an_english_or_chinese_source_is_warned_not_failed(good):
+    """Maintainer, 2026-12-14: every event should be checkable without a translator; a warning, not an error."""
+    from pipeline.validate import warnings
+    with open(good / "sources.csv", newline="", encoding="utf-8") as f:
+        cited = {r["event_id"] for r in csv.DictReader(f)}
+    with open(good / "events.csv", newline="", encoding="utf-8") as f:
+        ev = next(r for r in csv.DictReader(f) if r["status"] == "accepted" and r["event_id"] in cited)
+    edit(good, "sources", lambda rows: [dict(r, language="ms") if r["event_id"] == ev["event_id"] else r for r in rows])
+    assert any(ev["event_id"] in w and "SOURCE_LANGUAGE" in w for w in warnings(good))
+    assert not [x for x in validate(good, RAW_XLSX, RAW_MAVD) if "SOURCE_LANGUAGE" in x]
+    edit(good, "sources", lambda rows: [dict(r, language="en") if r["event_id"] == ev["event_id"] else r for r in rows])
+    assert not any(ev["event_id"] in w for w in warnings(good))
+

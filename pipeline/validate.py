@@ -364,6 +364,20 @@ def event_aggregates(events: list[dict], moves: list[dict]) -> dict:
     return out
 
 
+def warnings(data_dir: Path) -> list[str]:
+    """Checks that do not fail the run. SOURCE_LANGUAGE: every accepted or merged event should have at least one
+    source in English or Chinese, so that a reader can check it without a translator (maintainer, 2026-12-14).
+    The original-language source stays; an English or Chinese one is added beside it."""
+    _, events = _read_csv(data_dir / "events.csv")
+    _, sources = _read_csv(data_dir / "sources.csv")
+    readable = {s["event_id"] for s in sources if (s.get("language") or "").strip().lower()[:2] in ("en", "zh")}
+    cited = {s["event_id"] for s in sources}
+    return [f"WARN: SOURCE_LANGUAGE: events {e['event_id']} ({e['move_id']}) has no English or Chinese source; "
+            "add one beside the original so it can be checked without a translator"
+            for e in events
+            if e["status"] in ("accepted", "merged") and e["event_id"] in cited and e["event_id"] not in readable]
+
+
 def main(argv=None) -> int:
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     p.add_argument("--data", type=Path, default=ROOT / "data")
@@ -373,7 +387,10 @@ def main(argv=None) -> int:
     errors = validate(a.data, a.xlsx, a.mavd)
     for e in errors:
         print(e)
-    print(f"{'FAIL' if errors else 'OK'}: {len(errors)} error(s)")
+    warns = warnings(a.data)
+    for w in warns:
+        print(w)
+    print(f"{'FAIL' if errors else 'OK'}: {len(errors)} error(s)" + (f", {len(warns)} warning(s)" if warns else ""))
     return 1 if errors else 0
 
 
