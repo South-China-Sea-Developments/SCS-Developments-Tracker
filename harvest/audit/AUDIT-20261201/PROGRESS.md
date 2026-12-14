@@ -138,3 +138,12 @@ filed 27 findings under the id AUDIT-20261201-R2 (17 moves from none, 10 events 
 cleared; batches 77-78; simulated, 0 errors). The maintainer answered 'take' on all 27 (recorded for him at his word, 2026-12-09); the sitting #214 applied
 them and #213 then restored the rule in the validator, the re-review checker, the guide and the spec (both merged). The reviewer brief and rules copy
 now say "the nearest", never "none". Other events without a sub-region of their own need nothing: they count on their move's.
+
+## Ending years (ruled 2026-12-14)
+A law, structure, occupation or arrangement still in force runs to the last year of the data (now 2026), as
+Chubb's run to the end of his series and guide §K requires; the latest year a source happens to show is not the
+end. A known end (repeal, withdrawal) gives its own year (ID197301: 2023). Six Re-review rows were changed to
+2026 with a note (MY199101, MY198901, MY198601, MY198301, MY198401, TW197901). Consequence: each new year these
+values must be rolled forward (2026 -> 2027), or the convention written into the pipeline; to be raised with
+the final note. Moves applied earlier at a source's year (e.g. MY199901 at 2019) were not swept.
+
