@@ -17,7 +17,7 @@ Authoritative: an official text of a government, ministry, coast guard, navy or 
 statement included, as evidence of what it did or said); a national or international news agency or
 newspaper of record (Reuters, AP, AFP, Kyodo, Yonhap, CNA, PNA, Bernama, Antara, VNA, Xinhua and the like,
 the Philippine Daily Inquirer, The Straits Times, Taipei Times and the like); peer-reviewed work; or an
-established research institute (AMTI/CSIS, ISEAS, IISS, Lowy and the like). Not authoritative: Wikipedia,
+established research institute (AMTI/CSIS, ISEAS, IISS, Lowy and the like). Not a source (maintainer, 2026-12-14): commentary and op-eds, even from recognised outlets: The Diplomat, ASPI's Strategist, War on the Rocks, the Lowy Interpreter, East Asia Forum, ISEAS Fulcrum, a newspaper's opinion page. Imagery reports (AMTI and the like) and scholarship still count. Not authoritative: Wikipedia,
 blogs, forums, social media posts, aggregators and headline-only pages (Google News stubs), press-release
 mirrors, or any page that does not itself describe the act.
 You must have read the page with WebFetch: the excerpt is quoted verbatim from it, in its own language,
