@@ -9206,5 +9206,29 @@
   "chubb": "",
   "confidence": "medium",
   "job": "ID-1979-m1"
+ },
+ {
+  "kind": "move",
+  "id": "MY197702",
+  "field": "subregions",
+  "current": "8",
+  "proposed": "7, 8, 10",
+  "reasoning": "Guide J: tick each sub-region the move's acts fall in. The move's description and its event's place include the follow-on surveys and markings at Swallow, Dallas, Ardasier, Royal Charlotte and Louisa reefs (gazetteer coordinates fall in polygon 7) and at Seahorse Breakers and South Luconia Shoals (polygon 10); only Amboyna Cay lies in 8. The source gives no date for the follow-on work, so its place in 1977 rests on the description as coded: if the surveys are kept in the move, 7 and 10 belong; otherwise the description should drop them.",
+  "evidence": "Lai, Kuik and Amy 2021: \"expedited the surveys and markings at Layang-Layang\" and adjacent features https://ics.um.edu.my/img/files/Lai-Kuik-Amy.pdf ; data/reference/gazetteer.csv: swallow-reef, dallas-reef, ardasier-reef, royal-charlotte-reef, louisa-reef = 7; seahorse-breakers, south-luconia-shoals = 10 (tested against mavd_subregions.geojson)",
+  "chubb": "CN197702 (1977 CAS survey of the central SCS, landing on Scarborough) carries every sub-region surveyed (3, 4); CN197701 (first Spratly patrols) carries 5, 6, 7, 8.",
+  "confidence": "medium",
+  "job": "MY-1977-m1"
+ },
+ {
+  "kind": "move",
+  "id": "MY197702",
+  "field": "dyads",
+  "current": "MV",
+  "proposed": "MV MP MC",
+  "reasoning": "Guide I: a feature-specific act implicates the claimants to that feature; Spratly acts bear on P and V. Amboyna Cay was claimed by Vietnam, the Philippines and China in 1977, and the surveyed reefs by China and (several) the Philippines. The like move MY197501, markers on the same cay, is coded MV MP MC; the Vietnamese monument makes V the first dyad, not the only one.",
+  "evidence": "Lai, Kuik and Amy 2021: \"re-erected the signage Pulau Kecil Amboyna on 11 October 1977\" https://ics.um.edu.my/img/files/Lai-Kuik-Amy.pdf ; US embassy cable 1977KUALA07777: Foreign Ministry review of the Spratly claims https://search.wikileaks.org/plusd/cables/1977KUALA07777_c.html",
+  "chubb": "CN197701 (1977 first PLAN patrols to the Spratlys): CM CP CV; CN198001 (Spratly air patrol): CM CP CV. Project move MY197501 (same cay, 1975): MV MP MC.",
+  "confidence": "medium",
+  "job": "MY-1977-m1"
  }
 ]
