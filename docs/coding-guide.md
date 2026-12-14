@@ -191,7 +191,10 @@ ministries' releases, parliamentary records, gazettes and agency chronologies.
 ### C. Verify the candidate before you judge it
 
 **Do.** Cross-check each candidate against a second source where one exists; ask who reported it and
-why; set aside what cannot yet be confirmed rather than deleting it.
+why; set aside what cannot yet be confirmed rather than deleting it. Give every accepted event at least one
+source in English or Chinese, so that a reader can check it without a translator; keep the original-language
+source beside it (it is often the primary record), never in its place (maintainer, 2026-12-14; the validator
+warns, `SOURCE_LANGUAGE`).
 **Why.** "Each was cross-checked with other sources where available, and considered with specific regard
 to possible motivations that could bias the source of the information. Several candidate cases from the
 main timeline were set aside pending possible future confirmation" [App, *Verification*]. Those set-aside
