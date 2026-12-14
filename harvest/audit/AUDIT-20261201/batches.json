@@ -13292,5 +13292,222 @@
     "fldfqbvxrV0gWXnOT": "undecided"
    }
   }
+ ],
+ [
+  {
+   "fields": {
+    "fldxVoT40U6c8YjJR": "AUDIT-20261201:MY198003:subregions",
+    "fldAWlqCGuzfFvQ9q": "move",
+    "fldEueixqATojA8MX": "MY198003",
+    "fldlegw6Hok3Vffx8": "MY",
+    "fldj3fzMuJeAg0Nrs": "1980",
+    "fldk6Brf934jWJoi4": "subregions",
+    "fldIzgxZucsqyZ67L": "8",
+    "fldUCuBtMUeU5AMG8": "7, 8",
+    "fld3FUpxOvRcPS3jn": "Rule J: a move's sub-regions are those its acts fall in. Its event ev-9d3d030a01 is placed in sub-region 7 (coordinates of Commodore Reef, tested inside polygon 7) and names Commodore, Ardasier and Louisa reefs, all in 7 by the gazetteer; Amboyna Cay and Mariveles Reef are in 8.",
+    "fldLNKEDNLcHZGvvr": "Hansard 9 June 1980 lists 'Terumbu Laksamana', 'Terumbu Ubi', 'Terumbu Semarang Barat Kecil' https://hansard.parlimen.gov.my/ms-MY/hansard/dewan-rakyat/1980-06-09",
+    "fldAeztfk1EYEofB7": "CN198302 (declarative, feature naming) carries every sub-region its features lie in.",
+    "fldKc2iU5ksoa0hLI": "high",
+    "fldwl7ABRAv6LyFpD": "AUDIT-20261201",
+    "fldfqbvxrV0gWXnOT": "undecided"
+   }
+  },
+  {
+   "fields": {
+    "fldxVoT40U6c8YjJR": "AUDIT-20261201:MY198003:dyads",
+    "fldAWlqCGuzfFvQ9q": "move",
+    "fldEueixqATojA8MX": "MY198003",
+    "fldlegw6Hok3Vffx8": "MY",
+    "fldj3fzMuJeAg0Nrs": "1980",
+    "fldk6Brf934jWJoi4": "dyads",
+    "fldIzgxZucsqyZ67L": "MV",
+    "fldUCuBtMUeU5AMG8": "MV MP",
+    "fld3FUpxOvRcPS3jn": "Rule I: a feature-specific act implicates the claimants to that feature. The 9 June 1980 answer (ev-9d3d030a01, in this move) rejects other states' claims over Commodore Reef, which the Philippines claims, as well as Amboyna Cay; the question named the Philippines among the protesting states. Louisa Reef in the same list would add MB by the same rule, as MY197901 carries it; left to the maintainer because no source read here states Brunei's 1980 protest.",
+    "fldLNKEDNLcHZGvvr": "Malaysia's stance: 'menolak tuntutan-tuntutan tersebut' https://hansard.parlimen.gov.my/ms-MY/hansard/dewan-rakyat/1980-06-09",
+    "fldAeztfk1EYEofB7": "PH197201 (declarative, Kalayaan): dyads to every claimant of the features, PC PV PR.",
+    "fldKc2iU5ksoa0hLI": "medium",
+    "fldwl7ABRAv6LyFpD": "AUDIT-20261201",
+    "fldfqbvxrV0gWXnOT": "undecided"
+   }
+  },
+  {
+   "fields": {
+    "fldxVoT40U6c8YjJR": "AUDIT-20261201:ev-9d3d030a01:place",
+    "fldAWlqCGuzfFvQ9q": "event",
+    "fldEueixqATojA8MX": "ev-9d3d030a01",
+    "fldlegw6Hok3Vffx8": "MY",
+    "fldj3fzMuJeAg0Nrs": "1980",
+    "fldk6Brf934jWJoi4": "place",
+    "fldIzgxZucsqyZ67L": "Amboyna Cay, Commodore Reef, Terumbu Perahu, Mariveles Reef, Ardasier Reef, Royal Charlotte Reef | 8.36667 | 115.23333 | feature | 7",
+    "fldUCuBtMUeU5AMG8": "Amboyna Cay, Commodore Reef, Terumbu Perahu, Mariveles Reef, Ardasier Reef, Louisa Reef | 8.36667 | 115.23333 | feature | 7",
+    "fld3FUpxOvRcPS3jn": "The answer lists Terumbu Semarang Barat Kecil, which is Louisa Reef, not Royal Charlotte Reef. The project gazetteer gives Terumbu Semarang Barat Kecil as Louisa Reef, and Lai et al. give Royal Charlotte Reef as Terumbu Semarang Barat Besar; the record has the two reversed. Coordinates and sub-region unchanged; the summary's 'Royal Charlotte' should read 'Louisa' likewise.",
+    "fldLNKEDNLcHZGvvr": "Hansard list ends 'Terumbu Semarang Barat Kecil' https://hansard.parlimen.gov.my/ms-MY/hansard/dewan-rakyat/1980-06-09 ; Lai et al.: Royal Charlotte Reef is 'Terumbu Semarang Barat Besar' https://ics.um.edu.my/img/files/Lai-Kuik-Amy.pdf ; data/reference/gazetteer.csv louisa-reef",
+    "fldAeztfk1EYEofB7": "none comparable",
+    "fldKc2iU5ksoa0hLI": "medium",
+    "fldwl7ABRAv6LyFpD": "AUDIT-20261201",
+    "fldfqbvxrV0gWXnOT": "undecided"
+   }
+  },
+  {
+   "fields": {
+    "fldxVoT40U6c8YjJR": "AUDIT-20261201:ev-ed7189cb69:place",
+    "fldAWlqCGuzfFvQ9q": "event",
+    "fldEueixqATojA8MX": "ev-ed7189cb69",
+    "fldlegw6Hok3Vffx8": "MY",
+    "fldj3fzMuJeAg0Nrs": "1980",
+    "fldk6Brf934jWJoi4": "place",
+    "fldIzgxZucsqyZ67L": "Swallow Reef, Commodore Reef, Royal Charlotte Reef and another claimed reef | 7.50000 | 113.75000 | feature | 7",
+    "fldUCuBtMUeU5AMG8": "Swallow Reef, Commodore Reef, Louisa Reef, Royal Charlotte Reef | 7.50000 | 113.75000 | feature | 7",
+    "fld3FUpxOvRcPS3jn": "The UKM article names all four Phase I foundation sites: Layang-Layang, Laksamana and both Semarang Barat reefs (Kecil = Louisa Reef, Besar = Royal Charlotte Reef), so 'another claimed reef' is Louisa Reef. The project gazetteer gives Terumbu Semarang Barat Kecil as Louisa Reef, and Lai et al. give Royal Charlotte Reef as Terumbu Semarang Barat Besar; the record has the two reversed. All four lie in polygon 7; coordinates unchanged.",
+    "fldLNKEDNLcHZGvvr": "UKM article (read through a summarising fetch): Phase I foundations at Layang-Layang, Laksamana and both Semarang Barat reefs https://spaj.ukm.my/ajehh/index.php/ajehh/article/download/252/309/539 ; Lai et al.: 'Terumbu Semarang Barat Besar' for Royal Charlotte https://ics.um.edu.my/img/files/Lai-Kuik-Amy.pdf",
+    "fldAeztfk1EYEofB7": "none comparable",
+    "fldKc2iU5ksoa0hLI": "medium",
+    "fldwl7ABRAv6LyFpD": "AUDIT-20261201",
+    "fldfqbvxrV0gWXnOT": "undecided"
+   }
+  },
+  {
+   "fields": {
+    "fldxVoT40U6c8YjJR": "AUDIT-20261201:ev-b6a74d7848:summary",
+    "fldAWlqCGuzfFvQ9q": "event",
+    "fldEueixqATojA8MX": "ev-b6a74d7848",
+    "fldlegw6Hok3Vffx8": "MY",
+    "fldj3fzMuJeAg0Nrs": "1980",
+    "fldk6Brf934jWJoi4": "summary",
+    "fldIzgxZucsqyZ67L": "In Phases II and III of Op Tugu, Malaysian forces erected triangular obelisk sovereignty monuments (about 25 feet high) on Commodore Reef (6-20 May 1980), Swallow Reef (21 June 1980), Royal Charlotte Reef (4 July 1980) and Louisa Reef (7 July 1980); the Commodore Reef monument was destroyed by Philippine commandos in June 1980.",
+    "fldUCuBtMUeU5AMG8": "In Phases II and III of Op Tugu, Malaysian forces erected triangular obelisk sovereignty monuments (about 25 feet high) on Commodore Reef (6-20 May 1980), Swallow Reef (21 June 1980), Louisa Reef (4 July 1980) and Royal Charlotte Reef (7 July 1980); the Commodore Reef monument was destroyed by Philippine commandos in June 1980.",
+    "fld3FUpxOvRcPS3jn": "The two dates are attached to the wrong reefs. The UKM article dates the monuments at Terumbu Semarang Barat Kecil to 4 July and Semarang Barat Besar to 7 July 1980 and gives no English names. The project gazetteer gives Terumbu Semarang Barat Kecil as Louisa Reef, and Lai et al. give Royal Charlotte Reef as Terumbu Semarang Barat Besar; the record has the two reversed. The review note's glosses carry the same reversal.",
+    "fldLNKEDNLcHZGvvr": "UKM article (summarising fetch): Semarang Barat Kecil 4 July, Semarang Barat Besar 7 July https://spaj.ukm.my/ajehh/index.php/ajehh/article/download/252/309/539 ; Lai et al.: Royal Charlotte Reef 'Terumbu Semarang Barat Besar' https://ics.um.edu.my/img/files/Lai-Kuik-Amy.pdf",
+    "fldAeztfk1EYEofB7": "none comparable",
+    "fldKc2iU5ksoa0hLI": "medium",
+    "fldwl7ABRAv6LyFpD": "AUDIT-20261201",
+    "fldfqbvxrV0gWXnOT": "undecided"
+   }
+  },
+  {
+   "fields": {
+    "fldxVoT40U6c8YjJR": "AUDIT-20261201:MY198001:dyads",
+    "fldAWlqCGuzfFvQ9q": "move",
+    "fldEueixqATojA8MX": "MY198001",
+    "fldlegw6Hok3Vffx8": "MY",
+    "fldj3fzMuJeAg0Nrs": "1980",
+    "fldk6Brf934jWJoi4": "dyads",
+    "fldIzgxZucsqyZ67L": "MV MP MC",
+    "fldUCuBtMUeU5AMG8": "MV MP MC MB",
+    "fld3FUpxOvRcPS3jn": "Rule I: a feature-specific act implicates the claimants to that feature. The move's second event erects a monument on Louisa Reef, which the record's own reasoning calls 'claimed by Brunei', and MY197901 carries MB for the same reef on the map. No source read here documents the Brunei (then UK-run) claim in 1980, hence low confidence.",
+    "fldLNKEDNLcHZGvvr": "UKM article: monument at Terumbu Semarang Barat Kecil (Louisa Reef) in July 1980 https://spaj.ukm.my/ajehh/index.php/ajehh/article/download/252/309/539",
+    "fldAeztfk1EYEofB7": "CN198002 (sovereignty marker on Scarborough Shoal): dyad to the feature's claimant only, CP.",
+    "fldKc2iU5ksoa0hLI": "low",
+    "fldwl7ABRAv6LyFpD": "AUDIT-20261201",
+    "fldfqbvxrV0gWXnOT": "undecided"
+   }
+  },
+  {
+   "fields": {
+    "fldxVoT40U6c8YjJR": "AUDIT-20261201:MY197901:subregions",
+    "fldAWlqCGuzfFvQ9q": "move",
+    "fldEueixqATojA8MX": "MY197901",
+    "fldlegw6Hok3Vffx8": "MY",
+    "fldj3fzMuJeAg0Nrs": "1979",
+    "fldk6Brf934jWJoi4": "subregions",
+    "fldIzgxZucsqyZ67L": "7, 8",
+    "fldUCuBtMUeU5AMG8": "7, 8, 10",
+    "fld3FUpxOvRcPS3jn": "Rule J: a declarative move about the claim in general takes the sub-regions the claim covers. The map draws Malaysia's territorial waters and continental shelf limits off Sabah and Sarawak, which take in the Luconia Shoals and James Shoal (sub-region 10 by the gazetteer), not only the Spratly features; the like moves MY198002 and MY198402 (EEZ) carry 7, 8, 10 and MY197701 carries 10.",
+    "fldLNKEDNLcHZGvvr": "Lai et al.: 'Map Showing Territorial Waters and Continental Shelf Boundaries of Malaysia' https://ics.um.edu.my/img/files/Lai-Kuik-Amy.pdf",
+    "fldAeztfk1EYEofB7": "CN198302 (declarative, names for 287 features) takes every sub-region the claim covers: 2, 4-10.",
+    "fldKc2iU5ksoa0hLI": "medium",
+    "fldwl7ABRAv6LyFpD": "AUDIT-20261201",
+    "fldfqbvxrV0gWXnOT": "undecided"
+   }
+  },
+  {
+   "fields": {
+    "fldxVoT40U6c8YjJR": "AUDIT-20261201:MY197901:ongoing_through",
+    "fldAWlqCGuzfFvQ9q": "move",
+    "fldEueixqATojA8MX": "MY197901",
+    "fldlegw6Hok3Vffx8": "MY",
+    "fldj3fzMuJeAg0Nrs": "1979",
+    "fldk6Brf934jWJoi4": "ongoing_through",
+    "fldIzgxZucsqyZ67L": "1979",
+    "fldUCuBtMUeU5AMG8": "2026",
+    "fld3FUpxOvRcPS3jn": "Rule K: do not leave ongoing_through at the move's year for an instrument 'plainly still in force'. The 1979 map stayed Malaysia's stated claim: the Foreign Minister invoked it in the Dewan Negara on 10 April 1980 and again on 24 February 2026. Like project moves run to the present (BN199301, MY202002 to 2026; BN198801 map to 2008).",
+    "fldLNKEDNLcHZGvvr": "The Star 2026-02-24, see the source finding on ev-72def46a32 https://www.thestar.com.my/news/nation/2026/02/24/malaysia-reaffirms-sovereignty-based-on-1979-map-rejects-china039s-maritime-claims-says-tok-mat ; Hansard 10 April 1980: Peta Baru of 21 December 1979 outlines the claimed areas https://hansard.parlimen.gov.my/ms-MY/hansard/dewan-negara/1980-04-10",
+    "fldAeztfk1EYEofB7": "CN198302 and PH197201 (declarative legal and administrative acts) are ongoing through 2015, the end of Chubb's series.",
+    "fldKc2iU5ksoa0hLI": "medium",
+    "fldwl7ABRAv6LyFpD": "AUDIT-20261201",
+    "fldfqbvxrV0gWXnOT": "undecided"
+   }
+  },
+  {
+   "fields": {
+    "fldxVoT40U6c8YjJR": "AUDIT-20261201:ev-72def46a32:source:47345a03",
+    "fldAWlqCGuzfFvQ9q": "event",
+    "fldEueixqATojA8MX": "ev-72def46a32",
+    "fldlegw6Hok3Vffx8": "MY",
+    "fldj3fzMuJeAg0Nrs": "1979",
+    "fldk6Brf934jWJoi4": "source",
+    "fldIzgxZucsqyZ67L": "https://hansard.parlimen.gov.my/ms-MY/hansard/dewan-rakyat/1980-06-17 ; https://ics.um.edu.my/img/files/Lai-Kuik-Amy.pdf ; https://www.aph.gov.au/About_Parliament/Parliamentary_departments/Parliamentary_Library/Research/Chronologies/2021-22/SouthChinaSeaChronology",
+    "fldUCuBtMUeU5AMG8": "https://www.thestar.com.my/news/nation/2026/02/24/malaysia-reaffirms-sovereignty-based-on-1979-map-rejects-china039s-maritime-claims-says-tok-mat | Malaysia reaffirms sovereignty based on 1979 map, rejects China's maritime claims, says Tok Mat | The Star | 2026-02-24 | en | We stand by the 1979 Map.",
+    "fld3FUpxOvRcPS3jn": "National newspaper of record reporting the Foreign Minister's Dewan Negara answer; it shows the 1979 map still held as Malaysia's claim in 2026, which the ongoing_through finding on MY197901 relies on.",
+    "fldLNKEDNLcHZGvvr": "https://www.thestar.com.my/news/nation/2026/02/24/malaysia-reaffirms-sovereignty-based-on-1979-map-rejects-china039s-maritime-claims-says-tok-mat see excerpt",
+    "fldKc2iU5ksoa0hLI": "medium",
+    "fldwl7ABRAv6LyFpD": "AUDIT-20261201",
+    "fldfqbvxrV0gWXnOT": "undecided"
+   }
+  },
+  {
+   "fields": {
+    "fldxVoT40U6c8YjJR": "AUDIT-20261201:MY198002:ongoing_through",
+    "fldAWlqCGuzfFvQ9q": "move",
+    "fldEueixqATojA8MX": "MY198002",
+    "fldlegw6Hok3Vffx8": "MY",
+    "fldj3fzMuJeAg0Nrs": "1980",
+    "fldk6Brf934jWJoi4": "ongoing_through",
+    "fldIzgxZucsqyZ67L": "1980",
+    "fldUCuBtMUeU5AMG8": "2026",
+    "fld3FUpxOvRcPS3jn": "Rule K: a law or proclamation in force is not left at its own year. The Exclusive Economic Zone Act 1984 defines the zone by reference to this proclamation, so it ran at least to 1984 and remains the zone's legal basis while that Act stands; the like move BN199301 (Brunei's EEZ proclamation) runs to 2026. The sources read show it to 1984; the later years rest on the Act being in force, which the maintainer may prefer to cap differently.",
+    "fldLNKEDNLcHZGvvr": "EEZ Act 1984 s. 3(1), see the source finding on ev-e2c6e4cfcd https://static.un.org/Depts/los/LEGISLATIONANDTREATIES/PDFFILES/MYS_1984_Act.pdf",
+    "fldAeztfk1EYEofB7": "CN198302 and PH197201 (declarative domestic acts) are ongoing through 2015; VN197505 likewise.",
+    "fldKc2iU5ksoa0hLI": "medium",
+    "fldwl7ABRAv6LyFpD": "AUDIT-20261201",
+    "fldfqbvxrV0gWXnOT": "undecided"
+   }
+  }
+ ],
+ [
+  {
+   "fields": {
+    "fldxVoT40U6c8YjJR": "AUDIT-20261201:ev-e2c6e4cfcd:source:73dcfe94",
+    "fldAWlqCGuzfFvQ9q": "event",
+    "fldEueixqATojA8MX": "ev-e2c6e4cfcd",
+    "fldlegw6Hok3Vffx8": "MY",
+    "fldj3fzMuJeAg0Nrs": "1980",
+    "fldk6Brf934jWJoi4": "source",
+    "fldIzgxZucsqyZ67L": "https://hansard.parlimen.gov.my/ms-MY/hansard/dewan-rakyat/1980-06-09",
+    "fldUCuBtMUeU5AMG8": "https://static.un.org/Depts/los/LEGISLATIONANDTREATIES/PDFFILES/MYS_1984_Act.pdf | Exclusive Economic Zone Act, 1984, Act No. 311 | United Nations, Division for Ocean Affairs and the Law of the Sea | 1984 | en | as proclaimed by the Yang di-Pertuan Agong vide P.U. (A) 115/80",
+    "fld3FUpxOvRcPS3jn": "Official text of Malaysian legislation on the UN law of the sea site; it independently attests the proclamation by the Yang di-Pertuan Agong and its gazette number, and shows the proclaimed zone still in force in 1984.",
+    "fldLNKEDNLcHZGvvr": "https://static.un.org/Depts/los/LEGISLATIONANDTREATIES/PDFFILES/MYS_1984_Act.pdf see excerpt",
+    "fldKc2iU5ksoa0hLI": "high",
+    "fldwl7ABRAv6LyFpD": "AUDIT-20261201",
+    "fldfqbvxrV0gWXnOT": "undecided"
+   }
+  },
+  {
+   "fields": {
+    "fldxVoT40U6c8YjJR": "AUDIT-20261201:ev-e2c6e4cfcd:source:7b1889ea",
+    "fldAWlqCGuzfFvQ9q": "event",
+    "fldEueixqATojA8MX": "ev-e2c6e4cfcd",
+    "fldlegw6Hok3Vffx8": "MY",
+    "fldj3fzMuJeAg0Nrs": "1980",
+    "fldk6Brf934jWJoi4": "source",
+    "fldIzgxZucsqyZ67L": "https://hansard.parlimen.gov.my/ms-MY/hansard/dewan-rakyat/1980-06-09",
+    "fldUCuBtMUeU5AMG8": "https://leap.unep.org/en/countries/my/national-legislation/proclamation-exclusive-economic-zone-25-april-1980 | Proclamation of the Exclusive Economic Zone of 25 April 1980 | FAO / FAOLEX (UNEP Law and Environment Assistance Platform) | | en | Malaysia declares sovereign rights for purposes of exploring and exploiting",
+    "fld3FUpxOvRcPS3jn": "UN agency legislation database entry for the proclamation itself, with its date in the title and an abstract of its content (200 nautical miles, resource rights, marine environment), which the Hansard answer does not set out.",
+    "fldLNKEDNLcHZGvvr": "https://leap.unep.org/en/countries/my/national-legislation/proclamation-exclusive-economic-zone-25-april-1980 see excerpt",
+    "fldKc2iU5ksoa0hLI": "medium",
+    "fldwl7ABRAv6LyFpD": "AUDIT-20261201",
+    "fldfqbvxrV0gWXnOT": "undecided"
+   }
+  }
  ]
 ]

@@ -1,0 +1,36 @@
+{
+ "records_reviewed": 15,
+ "moves": 6,
+ "events": 9,
+ "findings_by_field": {
+  "subregions": 2,
+  "dyads": 2,
+  "place": 2,
+  "summary": 1,
+  "ongoing_through": 2,
+  "source": 3
+ },
+ "sources_unreachable": [
+  "https://search.wikileaks.org/plusd/cables/1977KUALA04747_c.html"
+ ],
+ "judged_from_excerpt": [
+  "ev-6203883aff (cable for the visit dates not opened; Hansard sources read)"
+ ],
+ "single_source_searched": [
+  "ev-e2c6e4cfcd",
+  "ev-9d3d030a01"
+ ],
+ "sources_proposed": {
+  "ev-e2c6e4cfcd": [
+   "https://static.un.org/Depts/los/LEGISLATIONANDTREATIES/PDFFILES/MYS_1984_Act.pdf",
+   "https://leap.unep.org/en/countries/my/national-legislation/proclamation-exclusive-economic-zone-25-april-1980"
+  ],
+  "ev-72def46a32": [
+   "https://www.thestar.com.my/news/nation/2026/02/24/malaysia-reaffirms-sovereignty-based-on-1979-map-rejects-china039s-maritime-claims-says-tok-mat"
+  ]
+ },
+ "left_single_source": [
+  "ev-9d3d030a01"
+ ],
+ "notes": "Sources read: Lai et al. PDF, UKM PDF (only through a summarising fetch that refused verbatim quotes), Hansard 1980-04-10, 04-14, 06-09, 06-10 (first 100000 characters each); Hansard 1980-06-17 opened but the map answer lies beyond the part returned, so ev-72def46a32's publication date was confirmed from the 10 April and 10 June answers instead; for MY197701 the first cable failed (server error) and the second (KUALA 8657) was read and supports the summary. All event coordinates tested against the polygons: each falls in the sub-region stated. Reef names: the record equates Terumbu Semarang Barat Kecil with Royal Charlotte Reef; the gazetteer and Lai et al. give Kecil = Louisa, Besar = Royal Charlotte, hence three findings; the review notes of ev-ed7189cb69 and ev-b6a74d7848 carry the same reversal. Readings taken: the 10 April and 9 June 1980 parliamentary statements were left in MY198003 as one 1980 series of rejections of rival claims, though they could be read as continuations of MY197901; MY198001 ongoing_through 1980 left as is, following Chubb's CN198002 (marker, same year), although Lai et al. say the Royal Charlotte monument was found missing only in mid-1985; MY198001's description covers Phase I only while the move includes the monuments of Phases II-III (no coding change, no finding). MY198002: the peninsular east-coast part of the EEZ lies outside the ten polygons (nearest 9, then 10, by a rough test point), not proposed since no coordinates are recorded. No second source found for ev-9d3d030a01 (one search; the JSEAS 2022 article page shows only the abstract). Outside the chunk: MY198402 (EEZ Act 1984) has ongoing_through 1984 and would fall under the same rule K point as MY198002; MY197702 and later moves are unaffected. The ongoing_through value 2026 follows the project's like moves (BN199301, MY202002)."
+}
