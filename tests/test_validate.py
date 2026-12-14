@@ -312,3 +312,33 @@ def test_an_event_without_an_english_or_chinese_source_is_warned_not_failed(good
     edit(good, "sources", lambda rows: [dict(r, language="en") if r["event_id"] == ev["event_id"] else r for r in rows])
     assert not any(ev["event_id"] in w for w in warnings(good))
 
+
+def test_two_pieces_from_one_outlet_count_as_one_source(tmp_path):
+    """Maintainer, 2026-12-14: a second source counts only if it comes from another originator; flagged, not failed."""
+    from pipeline.validate import originator, warnings
+    assert originator({"publisher": "Central News Agency (via GlobalSecurity.org)"}) == originator({"publisher": "Central News Agency"})
+    assert originator({"publisher": "US Embassy Taipei / Department of State telegram (WikiLeaks PlusD)"}) == \
+        originator({"publisher": "US Department of State cable (WikiLeaks PlusD)"})
+    assert originator({"publisher": "ANTARA News (English)"}) == originator({"publisher": "Antara"})
+    assert originator({"publisher": "The Jakarta Post"}) != originator({"publisher": "Antara"})
+
+    def write(name, rows):
+        with open(tmp_path / f"{name}.csv", "w", newline="", encoding="utf-8") as f:
+            w = csv.DictWriter(f, fieldnames=list(rows[0]))
+            w.writeheader()
+            w.writerows(rows)
+
+    write("moves", [{"move_id": "MY202001", "coded_by": "project"}, {"move_id": "CN201501", "coded_by": "chubb"}])
+    write("events", [{"event_id": "ev-a", "move_id": "MY202001", "status": "accepted", "date_start": "2020-05-01"},
+                     {"event_id": "ev-b", "move_id": "MY202001", "status": "accepted", "date_start": "1988-03-29"},
+                     {"event_id": "ev-c", "move_id": "CN201501", "status": "accepted", "date_start": "2015-01-01"}])
+    write("sources", [
+        {"event_id": "ev-a", "url": "https://a/1", "publisher": "The Star", "language": "en"},
+        {"event_id": "ev-a", "url": "https://a/2", "publisher": "The Star (via a host)", "language": "en"},
+        {"event_id": "ev-b", "url": "https://b/1", "publisher": "Parliament of Malaysia (Digital Hansard)", "language": "en"},
+        {"event_id": "ev-b", "url": "https://b/2", "publisher": "Bernama", "language": "en"},
+        {"event_id": "ev-c", "url": "https://c/1", "publisher": "Xinhua", "language": "en"}])
+    single = [w for w in warnings(tmp_path) if "SINGLE_SOURCE" in w]
+    assert any("ev-a" in w and "2020" in w for w in single)       # two pieces, one outlet
+    assert not any("ev-b" in w for w in single)                    # two originators
+    assert not any("ev-c" in w for w in single)                    # Chubb's own events are not flagged
