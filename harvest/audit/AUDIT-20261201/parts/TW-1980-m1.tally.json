@@ -1,0 +1,33 @@
+{
+ "records_reviewed": 14,
+ "moves": 6,
+ "events": 8,
+ "findings_by_field": {
+  "type": 1,
+  "ongoing_through": 1,
+  "subregions": 1,
+  "dyads": 1
+ },
+ "sources_unreachable": [],
+ "judged_from_excerpt": [],
+ "single_source_searched": [
+  "ev-c52f629b41",
+  "ev-4b2e001dec",
+  "ev-ea7a173eee",
+  "ev-b6606d2062",
+  "ev-ae2fb3fb40",
+  "ev-a3b1a78dee",
+  "ev-907159dbc4"
+ ],
+ "sources_proposed": {},
+ "left_single_source": [
+  "ev-c52f629b41",
+  "ev-4b2e001dec",
+  "ev-ea7a173eee",
+  "ev-b6606d2062",
+  "ev-ae2fb3fb40",
+  "ev-a3b1a78dee",
+  "ev-907159dbc4"
+ ],
+ "notes": "All seven first sources opened with WebFetch (MOFA and CGA PDFs included) and carry the excerpts; the two WikiLeaks cables were returned as summaries only, which match the records. Place: Taiping coordinates fall in polygon 5; Pratas events keep blank coordinates and sub-region as every other Pratas event in events.csv does (move-level 4 is right by the 2026-12-09 ruling), so no place finding. No authoritative second source found for any single-source event: candidates read either did not describe the act (MND File/24869 and File/12571, MOI page, Winter MONEX article in 大氣科學 which mentions Pratas not Taiping, Chiu 1975, CIA reading-room page), failed (roc-taiwan.org post 2929 client error; Papers Past page blocked by bot protection), or were unsuitable (Kaohsiung prosecutors' chapter gives '68年劃歸高雄市旗津區中興里' but cites Wikipedia; Keesing's March 1974 records a Nationalist protest of 4 February 1974, a different act from the 1 February UPI remarks and one the tracker may want as its own candidate). TW197901 doubt: a Coast Guard chapter (f1259488338492.pdf) says Dongsha '正式隸屬高雄市' only in May 1999, and the record's own suggestion note calls date and instrument unverified; I kept the 1979 move on the NPF source but the maintainer may want the instrument checked. The ongoing_through proposal of 2009 for TW197901 is the latest year my sources show, not an end date. TW197902: the decree was a law in force after 1979 (guide §K), but the Fordham article does not say so in terms, so no ongoing_through finding; it also omits sub-region 1 although the ROC line covers the Gulf of Tonkin: left as is for want of a source. TW197401 ongoing_through 1976 has no visible basis in the chunk; not challenged. TW197401 dyads: M left out because Malaysia had no claim in 1974 (reading taken). TW198001 description omits the 16 November townhall event it contains (wording only, no finding). Reference list shows TW197801 dyads RA while the record itself has RC RP RV (the record is right under guide §I)."
+}

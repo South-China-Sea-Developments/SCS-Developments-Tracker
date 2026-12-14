@@ -1,0 +1,36 @@
+{
+ "records_reviewed": 16,
+ "moves": 7,
+ "events": 9,
+ "reviewer_model": "claude-fable-5-2",
+ "findings_by_field": {
+  "dyads": 1,
+  "issues": 1
+ },
+ "sources_unreachable": [
+  "https://treaties.un.org/Pages/ViewDetailsIII.aspx?src=TREATY&mtdsg_no=XXI-6&chapter=21&Temp=mtdsg3&clang=_en",
+  "https://hansard.parlimen.gov.my/ms-MY/hansard/dewan-rakyat/1992-04-28",
+  "https://hansard.parlimen.gov.my/ms-MY/hansard/dewan-rakyat/1992-07-27",
+  "https://hansard.parlimen.gov.my/ms-MY/hansard/dewan-rakyat/1992-05-11",
+  "https://hansard.parlimen.gov.my/ms-MY/hansard/dewan-rakyat/1992-07-29"
+ ],
+ "judged_from_excerpt": [
+  "ev-5308c6f3a6",
+  "ev-d9859516e1",
+  "ev-7fba0019c5"
+ ],
+ "single_source_searched": [
+  "ev-807681cb63",
+  "ev-83f809b7bf",
+  "ev-5b6d377144",
+  "ev-f0f953f8bd"
+ ],
+ "sources_proposed": {},
+ "left_single_source": [
+  "ev-807681cb63",
+  "ev-83f809b7bf",
+  "ev-5b6d377144",
+  "ev-f0f953f8bd"
+ ],
+ "notes": "Sources: the UN Treaty Collection page and the Hansard pages of 1992-04-28 and 1992-07-27 were refused by the fetcher (approval needed; the title searches did not list the same URLs); the Hansard pages of 1992-05-11 and 1992-07-29 opened but were truncated before the Spratly answers, so MY199202's two events are judged from the record's excerpts, and ev-7fba0019c5 from its excerpt plus Lai et al. (opened: ratification on 14 October 1996 confirmed). StrategyPage and the RSIS monograph opened after a title search listed the same URLs; StrategyPage's entry (dated 31 December 1999) gives '28 Oct' without a year; the Hansard second source says the chase was 'last week' on 9 November 1999, a slight tension with 28 October that changes nothing. RSIS (Novicio) confirms the March 1995 passage and shows its footnote: Acharya, Constructing a Security Community in Southeast Asia (2001), p. 135; no place, day or casualties. Lai et al., Dzurek (second half: 'Malaysia ended the month by reiterating its sovereignty claim to Swallow Reef', footnote to Berita Harian via FBIS 2 June 1995) and the CDiSS volume (Station MIKE protected zone, 18 May 1994; no law named) opened and match the excerpts. Second-source search for the four single-source events: pages read and found silent on the acts were CNA (Roach 2014), NST 'How Malaysia's five naval stations at Spratlys were built', the Asan Forum, the Australian Parliamentary Library chronology, Asian Studies (Lim 2000), Storey (CSIS 2011) and southchinasea.org Table 7; nothing proposed. Place: tested with a point-in-polygon check on mavd_subregions.geojson: Investigator Shoal and Swallow Reef fall in 7, Mariveles Reef in 8, as coded (Chubb's PH199903, the same October 1999 air incident seen from the Philippine side, carries 8 where the shoal's coordinates fall in 7; outside this chunk, Chubb's row). Readings taken: MY199202's 'will take the necessary steps to defend' its sovereignty is kept declarative, as Chubb's PH199201 ('will fight for its claims') is; MY199401's protected-zone declaration is kept declarative, since the binding ruling limits administrative coercion to baselines and ADIZs; MY199601 and MY199202 keep 7, 8, 10 as the Malaysian claim area for a general declarative with unlocated events; MY199501 keeps 10 (event unlocated). Ongoing_through: MY199201 (renaming, name still in use in the 2021 source), MY199401 (protected zone) and MY199601 (UNCLOS declarations, never withdrawn) stand at the move's year although rule K says a law or arrangement still in force should not; the project's early law-type moves (MY198402, ID199601 and others) are all coded that way, so this is left as an observation for a general decision, not filed per move. ev-5b6d377144 carries a three-day span with day precision (statement day inferred); left as is."
+}

@@ -1,0 +1,37 @@
+{
+ "records_reviewed": 16,
+ "moves": 6,
+ "events": 10,
+ "findings_by_field": {
+  "subregions": 2,
+  "ongoing_through": 1,
+  "domains": 1,
+  "issues": 1,
+  "description": 1
+ },
+ "sources_unreachable": [
+  "https://archive.org/download/micro_IA1176901_1427/micro_IA1176901_1427_djvu.txt",
+  "https://archive.org/download/micro_IA1176901_1423/micro_IA1176901_1423_djvu.txt",
+  "https://ah.lib.nccu.edu.tw/bitstream/140.119/102097/1/32(3)-40-54.pdf",
+  "https://files.pca-cpa.org/pcadocs/The%20Philippines'%20Written%20Responses%20on%20Itu%20Aba%20(25%20April%202016)%20(Annexes%20893-913).pdf"
+ ],
+ "judged_from_excerpt": [
+  "ev-31d989d6cc",
+  "ev-a7dc0e9405"
+ ],
+ "single_source_searched": [
+  "ev-d30d956294",
+  "ev-79152e15ac",
+  "ev-31d989d6cc",
+  "ev-ae8d604e7c"
+ ],
+ "sources_proposed": {},
+ "left_single_source": [
+  "ev-d30d956294",
+  "ev-79152e15ac",
+  "ev-31d989d6cc",
+  "ev-ae8d604e7c"
+ ],
+ "reviewer_model": "claude-fable-5-2",
+ "notes": "Sources: both archive.org FBIS files redirect to a download host that the fetcher would not open without approval (not retried); the Sun PDF needed approval, and the one title search listed only the repository's handle pages, not the PDF URL, so it was not fetched again; the PCA file failed at its site. For ev-d3dcb50147, ev-319c398726 and ev-79152e15ac the record's Dzurek source opened and bears out the summaries (25 March shelling reported by Vietnam, no damage; patrol announced, objected to, recalled; defence minister on 10 April; weather-station announcement, Reuter 17 Oct 1994); the Control Yuan report opened and bears out ev-1fbc55f7ff (it calls the work 南沙收復紀念壁), ev-d30d956294, ev-ca42aa19a0, ev-19a89a8cdd and ev-ae8d604e7c. Dzurek gives no purpose for the 1995 patrol, so the fisheries issue on TW199503 could not be checked (Sun unreachable); left as is. Single-source searches (two rounds, seven queries) found no authoritative second source: cybsbox download/3126 is another copy of the same Control Yuan report (adds nothing, not proposed); mnd.gov.tw File/24869, File/26816, File/22630, the AMTI 'Phantom of the U-shaped Line' page and the CGA Dongsha leaflet do not describe the acts. Dyads not filed pending the maintainer's ruling: TW199504, TW199201 and TW199401 are acts on or around Taiping coded RA and would read RC RP RV under guide section I (TW199401 also covers the Pratas, so RC either way). Ongoing_through not filed because the sources do not themselves show later years: TW199201 (reservoirs, 1993) and TW199401 (land registration, 1994) are structures and arrangements presumably still in place, which rule K would carry further. Readings taken: TW199301 and TW199503 cannot take `none` because their events are unlocated, so a polygon set was proposed in place of the unsupported 4 (4 appears to have been used for the Pratas across TW moves: TW199203 and TW199102 in the reference set, presumably covered by pratas-sweep). Coordinates tested against the geojson: Taiping and Ban Than (10 23 N, 114 24.5 E) both fall in polygon 5; Pratas in none. ev-d3dcb50147's review note points to a possible duplicate ev-e318e2c970 (TW199501's event, outside this chunk): the firing and the Ban Than construction come from the same Voice of Vietnam item but are distinct acts, so two moves is reasonable."
+}

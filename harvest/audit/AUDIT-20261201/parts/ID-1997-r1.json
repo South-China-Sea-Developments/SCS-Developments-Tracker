@@ -1,0 +1,19 @@
+[
+ {"kind": "event", "id": "ev-532ff4c1d7", "field": "decision", "current": "rejected", "proposed": "reconsider",
+  "reasoning": "Frequency criterion: 'an increase in patrol activity' (rules §E). 'Stepping up' air and naval patrols reports an increase under way, not a bare plan, so the note 'Announcement but no clear actions' does not fit; the like case ID199502 (Air Force said it had 'intensified air patrols', 1995) was accepted as a demonstrative move on a statement of the same kind. No ID move in 1992, and 1991 has only ID199101 (court penalties on Vietnamese fishers), so the increase is new against the previous year. Would need a new move: ID 1992, demonstrative, physical, military, subregion 10 (unlocated waters around the islands), dyads IC (reaction to China's 1992 law and Crestone contract), criterion frequency. Caveat: the year is inferred (Storey's footnote cites Reuters, 1 August, year lost in the OCR); confirm the year first, and if it proves 1993 accept into ID199303 instead. Source URL exceeds 250 characters, so judged from the excerpt.",
+  "evidence": "Excerpt: 'stepping up air and naval patrols around the Natuna Islands' (Storey 2000, Contemporary Southeast Asia 22(1), archive.org scan cited by the record).",
+  "chubb": "CN200701 'Regular rights protection patrols begin, and then expand in scope': patrols coded demonstrative; ID199502 (project) intensified air patrols, demonstrative, physical, military.",
+  "confidence": "low"},
+ {"kind": "event", "id": "ev-6f97d09d98", "field": "place", "current": "Natuna Islands |  |  | subregion | 10", "proposed": "Natuna Islands |  |  | feature | ",
+  "reasoning": "Maintainer's ruling of 2026-12-08: Natuna Besar itself lies outside the ten sub-regions. Resettlement of families on the islands is on land of the Natuna group, all west and south of polygon 10 (its western edge runs about 108.6E at 5N to 109.3E at 3.8N; Natuna Besar is about 108.0-108.4E).",
+  "evidence": "Summary: 'resettling families on the Natuna Islands'; data/reference/mavd_subregions.geojson polygon 10 tested.",
+  "chubb": "none comparable", "confidence": "high"},
+ {"kind": "event", "id": "ev-6f08af8ccb", "field": "place", "current": "Natuna Islands |  |  | subregion | 10", "proposed": "Natuna Islands |  |  | feature | ",
+  "reasoning": "Maintainer's ruling of 2026-12-08: Natuna Besar itself lies outside the ten sub-regions. The planned ports (one for the Navy) and airport are onshore facilities on the Natuna Islands, west of polygon 10.",
+  "evidence": "Excerpt: 'The port for the Navy is designed for ensuring security of the project' (ANTARA via FBIS, https://archive.org/download/micro_IA1176901_1497/micro_IA1176901_1497_djvu.txt); geojson polygon 10 tested.",
+  "chubb": "none comparable", "confidence": "medium"},
+ {"kind": "event", "id": "ev-fe81521c5a", "field": "place", "current": "Northwest of Natuna Island (Marathon contract area) |  |  | subregion | 10", "proposed": "Northwest of Natuna Island (Marathon contract area) |  |  | subregion | ",
+  "reasoning": "Maintainer's ruling of 2026-12-08: waters clearly west of polygon 10 are outside the ten sub-regions. A find northwest of Natuna Island lies west of polygon 10 (western edge about 108.6E at 5N) and south of polygon 9 (southern edge 6N); test points at 107.0E 4.5N and 107.5E 5.0N fall in no polygon.",
+  "evidence": "Summary: 'in the South China Sea northwest of Natuna Island'; geojson polygons 9 and 10 tested.",
+  "chubb": "none comparable", "confidence": "medium"}
+]

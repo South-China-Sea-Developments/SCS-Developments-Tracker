@@ -1,0 +1,37 @@
+{
+ "records_reviewed": 16,
+ "moves": 5,
+ "events": 11,
+ "reviewer_model": "claude-fable-5-2",
+ "findings_by_field": {
+  "domains": 1,
+  "dyads": 1,
+  "place": 2,
+  "source": 3
+ },
+ "sources_unreachable": [],
+ "judged_from_excerpt": [],
+ "single_source_searched": [
+  "ev-011cac594b",
+  "ev-35e97bc7d1",
+  "ev-2a1f165417",
+  "ev-4eff246f50",
+  "ev-1b7562aeac"
+ ],
+ "sources_proposed": {
+  "ev-011cac594b": [
+   "https://www.kemhan.go.id/?p=1951"
+  ],
+  "ev-35e97bc7d1": [
+   "https://www.cnnindonesia.com/nasional/20151004152451-20-82681/geliat-tni-membangun-armada-maritim-jokowi/"
+  ],
+  "ev-2a1f165417": [
+   "https://jamestown.org/indonesia-avoids-open-territorial-dispute-despite-concerns/"
+  ]
+ },
+ "left_single_source": [
+  "ev-4eff246f50",
+  "ev-1b7562aeac"
+ ],
+ "notes": "The chunk says records_count 16; it holds 5 moves and 11 events, all reviewed. First source of all 11 events opened (the antaranews 511046 page came as a stored copy). Sub-regions left as they are for all five moves: no accepted event carries coordinates, and Pontianak, Sekatung, Tanjung Pedas/Anambas and Jakarta are not gazetteer features, so no move meets the condition for `none`. For what it is worth, approximate positions for Pontianak, Sekatung (about 4.8N 108.0E), Natuna Besar (gazetteer), Tarempa/Anambas and Jakarta all test outside the ten polygons (polygon 10's western edge runs from 108.35E at 6N to about 109.3E at 3.8N), so ID201502 and ID201403 would probably be `none` once their events are located; ID201401, ID201402 and ID201503 are statements about the nine-dash line's overlap or forces around Natuna waters and were left in 10 under the Natuna ruling. Sekatung (ev-011cac594b, sub-region 10) is not in the gazetteer: no place finding proposed from an assumed position, but it deserves a gazetteer entry and a re-test. Two event place findings clear a sub-region without a move-level finding: ev-35e97bc7d1 (base on Natuna Besar, gazetteer point) and ev-499f08d5bc (Anambas, clearly west of polygon 10; Tarempa coordinates taken from place_translations.csv). Readings taken: ID201503 stays declarative (going to court is not a punishment under the binding ruling). ID201502 dyads IU read as 'no particular target', hence IA; the reference moves ID201303 and ID201404 (outside this chunk) carry the same IU and would follow. ID201502's description covers only the Pontianak event of its three; ev-4eff246f50's summary is weaker than the source (Moeldoko said the Pontianak upgrade was already in the strategic plan); neither changes the coding, so no finding. ev-1b7562aeac (Natalegawa, 'no territorial dispute') is partly conciliatory but restates non-acceptance of the line; kept. Second sources not proposed: en.republika.co.id copies of ANTARA (mirrors); Reuters via Ahram 2014-04-03 and Jakarta Post 2014-02-26 do not report the acts; FPRI 2014-10-18 quotes Natalegawa undated; setkab 'No Claim from China over Natuna Islands' is Retno Marsudi, November 2015 (page dated 21 November 2015), not the 2014 event. The kemhan page for ev-011cac594b confirms the visit but not the drone; the CNN Indonesia page gives no day for the approval."
+}

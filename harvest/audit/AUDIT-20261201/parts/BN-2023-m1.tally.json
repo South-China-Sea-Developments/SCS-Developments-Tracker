@@ -1,0 +1,30 @@
+{
+ "records_reviewed": 13,
+ "moves": 6,
+ "events": 7,
+ "findings_by_field": {
+  "ongoing_through": 3,
+  "dyads": 2,
+  "domains": 1,
+  "issues": 1
+ },
+ "sources_unreachable": [
+  "https://aipalync.org/document/view/1822",
+  "https://manage.thediplomat.com/2023/09/chinese-premier-seeks-to-calm-south-china-sea-concerns",
+  "https://energynewsbulletin.net/exploration/news/1052495/brunei-fights-malaysia-oil-future",
+  "https://www.offshore-mag.com/deepwater/article/16755582/new-southeast-asia-discoveries-drilling-suggest-growth-in-deepwater-exploration",
+  "https://documentservices.iopcfunds.org/wp-content/uploads/sites/2/2018/05/57_application-of-convention_e.pdf",
+  "https://dur.ac.uk/media/durham-university/research-/research-centres/ibru-centre-for-borders-research/maps-and-databases/publications-database/Maritime-Briefings-(Vol.-1-no.-3).pdf",
+  "https://faolex.fao.org/docs/pdf/bru81474.pdf",
+  "https://faolex.fao.org/docs/pdf/bru30627.pdf",
+  "https://leap.unep.org/en/countries/bn/national-legislation/brunei-darussalam-fishery-limits-act-no-5-1983-chapter-130"
+ ],
+ "judged_from_excerpt": [
+  "ev-9b8338ca90",
+  "ev-ff8bbc9c8f",
+  "ev-bd9ef2878f",
+  "ev-cef7d9f601",
+  "ev-118a6c3d04"
+ ],
+ "notes": "SOURCES: the nine URLs listed were not refused by their sites. WebFetch returned PROVENANCE_REQUIRED: a permission prompt for these hosts went unanswered (nobody present), so the requests were never sent. Only un.org opened (2 pages: the DOALOS preliminary-information table, confirming Brunei 12 May 2009; and the Territorial Waters Act 1982 text, confirming 12 nm and the map provision for ev-121d192829, whose 10 February 1983 commencement date rests on the unopened FAOLEX copy). Five of seven events were therefore judged from excerpt and description only, and all seven findings rest on the rules and Chubb's comparison set, not on a fresh reading of the sources. A rerun with these hosts allowed would be worth it for BN202301 and BN200301 in particular. READINGS TAKEN: (1) records counted as 6 moves + 7 events = 13. (2) ongoing_through proposals of 2026 assume the series' last year is 2026; reference_moves was empty and data/moves.csv was not read, so if the project caps or handles standing laws otherwise, substitute that. BN198301's 1987 (year before the 1988 widening) was taken as the house pattern and applied to BN198801 (2008). (3) BN202301 kept as accepted although it is borderline under rule D ('all parties should comply with international law' asserts nothing) and its own review note says it could be rejected: Chubb's VN201301, an implicit statement naming no one, is a coded declarative move, and the description says the entitlements sentence is new against the 2020 text. The statement text itself could not be opened, so the date '2 September 2023' and the quotations are unverified here. Dyad BC left as is (VN201301 is VC VA; BA could be added on that model). (4) BN200301 coercive agreed on the description (patrol craft driving off a licensee's drilling ship is physical interference); the first source's excerpt says the Block J contract 'was signed in April' while the move and event say 10 March 2003 on a Total press release not among the event's sources: unverified, worth a look. (5) BN199301 date 20 July kept over Haller-Trost's 21 July, per the IOPC excerpt. OBSERVATIONS NOT RAISED AS FINDINGS: ev-cef7d9f601 is the only zone-wide event in the chunk carrying point coordinates (Louisa Reef, precision 'feature', sub-region 7) for an area that spans sub-regions 7, 8 and 10; the other six leave coordinates blank. BN200901 issues (administrative, energy) could arguably take politics instead of administrative, like the filings in the comparison set; not confident enough to propose. Sub-region polygons were not checked (geojson not read)."
+}

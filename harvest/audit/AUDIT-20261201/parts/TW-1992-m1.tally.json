@@ -1,0 +1,29 @@
+{
+ "records_reviewed": 15,
+ "moves": 7,
+ "events": 8,
+ "findings_by_field": {
+  "type": 1,
+  "dyads": 2,
+  "subregions": 1,
+  "decision": 1
+ },
+ "sources_unreachable": [
+  "https://www.nantun.taichung.gov.tw/media/937510/111-年度東沙島控制測量工作成果說明.pdf"
+ ],
+ "judged_from_excerpt": [],
+ "single_source_searched": [
+  "ev-02d67c1211",
+  "ev-61d0cb477d",
+  "ev-01399e569c",
+  "ev-285ff72e79"
+ ],
+ "sources_proposed": {},
+ "left_single_source": [
+  "ev-02d67c1211",
+  "ev-61d0cb477d",
+  "ev-01399e569c",
+  "ev-285ff72e79"
+ ],
+ "notes": "All lead sources opened (Control Yuan report, Dzurek, CGA Dongsha page; the two FBIS texts only through archive.org's own redirect to its dn*.ca.archive.org file host, read at an offset, and the fetcher gave their passages in paraphrase, consistent with the stored excerpts). PCA Annex 910, Sun and the NPF page were not opened (second sources). Second-source searches for the four single-source events found nothing authoritative that reports the same act: Lim (Asian Studies 2000), a CGA bimonthly article, a CCIT journal paper and the MND 2004 restricted-waters amendment were read and do not show the acts. Readings taken: (1) TW199101 and TW199204 keep RA: a claim of jurisdiction over the whole sea with approval required of anyone, and an inter-ministerial body for the whole sea, bear on states at large; Chubb's rule for whole-line acts could also give RC RM RP RV plus B/I, left to the maintainer. (2) TW199204's acceptance is the maintainer's own noted decision and is not questioned. (3) Pratas events (ev-2fa81fe86c, ev-01399e569c) have blank coordinates and sub-region while their moves carry 4; the gazetteer holds Pratas at 20.70222, 116.72750 with no sub-region, and other Pratas events in events.csv are blank likewise, so no place finding was written; the polygon test confirms 4 is the nearest (Paracels 2 is farther) and Taiping lies inside 5. (4) ongoing_through: TW199001 (Taiping under Qijin District, an arrangement still in force), TW199203 (the corridor, a structure) and TW199204 (the task force, whose South China Sea Policy Guidelines the Control Yuan report dates to 13 April 1993) plainly ran beyond their year under guide §K; no finding was written because the end year to use is a convention for the maintainer, but TW199204 at least 1993 is shown by the cited source. (5) TW199001: the Control Yuan report as read shows no fishery station on Taiping in 1990 (its 漁民服務站 is on Dongsha); the description's fishery station and the fisheries issue rest on PCA Annex 910, not opened; worth a check if the type finding is taken. (6) ev-61d0cb477d: the October 1992 statement may correspond to the Ministry of National Defense's announcement of restricted and prohibited waters around Taiwan's islands including Dongsha and Taiping under the cross-strait statute (the 2004 amendment at nlma.gov.tw gives 4,000 m prohibited and 4,000-6,000 m restricted waters around Taiping), but no source read gives the 1992 date, so this is unverified and nothing is built on it. (7) The Philippine Daily Inquirer item wrongly glosses Itu Aba as 'also called Pratas'; the record's place is right. (8) ev-2fa81fe86c: the CGA Dongsha page does not mention the corridor; the 30 May date rests on the Control Yuan table, confirmed verbatim."
+}

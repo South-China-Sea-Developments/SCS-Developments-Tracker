@@ -1,0 +1,24 @@
+[
+ {
+  "kind": "event",
+  "id": "ev-e24c6cc6a3",
+  "field": "decision",
+  "current": "rejected",
+  "proposed": "accept into TW200001",
+  "reasoning": "Same claimant and year as TW200001 (CGA Dongsha Command, Feb 2000, driving off illegal fishing boats at Pratas). A same-year event of an existing move is merged into it (§F); 'continuation' is for a later year, and as a reject it drops this presidential order to expel Chinese boats from the map. Demonstrative/coercive-instruction fits TW200001's administrative, fisheries, RC coding.",
+  "evidence": "'Chen wanted the coast guard stationed on the island to drive away fishing boats from China'; 'the newly established CGA took over defense of the archipelago' (https://www.taipeitimes.com/News/local/archives/2000/12/22/0000066524)",
+  "chubb": "PH200801 (military chief visit to Kalayaan, demonstrative, physical, administrative/military) is Chubb's like case of a leader visit coded within a move.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "event",
+  "id": "ev-8e3fb7bfff",
+  "field": "place",
+  "current": "South China Sea (Spratly, Paracel, Macclesfield Bank, Pratas) | 16.00000 | 114.50000 | feature | 4",
+  "proposed": "South China Sea (Spratly, Paracel, Macclesfield Bank, Pratas) |  |  | unknown | ",
+  "reasoning": "A MOFA statement on all four island groups made in Taipei has no point; 16.0N 114.5E is an assumed centroid that lands in polygon 4. Rule: 'Don't invent coordinates'; never a sub-region from an assumed position; a general declarative may have none.",
+  "evidence": "Excerpt: '任何國家無論以任何理由或方式予以主張或佔據，中華民國政府一概不予承認' (https://www.mofa.gov.tw/News_Content.aspx?n=96&s=72053) - a claim over the whole area, no location.",
+  "chubb": "none comparable",
+  "confidence": "medium"
+ }
+]

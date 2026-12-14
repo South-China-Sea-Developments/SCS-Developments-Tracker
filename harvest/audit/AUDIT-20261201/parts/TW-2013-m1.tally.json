@@ -1,0 +1,54 @@
+{
+ "records_reviewed": 15,
+ "moves": 5,
+ "events": 10,
+ "findings_by_field": {
+  "decision": 1,
+  "withdraw": 1,
+  "date": 1,
+  "summary": 1,
+  "description": 1,
+  "source": 6,
+  "place": 1
+ },
+ "sources_unreachable": [
+  "https://worldview.stratfor.com/article/taiwans-maritime-challenges (redirect to worldview.ranenetwork.com, which needed approval; not a record source)"
+ ],
+ "judged_from_excerpt": [],
+ "single_source_searched": [
+  "ev-0679358160",
+  "ev-98e9928fc9",
+  "ev-955a59ae22",
+  "ev-6d00c3c9a7",
+  "ev-982261d4f9",
+  "ev-ec9049d621",
+  "ev-854e396905",
+  "ev-f234a089d9"
+ ],
+ "sources_proposed": {
+  "ev-0679358160": [
+   "https://www.globalsecurity.org/military/library/news/2013/11/mil-131105-cna01.htm"
+  ],
+  "ev-98e9928fc9": [
+   "https://www.globalsecurity.org/wmd/library/news/taiwan/2012/taiwan-120812-cna01.htm"
+  ],
+  "ev-955a59ae22": [
+   "https://www.globalsecurity.org/wmd/library/news/taiwan/2012/taiwan-120810-cna01.htm"
+  ],
+  "ev-6d00c3c9a7": [
+   "https://globalnation.inquirer.net/?p=35329"
+  ],
+  "ev-982261d4f9": [
+   "https://www.globalsecurity.org/military/library/news/2012/05/mil-120510-cna01.htm"
+  ],
+  "ev-854e396905": [
+   "https://globalnation.inquirer.net/?p=48676"
+  ]
+ },
+ "left_single_source": [
+  "ev-ec9049d621",
+  "ev-f234a089d9"
+ ],
+ "reviewer_model": "claude-fable-5-2",
+ "notes": "All ten events' first sources were read; the Sina and taiwantt pages first answered 'needs approval' and opened on the second fetch after a title search listed the same URLs. Dyads: TW201302, TW201201, TW201202 and TW201203 carry RA for acts on or about Taiping; under guide section I ('a Taiwanese act regarding Itu Aba implicates C, P and V') they would be RC RP RV (TW201202 also has a Pratas event, which bears on C only). Not filed, pending the maintainer's ruling. TW201204 RV agrees with the sources. TW201203: the reject and withdraw findings follow the maintainer's own review note; if he keeps the move instead, the date finding applies and declarative/domestic/energy is right for an announcement in the legislature. TW201302: the MOFA statement dates the project from November 2013 while CNA (5 Nov 2013) says construction would begin early in 2014; I kept the move in 2013 on MOFA's wording (project launched), but the maintainer may prefer 2014 if the act is the physical construction. No source was found for 'Vietnam objected in early November 2013' or for the 3,000-tonne figure in 2013 reports. ev-2e0be83229: date 4 Sep confirmed (Taipei Times 5 Sep, 'yesterday'); the page says the drill had been postponed so the lawmakers could watch. ev-ec9049d621: the Taipei Times original (https://www.taipeitimes.com/News/front/archives/2012/05/11/2003532522) opens and carries the same text as the cited mirror, but the fetched page shows neither headline nor date, so it was not proposed; a maintainer may wish to swap the mirror for it. Likewise https://www.taipeitimes.com/News/taiwan/archives/2012/09/02/2003541776 confirms the 31 Aug visit and the flag on Chungchou Reef but showed no title or date, so not proposed for ev-854e396905. ev-f234a089d9 (TW201204): no authoritative second source found for the 22/26 March incident; it rests on Sina relaying the China Times, with the CGA's denial of having been fired on, as the description already says. GMA News (25 Jul 2012) only relays the CNA report already cited for ev-98e9928fc9, so not proposed. The review note on ev-854e396905 glosses Zhongzhou Reef as Sand Cay; the record's place name (Ban Than Reef) is the right one and its coordinates (10.38611, 114.41361) also fall in polygon 5. Sub-regions tested with a point-in-polygon check on the geojson: Taiping and Ban Than in 5, Pratas in none."
+}

@@ -1,0 +1,38 @@
+{
+ "records_reviewed": 16,
+ "moves": 7,
+ "events": 9,
+ "findings_by_field": {
+  "subregions": 2,
+  "place": 3,
+  "dyads": 6,
+  "withdraw": 2,
+  "ongoing_through": 1,
+  "source": 1
+ },
+ "sources_unreachable": [
+  "https://peraturan.bpk.go.id/Details/39738/uu-no-43-tahun-2008",
+  "https://covid-19.chinadaily.com.cn/regional/2009-07/08/content_8397925.htm"
+ ],
+ "judged_from_excerpt": [],
+ "single_source_searched": [
+  "ev-8356b4f7df",
+  "ev-2d42351825",
+  "ev-79ad7dc38f",
+  "ev-e5f5cfa5e2",
+  "ev-7d76d254ae"
+ ],
+ "sources_proposed": {
+  "ev-e5f5cfa5e2": [
+   "https://www.setneg.go.id/view/index/badan_pengelola_perbatasan_di_tingkat_daerah_1"
+  ]
+ },
+ "left_single_source": [
+  "ev-8356b4f7df",
+  "ev-2d42351825",
+  "ev-79ad7dc38f",
+  "ev-7d76d254ae"
+ ],
+ "reviewer_model": "claude-fable-5-2",
+ "notes": "All nine first sources opened (the two listed as unreachable were second-source candidates: the BPK page failed, the China Daily page of 2009-07-08 is a not-found page). Chunk has no other_events; records_reviewed follows the chunk's records_count of 16 (7 moves + 9 events). Sub-region tests were run with a pure-Python point-in-polygon on data/reference/mavd_subregions.geojson: Natuna Besar (3.91659,108.20204), the gazetteer natuna-islands point (3.9,108.1), Ranai, Sabang Mawang and Singkawang (approximate positions) fall in no polygon; 5N 110E falls in polygon 10. ID200401 keeps sub-region 10 under the ruling because part of the exercise is in an unlocated 'Laut Natuna' (the landing at Pasir Panjang, Singkawang is outside); ID200804 keeps 10 because its event is unlocated, although the event itself carries none. Readings taken: 'Pulau Natuna' in the 2006 source is Natuna Besar; coordinates proposed for the two Natuna Besar events are the gazetteer's island point, not the exact sites; ongoing_through for Law 43/2008 is proposed as 2026 (law in force, latest evidence read is dated October 2025). The source proposed for ev-e5f5cfa5e2 is a case-1 source (it supports the ongoing_through finding, not the enactment); as a second source for the enactment that event remains single-source. Second-source searches: China Daily/Xinhua pages of 2009-06-25, 2009-06-26 and 2009-07-02 report the seizure of the eight boats and China's demand but carry no Indonesian refusal, so none was proposed for the two ID200902 statement events; nothing authoritative found for the Hiu 004 seizure or Armada Jaya XXIV. Not filed, for the maintainer's eye: (a) ID200802 stays coercive under the binding ruling (a stated threat to shoot and sink), though the Jakarta Post shows it was a proposal seeking authority and Chubb coded Hainan's board-and-search rules (CN201209) declarative; (b) ID200801's novelty rests on the size and multi-flag character of the seizure, with no 2007 baseline in the chunk, and its ANTARA source is internally inconsistent (17 boats, but six each from three flags); the review note on ev-79ad7dc38f ('possible duplicate of ev-e15b562893') does not hold, the vessels differ; (c) ID200902's description repeats only its first event and omits the ambassador's statement of 7 July; (d) dyads IU is used on five of these Indonesian moves for 'no particular target', which the guide assigns to A: the same pattern is likely in Indonesian moves outside this chunk; (e) the withdraw proposals for ID200601 and ID200401 make their other findings moot if taken."
+}

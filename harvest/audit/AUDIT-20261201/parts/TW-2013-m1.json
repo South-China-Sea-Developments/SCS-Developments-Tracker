@@ -1,0 +1,134 @@
+[
+ {
+  "kind": "event",
+  "id": "ev-99ce375ffd",
+  "field": "decision",
+  "current": "accepted",
+  "proposed": "reject",
+  "reasoning": "The maintainer's own review note on this event reads 'Decided to reject and accept the move if it materialises in 2013 forward', yet the event stands accepted and carries move TW201203. His recorded decision is the review (decision 07). The exploration did materialise and is coded as TW201301 (CPC survey, 7-8 Oct 2013), so the 2012 announcement of a plan should be a rejected event, as he decided.",
+  "evidence": "Review note: 'Decided to reject and accept the move if it materialises in 2013 forward'. AFP: 'Taiwan plans to start exploring for oil and gas in the South China Sea from next year' https://thepeninsulaqatar.com/article/29/12/2012/taiwan-plans-oil-gas-exploration-in-south-china-sea",
+  "chubb": "CN201207 (CNOOC offers blocks, 2012) is an executed offer, coded demonstrative; a stated plan to explore next year has no like case in the comparison set.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "move",
+  "id": "TW201203",
+  "field": "withdraw",
+  "current": "accepted",
+  "proposed": "withdraw",
+  "reasoning": "The move's only event (ev-99ce375ffd) was decided 'reject' in the maintainer's review note; with it gone the move has no event. The act it announced is already TW201301 (2013).",
+  "evidence": "Review note on ev-99ce375ffd: 'Decided to reject and accept the move if it materialises in 2013 forward'.",
+  "chubb": "none comparable",
+  "confidence": "medium"
+ },
+ {
+  "kind": "event",
+  "id": "ev-99ce375ffd",
+  "field": "date",
+  "current": "2012-12-01 | 2012-12-31 | month",
+  "proposed": "2012-12-27 | 2012-12-27 | day",
+  "reasoning": "Only if the event is kept: the record gives month precision because 'the announcement's exact day is not stated', but its first source states it. AFP (published Saturday 29 Dec 2012) says the head of the Bureau of Energy 'announced the plan Thursday in parliament', i.e. Thursday 27 December 2012; the Taipei Times report of 28 December agrees with that day.",
+  "evidence": "'announced the plan Thursday in parliament' https://thepeninsulaqatar.com/article/29/12/2012/taiwan-plans-oil-gas-exploration-in-south-china-sea",
+  "chubb": "none comparable",
+  "confidence": "medium"
+ },
+ {
+  "kind": "event",
+  "id": "ev-2e0be83229",
+  "field": "summary",
+  "current": "The Coast Guard held its annual live-fire drill on Taiping Island, firing machine guns and 81mm mortars and practising with the newly delivered 40mm guns and 120mm mortars, watched by three legislators of the Foreign Affairs and National Defense Committee; the Foreign Ministry had notified neighbouring countries of the drill on 20 August.",
+  "proposed": "The Coast Guard held its annual live-fire drill on Taiping Island, a simulated counter-landing exercise firing 81mm mortars, 40mm and 20mm guns and T-75 guns, watched by three legislators of the Foreign Affairs and National Defense Committee; the 40mm anti-aircraft guns and 120mm mortars shipped to the island on 10 August were not used in the drill. The Foreign Ministry had notified neighbouring countries of the drill on 20 August, and Vietnam protested.",
+  "reasoning": "The summary says the garrison practised with the newly delivered 40mm guns and 120mm mortars; the record's first source says the opposite. The drill therefore used the garrison's existing weapons, which bears on how far this event shows the TW201201 build-up in use (it stays in the move as the drill of the reinforced garrison, observed by legislators).",
+  "evidence": "'Although the new weapons, shipped to the island on Aug. 10, were not incorporated in the drill' https://www.taipeitimes.com/News/front/archives/2012/09/05/2003541991",
+  "chubb": "CN201002 (PLA exercises, demonstrative): no change of type follows.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "move",
+  "id": "TW201302",
+  "field": "description",
+  "current": "From November 2013 the Ministry of Transportation and Communications, the Ministry of National Defense and the Coast Guard Administration began a transport infrastructure upgrade on Taiping Island, rebuilding the wharf to take 3,000-tonne vessels and improving the runway; Vietnam objected in early November 2013.",
+  "proposed": "From November 2013 the Ministry of Transportation and Communications, the Ministry of National Defense and the Coast Guard Administration carried out a transport infrastructure upgrade on Taiping Island (MOFA statement of 7 July 2015); as announced on 5 November 2013 it comprised a new 320-metre dock able to take larger vessels and improvements to the 1,300-metre runway, costing NT$3.3 billion, with construction work to begin early in 2014 and finish by the end of 2015.",
+  "reasoning": "Description written from the sources (checklist 11): the only cited source (MOFA, 7 Jul 2015) gives the November 2013 start and the three agencies, but says nothing of a wharf for 3,000-tonne vessels, of the runway, or of a Vietnamese objection in early November 2013. CNA of 5 Nov 2013 supplies the dock and runway works and adds that construction itself was to begin early in 2014; neither page mentions Vietnam. The unsupported clauses should go unless a source for them is added. The event's summary is the same text.",
+  "evidence": "MOFA: '自民國102年（2013年）11月起，由交通部、國防部與海巡署共同執行南沙太平島交通基礎整建工程' https://www.mofa.gov.tw/News_Content.aspx?n=97&s=75162 ; CNA: 'will begin early in 2014 on the largest island of the Spratly Islands' https://www.globalsecurity.org/military/library/news/2013/11/mil-131105-cna01.htm",
+  "chubb": "CN201403 (2014 land reclamation with airstrips): demonstrative, physical, administrative and military, as here.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "event",
+  "id": "ev-0679358160",
+  "field": "source",
+  "current": "https://www.mofa.gov.tw/News_Content.aspx?n=97&s=75162",
+  "proposed": "https://www.globalsecurity.org/military/library/news/2013/11/mil-131105-cna01.htm | Construction work to begin on Taiping Island early 2014 | Central News Agency (via GlobalSecurity.org) | 2013-11-05 | en | will begin early in 2014 on the largest island of the Spratly Islands",
+  "reasoning": "National news agency report, contemporaneous with the start of the project; the description finding on TW201302 relies on it. It adds what the MOFA statement lacks: the works (320 m dock, runway drainage, lights and refuelling), the NT$3.3 billion budget, the executing bureau and the timetable (construction from early 2014, done by end 2015).",
+  "evidence": "https://www.globalsecurity.org/military/library/news/2013/11/mil-131105-cna01.htm : see excerpt",
+  "chubb": "",
+  "confidence": "medium"
+ },
+ {
+  "kind": "event",
+  "id": "ev-98e9928fc9",
+  "field": "source",
+  "current": "https://www.globalsecurity.org/wmd/library/news/taiwan/2012/taiwan-120724-cna01.htm",
+  "proposed": "https://www.globalsecurity.org/wmd/library/news/taiwan/2012/taiwan-120812-cna01.htm | Lawmakers to inspect Taiwan's new arms deployment in Spratlys | Central News Agency (via GlobalSecurity.org) | 2012-08-12 | en | 40 mm anti-aircraft guns were shipped to the island last week",
+  "reasoning": "National news agency. The existing source only says the weapons 'will be moved to the island in the near future'; this one shows the shipment itself, which the summary and the reviewer's note ('The weapons were shipped, so not just a statement') rely on.",
+  "evidence": "https://www.globalsecurity.org/wmd/library/news/taiwan/2012/taiwan-120812-cna01.htm : see excerpt",
+  "chubb": "",
+  "confidence": "high"
+ },
+ {
+  "kind": "event",
+  "id": "ev-955a59ae22",
+  "field": "source",
+  "current": "https://www.mofa.gov.tw/News_Content.aspx?n=96&s=70570",
+  "proposed": "https://www.globalsecurity.org/wmd/library/news/taiwan/2012/taiwan-120810-cna01.htm | Taiwan reiterates sovereignty over Taiping Island | Central News Agency (via GlobalSecurity.org) | 2012-08-10 | en | the country's sovereignty over the island is beyond doubt",
+  "reasoning": "National news agency report of the Foreign Ministry's statement the same day, independent of the ministry's own release; it adds the context (a Vietnamese newspaper report on the defence build-up, the MND's decision to equip the coast guard force with anti-aircraft guns and mortars).",
+  "evidence": "https://www.globalsecurity.org/wmd/library/news/taiwan/2012/taiwan-120810-cna01.htm : see excerpt",
+  "chubb": "",
+  "confidence": "medium"
+ },
+ {
+  "kind": "event",
+  "id": "ev-6d00c3c9a7",
+  "field": "source",
+  "current": "https://www.globalsecurity.org/military/library/news/2012/04/mil-120430-cna01.htm",
+  "proposed": "https://globalnation.inquirer.net/?p=35329 | Taiwan lawmakers visit contested Spratlys | Philippine Daily Inquirer (Inquirer.net) |  | en | Three Taiwanese legislators and several top military officers flew to the disputed Spratly islands",
+  "reasoning": "Newspaper of record of another claimant, reporting the same visit ('Monday', i.e. 30 April 2012); it adds that several top military officers went with the three legislators and that the purpose was to renew the territorial claim. The page shows no date, so pub_date is left empty.",
+  "evidence": "https://globalnation.inquirer.net/?p=35329 : see excerpt",
+  "chubb": "",
+  "confidence": "medium"
+ },
+ {
+  "kind": "event",
+  "id": "ev-982261d4f9",
+  "field": "source",
+  "current": "https://www.mofa.gov.tw/News_Content.aspx?n=96&s=73363",
+  "proposed": "https://www.globalsecurity.org/military/library/news/2012/05/mil-120510-cna01.htm | Taiwan reasserts sovereignty over Taiping amid Vietnam protest | Central News Agency (via GlobalSecurity.org) | 2012-05-10 | en | Taiping Island is Taiwan's undisputed territory",
+  "reasoning": "National news agency report of the ministry's statement, independent of the ministry's release; it adds which visit Vietnam protested (the lawmakers' unannounced inspection tour of late April 2012), which the MOFA text does not name.",
+  "evidence": "https://www.globalsecurity.org/military/library/news/2012/05/mil-120510-cna01.htm : see excerpt",
+  "chubb": "",
+  "confidence": "medium"
+ },
+ {
+  "kind": "event",
+  "id": "ev-854e396905",
+  "field": "source",
+  "current": "https://www.globalsecurity.org/wmd/library/news/taiwan/2012/taiwan-120831-cna01.htm",
+  "proposed": "https://globalnation.inquirer.net/?p=48676 | Taiwan's security chief visits Spratlys | Philippine Daily Inquirer (Inquirer.net) |  | en | landed at Taiping, the biggest islet in the Spratlys",
+  "reasoning": "Newspaper of record of another claimant, reporting the same visit by Hu Wei-jen, Lee Hong-yuan and Wang Jinn-wang (landing on the Friday, 31 August 2012, by military jet, as the government said on the Saturday). It does not mention the flag-raising on the reef, which rests on the CNA report. The page shows no date, so pub_date is left empty.",
+  "evidence": "https://globalnation.inquirer.net/?p=48676 : see excerpt",
+  "chubb": "",
+  "confidence": "medium"
+ },
+ {
+  "kind": "event",
+  "id": "ev-ec9049d621",
+  "field": "place",
+  "current": "Pratas Islands |  |  | unknown | ",
+  "proposed": "Pratas Islands | 20.70222 | 116.72750 | feature | ",
+  "reasoning": "Placement is a lookup, feature name over a guess: the event names a gazetteer feature (data/reference/gazetteer.csv, 'Pratas Islands', 20.70222, 116.72750), so it should carry those coordinates at feature precision rather than 'unknown'. Tested against mavd_subregions.geojson the point falls in none of the ten polygons, so the sub-region stays empty (Pratas ruling). The move TW201202 keeps sub-region 5 through its Taiping events.",
+  "evidence": "'Seven legislators from across the political spectrum flew to the Dongsha Islands' https://taiwantt.org.tw/taipeitimes/2012/05/20120511-01.htm ; gazetteer row pratas-islands",
+  "chubb": "none comparable",
+  "confidence": "high"
+ }
+]

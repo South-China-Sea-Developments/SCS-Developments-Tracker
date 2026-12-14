@@ -1,0 +1,18 @@
+{
+ "records_reviewed": 9,
+ "events": 9,
+ "reviewer_model": "claude-opus-5-5",
+ "findings_by_field": {
+  "source": 7
+ },
+ "sources_unreachable": [
+  "https://www.taipeitimes.com/News/front/archives/2026/10/03/2003865311",
+  "https://scmp.com/news/china/diplomacy/article/3360368/chinas-massive-island-building-push-antelope-reef-nearing-finish-line",
+  "https://mb.com.ph/2023/4/27/chinese-philippine-vessels-in-david-and-goliath-near-crash"
+ ],
+ "left_single_source": [
+  "ev-f2a7a0758f",
+  "ev-fb9e3a0cf7"
+ ],
+ "notes": "ev-f2a7a0758f: an AMTI dataset finding; the SCMP report of it gives none of the ship-day figures and adds nothing beyond the AMTI source. ev-fb9e3a0cf7: the other reports found are the same Reuters wire (ABS-CBN, Investing.com) or mirrors; the Taipei Times 2021-03-18 page shows no headline or date and only says the ministry is 'reinforcing the island's defense deployments through other means', so it was not proposed. Side observation, not filed: ev-eab244eec8's summary (Datu Pagbuaya rammed near Pag-asa, 12 Oct 2025) does not match its move CN202504's description (Datu Sanday at Sandy Cay)."
+}

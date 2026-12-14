@@ -1,0 +1,17 @@
+{
+ "records_reviewed": 14,
+ "events": 14,
+ "reviewer_model": "claude-opus-5-5",
+ "findings_by_field": {
+  "source": 15
+ },
+ "sources_unreachable": [
+  "https://vietnamnews.vn/Politics%20-%20Laws/1657890/viet-nam-s-sovereignty-over-hoang-sa-truong-sa-in-line-with-international-law-spokeswoman.html",
+  "https://static.un.org/Depts/los/LEGISLATIONANDTREATIES/STATEFILES/BRN.htm"
+ ],
+ "left_single_source": [
+  "ev-c00bfcbcbb",
+  "ev-cef7d9f601"
+ ],
+ "notes": "ev-c00bfcbcbb: Taipei Times 2021-04-27 brief confirms the act but the page shows no headline or date; CNA mirror on globalsecurity not proposed. ev-cef7d9f601: no authoritative second source for the 1988 Brunei maps (nghiencuubiendong only reposts the IBRU maps without text; Brunei 2009 CLCS preliminary information does not mention them; UN state file unreachable). Taipei Times 2024-10-03 (ev-bb5ca07b73) and Star-Advertiser AP copy (ev-bf8e4bb670) not proposed: no title/date on page. Taipei Times AFP copy for ev-c2b6e63edc not proposed: same wire as current source. ev-bf8e4bb670: AMTI judges the Triton strip probably not an airstrip (embankment/roadway) - flagged in reasoning. ev-df9a43cbc2 current source is a Google News stub; two Jakarta Post articles proposed."
+}

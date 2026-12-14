@@ -1,0 +1,68 @@
+[
+ {
+  "kind": "move",
+  "id": "PH202601",
+  "field": "type",
+  "current": "coercive",
+  "proposed": "declarative",
+  "reasoning": "The binding ruling in guide §II.G lists \"a ceremony, an anniversary statement\" among acts that are declarative \"however strong its words\"; a claim turns coercive only when it threatens punishment (a stated consequence, sanctions, baselines or an ADIZ). Neither act in this move does. The 10 July reception speech argues for law and peaceful settlement and, as reported, does not name China. The 12 July joint statement of the Philippines and 13 other governments restates the award, opposes coercion and urges compliance; it attaches no consequence, sanction or response. The extractor's suggestion was declarative, and a move whose only domain is diplomatic and whose content is verbal fits the declarative definition (\"official claims ... that make no discernable threat\").",
+  "evidence": "GMA, 12 Jul 2026: the statement finds \"no legal basis for China's expansive maritime claims\" and the signatories \"urge the parties to abide by the 2016 Award\"; no sanction or stated response is reported (https://gmanetwork.com/news/topstories/nation/994575/ph-other-countries-reaffirm-arbitral-ruling-invalidating-china-s-claims-in-south-china-sea/story). PTV, 11 Jul 2026: Marcos said the country chose \"dialogue over confrontation, law over intimidation, and peace over conflict\" (https://ptvnews.ph/?p=250851).",
+  "chubb": "Like acts in the comparison set are all declarative: PH201301 (notice of arbitration), PH201401 (Aquino's rhetorical escalation), VN201402 (international opinion campaign, including threats of legal action), VN201403 (statement of interest to the PCA). The diplomatic-domain coercive case in the set, CN201204, is economic sanctions.",
+  "confidence": "high"
+ },
+ {
+  "kind": "move",
+  "id": "PH202601",
+  "field": "issues",
+  "current": "administrative, politics",
+  "proposed": "politics",
+  "reasoning": "Guide §II.H (from SR99 p. 20): politics is \"the views and actions of domestic and international audiences toward the dispute\"; administrative is \"the state's civilian administrative capacities over the area\". A diplomatic reception and a joint statement with 13 foreign governments work on international opinion about the award; they add nothing to Philippine administration of the waters. Chubb kept the administrative issue for statements about a particular administrative fact (an installation, reclamation photographs), not for legal or opinion campaigns. The project's own award statements PH201601 and PH202001 carry both issues, so the maintainer may prefer to keep this for consistency with them; I would code politics alone.",
+  "evidence": "Both sources describe statements only: a reception speech on the award (PTV, https://ptvnews.ph/?p=250851) and a joint statement shared by the DFA reaffirming the award and urging compliance (GMA, https://gmanetwork.com/news/topstories/nation/994575/ph-other-countries-reaffirm-arbitral-ruling-invalidating-china-s-claims-in-south-china-sea/story).",
+  "chubb": "Politics only: PH201301 (arbitration notice), PH201401 (Aquino's 1938 comparison), VN201402 (opinion campaign), VN201403 (statement of interest to the PCA), VN201301. Administrative and politics: PH201402 (Second Thomas called a permanent government installation) and PH201406 (photographs of Chinese island building), both about a specific place and its administration.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "move",
+  "id": "PH202601",
+  "field": "subregions",
+  "current": "4, 6",
+  "proposed": "4, 5, 6, 7, 8",
+  "reasoning": "Guide §II.J: tick the sub-regions the move's acts concern. The move's one event is placed at 'South China Sea' with no sub-region, and the joint statement is about the award and China's claims as a whole (the nine-dash line, 'historic rights'), which bear on Scarborough and all four Spratly sub-regions, not on Scarborough and the north-east Spratlys alone. Chubb coded the arbitration case itself, and the project coded the 2016 award statement (PH201601) and the 2020 UNGA speech on the award (PH202001), as 4-8.",
+  "evidence": "GMA, 12 Jul 2026: the 14 governments reaffirm that China's maritime claims, including \"historic rights\", have no legal basis, with no feature named (https://gmanetwork.com/news/topstories/nation/994575/ph-other-countries-reaffirm-arbitral-ruling-invalidating-china-s-claims-in-south-china-sea/story). Event ev-091fd39816: place 'South China Sea', sub-region empty.",
+  "chubb": "PH201301 (notice of arbitration) and PH201401 (Aquino on China's behaviour in the South China Sea) are both coded sub-regions 4, 5, 6, 7, 8.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "move",
+  "id": "PH202602",
+  "field": "withdraw",
+  "current": "accepted",
+  "proposed": "withdraw",
+  "reasoning": "Guide §II.F: \"One move per intensification\", and §I.4: do not split \"one intensification into several moves\". The SONA passage of 27 July is the President repeating, fifteen days later, the vow on the award that PH202601 already records from his 10 July reception and the 12 July joint statement; the source itself reports it against the anniversary. It announces no new measure, law, case or wider claim, and 'final and binding' is standing language (PH201902, PH202001). Part III case 5: a declarative move needs more statements with the counts written down, a new kind, or a wider claim; \"One more reaffirmation is continuation.\" The review note's ground, that the 2025 SONA was quieter, compares one venue rather than the year's statements, and a change of venue (Congress instead of a diplomatic audience) is not a second intensification. In the same packet the Japan declaration reaffirming the award (ev-8a10d31f4a) was rejected as continuation of ev-091fd39816; the SONA passage is the same kind of act. I propose withdrawing PH202602. Its event ev-6cbe44db6a is evidence for PH202601 and could be attached there afterwards (PH202601 would then also carry the domestic domain); a withdrawal alone rejects it with the move.",
+  "evidence": "Philstar, 27 Jul 2026: Marcos called the ruling \"final and binding\" and pledged \"every peaceful and legal means\"; the article reports no new measure and sets the passage beside the tenth-anniversary joint statement earlier in July (https://philstar.com/headlines/2026/07/27/2545130/we-do-not-yield-marcos-vows-uphold-2016-arbitral-ruling-sona).",
+  "chubb": "Chubb coded Philippine rhetoric as a move where its kind was new: PH201401 (the 1938 comparison), PH201402 (first use of \"permanent Philippine Government installation\"). For repeated sovereignty statements his rule (PRC) is a count, up a third on the year before (App., Figure A1). None comparable for a reaffirmation repeated within the same month.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "move",
+  "id": "PH202603",
+  "field": "dyads",
+  "current": "PC",
+  "proposed": "PC PA",
+  "reasoning": "Guide §II.I: acts with \"implications for states at large\" take A. The move is typed coercive on the baselines rule, whose reason in Chubb is that such baselines \"communicate threats to other state and nonstate actors entering such areas\": the territorial sea and contiguous zone drawn on the deposited chart bind every state's ships, not China's alone. Chubb put A on each of his territorial-sea and baselines cases, including the Philippines' own baselines law. Keeping the coercive type on that reasoning, the dyads should carry PA as well as PC. (On the type itself I leave the maintainer's coding: it follows the guide's baselines rule and CN199602, though the mirror Chinese act at the same shoal, CN202408, is coded declarative.)",
+  "evidence": "Philstar, 2 Aug 2026: the chart shows the normal baselines of Bajo de Masinloc and the outer limits of \"the territorial sea and the contiguous zone\" (https://philstar.com/headlines/2026/08/02/2546410/philippines-formally-deposits-panatag-shoal-chart-un). Manila Times, 2 Aug 2026: deposit made on 29 July under Article 16 of UNCLOS; a 12-nautical-mile territorial sea from those baselines (https://www.manilatimes.net/2026/08/02/news/ph-strengthens-claim-files-wps-map-at-un/2396235).",
+  "chubb": "CN199602 (1996 Paracel territorial-sea baselines, coercive): CV CA. CN199202 (1992 Territorial Sea Law, coercive): CB CM CP CV CU CA. PH200901 (2009 Philippine baselines law, declarative): PC PV PM PR PA. VN198203 (1982 Vietnamese baseline statement, declarative): VA.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "event",
+  "id": "ev-84200f2b92",
+  "field": "place",
+  "current": "near Abad Santos Shoal, off Palawan |  |  | feature | ",
+  "proposed": "About 6 nm NNW of Bombay Shoal, 54 nm off Palawan | 9.43333 | 116.91667 | feature | 6",
+  "reasoning": "Guide §II.J: at event level placement is a lookup, \"coordinates over a feature name\". Abad Santos Shoal is the Philippine name of Bombay Shoal, which the gazetteer holds at 9.43333, 116.91667 in sub-region 6 (data/reference/gazetteer.csv; alias and translation added 2026-11-23). The Chinese-side record of the same ramming, ev-7dbe643a87, is already placed there with this wording; this event was left without coordinates or sub-region because the extractor did not recognise the name. The decision (rejected as continuation of the KBBM missions, PH202503, whose sub-regions already include 6) is unaffected.",
+  "evidence": "GMA, 18 Sep 2026: the collision was about 6.36 nautical miles north-northwest of Abad Santos Shoal and about 54 nautical miles from Palawan (https://www.gmanetwork.com/news/topstories/nation/1002818/chinese-vessel-rams-ph-ship-on-fuel-subsidy-mission-near-palawan/story/). data/reference/place_translations.csv: 'Abad Santos Shoal is the Philippine name of Bombay Shoal'.",
+  "chubb": "none comparable",
+  "confidence": "high"
+ }
+]

@@ -1,0 +1,24 @@
+[
+ {
+  "kind": "event",
+  "id": "ev-0ecea7b65c",
+  "field": "decision",
+  "current": "rejected",
+  "proposed": "reconsider",
+  "reasoning": "Rejected as a continuation of ev-1cbd802dd7 (TW202301), which is two ministers' visit to the Dongsha (Pratas) Islands in 2023, dyad RC. This act is a different one in a different place: a Legislative Yuan committee delegation flown by the Air Force to Taiping Island in the Spratlys, billed as a sovereignty declaration, which bears on C, P and V. Guide E: scope is an act 'applied over a broader geographic area than in previous time periods', and a method absent in the previous year 'is new again when it reappears'; the project's records show no lawmakers' trip to Taiping between July 2016 and this one, and the like 2016 trip was accepted as a move (ev-2e3e4cefea, TW201601). It would need a new 2024 move: demonstrative, criterion scope (or novelty), domains domestic and physical, issue politics, sub-region 5, dyads RC RP RV. If the maintainer prefers to keep it with an existing move, the same-year TW202401 (the Taiping wharf, which the delegation inspected) fits better than a 2023 Pratas move; a 2024 event cannot be merged into a 2023 move in any case. As decided, the continuation note also carried TW202301's ongoing_through to 2024 on the strength of a Taiping event.",
+  "evidence": "RFA 2024-05-16: 'plans to spend a morning on the island to declare sovereignty' https://www.rfa.org/english/news/southchinasea/taiwan-taiping-visit-05162024032918.html (opened; the first source, Taiwan News, did not open). TW202301 description: 'visited the Dongsha Islands'. data/events.csv ev-2e3e4cefea (TW201601): 'Eight legislators ... flew to Taiping Island on a military transport aircraft'.",
+  "chubb": "PH201404 (government-organised media trips to Second Thomas Shoal, 2014): demonstrative, domains diplomatic and physical, issues military and politics; a state-organised visit to a held feature formed a move in the year it appeared.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "event",
+  "id": "ev-2482d8ceca",
+  "field": "decision",
+  "current": "rejected",
+  "proposed": "accept into TW202101",
+  "reasoning": "Rejected as a continuation of the routine Pratas firing (ev-8649852916, back to 2019). Three of its four parts are that routine, but the September 2021 firing was reported as a test of the newly supplied indigenous Kestrel anti-armour rocket, part of a planned deployment of 292 rockets to the two held outposts in answer to China's presence. That is the physical side of the same 2021 intensification the project already coded as TW202101 (more personnel and armaments at the outposts; its event ev-c00bfcbcbb covers Pratas and Itu Aba), and the like case TW201606 was accepted for the first recorded firing of a newly shipped weapon at Taiping. Guide F: one intensification shown by many incidents is one move with many events. Only the September firing carries this; the source does not call it a first firing, hence low confidence. If accepted, TW202101 would need the Pratas location reflected in its description.",
+  "evidence": "Taipei Times 2021-08-07: 'The exercises are scheduled from 8am to 9am on Sept. 5 and 12' https://www.taipeitimes.com/News/front/archives/2021/08/07/2003762172 (opened; it reports, citing CNA, that Kestrel anti-armour rockets would be test-fired at the Pratas and that 292 were to be deployed at two Taiwan-held sites; paraphrase, read through the fetcher's summary). TW202101 description: 'increased the personnel and armaments stationed on Itu Aba'.",
+  "chubb": "none comparable in the comparison set (CN201504, island building, demonstrative with issues administrative and military, is the nearest: a capability build-up coded as one move).",
+  "confidence": "low"
+ }
+]

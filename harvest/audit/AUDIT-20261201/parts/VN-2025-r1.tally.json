@@ -1,0 +1,42 @@
+{
+ "records_reviewed": 30,
+ "moves": 0,
+ "events": 30,
+ "findings_by_field": {
+  "decision": 1
+ },
+ "sources_unreachable": [
+  "https://en.cand.com.vn/politics/vietnam-resolutely-opposes-actions-infringing-upon-sovereignty-over-hoang-sa-truong-sa-i594378"
+ ],
+ "judged_from_excerpt": [
+  "ev-200b863687",
+  "ev-18ab46cfcf",
+  "ev-584741fc09",
+  "ev-9ea73dd699",
+  "ev-f9e3d1f43d",
+  "ev-deedc91ea6",
+  "ev-ba679583a3",
+  "ev-c18edaa0e3",
+  "ev-0de72d09cf",
+  "ev-c4d9537fea",
+  "ev-ce3166efbd",
+  "ev-164fb6e148",
+  "ev-4630800bf3",
+  "ev-efc9a54e4a",
+  "ev-2777b78ee9",
+  "ev-041b339f80",
+  "ev-58c6e500d3",
+  "ev-0cababeac5",
+  "ev-fdf8ca8919",
+  "ev-ec3475d64a",
+  "ev-b9fdb10e4b",
+  "ev-242fa7d953",
+  "ev-62168e8294",
+  "ev-2f08ce9d8e",
+  "ev-f2e7d4e869",
+  "ev-83f06a9726",
+  "ev-ee89708464",
+  "ev-61d7c957cf"
+ ],
+ "notes": "All 30 records are rejected events; none is merged or accepted. Three sources were requested (RFA for ev-83dfd5ce00, UPI via Yahoo for ev-37f3848d90, CAND for ev-ee89708464); the first two opened, the CAND URL answered with a 302 to en.cand.vn and was not followed, and the record's second source was not tried, so ev-ee89708464 is judged from its excerpts. The other 27 were judged from excerpt, note and reference moves, as the brief allows for plainly reasoned rejections. Agreed with 29 of 30 rejections. ev-37f3848d90 (South Reef, UPI): the article gives no imagery date and no South Reef figure and links to AMTI's 'No ISET Left Behind' piece, so the rejection as already covered by AMTI holds. Outside the chunk, not verified: the reference set has no VN 2025 move, VN202401 (reclamation, frequency) is ongoing_through 2024 and VN202302 (dredging begins at South Reef and Central Reef) is ongoing_through 2023, although VN202401's own description records South Reef landfill in 2024 and the UPI/AMTI reporting shows work continuing in 2025. If the AMTI-based 2025 event ev-70fba6e8e6 was rejected as a continuation, VN202401's ongoing_through should read 2025 and VN202302's at least 2024; worth a check by whoever reviews those moves. ev-ee89708464 (18 May 2023 briefing): the summary says agencies were 'taking measures' over the Chinese survey ship in Vietnam's EEZ, the same episode as VN202301 (KN 414 shadowing Xiang Yang Hong 10, 10 May 2023). I did not propose accepting it into VN202301: the survey-ship wording is not in either excerpt, could not be confirmed, and most of the event concerns the Woody Island restaurant and Philippine buoys. Readings taken: the many notes 'continuation of ev-...' name earlier events, not moves, and the chains end in rejected events (for example ev-2777b78ee9 and ev-efc9a54e4a point to ev-ee89708464, itself rejected as 'No clear move'); I read them as 'routine annual or standing practice, no move', which changes no move's ongoing_through. Three headline-only records are same-year duplicates rather than continuations of the event their note names: ev-0de72d09cf of ev-62168e8294, ev-c4d9537fea of ev-2777b78ee9 (whose second source is the same VnExpress article), ev-ce3166efbd of ev-58c6e500d3; the outcome (rejected with the lead) is the same, so no finding. ev-584741fc09 (UN note verbale of 12 May 2025) defends the CLCS submission of VN202402, which is already ongoing_through 2025; consistent. Minor, no finding because nothing in the coding changes for a rejected event: ev-f9e3d1f43d, ev-deedc91ea6, ev-0de72d09cf, ev-c4d9537fea, ev-ce3166efbd, ev-fdf8ca8919 and ev-83dfd5ce00 carry location precision 'feature' without coordinates for an area (EEZ, South China Sea, waters off Binh Thuan); ev-83dfd5ce00 states sub-region 9 with no coordinates, and waters off Binh Thuan may fall in 3 or 9 (not checked against the polygons; it would matter only if the event is reconsidered); ev-f2e7d4e869 has month precision with date_end equal to date_start. ev-83dfd5ce00 finding is low confidence: it disputes the stated ground (location) by Chubb's PH201501, and leaves the novelty test open because the single source gives no 2023 comparison."
+}

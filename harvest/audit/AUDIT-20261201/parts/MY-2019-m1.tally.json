@@ -1,0 +1,46 @@
+{
+ "records_reviewed": 16,
+ "moves": 6,
+ "events": 10,
+ "reviewer_model": "claude-fable-5-2",
+ "findings_by_field": {
+  "subregions": 1,
+  "place": 1,
+  "ongoing_through": 1,
+  "domains": 1,
+  "source": 2
+ },
+ "sources_unreachable": [
+  "https://nst.com.my/amp/news/2016/09/175421/defence-ministry-set-camp-navy-base-bintulu"
+ ],
+ "judged_from_excerpt": [
+  "ev-497b14cfd4"
+ ],
+ "single_source_searched": [
+  "ev-d1c89a64f7",
+  "ev-4425b85d9b",
+  "ev-2a924fa331",
+  "ev-57f2f75ee4",
+  "ev-b883f85b55",
+  "ev-497b14cfd4",
+  "ev-3f0b4a8af5",
+  "ev-c145c8cc46"
+ ],
+ "sources_proposed": {
+  "ev-d1c89a64f7": [
+   "https://amti.csis.org/chinese-survey-ship-escalates-three-way-standoff/"
+  ],
+  "ev-2a924fa331": [
+   "https://maritime-executive.com/article/south-china-sea-malaysia-eyes-harder-response"
+  ]
+ },
+ "left_single_source": [
+  "ev-4425b85d9b",
+  "ev-57f2f75ee4",
+  "ev-b883f85b55",
+  "ev-497b14cfd4",
+  "ev-3f0b4a8af5",
+  "ev-c145c8cc46"
+ ],
+ "notes": "NST page (ev-894ec00504) was blocked by the fetcher (approval needed, nobody present); its second source (Maritime Executive/Reuters) opened and dates the Bintulu base announcement to about April 2016, as the description already says. Hansard 2015-12-14 (ev-497b14cfd4): only the first 100,000 of 380,607 characters were read and the Beting Patinggi Ali passage was not in them; judged from the excerpt. Both PressReader pages (ev-4425b85d9b, ev-57f2f75ee4), unchecked at review (HTTP 403), opened now and confirm their excerpts; neither page shows a date. malaysiakini 300677 and 302507 were first blocked, then opened after the searches listed the same URLs; 302507 confirms the 13 February 2015 image, the 3 June deployment and 'warned to leave' (IHS Jane's). MY201904 sub-region 8 is a reading without coordinates (ND2 at the eastern edge of the Defined Area, off north-west Sabah); 7 is possible if the field lies further east or south; 9 is excluded. I do not know whether a 2020 Malaysian move already covers the West Capella campaign (outside this chunk). MY201701, not read, from search results only, for the maintainer: an NST headline of August 2017 ('MMEA burns illegal fishing vessel in Tok Bali') and a QDND headline of 31 March 2016 ('Malaysia warns it will sink foreign illegal fishing boats') suggest the burning began before the 22 October 2017 statement and that a sinking threat was made in 2016, which would bear on the move's novelty and lead event. Its sub-regions 7, 10 rest on a nationwide statement whose event has none; left as is. Second sources not proposed: Malaysiakini 318463 (ev-b883f85b55) is the same Bernama text as the cited Malay Mail page; The Star via PressReader of 23 Oct 2017 does not carry the burn-and-sink statement; The Sun's Mawilla 4 page is a later, undated Kuching statement; The Diplomat and RSIS CO15142 pages do not describe the February shadowing or the 3 June deployment. ev-497b14cfd4's note flags a possible duplicate, ev-dc9eb5efaa, which is not in this chunk."
+}

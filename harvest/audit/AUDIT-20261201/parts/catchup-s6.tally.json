@@ -1,0 +1,25 @@
+{
+ "records_reviewed": 13,
+ "events": 13,
+ "reviewer_model": "claude-opus-5-5",
+ "findings_by_field": {
+  "source": 5
+ },
+ "sources_unreachable": [
+  "https://covid-19.chinadaily.com.cn/regional/2009-07/08/content_8397925.htm",
+  "https://berkas.dpr.go.id/pusaka/files/info_singkat/Info Singkat-XI-5-I-P3DI-Maret-2019-244.pdf",
+  "https://mongabay.co.id/2019/02/28/vietnam-negara-dominan-pelaku-iuuf-di-laut-indonesia/",
+  "https://news.laodong.vn/thoi-su/da-nang-co-dac-khu-hoang-sa-va-23-phuong-70-xa-sau-sap-xep-1524691.ldo"
+ ],
+ "left_single_source": [
+  "ev-2d42351825",
+  "ev-cbc293875b",
+  "ev-b1a8db8e9c",
+  "ev-4425b85d9b",
+  "ev-0f2946457c",
+  "ev-e8709292db",
+  "ev-10e94cf67d",
+  "ev-f315fe6d0f"
+ ],
+ "notes": "The shared WebSearch budget for the turn (200 calls) ran out partway, so several events got only one or two searches. ev-cbc293875b: Tempo English, Military Periscope and the Kemhan Itjen repost all credit ANTARA (same originator). ev-e8709292db: the Taipei Times, Focus Taiwan and Taiwan News pages report only the CGA's condemnation, not MOFA's. The IANS piece (ianslive.in, 2026-06-12) only relays the MOFA press release, so it was not proposed. ev-10e94cf67d: RFA, SCMP/Grandview and Chatham House either rely on AMTI or do not mention Tennent Reef. ev-2d42351825: the China Daily 2009-07-08 page returns 404, Huanqiu covers only China's 25 June demand, and the Lowy paper does not cover 2009. ev-f315fe6d0f: VietnamPlus, Nhan Dan and Vietnam Law Magazine carry the same VNA story already cited via VietnamNet, Lao Dong returned an empty page, and the Government portal piece does not name Hoang Sa or Truong Sa. ev-0f2946457c: no non-CNA account found (the Navy Academic Bimonthly paper does not date the change). ev-b1a8db8e9c and ev-4425b85d9b: no independent report of the 2013 Dewan Rakyat answer or of the 22 Oct 2017 press conference found; the pages found were about other dates. ev-fe9e0db5e6: the Bisnis source is in Indonesian (no English or Chinese independent account reached) and covers Susi's condemnation, not the MOFA regret. ev-0304343be9: the Taipei Times source covers the COA survey, not the ministers' delegation."
+}

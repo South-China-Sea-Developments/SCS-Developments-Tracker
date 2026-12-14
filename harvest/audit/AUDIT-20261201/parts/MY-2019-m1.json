@@ -1,0 +1,68 @@
+[
+ {
+  "kind": "move",
+  "id": "MY201904",
+  "field": "subregions",
+  "current": "9",
+  "proposed": "8",
+  "reasoning": "Sub-regions are where the acts happened (guide J). Block ND2 lies off Sabah, beyond its 200 nm limit, at the eastern edge of the Malaysia-Viet Nam Defined Area (the rig left that area by moving 6.6 nm east). The Nam Con Son polygon (9) ends at about 111.7 E, off southern Viet Nam; points off north-west Sabah near 7-8 N, 113-113.5 E fall in polygon 8 (Spratly SW) of mavd_subregions.geojson. No coordinates are given by the source, so 8 is a reading from the description (7, Spratly SE, begins just east and south of it); 9 is excluded either way.",
+  "evidence": "'the West Capella began operating in oil and gas block ND4 off the coast of Malaysia's Sabah State'; 'moved 6.6 nautical miles east to a new drilling location' (https://amti.csis.org/malaysia-picks-a-three-way-fight-in-the-south-china-sea/)",
+  "chubb": "none comparable",
+  "confidence": "medium"
+ },
+ {
+  "kind": "event",
+  "id": "ev-d1c89a64f7",
+  "field": "place",
+  "current": "Block ND2 (Lala-1 field), beyond 200 nm off Sabah, in the Malaysia-Viet Nam 'Defined Area' |  |  | feature | 9",
+  "proposed": "Block ND2 (Lala-1 field), beyond 200 nm off Sabah, in the Malaysia-Viet Nam 'Defined Area' |  |  | feature | 8",
+  "reasoning": "Sub-regions are where the acts happened (guide J). Block ND2 lies off Sabah, beyond its 200 nm limit, at the eastern edge of the Malaysia-Viet Nam Defined Area (the rig left that area by moving 6.6 nm east). The Nam Con Son polygon (9) ends at about 111.7 E, off southern Viet Nam; points off north-west Sabah near 7-8 N, 113-113.5 E fall in polygon 8 (Spratly SW) of mavd_subregions.geojson. No coordinates are given by the source, so 8 is a reading from the description (7, Spratly SE, begins just east and south of it); 9 is excluded either way.",
+  "evidence": "'the West Capella began operating in oil and gas block ND4 off the coast of Malaysia's Sabah State'; 'moved 6.6 nautical miles east to a new drilling location' (https://amti.csis.org/malaysia-picks-a-three-way-fight-in-the-south-china-sea/)",
+  "chubb": "none comparable",
+  "confidence": "medium"
+ },
+ {
+  "kind": "move",
+  "id": "MY201904",
+  "field": "ongoing_through",
+  "current": "2019",
+  "proposed": "2020",
+  "reasoning": "Guide K: estimate the last year the behaviour continued. The cited source and AMTI's later update show the same drilling campaign running from late December 2019 into 2020 (Lala-1, then Arapaima-1 in ND1, back at Lala-1 from 6 March 2020, contract through May 2020). If a separate 2020 Malaysian move already codes the West Capella campaign, this is the same intensification and should not be counted twice.",
+  "evidence": "'As of publication, the standoff is ongoing.' (https://amti.csis.org/malaysia-picks-a-three-way-fight-in-the-south-china-sea/, 2020-02-21); 'Since late December' and see excerpt (https://amti.csis.org/chinese-survey-ship-escalates-three-way-standoff/)",
+  "chubb": "none comparable",
+  "confidence": "medium"
+ },
+ {
+  "kind": "event",
+  "id": "ev-d1c89a64f7",
+  "field": "source",
+  "current": "https://amti.csis.org/malaysia-picks-a-three-way-fight-in-the-south-china-sea/",
+  "proposed": "https://amti.csis.org/chinese-survey-ship-escalates-three-way-standoff/ | Update: Chinese Survey Ship Escalates Three-Way Standoff | CSIS Asia Maritime Transparency Initiative | 2020-04-30 | en | Documentation from Seadrill shows that Petronas has contracted the West Capella through May 2020",
+  "reasoning": "Established research institute (AMTI/CSIS). Supports the ongoing_through finding: the drilling begun at Lala-1 in block ND2 in late December 2019 continued into spring 2020. Page dated 30 April 2020, updated 18 May 2020.",
+  "evidence": "https://amti.csis.org/chinese-survey-ship-escalates-three-way-standoff/ (see excerpt)",
+  "chubb": "",
+  "confidence": "medium"
+ },
+ {
+  "kind": "move",
+  "id": "MY201701",
+  "field": "domains",
+  "current": "domestic, physical",
+  "proposed": "domestic",
+  "reasoning": "Guide H: don't tick physical for a statement made ashore about the sea. The move's only event is a minister's press conference in Kota Kinabalu announcing that encroaching boats will be burnt and sunk; no act at sea is coded in it. A threatening public statement is coercive in the domestic domain.",
+  "evidence": "'foreign fishing boats found committing the offence will be burnt and sunk.' (https://www.pressreader.com/malaysia/the-borneo-post-sabah/20171023/281479276657463, press conference in Kota Kinabalu)",
+  "chubb": "none comparable in the set (its coercive fisheries cases are all acts at sea, coded physical)",
+  "confidence": "high"
+ },
+ {
+  "kind": "event",
+  "id": "ev-2a924fa331",
+  "field": "source",
+  "current": "https://www.thestar.com.my/news/nation/2016/03/31/chinese-ambassador-summoned-vessels-malaysian-waters",
+  "proposed": "https://maritime-executive.com/article/south-china-sea-malaysia-eyes-harder-response | South China Sea: Malaysia Eyes Harder Response | The Maritime Executive (Reuters) | 2016-05-31 | en | uncharacteristically summoned China's ambassador to explain the incident",
+  "reasoning": "Reuters report (international news agency) carried by The Maritime Executive. Adds what The Star lacks: the boats were near the South Luconia Shoals (the event's place) and the summons was out of character for Malaysia (the novelty). Already cited by ev-894ec00504, not by this event.",
+  "evidence": "https://maritime-executive.com/article/south-china-sea-malaysia-eyes-harder-response (see excerpt)",
+  "chubb": "",
+  "confidence": "high"
+ }
+]

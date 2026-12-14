@@ -1,0 +1,20 @@
+{
+ "records_reviewed": 12,
+ "events": 12,
+ "reviewer_model": "claude-opus-5-5",
+ "findings_by_field": {
+  "source": 6
+ },
+ "sources_unreachable": [
+  "https://cil.nus.edu.sg/wp-content/uploads/2010/09/eBrochure-Indonesian-Perspective-on-South-China-Sea.pdf"
+ ],
+ "left_single_source": [
+  "ev-b123c9c360",
+  "ev-497b14cfd4",
+  "ev-d1c89a64f7",
+  "ev-f234a089d9",
+  "ev-9ea126bc40",
+  "ev-ef55bcc6ff"
+ ],
+ "notes": "Left single-source: ev-b123c9c360 (Bloomberg/The Star and RFA pieces only relay AMTI data; no independent report of CCG 5304 / Nam Con Son passes found); ev-497b14cfd4 (no press report of the 2015 ship-day figures from the Dewan Negara found); ev-d1c89a64f7 (SCMP relays AMTI; Reuters 17 Apr 2020 does not give the 21 Dec 2019 move to ND2/Lala-1); ev-f234a089d9 (CNA 30 Apr 2012 only cites local media, i.e. the China Times report already behind Sina; no independent account found); ev-9ea126bc40 (only Taipei Times and its LTN reprint found; PTS 2018 item is about a 2017 frigate visit); ev-ef55bcc6ff (RFA reports Barque Canada landfill 'since the end of 2021' and takes the Dec 2022 figure from AMTI, so it neither independently confirms nor matches the May 2022 start). The CIL NUS PDF fetch returned no usable answer (model output dropped). The shared web-search budget ran out at the end of the run, so one last Chinese-language search for ev-9ea126bc40 was not performed. ev-acee3a30bb proposal is Mongabay Indonesia at medium confidence (specialist outlet, not a newspaper of record); Republika's English report is credited to ANTARA and was not proposed. ev-01ecb01378 proposal is the Reuters text as republished by gCaptain (reuters.com copy was not listed by any search)."
+}

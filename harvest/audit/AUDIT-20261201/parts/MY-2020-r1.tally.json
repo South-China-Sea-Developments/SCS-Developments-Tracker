@@ -1,0 +1,43 @@
+{
+ "records_reviewed": 30,
+ "moves": 0,
+ "events": 30,
+ "findings_by_field": {
+  "decision": 4
+ },
+ "sources_unreachable": [],
+ "judged_from_excerpt": [
+  "ev-9284eb29a8",
+  "ev-84bd1bb58f",
+  "ev-c303e3c040",
+  "ev-2f346c59f1",
+  "ev-9866168cb7",
+  "ev-e5ea7c40ce",
+  "ev-e649b8e80f",
+  "ev-7dee62dc47",
+  "ev-46bc24187c",
+  "ev-98915c19fb",
+  "ev-b04b09111c",
+  "ev-0d43ccecd8",
+  "ev-809147a19f",
+  "ev-d1d8be7f62",
+  "ev-9619d0dccf",
+  "ev-57c3e0b7e2",
+  "ev-3ab8b10c3d",
+  "ev-f46dde92b5",
+  "ev-399cfad81d",
+  "ev-9779298267",
+  "ev-5c0e76f826",
+  "ev-676c0cf97d",
+  "ev-520a06d61f",
+  "ev-7a7c6a35a2",
+  "ev-f35795066b",
+  "ev-fe1ec8c654",
+  "ev-dc9eb5efaa"
+ ],
+ "single_source_searched": [],
+ "sources_proposed": {},
+ "left_single_source": [],
+ "reviewer_model": "claude-opus-5-5",
+ "notes": "Chunk holds 30 rejected events and no moves or merged events, so no single-source search applies. Five fetches used; the Hansard 2015-12-14 page was truncated (380k chars) before the passage, so ev-fe1ec8c654 was judged from its excerpt. The other 26 rejections stand. Outside the chunk: the review notes of this claimant's continuations name events, not moves, and mostly rejected events, so queue decide extends nothing: (1) RMN monitoring at Luconia 2017-2020 chains ev-b04b09111c -> ev-57c3e0b7e2 -> ev-497b14cfd4 (MY201502), but MY201502's ongoing_through is still 2016; if the maintainer means these as continuations, MY201502 should run through 2019 (2020 if ev-f8d6830dbb is not taken into MY202001). (2) The detentions of Vietnamese boats 2015-2018 chain to ev-2d06848164, a rejected 2014 event, so no move carries them; MY201701 ends 2017 although ev-e649b8e80f (2018) is called a continuation. (3) The 2015 statements chain to ev-9ef41fd44d, a rejected 2014 event. Readings taken: a same-year event of the same practice as an accepted move is proposed for 'accept into' (rule F) rather than left as a continuation-reject; ev-57c3e0b7e2 (March 2016 dispatch) left as is, because MY201502 already runs through 2016."
+}

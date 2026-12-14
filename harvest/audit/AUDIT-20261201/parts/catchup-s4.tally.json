@@ -1,0 +1,12 @@
+{
+ "records_reviewed": 13,
+ "events": 13,
+ "reviewer_model": "claude-opus-5-5",
+ "findings_by_field": {"source": 5},
+ "sources_unreachable": [
+  "https://vietnamnews.vn/politics-laws/536375/viet-nam-s-vanguard-bank-is-not-a-disputed-zone-foreign-ministry.html",
+  "https://berkas.dpr.go.id/pusaka/files/info_singkat/Info Singkat-XI-5-I-P3DI-Maret-2019-244.pdf"
+ ],
+ "left_single_source": ["ev-7887a06047", "ev-4eff246f50", "ev-53b042614e", "ev-fe1ec8c654", "ev-ba0d3a1048", "ev-a0fbce106d", "ev-6a967f69cc", "ev-fb9e3a0cf7"],
+ "notes": "Rejected candidates: ev-7887a06047, the Setneg pages of 16 June 2008 and the Jakarta Post of 22 April 2008 do not describe the Natuna landing or the retaking of Ranai. ev-4eff246f50, the Republika EN copy is the Antara story, and the Jakarta Post of 21 May 2014 covers a different statement. ev-53b042614e, Malaysiakini/Bernama and RSIS cover only the Port Klang arrival, with no Sepanggar or Ambalat remarks. ev-fe1ec8c654, no independent report of the 14 December 2015 Dewan Negara answer was found. ev-ba0d3a1048, the Reuters/ABS-CBN piece covers only the beaching ramp and other pages cite AMTI. ev-a0fbce106d, the BOCA page is the 2011 statement. ev-6a967f69cc, every copy found is the same AFP story, and PTS of May 2013 covers only the plan. ev-fb9e3a0cf7, the Taipei Times, VOA and MND pages do not report the increase, and the other copies are the same Reuters story. ev-f2a7a0758f and ev-57900c17a2 proposals corroborate only part of the record (see their reasoning). ev-fa1f65f942 source is SCSPI (PKU), a claimant-aligned institute. Mongabay Indonesia (2019-02-28) also reports ev-57900c17a2 but was not proposed."
+}

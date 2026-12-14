@@ -1,0 +1,79 @@
+[
+ {
+  "kind": "move",
+  "id": "TW202401",
+  "field": "dyads",
+  "current": "RA",
+  "proposed": "RC RP RV",
+  "reasoning": "Guide §I: 'a Taiwanese act regarding Itu Aba implicates C, P and V'; A is for acts with implications for states at large (airspace rules, exercises in unspecified waters). Harbour works and a cutter berthing at Taiping are a feature-specific act in the Spratly outposts, so the dyads are the rival claimants to the feature, not A.",
+  "evidence": "'南沙太平島港側浚深及碼頭整修工程' completion ceremony held by 海巡署 (https://newtalk.tw/news/view/2024-03-19/912787)",
+  "chubb": "CN201403 and CN201504 (Spratly island building) carry CP CV (plus CU); VN201501 (Spratly reclamation) VC: outpost construction is coded against the rival claimants, never A.",
+  "confidence": "high"
+ },
+ {
+  "kind": "move",
+  "id": "TW202301",
+  "field": "issues",
+  "current": "fisheries, politics",
+  "proposed": "administrative, fisheries, politics",
+  "reasoning": "Guide §H: tick every issue that applies; administrative is 'the state's civilian administrative capacities over the area'. The Interior Minister and the Ocean Affairs Council Minister went to see the coast guard and Dongsha Atoll National Park staff who administer the islands, which is the administrative core of the visit; fisheries rests only on the chase they watched.",
+  "evidence": "ministers met Coast Guard Administration and national park staff working on the islands (https://www.taiwannews.com.tw/en/news/4997942)",
+  "chubb": "PH201404 (government-organised media trips to Second Thomas) is military, politics; none closer.",
+  "confidence": "low"
+ },
+ {
+  "kind": "move",
+  "id": "TW202101",
+  "field": "dyads",
+  "current": "RA RC",
+  "proposed": "RC RP RV",
+  "reasoning": "Guide §I: 'a Taiwanese act regarding Itu Aba implicates C, P and V'; the Pratas runway event bears on C alone. A is for states at large and fits neither the Taiping reinforcement nor the Pratas works; both are feature-specific.",
+  "evidence": "'increased personnel and armaments stationed on Itu Aba' (https://www.aljazeera.com/news/2021/3/17/taiwan-boosts-south-china-sea-deployments-gets-submarine-nod); runway work to 'strengthen the defense of Taiwan's Dongsha Islands' (https://www.taiwannews.com.tw/en/news/4167720)",
+  "chubb": "CN201403, CN201504: build-up on Spratly outposts coded CP CV (plus CU), not A.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "move",
+  "id": "TW202101",
+  "field": "description",
+  "current": "Newly appointed Defence Minister Chiu Kuo-cheng told the Legislative Yuan that Taiwan had increased the personnel and armaments stationed on Itu Aba (Taiping Island), citing China's 'expansionism' in the region, though a return to a permanent army garrison was not being considered.",
+  "proposed": "In 2021 Taiwan strengthened the defences of both its South China Sea holdings. Reconstruction of the Dongsha (Pratas) airport runway, a Defence Ministry project approved in February 2020 to strengthen the islands' defence, began in March for completion by February 2022 (Taiwan News, 3 April 2021). On 17 March Defence Minister Chiu Kuo-cheng told the Legislative Yuan that the personnel and armaments stationed on Itu Aba (Taiping Island) had been increased, citing China's 'expansionism', though a return to a permanent army garrison was not being considered (Al Jazeera/Reuters, 17 March 2021). Scope: the 2020 reinforcement (TW202001) was at Pratas only.",
+  "reasoning": "Checklist 11: the description is written from the sources 'with the intensification named'. The current text is the Taiping event's summary alone; it leaves out the Pratas runway event the move also carries and does not say why the criterion is scope.",
+  "evidence": "'construction did not begin until this March' (https://www.taiwannews.com.tw/en/news/4167720); 'increased personnel and armaments stationed on Itu Aba' (https://www.aljazeera.com/news/2021/3/17/taiwan-boosts-south-china-sea-deployments-gets-submarine-nod)",
+  "chubb": "none comparable",
+  "confidence": "medium"
+ },
+ {
+  "kind": "event",
+  "id": "ev-c00bfcbcbb",
+  "field": "decision",
+  "current": "accepted",
+  "proposed": "reject",
+  "reasoning": "Guide §D: an event must strengthen the actor's position and assert the claim. Officials told legislators that the existing defence systems suffice; the report announces no deployment, no new weapons, no claim and no warning, so it is not an act of the 2021 reinforcement the move records (the suggester itself gave it 'low weight: a deterrence statement rather than a new act'). Judged from the opening paragraph: the rest of the CNA story is behind a paywall.",
+  "evidence": "'capable of deterring any attempted invasion by Chinese forces' (https://focustaiwan.tw/politics/202104260014)",
+  "chubb": "none comparable",
+  "confidence": "low"
+ },
+ {
+  "kind": "move",
+  "id": "TW202102",
+  "field": "domains",
+  "current": "diplomatic, physical",
+  "proposed": "domestic, diplomatic",
+  "reasoning": "Guide §H: 'Don't tick physical for a statement made in a capital about the sea'. Both acts are statements to the Legislative Yuan in Taipei (1 April, 7 April); the sources report no action at Pratas, and the drones had not entered the restricted zone. A legislative answer is domestic (as TW202101 codes Chiu's), and the threat to fire is aimed at China, so diplomatic stays.",
+  "evidence": "'If we need to open fire, we open fire' said in the legislature; 'They've never entered our restricted waters and airspace' (https://www.taiwannews.com.tw/en/news/4171603)",
+  "chubb": "CN201501 (radio challenges to foreign aircraft near the Spratly outposts) is physical because the warnings were issued on site; this threat was made in the capital.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "move",
+  "id": "TW202001",
+  "field": "description",
+  "current": "A Defence Ministry official confirmed that Taiwanese marines had been temporarily deployed to the Pratas (Dongsha) Islands, on what he called a short training mission to strengthen the defence capabilities of the coast guard officers stationed there, amid reports that the PLA planned drills in the area in August.",
+  "proposed": "In 2020 Taiwan sent marines back to the Pratas (Dongsha) Islands, garrisoned by the coast guard. A Defence Ministry official confirmed on 22 June a temporary deployment, described as a short training mission for the coast guard officers there, amid reports that the PLA planned drills in the area in August (CNA, 22 June 2020). In late July a company of about 200 marines was reported sent to reinforce the garrison (South China Morning Post, 5 August 2020), and on 20 October Deputy Chief of the General Staff Li Ting-sheng flew in aboard a C-130 to inspect the troops and order combat-readiness missions (CNA, 20 October 2020).",
+  "reasoning": "Checklist 11: the description is written from the sources 'with the intensification named'. The current text is the June event's summary alone; the move also carries the reported reinforcement by about 200 marines and the deputy chief's inspection flight, which are the larger part of the intensification.",
+  "evidence": "'a company of around 200 marines to reinforce the coastguards' (https://www.eyeontaiwan.com/taiwan-sends-marines-to-reinforce-south-china-sea-outpost-amid-reports-china-plans-to-practice-invading-it); Li Ting-sheng 'arrived in the Dongsha Islands aboard a C-130' (https://www.eyeontaiwan.com/taiwans-deputy-military-chief-visits-dongsha-islands-following-plane-row)",
+  "chubb": "none comparable",
+  "confidence": "medium"
+ }
+]

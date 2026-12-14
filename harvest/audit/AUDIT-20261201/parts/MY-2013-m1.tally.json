@@ -1,0 +1,52 @@
+{
+ "records_reviewed": 15,
+ "moves": 5,
+ "events": 10,
+ "reviewer_model": "claude-fable-5-2",
+ "findings_by_field": {
+  "domains": 3,
+  "place": 2,
+  "source": 2,
+  "decision": 1,
+  "dyads": 1,
+  "type": 1
+ },
+ "sources_unreachable": [
+  "https://hansard.parlimen.gov.my/ms-MY/hansard/dewan-negara/2015-12-14",
+  "https://hansard.parlimen.gov.my/ms-MY/hansard/dewan-rakyat/2013-06-26",
+  "https://hansard.parlimen.gov.my/ms-MY/hansard/dewan-rakyat/2009-03-24",
+  "https://cil.nus.edu.sg/publication/south-china-sea-disputes-arise-again",
+  "https://vietnamlawmagazine.vn/claims-to-the-outer-limits-of-the-continental-shelf-in-the-south-china-sea-3601.html",
+  "https://digitallibrary.un.org/record/3897205/files/mys_re_phl_2009re_mys_vnm_e.pdf"
+ ],
+ "judged_from_excerpt": [
+  "ev-fadf832845",
+  "ev-b1a8db8e9c",
+  "ev-24cd4032fd",
+  "ev-1b46d2adfd",
+  "ev-2c7ae66c4c",
+  "ev-bfe68cac9e"
+ ],
+ "single_source_searched": [
+  "ev-cc57294efc",
+  "ev-fadf832845",
+  "ev-b1a8db8e9c",
+  "ev-bfe68cac9e",
+  "ev-53b042614e"
+ ],
+ "sources_proposed": {
+  "ev-fadf832845": [
+   "https://amti.csis.org/tracking-chinas-coast-guard-off-borneo/"
+  ],
+  "ev-4d26731ad8": [
+   "https://www.marinelink.com/news/assertiveness-malaysian364728"
+  ]
+ },
+ "left_single_source": [
+  "ev-cc57294efc",
+  "ev-b1a8db8e9c",
+  "ev-bfe68cac9e",
+  "ev-53b042614e"
+ ],
+ "notes": "Six first sources were blocked by the fetch tool (approval needed, nobody present); the four allowed title searches reopened MarineLink, the army.ca Jane's reprint and the SPF monthly report, but not the Hansard page of 2013-06-26; the other blocked pages had no search left, and their records were judged from excerpts. The second sources of ev-1b46d2adfd, ev-2c7ae66c4c and ev-24cd4032fd were not tried after the first failed, an omission against the brief. Sources read and confirming their records: ASPI Strategist (KD Perak, 26 March 2013, excerpt verbatim), MarineLink/Reuters (private protest), army.ca Jane's reprint (10 October statement, a plan), SPF report (submarine at Sepanggar 17 September 2009, Layang-Layang and Ambalat named). Polygon tests (ray casting on mavd_subregions.geojson; shapely is not installed): James Shoal, Luconia Shoals and South Luconia Shoals in 10; Swallow Reef gazetteer point (7.5, 113.75) in 7. Single-source events left as they are: ev-cc57294efc: Jamestown China Brief (2014-03-20, https://jamestown.org/program/malaysia-walks-tightrope-on-china-and-the-south-china-sea/) repeats the KD Perak order but cites The Strategist for it, so it adds nothing independent and is not proposed; PacNet 27 (Tang Siew Mun) gives the exercise date only. The claim that KD Perak ordered the ships out therefore still rests on one analyst's article; the coercive type of MY201301 depends on it. ev-b1a8db8e9c: no news report of the 26 June 2013 answer found. ev-bfe68cac9e: the UN CLCS page for the joint submission lists a communication dated 21 August 2009, but two reads of the page attributed it to different states (Malaysia, then Indonesia), so it is not proposed; the maintainer can check https://static.un.org/depts/los/clcs_new/submissions_files/submission_mysvnm_33_2009.htm by eye. ev-53b042614e: RSIS and Malaysiakini cover only the 3 September arrival at Port Klang or the later move to Sepanggar without the navy chief's words; The Star of 18 September 2009 was not found. Readings taken, no finding: MY200902's event carries Swallow Reef's coordinates though the arrival was at Sepanggar, on the Sabah coast (not in the gazetteer; my approximate position tests outside all polygons); kept because the navy chief names the waters around Layang-Layang as the submarine's task, but the point shows where the statement points, not where the act happened. MY200901 ongoing_through is 2009 although the amended Act and the submission remain in force (rule K says such acts run on); no source read here shows a later year, so left to the chain-sweep job or the maintainer. MY200901 sub-regions 8, 9 not tested: no event has coordinates and the executive summary PDF was not opened. MY201302: the maintainer's own note says it could be rejected as routine; without the Hansard text I did not judge novelty further. If MY201303 becomes declarative, its issue flags (military, energy) still fit. The reconsider on ev-fadf832845 is low confidence: the maintainer may have grouped both incidents as one new practice of confronting Chinese state vessels off Sarawak."
+}

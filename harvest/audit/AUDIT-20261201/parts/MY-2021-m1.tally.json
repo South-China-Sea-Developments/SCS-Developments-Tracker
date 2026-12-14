@@ -1,0 +1,22 @@
+{
+ "records_reviewed": 16,
+ "moves": 6,
+ "events": 10,
+ "findings_by_field": {
+  "dyads": 1,
+  "description": 1,
+  "source": 1
+ },
+ "sources_unreachable": [],
+ "judged_from_excerpt": [],
+ "single_source_searched": [
+  "ev-72ddbf3ab3"
+ ],
+ "sources_proposed": {
+  "ev-72ddbf3ab3": [
+   "https://www.kln.gov.my/web/nam_windhoek/post/ambassador-of-vietnam-summoned-to-the-ministry-of-foreign-affairs"
+  ]
+ },
+ "left_single_source": [],
+ "notes": "REFUSED BY THE CHECKER, FOR THE MAINTAINER: MY201901 subregions, current '7, 8, 10', proposed none (the checker accepts no empty list). Guide J: tick the sub-regions the move's acts fall in; a move's sub-regions are tested against its events. Both events carry no sub-region, and the lead source places the operation off the east coast of Peninsular Malaysia, not in the Spratly south-east/south-west or far-south zones; like the Natuna waters, it lies outside the ten polygons. Nothing in the sources read places detentions in 7, 8 or 10. Evidence: The Star: operation covered waters off Pahang, Terengganu and Kelantan https://thestar.com.my/news/nation/2019/05/18/25-vietnamese-fishing-boats-detained-123-arrested-in-multiagency-operation/ Confidence medium. | All ten first sources opened (stored copies). Readings and doubts not raised as findings: (1) MY202101 kept coercive: BenarNews caption says the PLAAF aircraft 'executed a u-turn after being intercepted' by armed Hawks, which reads as interference; but Chubb coded PRC radio challenges demanding aircraft leave (CN201501) demonstrative, so demonstrative is arguable if the intercept is read as identification only. (2) MY202001: criterion 'scope' is arguable either way: the drilling's extension to ND2 was already MY201904 (2019, scope); 2020 adds the move to ND1 (Arapaima, 20 Jan, scope) and the navy/MMEA escort of a drilling campaign (novelty). The move description repeats only the Jan-Feb event and omits ev-09e2bdf328 (Apr-May). The first source of ev-09e2bdf328 (Malay Mail/Reuters, 17 Apr 2020) mentions no Malaysian government ships and no block; the patrols rest on its AMTI source, not re-read. Events of MY202001 carry sub-region 9 without coordinates; not verifiable against the polygons from here. (3) MY201901: beyond the refused sub-regions proposal above, the suggester's own caveat stands: the detentions were in the peninsular EEZ, which Vietnam does not claim, so whether the act concerns the South China Sea claim (guide D, question 4) is for the maintainer; I did not propose withdrawal. Ops Naga is reported as continuing ('will continue Ops Naga'), so ongoing_through 2019 may be short, but no 2020 source was read. (4) MY201902/MY201903 ongoing_through (2019, 2020) versus MY202002 (2024): a white paper and a CLCS submission remain in effect; left as is because the 2024 value likely comes from continuation decisions. The UN page lists communications on the submission up to 2025. (5) The two UN note PDFs show no date in their text; dates rest on the UN submissions page (29 Jul and 27 Aug 2020), which confirms them. (6) The Star's 8 May 2019 report of the protest note ('Wisma Putra summons Vietnam envoy over vessel encroachments') was read but not proposed: it adds nothing beyond the existing Malay Mail/Bernama report. For the proposed kln.gov.my source the page title is the site title; the maintainer may prefer the release headline."
+}

@@ -1,0 +1,17 @@
+{
+ "records_reviewed": 14,
+ "events": 14,
+ "reviewer_model": "claude-opus-5-5",
+ "findings_by_field": {
+  "source": 13
+ },
+ "sources_unreachable": [
+  "https://news.ltn.com.tw/news/politics/paper/1773020",
+  "https://news.ltn.com.tw/amp/news/politics/breakingnews/5455448",
+  "https://globalnation.inquirer.net/274966/china-philippines-display-their-flags-on-disputed-sandy-cay-post"
+ ],
+ "left_single_source": [
+  "ev-73c2ddaf62"
+ ],
+ "notes": "ev-73c2ddaf62 (KN 414 shadowing Xiang Yang Hong 10): no authoritative second source names the Vietnamese fisheries surveillance ships; Vietnam News and MOFA pages report the intrusion but not the shadowing act, so nothing proposed. ev-68a528aa95: RFA places the CCG Sandy Cay landing about two weeks before 28 April (mid-April), and NBC cites Global Times photos from mid-April, which may conflict with the record's 26 April date. ev-6bed3c3961: the PTS page confirms the 3 May incident but not the since-January counts. Taipei Times pages (Sandy Cay, Dongsha runway) and an NBC page were readable but showed no title/date, so they were not proposed."
+}

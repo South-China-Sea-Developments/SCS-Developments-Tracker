@@ -1,0 +1,63 @@
+{
+ "records_reviewed": 15,
+ "moves": 4,
+ "events": 11,
+ "findings_by_field": {
+  "subregions": 3,
+  "description": 2,
+  "issues": 1,
+  "decision": 1,
+  "dyads": 1,
+  "source": 10
+ },
+ "sources_unreachable": [
+  "https://www.philstar.com/headlines/2019/04/01/1906394/headlines",
+  "https://dfa.gov.ph/dfa-news/statements-and-advisoriesupdate/21089-statement-on-the-presence-of-chinese-vessels-near-and-around-pag-asa",
+  "https://www.philstar.com/headlines/2019/08/09/1941957/dnd-chief-lorenzana-wants-china-explain-presence-survey-ships-philippine-eez",
+  "https://www.washingtontimes.com/news/2019/aug/30/china-tells-philippines-it-wont-recognize-ruling-o/"
+ ],
+ "judged_from_excerpt": [
+  "ev-0cc1c6dda8"
+ ],
+ "single_source_searched": [
+  "ev-9d75afef41",
+  "ev-39b9179375",
+  "ev-7a0746f511",
+  "ev-2df1f96785",
+  "ev-3f08a20937",
+  "ev-aad5b5e1f0",
+  "ev-4c8e310fa8",
+  "ev-f4af04adf5"
+ ],
+ "sources_proposed": {
+  "ev-aad5b5e1f0": [
+   "https://www.benarnews.org/english/news/philippine/philippines-china-08292019095559.html"
+  ],
+  "ev-9d75afef41": [
+   "https://www.aljazeera.com/news/2019/04/philippines-legal-action-china-clams-harvest-190416043453578.html"
+  ],
+  "ev-39b9179375": [
+   "https://globalnation.inquirer.net/176155/china-fishing-vessel-sinks-filipino-boat-after-collision-in-west-philippine-sea"
+  ],
+  "ev-7a0746f511": [
+   "https://www.rfa.org/english/news/china/philippines-fishermen-06132019141719.html",
+   "https://globalnation.inquirer.net/176306/ph-files-protest-vs-china-over-boat-sinking"
+  ],
+  "ev-2df1f96785": [
+   "https://www.aljazeera.com/amp/news/2019/7/31/philippines-protests-swarming-of-more-than-100-chinese-vessels"
+  ],
+  "ev-3f08a20937": [
+   "https://www.gmanetwork.com/news/topstories/nation/710120/phl-to-protest-chinese-ships-near-ayungin-shoal/story"
+  ],
+  "ev-4c8e310fa8": [
+   "https://www.benarnews.org/english/news/philippine/philippines-china-05302018093724.html"
+  ],
+  "ev-f4af04adf5": [
+   "https://www.benarnews.org/english/news/philippine/philippines-china-05302018093724.html",
+   "https://www.trtworld.com/asia/philippines-says-it-told-china-of-red-lines-in-sea-feud-17811"
+  ]
+ },
+ "left_single_source": [],
+ "reviewer_model": "claude-fable-5-2",
+ "notes": "All Philstar fetches first failed with PROVENANCE_REQUIRED (nobody to approve); each opened once a search listed the URL (four title searches used; for the 06-14, 08-01 and 06-12 articles the listed URL was the non-www or /headlines form of the same article). ev-0cc1c6dda8: first source stayed blocked, judged from its excerpt and its second source (opened), which supports the notes verbales but not the 1 April date. The washingtontimes URL was an AP candidate for ev-aad5b5e1f0, not a record source. Readings taken: (1) Panelo's 13 June remark that an intentional sinking 'will warrant cutting off diplomatic ties' / 'We will cut off diplomatic relations' (in ev-7a0746f511) is a stated consequence and could make that event coercive under the binding ruling; I left the move declarative because the remark is a spokesman's conditional answer about an unproven hypothesis and the event codes Locsin's protest of 12 June, but the maintainer may want to rule on it, given PH201802 (red lines with war attached) is coercive. (2) PH201901 novelty kept: the like 2018 practice was unannounced protests; a case for frequency exists but no count for 2018 is in the sources read. (3) PH201902 sub-regions 4, 6 while its event has none: left, a general declarative may carry none or all (PH201401 has 4-8); not worth a finding. (4) ev-39b9179375: Lorenzana's statement makes no sovereignty claim of its own (the EEZ wording is the reporter's); kept as a condemnation within the protest series. (5) ev-3f08a20937: Locsin's tweets display as 1 October (timestamp) but Philstar says 'early Wednesday' (2 October); date kept. (6) ev-923dc880cf reject proposed; if kept instead, its place precision 'feature' with no coordinates is wrong. (7) ev-4c8e310fa8 carries one coordinate pair (Commodore Reef) for four features in three sub-regions; the move-level finding covers it. (8) Philstar's 30 May 2018 article (philstar.com/headlines/2018/05/30/1820046/...) names the five lighthouse sites (Pag-asa, Parola, Likas, Patag, Kota) but shows no date and its quote could not be confirmed verbatim, so it is not proposed. Dates for the two BenarNews pages are their 'Updated at' dates, the only dates shown."
+}

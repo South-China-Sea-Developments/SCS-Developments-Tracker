@@ -1,0 +1,54 @@
+{
+ "records_reviewed": 16,
+ "moves": 7,
+ "events": 9,
+ "findings_by_field": {
+  "withdraw": 1,
+  "source": 8,
+  "subregions": 3,
+  "issues": 1,
+  "ongoing_through": 1,
+  "description": 2,
+  "summary": 1
+ },
+ "sources_unreachable": [
+  "https://www.aljazeera.com/news/2023/12/11/philippines-summons-china-ambassador-after-south-china-sea-confrontations",
+  "https://globalnation.inquirer.net/204087"
+ ],
+ "judged_from_excerpt": [],
+ "single_source_searched": [
+  "ev-803a411e06",
+  "ev-3673591fd6",
+  "ev-0ee4464342",
+  "ev-7c598eff68",
+  "ev-5df9214d75",
+  "ev-338be3760f",
+  "ev-7af60969da"
+ ],
+ "sources_proposed": {
+  "ev-803a411e06": [
+   "https://globalnation.inquirer.net/224038/bfar-vessels-come-under-china-water-cannon-attack"
+  ],
+  "ev-3673591fd6": [
+   "https://globalnation.inquirer.net/?p=204766",
+   "https://legacy.doe.gov.ph/node/22166"
+  ],
+  "ev-0ee4464342": [
+   "https://gmanetwork.com/news/topstories/nation/840462/wescom-successfully-replenishes-supplies-materials-to-brp-sierra-madre-in-ayungin-shoal/story"
+  ],
+  "ev-7c598eff68": [
+   "https://mb.com.ph/2022/12/14/senate-adopts-reso-denouncing-chinas-continued-harassment-in-ph-maritime-territory/"
+  ],
+  "ev-5df9214d75": [
+   "https://amti.csis.org/philippine-south-china-sea-patrols-are-way-up/"
+  ],
+  "ev-338be3760f": [
+   "https://www.gmanetwork.com/news/news/nation/785059/coast-guard-bfar-conduct-exercises-in-west-philippine-sea/story/"
+  ],
+  "ev-7af60969da": [
+   "https://www.philstar.com/headlines/2021/05/05/2096037/headlines"
+  ]
+ },
+ "left_single_source": [],
+ "notes": "Sources: every first source was refused at first (provenance; nobody to approve) and opened only after a search listed the same URL; for the two not covered by the single-source searches (PH202307, PH202201) two title searches were run, as the brief allows. Two second sources of two-source events stayed blocked and were not retried: Al Jazeera (ev-a4f87b3704, so the persona non grata remark is judged from the record's excerpt; the Philstar page does not carry it) and globalnation.inquirer.net/204087 (ev-e67b414f51, so the command-observation posts are judged from the excerpt; the first Inquirer page covers only the buoys). WebFetch returns a small model's answer, so every proposed excerpt should be checked against the page before it is taken; three are weaker: the DOE page (excerpt is its heading, no date), GMA 840462 (title taken from the URL) and Inquirer 224038 (pub_date given as month only). Not proposed: legacy.senate.gov.ph/press_release/2022/1214_tolentino2.asp (does not say the resolution was adopted) and newsinfo.inquirer.net/1412229 (adds nothing to Philstar). Readings taken: (1) PH202307 kept declarative: 'something that has to be seriously considered' on declaring the ambassador persona non grata names no consequence attached to a condition, so it is not a threat of punishment under the 2026-11-25 ruling; the maintainer's review note shows he weighed it. Its protest and summons repeat PH202302 (February 2023, open through 2024); the novelty left is Marcos's 'no one but the Philippines' statement and the floated expulsion, so a merge into PH202302 could reasonably be argued; no finding. (2) PH202101 kept demonstrative with the Sabina radio challenges inside it: Chubb coded PRC radio challenges demanding aircraft leave (CN201501) demonstrative, and the quoted challenge only states that the vessels are in the Philippine EEZ. (3) PH202204 (Senate resolution): the reviewer's own doubt about a continuation could not be settled from the sources read; left as is. (4) PH202202 sub-regions 4, 6: the talks concerned SC 72 and SC 75 off Palawan, which fall in 6 on a rough check; 4 not verified, no finding. (5) ev-338be3760f end date 2021-05-07 is an estimate ('10 days to two weeks') carried at day precision; no finding. Outside the chunk: PH202303 (2023 buoys) ticks sub-region 5 only, but Patag (Flat) Island falls in polygon 6 on the same lookup. BFAR missions to Bajo de Masinloc and PCG escorts at Ayungin went on in 2024: if PH202306 is kept its ongoing_through, and that of PH202203 (2023), should be checked against the 2024 set. Dyads: every Philippine move here is PC only, including acts at Pag-asa, Likas, Parola and Lawak, features Vietnam and Taiwan also claim; Chubb's rule for Spratly outposts adds the other claimant (PV), which I could not check against his Philippine rows from the comparison set (PH201402, Second Thomas, is PC); a question for the whole Philippine set rather than a finding here. The sub-region lookups were done by point-in-polygon on data/reference/mavd_subregions.geojson (read only)."
+}

@@ -1,0 +1,112 @@
+[
+ {
+  "kind": "move",
+  "id": "CN202003",
+  "field": "type",
+  "current": "demonstrative",
+  "proposed": "declarative",
+  "reasoning": "Binding ruling (rules §G): a reorganisation of the administrative units governing the islands is a 'change in domestic administrative arrangements', declarative; naming features is declarative too (CN198302). The sources show an announcement of two districts and a list of names, with no presence on the ground attached and no threat; the move's own domains (domestic, diplomatic, no physical) already fit a declarative act.",
+  "evidence": "\"This is China making administrative division adjustment within the scope of its sovereignty.\" https://govt.chinadaily.com.cn/s/202004/20/WS5e9fb4b3498edee8e6aad490/foreign-ministry-spokesperson-geng-shuangs-regular-press-conference-on-april-20-2020.html",
+  "chubb": "CN201206 (Sansha City established, 2012): declarative. CN198302 (287 features named, 1983): declarative.",
+  "confidence": "high"
+ },
+ {
+  "kind": "move",
+  "id": "CN202003",
+  "field": "subregions",
+  "current": "2",
+  "proposed": "2, 3, 4, 5, 6, 7, 8, 9, 10",
+  "reasoning": "The districts administer the Paracels, Macclesfield Bank and the Spratlys with their waters, and the names cover features across the sea; sub-region 2 alone leaves out Nansha District (seated on Fiery Cross, 8). Chubb gave his two like cases every South China Sea sub-region. Narrower reading if preferred: 2, 4, 5, 6, 7, 8.",
+  "evidence": "\"Sansha City of Hainan Province has established two districts\" (Xisha and Nansha) https://govt.chinadaily.com.cn/s/202004/20/WS5e9fb4b3498edee8e6aad490/foreign-ministry-spokesperson-geng-shuangs-regular-press-conference-on-april-20-2020.html",
+  "chubb": "CN201206 (Sansha City) and CN198302 (naming): sub-regions 2-10.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "move",
+  "id": "CN202003",
+  "field": "dyads",
+  "current": "CV CP",
+  "proposed": "CV CM CP",
+  "reasoning": "Rules §I: a claim to the Spratlys as a whole implicates M, P and V. Nansha District and the naming cover the whole Spratly group, so Malaysia's claim is touched as well.",
+  "evidence": "\"published the names of some islands and reefs of the Xisha and Nansha Islands\" https://govt.chinadaily.com.cn/s/202004/20/WS5e9fb4b3498edee8e6aad490/foreign-ministry-spokesperson-geng-shuangs-regular-press-conference-on-april-20-2020.html",
+  "chubb": "CN198302 (naming of 287 features): CM CP CV. CN201206 (Sansha City): CV CA.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "move",
+  "id": "CN202003",
+  "field": "ongoing_through",
+  "current": "2020",
+  "proposed": "2025",
+  "reasoning": "Rules §K: do not leave ongoing_through at the move's year for an administrative arrangement plainly still in force. Xisha and Nansha Districts and the standard names have not been abolished; 2025 is the last year coded in the data.",
+  "evidence": "\"Following the approval of the State Council, Sansha City ... has established two districts\" https://govt.chinadaily.com.cn/s/202004/20/WS5e9fb4b3498edee8e6aad490/foreign-ministry-spokesperson-geng-shuangs-regular-press-conference-on-april-20-2020.html",
+  "chubb": "CN201206 (Sansha City) and CN198302 (naming) both run to 2015, the end of Chubb's data.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "move",
+  "id": "CN202107",
+  "field": "domains",
+  "current": "physical",
+  "proposed": "diplomatic, physical",
+  "reasoning": "Rules §H: tick every domain that applies. The move carries event ev-9ac5f869d2, the Foreign Ministry's 18 November statement to an international audience justifying the blocking; like cases in the chunk with a ministry statement (CN202001, CN202004) carry diplomatic beside physical.",
+  "evidence": "\"trespassed into waters near Ren'ai Jiao of China's Nansha Qundao without China's consent\" https://www.philstar.com/headlines/2021/11/19/2142469/china-claims-philippine-boats-it-blocked-west-philippine-sea-had-trespassed",
+  "chubb": "none comparable",
+  "confidence": "medium"
+ },
+ {
+  "kind": "event",
+  "id": "ev-8015e97f95",
+  "field": "place",
+  "current": "near Second Thomas Shoal | 9.65000 | 115.85000 | feature | 6",
+  "proposed": "en route to Second Thomas Shoal, about 90 nm off Palawan |  |  | subregion | 6",
+  "reasoning": "Rules §J: do not invent coordinates. The source says the boat never got near the shoal and puts the chase about 90 nautical miles from Palawan, on the way back; the shoal's own coordinates at feature precision overstate what is known.",
+  "evidence": "\"failed to even get near the shoal\"; \"occurred about 90 nautical miles from mainland Palawan\" https://philstar.com/headlines/2021/04/09/2089982/chinese-missile-boats-drive-away-filipino-tv-crew-west-philippine-sea",
+  "chubb": "none comparable",
+  "confidence": "low"
+ },
+ {
+  "kind": "event",
+  "id": "ev-7159daf332",
+  "field": "source",
+  "current": "https://amti.csis.org/nervous-energy-china-targets-new-indonesian-malaysian-drilling/",
+  "proposed": "https://www.rfa.org/english/news/china/malaysia-southchinasea-10182021170545.html | Chinese survey vessel leaves Malaysian waters 2 weeks after protest | Radio Free Asia | 2021-10-18 | en | Chinese survey vessel Da Yang Hao has left Malaysia's waters",
+  "reasoning": "A news service's own report, independent of AMTI; it adds the ship's departure after Malaysia's protest and its track off Sabah and Sarawak.",
+  "evidence": "https://www.rfa.org/english/news/china/malaysia-southchinasea-10182021170545.html (see excerpt)",
+  "chubb": "",
+  "confidence": "medium"
+ },
+ {
+  "kind": "event",
+  "id": "ev-c966892c8f",
+  "field": "source",
+  "current": "https://amti.csis.org/chinese-survey-ship-escalates-three-way-standoff/",
+  "proposed": "https://www.rfa.org/english/news/china/southchinasea-malaysia-survey-04172020190602.html | Malaysia: Chinese Survey Ship Is in Our Waters | Radio Free Asia | 2020-04-17 | en | began survey activities near the West Capella, the Petronas-contracted exploration ship",
+  "reasoning": "A contemporaneous news report with the Malaysian maritime agency's confirmation and the names of the coast guard escorts, which the AMTI page does not give.",
+  "evidence": "https://www.rfa.org/english/news/china/southchinasea-malaysia-survey-04172020190602.html (see excerpt)",
+  "chubb": "",
+  "confidence": "medium"
+ },
+ {
+  "kind": "event",
+  "id": "ev-c966892c8f",
+  "field": "source",
+  "current": "https://amti.csis.org/chinese-survey-ship-escalates-three-way-standoff/",
+  "proposed": "https://abs-cbn.com/overseas/05/16/20/chinese-ship-leaves-malaysian-waters-after-month-long-south-china-sea-standoff | Chinese ship leaves Malaysian waters after month-long South China Sea standoff | ABS-CBN News (Reuters) | 2020-05-16 | en | the Haiyang Dizhi 8 moved out of Malaysia's EEZ heading north towards China",
+  "reasoning": "A Reuters dispatch carried by ABS-CBN; it documents the end of the operation (the record's end date, 15 May), which the AMTI page only forecasts.",
+  "evidence": "https://abs-cbn.com/overseas/05/16/20/chinese-ship-leaves-malaysian-waters-after-month-long-south-china-sea-standoff (see excerpt)",
+  "chubb": "",
+  "confidence": "high"
+ },
+ {
+  "kind": "event",
+  "id": "ev-d9c1d4c518",
+  "field": "source",
+  "current": "https://amti.csis.org/china-risks-flare-up-over-malaysian-vietnamese-gas-resources/",
+  "proposed": "https://www.iseas.edu.sg/wp-content/uploads/2019/09/ISEAS_Perspective_2019_69.pdf | The Vanguard Bank Incident: Developments and What Next? | ISEAS - Yusof Ishak Institute | 2019-09-04 | en | Haijing 35111 was heavily patrolling the area around Luconia Breakers",
+  "reasoning": "An established research institute's paper that sets out the May 2019 Luconia episode (dates, block SK308, the 21 May approach within 80 metres). It relies on AMTI for the tracking, so it corroborates more than it adds; it also gives the wording the record's own excerpt could not be matched to.",
+  "evidence": "https://www.iseas.edu.sg/wp-content/uploads/2019/09/ISEAS_Perspective_2019_69.pdf (see excerpt)",
+  "chubb": "",
+  "confidence": "low"
+ }
+]

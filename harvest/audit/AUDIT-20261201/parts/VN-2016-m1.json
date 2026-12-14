@@ -1,0 +1,24 @@
+[
+ {
+  "kind": "move",
+  "id": "VN201603",
+  "field": "subregions",
+  "current": "9",
+  "proposed": "3",
+  "reasoning": "A move's sub-regions follow its events (guide J: tick the sub-regions the acts fall in; event placement is a lookup). The move's only event, ev-b32578669a, is at Ladd Reef 8.66583, 111.67667, which a point-in-polygon test against data/reference/mavd_subregions.geojson places in polygon 3 (Central W), not 9; the event itself already carries 3. The 9 appears to come from the older gazetteer position (8.11667, 111.00000) that gazetteer_extra.csv corrected. Boundary case: the point lies about 0.06 degrees from the edges of polygons 8 and 9, so the reef sits at the junction of 3, 8 and 9; confidence medium for that reason.",
+  "evidence": "Point-in-polygon test: 8.66583, 111.67667 falls in Location_Number 3 only. Reuters: \"Ladd Reef, on the south-western fringe of the Spratlys\" (https://gcaptain.com/risking-beijings-ire-vietnam-begins-dredging-on-south-china-sea-reef)",
+  "chubb": "VN199401 (lighthouses on Ladd Reef and West Reef) is coded 5, 8 by Chubb, i.e. he treated Ladd Reef as Spratly waters rather than Central W or Nam Con Son; the polygon lookup gives 3. CN/VN reclamation moves in the comparison set (VN201104, VN201501) are otherwise coded alike: demonstrative, physical.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "event",
+  "id": "ev-b32578669a",
+  "field": "source",
+  "current": "https://gcaptain.com/risking-beijings-ire-vietnam-begins-dredging-on-south-china-sea-reef",
+  "proposed": "https://business-standard.com/article/pti-stories/satellite-pic-appear-to-show-vietnam-dredging-on-disputed-reef-116120900587_1.html | Satellite pic appear to show Vietnam dredging on disputed reef | Business Standard (AFP) | 2016-12-09 | en | Vietnam has started dredging work on a reef in the South China Sea",
+  "reasoning": "AFP agency report carried by a national newspaper: a second agency that itself received the 30 November Planet Labs image of Ladd Reef, independent of the Reuters text. It adds that sediment is visible leaking into the ocean, that Vietnamese officials did not comment, and China's response claiming sovereignty over the Spratlys including Ladd Reef.",
+  "evidence": "https://business-standard.com/article/pti-stories/satellite-pic-appear-to-show-vietnam-dredging-on-disputed-reef-116120900587_1.html (see excerpt)",
+  "chubb": "",
+  "confidence": "high"
+ }
+]

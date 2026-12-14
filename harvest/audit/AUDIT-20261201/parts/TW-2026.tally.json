@@ -1,0 +1,27 @@
+{
+ "records_reviewed": 19,
+ "moves": 3,
+ "events": 16,
+ "findings_by_field": {
+  "domains": 1,
+  "decision": 1,
+  "description": 1,
+  "dyads": 1
+ },
+ "sources_unreachable": [
+  "https://www.mofa.gov.tw/News_Content.aspx?n=96&s=122484",
+  "https://en.mofa.gov.tw/News_Content.aspx?n=1329&s=122485",
+  "https://www.taiwannews.com.tw/en/news/6334096",
+  "https://theprint.in/world/taiwan-minister-says-she-visited-second-islet-in-disputed-south-china-sea/2917115/",
+  "https://www.fmprc.gov.cn/eng/xw/fyrbt/lxjzh/202610/t20261019_12042922.html",
+  "https://www.cp24.com/news/world/2026/11/01/taiwan-accuses-china-of-harassment-after-standoff-between-coast-guard-ships/",
+  "https://www.aljazeera.com/news/2026/10/18/taiwan-drives-away-16-chinese-ships-accused-of-maritime-harassment",
+  "https://www.cga.gov.tw/GipOpen/wSite/ct?xItem=166879&ctNode=1279&mp=999",
+  "https://www.taiwannews.com.tw/zh/news/6346346",
+  "https://www.mofa.gov.tw/News_Content.aspx?n=96&s=122637",
+  "https://en.mofa.gov.tw/News_Content.aspx?n=1329&s=122638",
+  "https://www.taiwannews.com.tw/en/news/6450720",
+  "https://koreatimes.co.kr/world/20261021/china-says-it-is-safeguarding-order-around-taiwan-controlled-south-china-sea-atoll"
+ ],
+ "notes": "19 records: 3 moves, 4 events in them, 12 other events (all rejected). 4 findings; the description finding on TW202603 depends on the decision finding on ev-1d6fa9449f. Sources: fmprc.gov.cn, cp24.com, aljazeera.com, koreatimes.co.kr, theprint.in, mofa.gov.tw, en.mofa.gov.tw and cga.gov.tw were blocked by a fetch permission request nobody answered; taiwannews.com.tw answered client_error except for 6445893. Judged from the excerpt alone, no source reached: ev-e8709292db (MOFA, 12 Jun), ev-a9b45d0dac (PRC press conference), ev-29c56c8cd5 (MOFA, 12 Jul), ev-8b1b173455 (water cannon, 1 Oct) and the five firing-notice events (one CGA page tried and refused; the rest and the PDFs not tried, their notes being plain continuations). Reached on a later source: ev-b769b65700 (Taipei Times), ev-85fc7d190b (TaiwanPlus 6 Feb, Focus Taiwan 19 Mar), ev-29b3774ba7 and ev-1d6fa9449f (Focus Taiwan leads only, then Reuters via Arab News and GMA). Agreed without a finding: TW202601's type and scope criterion (CNA: first Chinese official vessel detected in Taiping's restricted waters; ordered out); TW202602 (Taiwan News: the 100-tonne boats had docked at Dongsha only for special operations before the pier works); the 2026 Pratas rejections as continuation of TW202501 (13 intrusions by 31 Oct against 33 in 2025, same method; CCG 3501 and the survey ship on 5-6 Jun stayed outside the 24-nm zone). Two things for the maintainer that are not findings: (1) ev-29b3774ba7's summary omits that Taiwan 'broadcast warnings on international channels' at the PLA drone (Reuters via Arab News), which the compiler had not seen; the rejection still holds on my reading (a routine air-defence warning, no evidence it was new), but the note's target, a MOFA statement on Scarborough, is not the practice it continues. (2) ev-b769b65700 is left at month precision: the trip was on 21 April, but no source opened dates the reef landing itself. Conventions noted in the TW-2025 tally apply here too: sub-region 4 on the Pratas move TW202602, no coordinates on Pratas events, RA as the usual Taiping dyad (which is why RA RV is named as the alternative for TW202603), and continuation notes that name events rather than moves."
+}

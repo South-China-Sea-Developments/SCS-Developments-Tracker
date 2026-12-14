@@ -1,0 +1,57 @@
+[
+ {
+  "kind": "event",
+  "id": "ev-fdf2c4c55e",
+  "field": "date",
+  "current": "2016-12-21 | 2016-12-21 | day",
+  "proposed": "2016-12-22 | 2016-12-22 | day",
+  "reasoning": "The date is taken from the sources. The only cited source (Reuters, 22 Dec, relaying Xinhua) says the maiden flight left 'on Wednesday' (21 Dec), but two Chinese first-hand reports give Thursday 22 December: China Daily's Haikou reporters and Global Times ('22日'), which adds that the daily service runs 'from that day'. The on-the-spot reports outweigh the second-hand agency line.",
+  "evidence": "China Daily (reporters in Haikou): first flight 'on Thursday' [22 Dec], https://global.chinadaily.com.cn/usa/2016-12/23/content_27761082.htm ; Global Times via Zhejiang Online: '22日10时20分，首架…' https://china.zjol.com.cn/gnxw/201612/t20161223_2225531.shtml ; Reuters via VnExpress: 'took off on Wednesday', https://e.vnexpress.net/news/world/china-launches-daily-flights-to-flashpoint-island-3517760.html",
+  "chubb": "none comparable",
+  "confidence": "medium"
+ },
+ {
+  "kind": "event",
+  "id": "ev-fdf2c4c55e",
+  "field": "summary",
+  "current": "China began daily civilian charter flights between Haikou and Woody Island on 21 December 2016 after approving the island's military-civilian airport for civil operations, with the maiden flight carrying passengers to the seat of Sansha city.",
+  "proposed": "China began daily civilian charter flights between Haikou and Woody Island on 22 December 2016 after approving the island's military-civilian airport for civil operations, with the maiden flight carrying passengers to the seat of Sansha city.",
+  "reasoning": "Follows the date finding: the first flight was on Thursday 22 December 2016 according to China Daily and Global Times; only the day changes.",
+  "evidence": "China Daily (reporters in Haikou): first flight 'on Thursday' [22 Dec], https://global.chinadaily.com.cn/usa/2016-12/23/content_27761082.htm ; Global Times via Zhejiang Online: '22日10时20分，首架…' https://china.zjol.com.cn/gnxw/201612/t20161223_2225531.shtml ; Reuters via VnExpress: 'took off on Wednesday', https://e.vnexpress.net/news/world/china-launches-daily-flights-to-flashpoint-island-3517760.html",
+  "chubb": "none comparable",
+  "confidence": "medium"
+ },
+ {
+  "kind": "move",
+  "id": "CN201611",
+  "field": "description",
+  "current": "China began daily civilian charter flights between Haikou and Woody Island on 21 December 2016 after approving the island's military-civilian airport for civil operations, with the maiden flight carrying passengers to the seat of Sansha city.",
+  "proposed": "China began daily civilian charter flights between Haikou and Woody Island on 22 December 2016 after approving the island's military-civilian airport for civil operations, with the maiden flight carrying passengers to the seat of Sansha city.",
+  "reasoning": "Follows the date finding on ev-fdf2c4c55e: the first flight was on Thursday 22 December 2016 according to China Daily and Global Times; only the day changes.",
+  "evidence": "China Daily (reporters in Haikou): first flight 'on Thursday' [22 Dec], https://global.chinadaily.com.cn/usa/2016-12/23/content_27761082.htm ; Global Times via Zhejiang Online: '22日10时20分，首架…' https://china.zjol.com.cn/gnxw/201612/t20161223_2225531.shtml ; Reuters via VnExpress: 'took off on Wednesday', https://e.vnexpress.net/news/world/china-launches-daily-flights-to-flashpoint-island-3517760.html",
+  "chubb": "none comparable",
+  "confidence": "medium"
+ },
+ {
+  "kind": "event",
+  "id": "ev-fdf2c4c55e",
+  "field": "source",
+  "current": "https://e.vnexpress.net/news/world/china-launches-daily-flights-to-flashpoint-island-3517760.html",
+  "proposed": "https://global.chinadaily.com.cn/usa/2016-12/23/content_27761082.htm | Flight opens linking Haikou and Sansha | China Daily | 2016-12-23 | en | welcomed its first regular civil charter flight on Thursday",
+  "reasoning": "State newspaper of record with reporters in Haikou; a first-hand report of the act (route, one flight a day, fare, airport licence) and the basis of the date finding (Thursday 22 December, against Reuters' Wednesday).",
+  "evidence": "https://global.chinadaily.com.cn/usa/2016-12/23/content_27761082.htm : see excerpt",
+  "chubb": "",
+  "confidence": "high"
+ },
+ {
+  "kind": "event",
+  "id": "ev-fdf2c4c55e",
+  "field": "source",
+  "current": "https://e.vnexpress.net/news/world/china-launches-daily-flights-to-flashpoint-island-3517760.html",
+  "proposed": "https://china.zjol.com.cn/gnxw/201612/t20161223_2225531.shtml | 三沙开通民航公务包机航班 学者：定期民用航线将成可能 | Zhejiang Online (Global Times) | 2016-12-23 | zh-Hans | 22日10时20分，首架永兴机场民航公务包机航班从海口市美兰机场起飞",
+  "reasoning": "Global Times report (by its own reporters) carried on the Zhejiang provincial news portal; gives the explicit date of the first flight (22nd) and that the service is daily from that day, supporting the date finding. A repost of a state newspaper, hence medium.",
+  "evidence": "https://china.zjol.com.cn/gnxw/201612/t20161223_2225531.shtml : see excerpt",
+  "chubb": "",
+  "confidence": "medium"
+ }
+]

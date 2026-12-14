@@ -1,0 +1,40 @@
+{
+ "records_reviewed": 15,
+ "moves": 7,
+ "events": 8,
+ "findings_by_field": {
+  "dyads": 1,
+  "date": 1,
+  "domains": 1,
+  "ongoing_through": 2,
+  "source": 1
+ },
+ "sources_unreachable": [
+  "https://archive.org/download/micro_IA1176901_1084/micro_IA1176901_1084_djvu.txt",
+  "https://archive.org/download/micro_IA1176901_0500/micro_IA1176901_0500_djvu.txt",
+  "https://archive.org/download/cia-readingroom-document-cia-rdp03t02547r000100930001-9/cia-rdp03t02547r000100930001-9_djvu.txt"
+ ],
+ "judged_from_excerpt": [
+  "ev-2f5c759ff2",
+  "ev-11f379bf83",
+  "ev-797f4b0432"
+ ],
+ "single_source_searched": [
+  "ev-2f5c759ff2",
+  "ev-11f379bf83",
+  "ev-797f4b0432",
+  "ev-4d61328818"
+ ],
+ "sources_proposed": {
+  "ev-7453dbabf6": [
+   "https://peraturan.bpk.go.id/Details/46985/uu-no-5-tahun-1983"
+  ]
+ },
+ "left_single_source": [
+  "ev-2f5c759ff2",
+  "ev-11f379bf83",
+  "ev-797f4b0432",
+  "ev-4d61328818"
+ ],
+ "notes": "Counting: records_count 15 in the chunk = 7 moves + 8 events. FETCHING: every first WebFetch of this job (7 URLs) was refused with PROVENANCE_REQUIRED (a permission request nobody answered). Following the brief's fallback, the two Christian Science Monitor pages, the JDIH Kemenkeu law text and the UN DOALOS Indonesia page were then read after a search listed them (csmonitor.com without www; the DOALOS page at https://www.un.org/depts/los/LEGISLATIONANDTREATIES/STATEFILES/IDN.htm, same page as the record's static.un.org URL, which the search did not list letter for letter). The three archive.org texts (two FBIS volumes, the CIA assessment) never appeared in a search and stay unread; the cia.gov reading-room URL a search returned opened only the reading room's home page. The CIA PDF named in ev-4d61328818's review note was not tried (not listed by any search). Verified against the pages read: ID198301 (18 Oct 1983, 200 nm, agreement or median line, fines up to Rp 225 million), ID198002 (21 March 1980), ID198101 both events (air base completed in May; round-the-clock patrols; Army manoeuvres), ID198001 (announcement of naval manoeuvres, February 1980). No second authoritative source found for the four single-source events; for ev-797f4b0432 the cia.gov entries are the same document as the cited mirror, so not proposed. PLACE: no event carries coordinates; all are Natuna or EEZ-wide and carry 10, in line with the ruling of 2026-12-09 (Natuna Besar at 4.0N 108.25E and the Anambas fall outside all ten polygons; nearest is 10). Test points north of Natuna (6.0N 109.5E, 5.5N 109E) fall in 10; 6.5N 108.5E falls in 9 (Nam Con Son). For the two EEZ moves (ID198002, ID198301) the zone as claimed against Vietnam may reach into 9, but I have no sourced position of the 1980/1983 outer limit, so no subregion finding: for the maintainer to consider. READINGS, no finding: (a) ID199303 date: the suggestion note says the climax fell on 'Wednesday' before the 18 Dec report, i.e. 15 Dec 1993; a day-precise range (about 12-15 Dec) is likely recoverable from the FBIS text, which I could not read. (b) ID199303 ongoing_through 1994 is not supported by anything in the chunk; left to the chain-sweep. (c) ID198001: the one source read reports only the announcement of manoeuvres, not that they were held; if the CIA paper in the review note does not show them taking place, the move would be a statement (declarative, not physical). Left as coded because the maintainer's note points to further evidence I could not open. (d) ID198201: the August 1982 date is the CIA paper's information cut-off, not the date of the acts; year precision would be the more exact rendering, not proposed without the text. (e) ID198101's description covers only the air base while its second event (patrols, Army manoeuvres, the 1981 joint-service exercise) is absent from it; wording only. (f) The ID198301 finding takes 2026 as the latest year in data/moves.csv; ID198002 is proposed to 1983 on the reading that the statute then carries the claim; if the maintainer prefers the declaration itself to run on, it would take the same end year as ID198301. OUTSIDE THE CHUNK: ID199302 (transmigration to Natuna, 1993) also carries dyad IU with no US link; the same §I rule would make it IA."
+}

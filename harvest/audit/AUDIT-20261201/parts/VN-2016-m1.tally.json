@@ -1,0 +1,22 @@
+{
+ "records_reviewed": 2,
+ "moves": 1,
+ "events": 1,
+ "findings_by_field": {
+  "subregions": 1,
+  "source": 1
+ },
+ "sources_unreachable": [],
+ "judged_from_excerpt": [],
+ "single_source_searched": [
+  "ev-b32578669a"
+ ],
+ "sources_proposed": {
+  "ev-b32578669a": [
+   "https://business-standard.com/article/pti-stories/satellite-pic-appear-to-show-vietnam-dredging-on-disputed-reef-116120900587_1.html"
+  ]
+ },
+ "left_single_source": [],
+ "reviewer_model": "claude-fable-5-2",
+ "notes": "VN201603: type demonstrative, domains physical, issues military+administrative, dyads VC, criterion scope (dredging at a feature not among the 2015 reclamation sites of VN201501), date and summary all agree with the Reuters text (opened, gCaptain). Ladd Reef (8.66583, 111.67667) tests in polygon 3 but lies about 0.06 degrees from polygons 8 and 9; Chubb's VN199401 put Ladd/West Reef in 5, 8, so the maintainer may prefer a ruling on this junction feature. Outside the chunk: VN201801 (also Ladd Reef, event ev-a01d7e2cd3 at the same coordinates, sub-region 3) likewise carries move sub-region 9 in moves.csv; data/reference/gazetteer.csv still holds the old Ladd Reef position (8.11667, 111.00000, sub-region 9) used by rejected event ev-5a17d118f5. ongoing_through left at 2016: no source read here shows work in 2017; the 2018 dredging is its own move. The second fetch confirmed the excerpt as verbatim and contiguous but the fetch tool would not paste the full paragraph. The same AFP text is also on sg.finance.yahoo.com (aggregator, not proposed)."
+}

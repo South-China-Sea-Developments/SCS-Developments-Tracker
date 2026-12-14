@@ -1,0 +1,79 @@
+[
+ {
+  "kind": "move",
+  "id": "ID201701",
+  "field": "type",
+  "current": "demonstrative",
+  "proposed": "declarative",
+  "reasoning": "Rule G: an administrative act with no presence attached is declarative; Chubb coded the 1983 naming of 287 features declarative. Renaming waters on an official map is a naming act and manifests no presence or jurisdiction on the ground; the second event is a minister's statement. The move's only domain is domestic, and by SR99 n. 24 a domestic-only act is declarative.",
+  "evidence": "\"agreed to name it the North Natuna Sea in order to provide certainty\" (https://www.thejakartapost.com/news/2017/07/15/new-map-asserts-sovereignty-over-natuna.html); map signed by 21 ministries and agencies (same page).",
+  "chubb": "CN198302 (1983 naming of 287 features) coded declarative.",
+  "confidence": "high"
+ },
+ {
+  "kind": "move",
+  "id": "ID201701",
+  "field": "ongoing_through",
+  "current": "2017",
+  "proposed": "2019",
+  "reasoning": "Rule K: do not leave ongoing_through at the move's year for an arrangement plainly still in force; declarative acts stay in effect unless renounced. Indonesia kept the name: the Navy placed its April 2019 incident in the 'North Natuna Sea'. The name is still on the official map later, so a later year may be right; 2019 is what the chunk's sources show.",
+  "evidence": "Navy account places the 27 April 2019 incident in the \"North Natuna Sea\" (https://www.rfa.org/english/news/vietnam/indonesia-boats-04292019170113.html, cited by ev-d1751229a0).",
+  "chubb": "Chubb's rule: declarative acts 'typically stay in effect in perpetuity unless actively renounced'.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "move",
+  "id": "ID201801",
+  "field": "ongoing_through",
+  "current": "2018",
+  "proposed": "2019",
+  "reasoning": "Rule K: a structure remains in place until abolished or abandoned. The base opened on 18 December 2018 and its own cited source, of January 2019, describes it as in place and still being built up.",
+  "evidence": "base \"is still in its nascent stages\" (January 2019, https://amti.csis.org/indonesias-natuna-base-not-about-deterring-china/).",
+  "chubb": "CN201403 / CN201504 (island building) carry ongoing_through beyond their year.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "move",
+  "id": "ID201901",
+  "field": "domains",
+  "current": "physical",
+  "proposed": "diplomatic, physical",
+  "reasoning": "Rule H: tick every domain that applies; diplomatic is statements and behaviours directed at international audiences outside the disputed area. The move's accepted events include a formal diplomatic protest, not only the acts at sea. Here: the Foreign Ministry summoned Vietnam's envoy on 29 April 2019 and the ministers' February statements demanded an apology.",
+  "evidence": "\"This morning the deputy ambassador of Vietnam was summoned to the foreign ministry.\" (https://www.rfa.org/english/news/vietnam/indonesia-boats-04292019170113.html)",
+  "chubb": "PH201404 carries diplomatic and physical together.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "move",
+  "id": "ID201902",
+  "field": "domains",
+  "current": "physical",
+  "proposed": "diplomatic, physical",
+  "reasoning": "Rule H: tick every domain that applies; diplomatic is statements and behaviours directed at international audiences outside the disputed area. The move's accepted events include a formal diplomatic protest, not only the acts at sea. Here: the Foreign Ministry summoned China's ambassador on 30 December 2019 and handed over a protest note rejecting the nine-dash line.",
+  "evidence": "\"conveyed our strong protest over the incidents\" (https://www.rfa.org/english/news/china/indonesia-natuna-12302019160748.html)",
+  "chubb": "PH201404 carries diplomatic and physical together.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "event",
+  "id": "ev-d11db7990b",
+  "field": "place",
+  "current": "Selat Lampa, Natuna Besar Island |  |  | subregion | 10",
+  "proposed": "Selat Lampa, Natuna Besar Island |  |  | feature | ",
+  "reasoning": "Rule J: placement is a lookup and Natuna is not to be put in a polygon it is not in. The base is on Natuna Besar island, west of the Far South polygon's edge (about 108.4E); a named place on an island is a feature, not a sub-region.",
+  "evidence": "\"located in Selat Lampa on Natuna Besar Island\" (record's SCMP excerpt); polygon 10 bounds 108.4-114.6E (data/reference/mavd_subregions.geojson).",
+  "chubb": "none comparable",
+  "confidence": "medium"
+ },
+ {
+  "kind": "event",
+  "id": "ev-12bf9726c5",
+  "field": "source",
+  "current": "https://www.rfa.org/english/news/vietnam/indonesia-boats-04292019170113.html",
+  "proposed": "https://www.thejakartapost.com/news/2019/04/30/indonesia-vietnam-clash-again-sea.html | Indonesia, Vietnam clash again at sea | The Jakarta Post | 2019-04-30 | en | The Foreign Ministry summoned Vietnam's Ambassador to Indonesia Pham Vinh Quang on Monday",
+  "reasoning": "Indonesian newspaper of record reporting the same summons and the ministry's wording (manoeuvres very dangerous, in breach of international law). It names the ambassador, Pham Vinh Quang, where the existing source says the deputy ambassador: the two disagree on who was summoned.",
+  "evidence": "https://www.thejakartapost.com/news/2019/04/30/indonesia-vietnam-clash-again-sea.html (see excerpt)",
+  "chubb": "",
+  "confidence": "high"
+ }
+]

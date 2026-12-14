@@ -1,0 +1,167 @@
+[
+ {
+  "kind": "move",
+  "id": "CN201801",
+  "field": "subregions",
+  "current": "6",
+  "proposed": "5, 6",
+  "reasoning": "Guide J: tick each sub-region the move's acts fall in. The move's event covers Mischief Reef (9.92N 115.53E, polygon 6) and Subi Reef (10.92N 114.08E), which the project's polygons place in 5 (Spratly NW); the Y-8 at Subi is half of the act.",
+  "evidence": "\"a Shaanxi Y-8, deployed to China's base at Subi Reef\" https://amti.csis.org/accounting-chinas-deployments-spratly-islands/",
+  "chubb": "CN201504 (Spratly island building, Subi and Mischief among the sites) is coded 5, 6; CN201403 5, 6, 8.",
+  "confidence": "high"
+ },
+ {
+  "kind": "move",
+  "id": "CN201801",
+  "field": "dyads",
+  "current": "CP CA",
+  "proposed": "CP CV CA",
+  "reasoning": "Chubb's appendix: the PRC's Spratly outposts are 'disputed by Vietnam and the Philippines only', so acts there are coded P and V; A may stay for the strategic implication. Vietnam claims both Mischief and Subi, so CV is missing.",
+  "evidence": "\"two Xian Y-7 military transport aircraft on Mischief Reef\" https://amti.csis.org/accounting-chinas-deployments-spratly-islands/",
+  "chubb": "CN201403 and CN201504 (acts on the Spratly outposts) carry CP CV (plus CU); CN201501 CP CU CA.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "move",
+  "id": "CN201802",
+  "field": "subregions",
+  "current": "8",
+  "proposed": "5, 6, 8",
+  "reasoning": "Guide J: sub-regions of the move's acts. The missiles went to Fiery Cross (polygon 8), Subi (5) and Mischief (6); the move's second event (jammers) is itself placed at Mischief in 6, so the move's single 8 does not even cover its own events.",
+  "evidence": "\"the missiles were moved to Fiery Cross Reef, Subi Reef and Mischief Reef\" https://e.vnexpress.net/news/news/china-installs-cruise-missiles-on-outposts-in-troubled-waters-cnbc-report-3744217.html",
+  "chubb": "CN201403 (island building on the same three reefs and others) is coded 5, 6, 8.",
+  "confidence": "high"
+ },
+ {
+  "kind": "move",
+  "id": "CN201802",
+  "field": "dyads",
+  "current": "CA",
+  "proposed": "CP CV CA",
+  "reasoning": "Chubb's appendix codes acts on the PRC's Spratly outposts P and V, adding a wider dyad where they have clear strategic implications. Long-range missiles justify A, but the Philippine and Vietnamese claims to the three reefs are impinged on first (both protested).",
+  "evidence": "\"YJ-12B anti-ship cruise missiles and HQ-9B surface-to-air missile systems on each of the reefs\" https://amti.csis.org/accounting-chinas-deployments-spratly-islands/",
+  "chubb": "CN201403 CP CV CU and CN201504 CP CV CU: the outposts' militarisation keeps P and V beside the wider dyad.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "move",
+  "id": "CN201905",
+  "field": "type",
+  "current": "coercive",
+  "proposed": "demonstrative",
+  "reasoning": "Guide G: a patrol is demonstrative unless it conveys 'a clear threat or warning to others'; don't type by actor. The sources show a fishing fleet with coast guard escort entering, being chased out and returning, and the ministry calling it routine patrol; none reports blocking, warning or interference with Indonesian vessels in December 2019. State-backed fishing plus patrol is unilateral exploitation and presence.",
+  "evidence": "\"they returned to our EEZ and insisted that it was their fishing ground\" https://www.rfa.org/english/news/china/indonesia-natuna-12302019160748.html ; \"carrying out routine patrol to maintain maritime order\" (the record's MFA source)",
+  "chubb": "No fisheries case in the comparison set; CN201303 (constant presence at Second Thomas, nothing confronted) is demonstrative, and Chubb's coercive cases (CN201104, CN201106, CN200702) all involve confronting or interfering with the other side's vessels.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "move",
+  "id": "CN201902",
+  "field": "subregions",
+  "current": "9",
+  "proposed": "3, 9",
+  "reasoning": "Guide J: sub-regions where the acts happened. AMTI places the Haiyang Dizhi 8 survey northeast of Block 06-01 in blocks Riji 03 and Riji 27 and says it then moved north over a wider area matching the 2012 CNOOC blocks; those lie off south-central Vietnam, in polygon 3 as well as 9 (9N 111E falls in 3). Low confidence: the page gives no coordinates.",
+  "evidence": "\"began surveying a large area of seabed northeast of the standoff at Block 06-01\" https://amti.csis.org/china-risks-flare-up-over-malaysian-vietnamese-gas-resources/",
+  "chubb": "CN201106 (cable-cutting against Vietnamese surveys, same waters) is coded 3, 9.",
+  "confidence": "low"
+ },
+ {
+  "kind": "event",
+  "id": "ev-059eac796e",
+  "field": "source",
+  "current": "https://missilethreat.csis.org/china-tests-antiship-ballistic-missiles",
+  "proposed": "https://www.iseas.edu.sg/media/commentaries/chinas-ballistic-missile-tests-in-the-south-china-sea-stoke-sinous-tensions-by-ian-storey/ | \"China's Ballistic Missile Tests in the South China Sea Stoke Sino-US Tensions\" by Ian Storey | ISEAS - Yusof Ishak Institute | 2019-07-08 | en | China conducted one or more ballistic missile tests in the South China Sea",
+  "reasoning": "Established research institute; adds that two closed areas were declared (north of the Paracels and north of the Spratlys) and that the reports were unconfirmed.",
+  "evidence": "https://www.iseas.edu.sg/media/commentaries/chinas-ballistic-missile-tests-in-the-south-china-sea-stoke-sinous-tensions-by-ian-storey/ (see excerpt)",
+  "chubb": "",
+  "confidence": "medium"
+ },
+ {
+  "kind": "event",
+  "id": "ev-059eac796e",
+  "field": "source",
+  "current": "https://missilethreat.csis.org/china-tests-antiship-ballistic-missiles",
+  "proposed": "https://www.lowyinstitute.org/the-interpreter/first-salvo-missile-tests-mark-intensified-us-china-competition | First salvo: missile tests mark intensified US-China competition | Lowy Institute (The Interpreter) | 2019-07-05 | en | China has test-fired anti-ship missiles over the contested waters and islets",
+  "reasoning": "Established research institute; independent statement that the test was a first, noting the ballistic type was still to be confirmed.",
+  "evidence": "https://www.lowyinstitute.org/the-interpreter/first-salvo-missile-tests-mark-intensified-us-china-competition (see excerpt)",
+  "chubb": "",
+  "confidence": "medium"
+ },
+ {
+  "kind": "event",
+  "id": "ev-2b5458f8ed",
+  "field": "source",
+  "current": "https://govt.chinadaily.com.cn/s/201912/31/WS5e1edf0b498e1ed196a6be05/foreign-ministry-spokesperson-geng-shuangs-regular-press-conference-on-december-31-2019.html",
+  "proposed": "https://www.rfa.org/english/news/china/indonesia-natuna-12302019160748.html | Indonesia Protests Beijing's Alleged Encroachments Around Natuna Islands | Radio Free Asia (BenarNews) | 2019-12-30 | en | they returned to our EEZ and insisted that it was their fishing ground",
+  "reasoning": "International news service quoting Bakamla; it gives the physical act the record codes (fishing boats and two coast guard ships in the EEZ since 19 December, chased out, back after 24 December), which the single MFA source does not. The type finding on CN201905 relies on it.",
+  "evidence": "https://www.rfa.org/english/news/china/indonesia-natuna-12302019160748.html (see excerpt)",
+  "chubb": "",
+  "confidence": "high"
+ },
+ {
+  "kind": "event",
+  "id": "ev-2b5458f8ed",
+  "field": "source",
+  "current": "https://govt.chinadaily.com.cn/s/201912/31/WS5e1edf0b498e1ed196a6be05/foreign-ministry-spokesperson-geng-shuangs-regular-press-conference-on-december-31-2019.html",
+  "proposed": "https://www.thejakartapost.com/news/2019/12/31/indonesia-issues-protest-to-beijing-over-chinese-vessel-trespassing-in-natuna | Indonesia issues protest to Beijing over Chinese vessel trespassing in Natuna | The Jakarta Post | 2019-12-31 | en | alleged territorial violation by a Chinese coastguard vessel around the disputed Natuna waters",
+  "reasoning": "Indonesian newspaper of record; documents the Indonesian protest over the coast guard vessel that the summary reports.",
+  "evidence": "https://www.thejakartapost.com/news/2019/12/31/indonesia-issues-protest-to-beijing-over-chinese-vessel-trespassing-in-natuna (see excerpt)",
+  "chubb": "",
+  "confidence": "medium"
+ },
+ {
+  "kind": "event",
+  "id": "ev-ca24d171e0",
+  "field": "source",
+  "current": "https://amti.csis.org/accounting-chinas-deployments-spratly-islands/",
+  "proposed": "https://globalnation.inquirer.net/166924/china-warships-planes-sighted-ph-claimed-reefs-since-2017 | China warships, planes sighted at PH-claimed reefs since 2017 | Philippine Daily Inquirer | 2018-05-15 | en | the presence of two Xian Y-7 aircraft on Panganiban Reef",
+  "reasoning": "Newspaper of record and the origin of the 6 January Mischief (Panganiban) photograph; also reports the Y-8 on Subi (Zamora) from imagery of 28 April.",
+  "evidence": "https://globalnation.inquirer.net/166924/china-warships-planes-sighted-ph-claimed-reefs-since-2017 (see excerpt)",
+  "chubb": "",
+  "confidence": "medium"
+ },
+ {
+  "kind": "event",
+  "id": "ev-21d0f5dbec",
+  "field": "source",
+  "current": "https://e.vnexpress.net/news/news/china-set-up-military-jamming-equipment-on-spratly-islands-us-says-3735066.html",
+  "proposed": "https://www.philstar.com/headlines/2018/04/10/1804610/netflix | China deployed jamming equipment in Spratlys — Pentagon | Philstar.com | 2018-04-10 | en | The new jamming equipment was deployed in the past 90 days.",
+  "reasoning": "National newspaper report of the US disclosure, naming Fiery Cross (Kagitingan) and Mischief Reefs; second outlet beside the Reuters copy.",
+  "evidence": "https://www.philstar.com/headlines/2018/04/10/1804610/netflix (see excerpt)",
+  "chubb": "",
+  "confidence": "medium"
+ },
+ {
+  "kind": "event",
+  "id": "ev-21d0f5dbec",
+  "field": "source",
+  "current": "https://e.vnexpress.net/news/news/china-set-up-military-jamming-equipment-on-spratly-islands-us-says-3735066.html",
+  "proposed": "https://amti.csis.org/accounting-chinas-deployments-spratly-islands/ | An Accounting of China's Deployments to the Spratly Islands | CSIS Asia Maritime Transparency Initiative | 2018-05-09 | en | military jamming equipment mounted on three trucks on Mischief Reef in March",
+  "reasoning": "Research institute with imagery; places the jammers on Mischief Reef in March 2018 and finds them still there, under covers, on 6 May.",
+  "evidence": "https://amti.csis.org/accounting-chinas-deployments-spratly-islands/ (see excerpt)",
+  "chubb": "",
+  "confidence": "high"
+ },
+ {
+  "kind": "event",
+  "id": "ev-0c6bdb5f9b",
+  "field": "source",
+  "current": "https://www.philstar.com/headlines/2018/05/30/1820063/headlines",
+  "proposed": "https://www.philstar.com/headlines/2018/06/01/1820599/chinese-forces-harass-philippine-navy-ship-alejano | Chinese forces harass Philippine Navy ship — Alejano | Philstar.com (The Philippine Star) | 2018-06-01 | en | The chopper was so close that seawater splash entered the rubber boat",
+  "reasoning": "Adds that the two Chinese ships tried to stop the navy ship and that the presidential spokesman confirmed a diplomatic note to China.",
+  "evidence": "https://www.philstar.com/headlines/2018/06/01/1820599/chinese-forces-harass-philippine-navy-ship-alejano (see excerpt)",
+  "chubb": "",
+  "confidence": "medium"
+ },
+ {
+  "kind": "event",
+  "id": "ev-0c6bdb5f9b",
+  "field": "source",
+  "current": "https://www.philstar.com/headlines/2018/05/30/1820063/headlines",
+  "proposed": "https://newsinfo.inquirer.net/995974/ph-forces-harassed-anew-in-ayungin-shoal-says-lawmaker/amp | PH forces harassed anew in Ayungin Shoal, says lawmaker | Philippine Daily Inquirer |  | en | a chopper of PLAN hovered in a close and dangerous distance",
+  "reasoning": "Second newspaper of record reporting the same 11 May incident (LS507, CCG 3368, PLAN 549); the page shows no date.",
+  "evidence": "https://newsinfo.inquirer.net/995974/ph-forces-harassed-anew-in-ayungin-shoal-says-lawmaker/amp (see excerpt)",
+  "chubb": "",
+  "confidence": "medium"
+ }
+]

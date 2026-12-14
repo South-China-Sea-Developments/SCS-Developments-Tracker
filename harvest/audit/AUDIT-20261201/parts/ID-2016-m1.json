@@ -1,0 +1,123 @@
+[
+ {
+  "kind": "event",
+  "id": "ev-a4f944dc5e",
+  "field": "place",
+  "current": "Off Pontianak, West Kalimantan (and other sites nationwide) |  |  | feature | 10",
+  "proposed": "Off Pontianak, West Kalimantan (and other sites nationwide) |  |  | feature | ",
+  "reasoning": "Follows the ID201501 subregions finding (ruling of 2026-12-08): each named sinking site tests outside every polygon of mavd_subregions.geojson (Pontianak 0.0N 109.33E, Lemukutan 0.77N 108.71E, Tarempa 3.2N 106.18E, Ranai 3.95N 108.38E on Natuna Besar, Batam 1.05N 104.03E), so the event carries no sub-region, as ev-872229c888 of the same move already does.",
+  "evidence": "Point-in-polygon test of the named sites against data/reference/mavd_subregions.geojson: none inside polygon 10.",
+  "chubb": "none comparable",
+  "confidence": "medium"
+ },
+ {
+  "kind": "event",
+  "id": "ev-169a8b7241",
+  "field": "place",
+  "current": "Tarempa (Anambas, 03°12'N 106°11'E), Ranai (Natuna), Pontianak and Lemukutan Island (West Kalimantan) |  |  | subregion | 10",
+  "proposed": "Tarempa (Anambas, 03°12'N 106°11'E), Ranai (Natuna), Pontianak and Lemukutan Island (West Kalimantan) |  |  | subregion | ",
+  "reasoning": "Follows the ID201501 subregions finding (ruling of 2026-12-08): each named sinking site tests outside every polygon of mavd_subregions.geojson (Pontianak 0.0N 109.33E, Lemukutan 0.77N 108.71E, Tarempa 3.2N 106.18E, Ranai 3.95N 108.38E on Natuna Besar, Batam 1.05N 104.03E), so the event carries no sub-region, as ev-872229c888 of the same move already does.",
+  "evidence": "Point-in-polygon test of the named sites against data/reference/mavd_subregions.geojson: none inside polygon 10.",
+  "chubb": "none comparable",
+  "confidence": "medium"
+ },
+ {
+  "kind": "event",
+  "id": "ev-acee3a30bb",
+  "field": "place",
+  "current": "Pontianak (Sungai Rengas) and Batam waters |  |  | feature | 10",
+  "proposed": "Pontianak (Sungai Rengas) and Batam waters |  |  | feature | ",
+  "reasoning": "Follows the ID201501 subregions finding (ruling of 2026-12-08): each named sinking site tests outside every polygon of mavd_subregions.geojson (Pontianak 0.0N 109.33E, Lemukutan 0.77N 108.71E, Tarempa 3.2N 106.18E, Ranai 3.95N 108.38E on Natuna Besar, Batam 1.05N 104.03E), so the event carries no sub-region, as ev-872229c888 of the same move already does.",
+  "evidence": "Point-in-polygon test of the named sites against data/reference/mavd_subregions.geojson: none inside polygon 10.",
+  "chubb": "none comparable",
+  "confidence": "medium"
+ },
+ {
+  "kind": "move",
+  "id": "ID201501",
+  "field": "issues",
+  "current": "fisheries",
+  "proposed": "administrative, fisheries",
+  "reasoning": "Administrative is 'the state's civilian administrative capacities over the area'; the move is fisheries law enforcement (seizure, court order, destruction by the fisheries ministry and Navy). Chubb ticks administrative with fisheries for every enforcement case against foreign fishers in the comparison set.",
+  "evidence": "'taken into custody on June 20, 2009, for fishing in Indonesia's Exclusive Economic Zone' (https://www.thejakartapost.com/news/2015/05/21/nation-marks-awakening-day-sinks-big-chinese-boat.html)",
+  "chubb": "CN201004, CN201203, CN201304, CN201502: coercive enforcement against foreign fishers, issues administrative + fisheries",
+  "confidence": "medium"
+ },
+ {
+  "kind": "move",
+  "id": "ID201602",
+  "field": "issues",
+  "current": "military, fisheries",
+  "proposed": "administrative, fisheries",
+  "reasoning": "Issues are not set by the actor: military is 'obtaining an advantage in the event of armed conflict', which a fisheries arrest by a warship does not bear on; the crews were arrested for prosecution under the Fisheries Law, which is the state's administrative capacity over the area. Chubb's like cases carry administrative + fisheries, never military.",
+  "evidence": "Crew held at Ranai 'to be prosecuted under the Fisheries Law' (paraphrase), 'they will hand case dossiers to prosecutors for trial' (https://www.thejakartapost.com/news/2016/05/30/fresh-natuna-incident-roils-ri-china-relations.html)",
+  "chubb": "CN201004 and CN201304 (FLEC ships force release of fishers off Natuna), CN201203 (seizure and detention of Vietnamese boats): administrative + fisheries",
+  "confidence": "medium"
+ },
+ {
+  "kind": "move",
+  "id": "ID201603",
+  "field": "issues",
+  "current": "military, politics",
+  "proposed": "military, energy, fisheries, politics",
+  "reasoning": "Issues are non-exclusive: tick every one that applies. The move's own events include licensing outside fishing fleets for Natuna waters and speeding up gas exploration in the Natuna blocks (ev-eb13b3fa8a), and the President's instruction on the warship named fisheries and oil and gas (ev-11870bdaba); military and politics stay.",
+  "evidence": "'develop the economy — particularly in terms of fisheries and oil and gas' (https://www.thejakartapost.com/news/2016/06/24/jokowi-marks-ris-turf.html); fishing vessels over 30 DWT 'registered outside Natuna' may fish there, gas exploration sped up (https://www.thejakartapost.com/news/2016/06/30/govt-fortify-flashpoint-island.html)",
+  "chubb": "none comparable in the set",
+  "confidence": "medium"
+ },
+ {
+  "kind": "event",
+  "id": "ev-b089ffb9bc",
+  "field": "place",
+  "current": "Natuna (Ranai airbase) |  |  | subregion | 10",
+  "proposed": "Natuna (Ranai airbase) |  |  | feature | ",
+  "reasoning": "Ruling of 2026-12-08: Natuna Besar itself lies outside polygon 10. The event is placed at Ranai airbase on Natuna Besar (3.95N 108.38E tests outside every polygon), so it carries no sub-region; the move keeps 10 through its other events (the meeting at sea is unlocated). Judged from the record's excerpts: neither source opened. If the exercise's firing area at sea east of the island is sourced, 10 would stand.",
+  "evidence": "'Setibanya di Bandar Udara Rinai, Kabupaten Natuna' (record's excerpt, https://setkab.go.id/tiba-di-natuna-presiden-jokowi-saksikan-latihan-tempur-angkasa-yudha-2016/, not reachable); point-in-polygon test against data/reference/mavd_subregions.geojson.",
+  "chubb": "none comparable",
+  "confidence": "low"
+ },
+ {
+  "kind": "event",
+  "id": "ev-11870bdaba",
+  "field": "source",
+  "current": "https://www.thejakartapost.com/news/2016/06/24/jokowi-marks-ris-turf.html",
+  "proposed": "https://setkab.go.id/en/president-jokowi-instructs-ministers-to-develop-natuna-economy/ | President Jokowi Instructs Ministers to Develop Natuna Economy | Cabinet Secretariat of the Republic of Indonesia (Setkab) |  | en | led a limited meeting on board KRI Imam Bonjol",
+  "reasoning": "Official text of the Cabinet Secretariat on the meeting aboard the warship in Natuna waters and the President's instruction; the event rests on one newspaper report. The page shows 'Thursday (23/6)' but no year, so pub_date is left empty.",
+  "evidence": "https://setkab.go.id/en/president-jokowi-instructs-ministers-to-develop-natuna-economy/ : see excerpt",
+  "chubb": "",
+  "confidence": "high"
+ },
+ {
+  "kind": "event",
+  "id": "ev-11870bdaba",
+  "field": "source",
+  "current": "https://www.thejakartapost.com/news/2016/06/24/jokowi-marks-ris-turf.html",
+  "proposed": "https://globalnation.inquirer.net/?p=140429 | Widodo sails to South China Sea on warship | Philippine Daily Inquirer (AP) | 2016-06-24 | en | He then presided over a meeting on board the ship",
+  "reasoning": "AP report carried by a newspaper of record: an independent account of the visit aboard the ship that had fired the warning shots, with the photo caption naming KRI Imam Bonjol on 23 June 2016.",
+  "evidence": "https://globalnation.inquirer.net/?p=140429 : see excerpt",
+  "chubb": "",
+  "confidence": "medium"
+ },
+ {
+  "kind": "event",
+  "id": "ev-eb13b3fa8a",
+  "field": "source",
+  "current": "https://www.thejakartapost.com/news/2016/06/30/govt-fortify-flashpoint-island.html",
+  "proposed": "https://setkab.go.id/en/?p=95238 | Natuna Infrastructure Development Must be Started Immediately, the President Says | Cabinet Secretariat of the Republic of Indonesia (Setkab) | 2016-06-29 | en | increase patrols and surveillance in the area",
+  "reasoning": "Official account of the 29 June limited meeting at the Presidential Office in Jakarta; it adds the President's order to the Navy and Bakamla to step up patrols, and his instructions on fisheries and the 16 oil and gas blocks, which the single cited report does not give in his words.",
+  "evidence": "https://setkab.go.id/en/?p=95238 : see excerpt",
+  "chubb": "",
+  "confidence": "high"
+ },
+ {
+  "kind": "event",
+  "id": "ev-872229c888",
+  "field": "source",
+  "current": "https://www.antaranews.com/berita/526726/enam-kapal-vietnam-ditenggelamkan",
+  "proposed": "https://www.jawapos.com/berita-sekitar-anda/01200285/kkp-kembali-tenggelamkan-6-kapal-ikan-asing | KKP Kembali Tenggelamkan 6 Kapal Ikan Asing | Jawa Pos | 2015-11-01 | id | menenggelamkam enam Kapal Ikan Asing (KIA) milik negera Vietnam, Sabtu (31/10)",
+  "reasoning": "National daily with its own reporting (not the ANTARA text): confirms six Vietnamese boats sunk on 31 October 2015, and adds the site (waters of Momoi island, Batam) and the seizure by KP Hiu Macan 005 in the EEZ off Anambas with 43 crew. The excerpt keeps the page's own misspellings.",
+  "evidence": "https://www.jawapos.com/berita-sekitar-anda/01200285/kkp-kembali-tenggelamkan-6-kapal-ikan-asing : see excerpt",
+  "chubb": "",
+  "confidence": "medium"
+ }
+]

@@ -1,0 +1,23 @@
+{
+ "records_reviewed": 14,
+ "events": 14,
+ "reviewer_model": "claude-opus-5-5",
+ "findings_by_field": {
+  "source": 6
+ },
+ "sources_unreachable": [
+  "https://www.thejakartapost.com/news/2015/08/19/government-sinks-38-captured-local-and-foreign-ships"
+ ],
+ "left_without_en_zh": [
+  "ev-83b3419890",
+  "ev-79ad7dc38f",
+  "ev-8356b4f7df",
+  "ev-90f5dfda84",
+  "ev-0c82302a59",
+  "ev-3564d1c46f",
+  "ev-d9859516e1",
+  "ev-b1a8db8e9c"
+ ],
+ "left_single_source": [],
+ "notes": "catchup-l job: one English source proposed for 6 of 14 events. No authoritative English or Chinese source found for 8: ev-83b3419890 (Keppres 71/1996; only Indonesian legal portals); ev-79ad7dc38f (Jakarta Post 2008-05-06 mentions 17 foreign vessels found poaching in the Natuna Sea in one patrol, but not the Hiu 004 seizure, its date or the Thai and Malaysian boats; not proposed); ev-8356b4f7df (China Daily 2009-06-25/26 and Huanqiu report the seizure of the eight Guangxi boats and China's demand, but not Aji Sularso's 22 June statement); ev-90f5dfda84 (Angkasa Yudha 2013: only blog mirrors in English; ANTARA English hits are for 2016); ev-0c82302a59 (Lai, Kuik and Abdullah, IJCS 12(2) 2021, says Malaysia protested Vietnam's occupation of Amboyna Cay but gives no date, so not proposed); ev-3564d1c46f and ev-d9859516e1 (1988 and 1992 Dewan Rakyat answers: no English or Chinese report found; IBRU Maritime Briefing 2(1) 1996 cites only a February 1988 statement); ev-b1a8db8e9c (Anifah Aman's 26 June 2013 Dewan Rakyat answer: no English or Chinese report found). ev-169a8b7241's source covers only the Lemukutan batch. ev-51cbe1c5b0's source is the Act's official English text rather than a report of the Dewan Negara sitting. FAOLEX PDF mal91569.pdf, listed in a search for Act 660, holds the Continental Shelf (Amendment) Act 2009, so it was not used."
+}

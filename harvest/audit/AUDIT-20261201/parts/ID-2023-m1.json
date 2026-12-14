@@ -1,0 +1,189 @@
+[
+ {
+  "kind": "move",
+  "id": "ID202301",
+  "field": "domains",
+  "current": "domestic, physical",
+  "proposed": "domestic",
+  "reasoning": "Physical is 'real-world actions undertaken in the geography' of the dispute. The move's only act is an approval announced by the regulator in Jakarta; the source reports no activity at sea in 2023, and the Navy's role is stated as future ('will also participate').",
+  "evidence": "'Indonesia has approved the first plan of development' ; 'The Indonesian navy will also participate in securing' https://amp.kontan.co.id/news/indonesia-approves-us-3-billion-development-plan-for-south-china-sea-gas-block",
+  "chubb": "CN200404 (ministry permission for PetroChina to explore): demonstrative, domestic only. CN201207 (CNOOC block offer): domestic, diplomatic. PH201001 carries physical only because survey works followed at once.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "move",
+  "id": "ID202301",
+  "field": "subregions",
+  "current": "10",
+  "proposed": "9",
+  "reasoning": "Sub-region is a lookup (guide J). AMTI places the Tuna block about 140 nm north of Natuna Besar (about 4.0N), i.e. near 6.3N; in data/reference/mavd_subregions.geojson polygon 10 (Far South) ends at 6.0N and points at 6.05-6.5N, 108.5-110E fall in polygon 9 (Nam Con Son). No coordinates are proposed (none are sourced); only the sub-region changes. Reading taken: the block's longitude is east of 108.5E, as its position against the Vietnam boundary implies.",
+  "evidence": "'Tuna block located approximately 140 nautical miles north of Natuna Besar' https://amti.csis.org/nervous-energy-china-targets-new-indonesian-malaysian-drilling/",
+  "chubb": "none comparable",
+  "confidence": "medium"
+ },
+ {
+  "kind": "event",
+  "id": "ev-e75b9338a8",
+  "field": "place",
+  "current": "Tuna Block, North Natuna Sea |  |  | subregion | 10",
+  "proposed": "Tuna Block, North Natuna Sea |  |  | subregion | 9",
+  "reasoning": "Sub-region is a lookup (guide J). AMTI places the Tuna block about 140 nm north of Natuna Besar (about 4.0N), i.e. near 6.3N; in data/reference/mavd_subregions.geojson polygon 10 (Far South) ends at 6.0N and points at 6.05-6.5N, 108.5-110E fall in polygon 9 (Nam Con Son). No coordinates are proposed (none are sourced); only the sub-region changes. Reading taken: the block's longitude is east of 108.5E, as its position against the Vietnam boundary implies.",
+  "evidence": "'Tuna block located approximately 140 nautical miles north of Natuna Besar' https://amti.csis.org/nervous-energy-china-targets-new-indonesian-malaysian-drilling/",
+  "chubb": "none comparable",
+  "confidence": "medium"
+ },
+ {
+  "kind": "event",
+  "id": "ev-e75b9338a8",
+  "field": "source",
+  "current": "https://amp.kontan.co.id/news/indonesia-approves-us-3-billion-development-plan-for-south-china-sea-gas-block",
+  "proposed": "https://www.thestar.com.my/aseanplus/aseanplus-news/2023/01/03/indonesia-approves-us3bil-development-plan-for-south-china-sea-gas-block | Indonesia approves US$3bil development plan for South China Sea gas block | The Star (Reuters) | 2023-01-03 | en | Indonesia has approved the first plan of development for the Tuna offshore gas field",
+  "reasoning": "Newspaper of record carrying the Reuters report. It states the announcement day explicitly ('said on Monday (Jan 2)'), which the Kontan copy as fetched does not date, so it supports the event's day-precision date.",
+  "evidence": "https://www.thestar.com.my/aseanplus/aseanplus-news/2023/01/03/indonesia-approves-us3bil-development-plan-for-south-china-sea-gas-block see excerpt",
+  "chubb": "",
+  "confidence": "medium"
+ },
+ {
+  "kind": "move",
+  "id": "ID202201",
+  "field": "type",
+  "current": "demonstrative",
+  "proposed": "declarative",
+  "reasoning": "Declarative covers 'domestic laws and regulations' and 'changes in domestic administrative arrangements'; an administrative act with no presence attached is declarative (guide G). The move is a presidential zoning regulation: the source reports zones designated and measures 'to be taken', no act on the ground in 2022. Its domain is already domestic only, and declarative acts are the ones that sit in the domestic domain alone.",
+  "evidence": "'measures to be taken in the defense and security zone include revamping infrastructure' https://www.benarnews.org/english/news/indonesian/presidential-decree-04142022161655.html",
+  "chubb": "CN198302 (naming of 287 features) declarative, per the guide. CN200404 in the comparison set is demonstrative with a domestic domain, but it licenses resource exploitation, which Chubb lists as demonstrative; a zoning plan licenses nothing.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "move",
+  "id": "ID202201",
+  "field": "ongoing_through",
+  "current": "2022",
+  "proposed": "2026",
+  "reasoning": "Guide K: do not leave ongoing_through at the move's year for a law or administrative arrangement 'plainly still in force'. Presidential Regulation 41/2022 is a standing zoning plan; no repeal was found. Not verified against the legal database (the BPK page did not open), hence low confidence; 2026 is the current year, an earlier cap is the maintainer's call.",
+  "evidence": "'yang ditetapkan pada 17 Maret 2022' https://gorontalo.antaranews.com/berita/194365/presiden-tetapkan-strategi-pertahanan-indonesia-di-laut-natuna",
+  "chubb": "Chubb's declarative laws and administrative arrangements run on for years (they 'stay in effect in perpetuity unless actively renounced'); none in the comparison set.",
+  "confidence": "low"
+ },
+ {
+  "kind": "event",
+  "id": "ev-2c8286f52c",
+  "field": "date",
+  "current": "2022-03-01 | 2022-03-31 | month",
+  "proposed": "2022-03-17 | 2022-03-17 | day",
+  "reasoning": "Antara reports the regulation (Perpres 41/2022, zoning plan for the Natuna-North Natuna Sea inter-regional area) as enacted on 17 March 2022; the record has only the month because BenarNews gives no day.",
+  "evidence": "'yang ditetapkan pada 17 Maret 2022' https://gorontalo.antaranews.com/berita/194365/presiden-tetapkan-strategi-pertahanan-indonesia-di-laut-natuna",
+  "chubb": "none comparable",
+  "confidence": "high"
+ },
+ {
+  "kind": "event",
+  "id": "ev-2c8286f52c",
+  "field": "source",
+  "current": "https://www.benarnews.org/english/news/indonesian/presidential-decree-04142022161655.html",
+  "proposed": "https://gorontalo.antaranews.com/berita/194365/presiden-tetapkan-strategi-pertahanan-indonesia-di-laut-natuna | Presiden tetapkan strategi pertahanan Indonesia di Laut Natuna | Antara | 2022-04-14 | id | yang ditetapkan pada 17 Maret 2022",
+  "reasoning": "National news agency. It adds the signing day and the regulation's identity (Perpres 41/2022) and describes the defence zones, none of which the single BenarNews source gives.",
+  "evidence": "https://gorontalo.antaranews.com/berita/194365/presiden-tetapkan-strategi-pertahanan-indonesia-di-laut-natuna see excerpt",
+  "chubb": "",
+  "confidence": "high"
+ },
+ {
+  "kind": "move",
+  "id": "ID202101",
+  "field": "subregions",
+  "current": "10",
+  "proposed": "9, 10",
+  "reasoning": "Sub-region is a lookup (guide J). AMTI places the Tuna block about 140 nm north of Natuna Besar (about 4.0N), i.e. near 6.3N; in data/reference/mavd_subregions.geojson polygon 10 (Far South) ends at 6.0N and points at 6.05-6.5N, 108.5-110E fall in polygon 9 (Nam Con Son). No coordinates are proposed (none are sourced); only the sub-region changes. Reading taken: the block's longitude is east of 108.5E, as its position against the Vietnam boundary implies. The move's fifth event (KRI Bontang, about 90 nm north of the Natunas, near 5.7N) stays in 10, so the move takes both.",
+  "evidence": "'Tuna block located approximately 140 nautical miles north of Natuna Besar' https://amti.csis.org/nervous-energy-china-targets-new-indonesian-malaysian-drilling/",
+  "chubb": "none comparable",
+  "confidence": "medium"
+ },
+ {
+  "kind": "move",
+  "id": "ID202101",
+  "field": "domains",
+  "current": "physical",
+  "proposed": "diplomatic, physical",
+  "reasoning": "Domains are non-exclusive; diplomatic is 'statements and behaviors directed toward international audiences' outside the area. The move includes ev-d58dd0d126, Indonesia's reply to China's diplomatic letter refusing to stop the drilling, which is a diplomatic act.",
+  "evidence": "'we are not going to stop the drilling because it is our sovereign right' https://www.malaymail.com/news/world/2021/12/01/china-protests-indonesian-drilling-military-exercises/2025121",
+  "chubb": "PH201101 (Reed Bank survey with coast guard escorts) is physical only, though no diplomatic reply is part of that case; CN201207 adds diplomatic to a block offer.",
+  "confidence": "low"
+ },
+ {
+  "kind": "event",
+  "id": "ev-42478fa105",
+  "field": "place",
+  "current": "Tuna Block, about 140 nm north of Natuna Besar |  |  | subregion | 10",
+  "proposed": "Tuna Block, about 140 nm north of Natuna Besar |  |  | subregion | 9",
+  "reasoning": "Sub-region is a lookup (guide J). AMTI places the Tuna block about 140 nm north of Natuna Besar (about 4.0N), i.e. near 6.3N; in data/reference/mavd_subregions.geojson polygon 10 (Far South) ends at 6.0N and points at 6.05-6.5N, 108.5-110E fall in polygon 9 (Nam Con Son). No coordinates are proposed (none are sourced); only the sub-region changes. Reading taken: the block's longitude is east of 108.5E, as its position against the Vietnam boundary implies.",
+  "evidence": "'Tuna block located approximately 140 nautical miles north of Natuna Besar' https://amti.csis.org/nervous-energy-china-targets-new-indonesian-malaysian-drilling/",
+  "chubb": "none comparable",
+  "confidence": "medium"
+ },
+ {
+  "kind": "event",
+  "id": "ev-d58dd0d126",
+  "field": "place",
+  "current": "Tuna Block, North Natuna Sea |  |  | subregion | 10",
+  "proposed": "Tuna Block, North Natuna Sea |  |  | subregion | 9",
+  "reasoning": "Sub-region is a lookup (guide J). AMTI places the Tuna block about 140 nm north of Natuna Besar (about 4.0N), i.e. near 6.3N; in data/reference/mavd_subregions.geojson polygon 10 (Far South) ends at 6.0N and points at 6.05-6.5N, 108.5-110E fall in polygon 9 (Nam Con Son). No coordinates are proposed (none are sourced); only the sub-region changes. Reading taken: the block's longitude is east of 108.5E, as its position against the Vietnam boundary implies.",
+  "evidence": "'Tuna block located approximately 140 nautical miles north of Natuna Besar' https://amti.csis.org/nervous-energy-china-targets-new-indonesian-malaysian-drilling/",
+  "chubb": "none comparable",
+  "confidence": "medium"
+ },
+ {
+  "kind": "event",
+  "id": "ev-b7895e69d6",
+  "field": "place",
+  "current": "Tuna Block, North Natuna Sea |  |  | subregion | 10",
+  "proposed": "Tuna Block, North Natuna Sea |  |  | subregion | 9",
+  "reasoning": "Sub-region is a lookup (guide J). AMTI places the Tuna block about 140 nm north of Natuna Besar (about 4.0N), i.e. near 6.3N; in data/reference/mavd_subregions.geojson polygon 10 (Far South) ends at 6.0N and points at 6.05-6.5N, 108.5-110E fall in polygon 9 (Nam Con Son). No coordinates are proposed (none are sourced); only the sub-region changes. Reading taken: the block's longitude is east of 108.5E, as its position against the Vietnam boundary implies.",
+  "evidence": "'Tuna block located approximately 140 nautical miles north of Natuna Besar' https://amti.csis.org/nervous-energy-china-targets-new-indonesian-malaysian-drilling/",
+  "chubb": "none comparable",
+  "confidence": "medium"
+ },
+ {
+  "kind": "event",
+  "id": "ev-d58dd0d126",
+  "field": "source",
+  "current": "https://www.malaymail.com/news/world/2021/12/01/china-protests-indonesian-drilling-military-exercises/2025121",
+  "proposed": "https://www.rfa.org/english/news/china/drilling-12012021174345.html | Indonesian MP: China demanded Jakarta stop drilling in Beijing-claimed waters | Radio Free Asia / BenarNews | 2021-12-01 | en | Naturally, the Indonesian government rejected that because we abide by the UNCLOS",
+  "reasoning": "Independent interview with the same lawmaker by an established news service, of the kind the tracker already cites. It confirms the refusal in his own words and adds that he was briefed by Bakamla and that China's note came about two months earlier, which could narrow the event's date range.",
+  "evidence": "https://www.rfa.org/english/news/china/drilling-12012021174345.html see excerpt",
+  "chubb": "",
+  "confidence": "medium"
+ },
+ {
+  "kind": "event",
+  "id": "ev-b7895e69d6",
+  "field": "source",
+  "current": "https://amti.csis.org/nervous-energy-china-targets-new-indonesian-malaysian-drilling/",
+  "proposed": "https://www.malaymail.com/news/world/2021/12/01/china-protests-indonesian-drilling-military-exercises/2025121 | China protests Indonesian drilling, military exercises | Malay Mail (Reuters) | 2021-12-01 | en | Chinese and Indonesian ships shadowed each other around the oil and gas field",
+  "reasoning": "Reuters report (already cited by two sibling events, not by this one). It reports the four months of mutual shadowing and an Indonesian coast guard vessel joining within days, from ship movement data; it partly rests on AMTI's analysis, so it corroborates more than it adds.",
+  "evidence": "https://www.malaymail.com/news/world/2021/12/01/china-protests-indonesian-drilling-military-exercises/2025121 see excerpt",
+  "chubb": "",
+  "confidence": "low"
+ },
+ {
+  "kind": "event",
+  "id": "ev-39f2da0c71",
+  "field": "source",
+  "current": "https://www.asia-pacific-solidarity.net/news/2020-01-03/indonesian-military-full-alert-north-natuna-sea-after-border-trespass-chinese-vessels.html",
+  "proposed": "https://newsinfo.inquirer.net/1209138/indonesia-beefs-up-patrols-after-china-fishing-boat-spat | Indonesia beefs up patrols after China fishing boat spat | Philippine Daily Inquirer (AFP) | 2020-01-04 | en | three warships with some 600 navy, army, and air force personnel have been deployed",
+  "reasoning": "International news agency in a newspaper of record; the event's only source is a reprint on an activist site. It confirms the three warships and aircraft and adds the figure of about 600 personnel.",
+  "evidence": "https://newsinfo.inquirer.net/1209138/indonesia-beefs-up-patrols-after-china-fishing-boat-spat see excerpt",
+  "chubb": "",
+  "confidence": "high"
+ },
+ {
+  "kind": "event",
+  "id": "ev-9a0f9944d1",
+  "field": "source",
+  "current": "https://www.rfa.org/english/news/china/indonesia-natuna-01082020155021.html",
+  "proposed": "https://setkab.go.id/en/govt-reinforces-indonesias-sovereignty-in-south-china-sea/ | Gov't Reinforces Indonesia's Sovereignty in South China Sea | Cabinet Secretariat of the Republic of Indonesia | 2020-01-08 | en | I am here to ensure law enforcement of our sovereignty over Indonesia's marine wealth",
+  "reasoning": "Official text of the claimant's government. It gives the President's words first-hand, names the two warships inspected (KRI Usman Harun 359, KRI Karel Satsuit Tubun 356) and the place (Lampa Strait naval base), and his statement that illegal vessels will be captured or expelled.",
+  "evidence": "https://setkab.go.id/en/govt-reinforces-indonesias-sovereignty-in-south-china-sea/ see excerpt",
+  "chubb": "",
+  "confidence": "high"
+ }
+]

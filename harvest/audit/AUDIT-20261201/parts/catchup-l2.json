@@ -1,0 +1,68 @@
+[
+ {
+  "kind": "event",
+  "id": "ev-499f08d5bc",
+  "field": "source",
+  "current": "https://www.antaranews.com/berita/467727/pemerintah-tenggelamkan-tiga-kapal-ikan-asing-ilegal ; https://setkab.go.id/?p=15578 ; https://www.antaranews.com/berita/467735/koarmabar-tangkap-78-kapal-ikan-asing-ilegal-selama-2014",
+  "proposed": "https://www.thejakartapost.com/news/2014/12/05/navy-destroys-3-vietnamese-ships | Navy destroys 3 Vietnamese ships | The Jakarta Post | 2014-12-05 | en | destroyed three Vietnamese boats on Friday for illegally fishing in Tanjung Pedas waters",
+  "reasoning": "English source for an event sourced only in Indonesian. The Jakarta Post, Indonesia's English-language newspaper of record, reports the same act the same day: the Navy sinking the three seized Vietnamese boats in Tanjung Pedas waters (Anambas) on Friday 5 December 2014, shot by two government boats and then exploded.",
+  "evidence": "https://www.thejakartapost.com/news/2014/12/05/navy-destroys-3-vietnamese-ships - see excerpt",
+  "chubb": "",
+  "confidence": "high"
+ },
+ {
+  "kind": "event",
+  "id": "ev-acee3a30bb",
+  "field": "source",
+  "current": "https://www.antaranews.com/berita/524435/kkp-tenggelamkan-54-kapal-tni-al-49 ; https://www.antaranews.com/berita/523654/susi-tenggelamkan-delapan-kapal-pekan-depan",
+  "proposed": "https://bali.antaranews.com/berita/80131/maritime-affairs-ministry-sinks-54-ships-in-2015 | Maritime Affairs Ministry Sinks 54 Ships In 2015 | ANTARA News (Antara Bali, English) | 2015-10-20 | en | Four Vietnamese ships were among those sunk on Monday (Oct. 19) in Pontianak.",
+  "reasoning": "English source for an event sourced only in Indonesian. ANTARA, Indonesia's national news agency, in English reports the sinking of four Vietnamese ships at Pontianak on 19 October 2015, the ministry's 54 sinkings and the Navy's 49 in 2015, and that most were caught in the South China Sea around Natuna or the Arafura Sea.",
+  "evidence": "https://bali.antaranews.com/berita/80131/maritime-affairs-ministry-sinks-54-ships-in-2015 - see excerpt",
+  "chubb": "",
+  "confidence": "high"
+ },
+ {
+  "kind": "event",
+  "id": "ev-169a8b7241",
+  "field": "source",
+  "current": "https://www.antaranews.com/berita/513064/24-kapal-ikan-ilegal-ditenggelamkan ; https://www.antaranews.com/berita/512998/15-kapal-pencuri-ikan-siap-ditenggelamkan",
+  "proposed": "https://en.republika.co.id/berita/nt9rtb317/prosecutor-office-hands-over-15-fishing-vessels-to-be-destroyed | Prosecutor office hands over 15 fishing vessels to be destroyed | Republika (English edition) | 2015-08-18 | en | sink the vessels off the Lemukutan island in West Kalimantan on Tuesday",
+  "reasoning": "English source for an event sourced only in Indonesian. Republika, a national Indonesian daily, in its English edition reports the same-day (Tuesday 18 August 2015) handover by the West Kalimantan prosecutors of 15 poaching vessels, mainly from Thailand and Vietnam, to the fisheries ministry, to be sunk with the navy off Lemukutan Island. It covers the Lemukutan batch only, not the Western Fleet's 24 sinkings at Tarempa, Ranai and Pontianak; no English source for that part was found.",
+  "evidence": "https://en.republika.co.id/berita/nt9rtb317/prosecutor-office-hands-over-15-fishing-vessels-to-be-destroyed - see excerpt",
+  "chubb": "",
+  "confidence": "medium"
+ },
+ {
+  "kind": "event",
+  "id": "ev-e2c6e4cfcd",
+  "field": "source",
+  "current": "https://hansard.parlimen.gov.my/ms-MY/hansard/dewan-rakyat/1980-06-09",
+  "proposed": "https://leap.unep.org/en/countries/my/national-legislation/proclamation-exclusive-economic-zone-25-april-1980 | Proclamation of the Exclusive Economic Zone of 25 April 1980 | FAOLEX (FAO), via UNEP LEAP | 1980-04-25 | en | Malaysia declares sovereign rights for purposes of exploring and exploiting, conserving and managing",
+  "reasoning": "English source for an event sourced only in Malay. The FAOLEX record of the proclamation itself (FAO legislative database, shown on UNEP's LEAP portal) describes the 25 April 1980 proclamation: sovereign rights over the resources of a 200-nautical-mile zone and jurisdiction over preservation of the marine environment. It does not cover the Law Minister's 9 June 1980 statement on the absence of protests.",
+  "evidence": "https://leap.unep.org/en/countries/my/national-legislation/proclamation-exclusive-economic-zone-25-april-1980 - see excerpt",
+  "chubb": "",
+  "confidence": "high"
+ },
+ {
+  "kind": "event",
+  "id": "ev-51cbe1c5b0",
+  "field": "source",
+  "current": "https://hansard.parlimen.gov.my/ms-MY/hansard/dewan-negara/2006-12-06 ; https://hansard.parlimen.gov.my/ms-MY/hansard/dewan-rakyat/2006-08-21",
+  "proposed": "https://aipalync.org/public/document/view/179 | Baselines of Maritime Zones Act 2006 (Act 660) | Commissioner of Law Revision, Malaysia (via AIPA Legal Database, AIPALYNC) | 2006-12-31 | en | An Act to provide for the declaration of geographical co-ordinates of base points",
+  "reasoning": "English official text of the law whose bill the record codes as passed by the Dewan Negara on 6 December 2006: the Baselines of Maritime Zones Act 2006, enacted by the Parliament of Malaysia, royal assent 29 December 2006, gazetted 31 December 2006 (2012 reprint by the Commissioner of Law Revision, held in the ASEAN Inter-Parliamentary Assembly's legal database). It confirms what was passed, not the Dewan Negara sitting itself; pub_date is the Gazette date shown on the page.",
+  "evidence": "https://aipalync.org/public/document/view/179 - see excerpt",
+  "chubb": "",
+  "confidence": "medium"
+ },
+ {
+  "kind": "event",
+  "id": "ev-a49b1d526f",
+  "field": "source",
+  "current": "https://downloads-hansard.parlimen.gov.my/dewanrakyat/dr_2022-08-04.csv ; https://mof.gov.my/portal/ms/berita/akhbar/dewan-rakyat-lulus-tujuh-usul-kementerian-kewangan",
+  "proposed": "https://www.mof.gov.my/portal/en/news/press-citations/dewan-rakyat-passes-seven-motions-tabled-by-finance-ministry | Dewan Rakyat Passes seven motions tabled by Finance Ministry | Ministry of Finance Malaysia (press citation, Bernama) | 2022-08-04 | en | rebranded to the National Maritime Sovereign Trust Fund from Malaysia Continental Shelf Project",
+  "reasoning": "English source for an event sourced only in Malay. Bernama's English report of 4 August 2022, carried by the Ministry of Finance, states that the Dewan Rakyat passed the motion by Deputy Finance Minister Yamani Hafez to rename the Malaysia Continental Shelf Project Trust Fund as the National Maritime Sovereign Trust Fund, to strengthen security and sovereignty at sea.",
+  "evidence": "https://www.mof.gov.my/portal/en/news/press-citations/dewan-rakyat-passes-seven-motions-tabled-by-finance-ministry - see excerpt",
+  "chubb": "",
+  "confidence": "high"
+ }
+]

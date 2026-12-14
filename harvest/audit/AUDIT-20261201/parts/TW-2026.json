@@ -1,0 +1,46 @@
+[
+ {
+  "kind": "move",
+  "id": "TW202601",
+  "field": "domains",
+  "current": "physical",
+  "proposed": "diplomatic, physical",
+  "reasoning": "Domains are non-exclusive ('Tick every domain and issue that applies'), and diplomatic is 'statements and behaviors directed toward international audiences'. The move holds two accepted events: the expulsion at sea (physical) and ev-e8709292db, a Foreign Ministry statement that condemns the intrusion, restates sovereignty and, by its title, urges the international community to counter China jointly. That second event is diplomatic and nothing else. The project's like cases tick both: TW201204 (Vietnamese boats driven from Taiping plus a protest through foreign-affairs channels), TW202102 and, in this packet, TW202603 (a landing plus the rebuff of Vietnam's complaint).",
+  "evidence": "Focus Taiwan, 11 Jun 2026 (https://focustaiwan.tw/politics/202606110018): CP-1039 and CP-1083 tracked the two ships and ordered them out by about 08:43. MOFA, 12 Jun 2026 (https://en.mofa.gov.tw/News_Content.aspx?n=1329&s=122485, not reachable; title and excerpt in the packet): 'urges international community to jointly counter China's illegal actions'.",
+  "chubb": "PH201404 (journalists taken on the Second Thomas resupply run) is coded diplomatic + physical. Against it: CN201404 (supply ships blocked, known from a PRC statement) is physical only, so Chubb did not always add the domain for an accompanying statement.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "event",
+  "id": "ev-1d6fa9449f",
+  "field": "decision",
+  "current": "rejected",
+  "proposed": "accept into TW202603",
+  "reasoning": "The note rejects the visit because 'A quick online search found precedents'. Precedents from earlier years are not the test: 'Earlier years do not count against novelty; last year does', and a method absent in the previous year is 'new again' when it returns. The sources call this the first visit by a minister to Taiwan's Spratly holdings in seven years; nothing like it is recorded for 2025 (the last comparable acts in the data are the 2023 ministers' Dongsha visit and the May 2024 legislators' flight; Kuan's August 2024 trip was cancelled). The decision is also at odds with the one beside it: the Zhongzhou Reef landing of the same trip was accepted as novelty (TW202603), although that too has a precedent (TW201202, 2012), and the Vietnamese complaint cited in TW202603 was about the trip as a whole. One trip is one intensification, so the visit belongs in TW202603 rather than in a second move. If a Nanyuan exercise was also held at Taiping in 2025 (not found; the reviewer's search may have), the exercise alone is continuation, but the ministerial visit is still new against 2025.",
+  "evidence": "Reuters via GMA, 23 Apr 2026 (https://www.gmanetwork.com/news/topstories/world/985116/taiwan-minister-visit-south-china-sea-island/story/): 'first time in seven years a minister had visited Itu Aba'. Focus Taiwan, 23 Apr 2026 (https://focustaiwan.tw/politics/202604230011, lead only): 'the first visit by an OCA head in seven years'. Taipei Times, 29 Apr 2026 (https://www.taipeitimes.com/News/taiwan/archives/2026/04/29/2003856455): Kuan said Vietnam had complained about the trip, a protest that 'has not been notably more forceful than usual'.",
+  "chubb": "None comparable in the set. The rule is Chubb's appendix (Unit of analysis): surveys seen in 2007, 2010 and 2014 are 'three separate cases of intensification', each new against the year before it.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "move",
+  "id": "TW202603",
+  "field": "description",
+  "current": "During her April 2026 South China Sea trip, Ocean Affairs Council Minister Kuan Bi-ling also landed on the nearby, uninhabited Zhongzhou Reef to lead a beach cleanup; on 29 April she told reporters in the legislature that Vietnam had complained about the trip and said the exercise had not caused and would not cause regional tension.",
+  "proposed": "On 21 April 2026 Ocean Affairs Council Minister Kuan Bi-ling visited Taiping Island, the first visit by a minister to Taiwan's Spratly holdings in seven years, to preside over the cross-agency 'Nanyuan No. 9' humanitarian relief, medical evacuation and marine-pollution exercise, and also landed on the nearby, uninhabited Zhongzhou Reef to lead a beach cleanup; on 29 April she said that Vietnam had complained about the trip and that the exercise had not caused and would not cause regional tension.",
+  "reasoning": "Follows from the finding on ev-1d6fa9449f and applies only if that event is accepted into this move: the description would then have to name the whole intensification, the ministerial visit to the Spratly holdings, of which the reef landing is one part ('it must still name the intensification'). As written it begins 'also landed', pointing at a visit the move does not hold. The proposed text also drops 'in the legislature' for the remark on tension, which the Taipei Times places in her Facebook post.",
+  "evidence": "Reuters via GMA, 23 Apr 2026 (https://www.gmanetwork.com/news/topstories/world/985116/taiwan-minister-visit-south-china-sea-island/story/): the visit was on the day before the coast guard's Wednesday statement, i.e. 21 April; armed boarding drill. Taipei Times, 29 Apr 2026 (https://www.taipeitimes.com/News/taiwan/archives/2026/04/29/2003856455): the 'second Taiwan-controlled islet' she visited; 'Our exercise has not caused, nor will it cause, any regional tension' (Facebook post).",
+  "chubb": "None comparable.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "move",
+  "id": "TW202603",
+  "field": "dyads",
+  "current": "RV",
+  "proposed": "RC RP RV",
+  "reasoning": "The guide: write 'every state whose claim the act impinges on', 'a Taiwanese act regarding Itu Aba implicates C, P and V', and 'Don't code only the state named in the headline' when an act touches several claims. The move is coded RV because Vietnam complained, but a minister's landing on Zhongzhou Reef, on the same bank as Taiping, asserts the ROC's title against every claimant to it: the Taipei Times names China and Vietnam for the reef, and Reuters names China, Vietnam and the Philippines for Itu Aba. RV alone also departs from the project's own like cases, which never code the protesting state alone: TW201605 (the 2016 Taiping exercise Vietnam protested) is RA RV, TW201202 (the 2012 Zhongzhou flag-raising) RA, TW201601 RA RP. If the maintainer keeps the RA convention of the other Taiping moves, the value would be RA RV; by the guide's sentence it is RC RP RV.",
+  "evidence": "Taipei Times, 29 Apr 2026 (https://www.taipeitimes.com/News/taiwan/archives/2026/04/29/2003856455): Jhongjhou Reef is claimed by China and Vietnam. Reuters via GMA, 23 Apr 2026 (https://www.gmanetwork.com/news/topstories/world/985116/taiwan-minister-visit-south-china-sea-island/story/): China, Vietnam and the Philippines also claim Itu Aba.",
+  "chubb": "Chubb coded acts at the PRC's Spratly outposts to every claimant of the area, not to the one that protested: CN201403 and CN201504 (island building) are CP CV CU. His appendix: actions at the outposts 'were likewise coded as (P) and (V)'.",
+  "confidence": "medium"
+ }
+]

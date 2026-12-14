@@ -1,0 +1,44 @@
+{
+ "records_reviewed": 16,
+ "moves": 7,
+ "events": 9,
+ "findings_by_field": {
+  "date": 1,
+  "source": 6,
+  "place": 1,
+  "intensification_criterion": 1,
+  "dyads": 1,
+  "ongoing_through": 2
+ },
+ "sources_unreachable": [],
+ "judged_from_excerpt": [],
+ "single_source_searched": [
+  "ev-b123c9c360",
+  "ev-9bdb6b30ce",
+  "ev-df5f769358",
+  "ev-1373ca0027",
+  "ev-b6b2580afc"
+ ],
+ "sources_proposed": {
+  "ev-9bdb6b30ce": [
+   "https://www.pna.gov.ph/articles/1189341"
+  ],
+  "ev-df5f769358": [
+   "https://www.aljazeera.com/news/2021/6/2/malaysia-summons-chinese-ambassador-after-aircraft-intrusion"
+  ],
+  "ev-1373ca0027": [
+   "https://www.thejakartapost.com/world/2021/12/01/china-protested-indonesian-drilling-military-exercises"
+  ],
+  "ev-b6b2580afc": [
+   "https://www.rfa.org/english/news/china/indonesia-navy-09152021165543.html",
+   "https://rfa.org/english/news/china/indonesia-southchinasea-10192021150801.html"
+  ],
+  "ev-1276f0fc14": [
+   "https://en.vietnamplus.vn/vietnam-demands-china-end-violation-of-vietnams-sovereignty-in-east-sea/198097.amp"
+  ]
+ },
+ "left_single_source": [
+  "ev-b123c9c360"
+ ],
+ "notes": "All first sources opened (some from stored copies). ev-b123c9c360: the only further pages found (AMTI 'Flooding the Zone', 2023-01-30; RFA 2023-01-31) report 310 patrol days at Vanguard Bank in 2022 but not the Nam Con Son passes, so not proposed. Readings taken: ongoing_through for laws in force proposed as 2026 (the current year); if the series ends earlier, use its last year. CN202104 kept coercive on the strength of the Reuters-reported demand to stop drilling (AMTI alone shows presence only: without it the move would read demonstrative). CN202203 kept coercive, not force (object seized, no feature); kept CP only (act aimed at a Philippine Navy team at a Philippine-held island). Not raised as findings, for the maintainer: CN202103's point sits at Luconia Shoals with 'feature' precision although the aircraft came no closer than 60 nm; the Tuna block lies about 140 nm north of Natuna Besar and the guide says Natuna waters carry no sub-region, so CN202104's sub-region 10 depends on the polygon lookup, not checked here; CN202102 ongoing_through 2021 may be short if militia massing at Union Banks continued in 2022 (no source read). The Philstar page for CN202203 does not mention a note verbale; the PNA page proposed does (sent 23 November 2022)."
+}

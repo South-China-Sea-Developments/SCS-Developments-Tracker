@@ -1,0 +1,19 @@
+{
+ "records_reviewed": 12,
+ "moves": 2,
+ "events": 10,
+ "findings_by_field": {
+  "withdraw": 1,
+  "issues": 1
+ },
+ "sources_unreachable": [
+  "https://news.google.com/rss/articles/CBMioAFBVV95cUxPX1JOV0UxbVFsbmw0MHlxNzB6ZlFaaDl6NWowTzBhdGxEcVJVT0JzMHZ2TjhVZnlHeG1tZy1BVHNpSGw5WEtnT1U2S0xwRlRFSnRjOEU2QTJmNFFWRnB2T2VLRFZha1lzdFRoV3VrOUxtU1V3S0VPa2J6VjdPZHRZUWtpeW1nNXhRd1Vlci1MVk5YS29jbTlBSERBamxCM2Ft?oc=5&hl=en-US&gl=US&ceid=US:en",
+  "https://news.google.com/rss/articles/CBMioAFBVV95cUxPSV9fampSbW9EdXhReDdYSU9QZTZzTGhueS1hMEwwaW54Ni1oV2pWa2txNEtfUHZJWmVUR3hCZHp4VlE4dVBPMmxBb0tJdVR5UlZlOW1uN3g3QlZXdk9IZDJoV2ZSekpxWFhiLXMxbThnVjQ3eFc3d2pwM3U1M1BGazc3ZmI4ZzVBdWRhamFLNjNQOHRaMUdXSDVYeFVuQmtp0gGmAUFVX3lxTFAxdUdhSG9FSEZKLTgtSlVsdzlYcXRBa1VHXzZlTlZXbUNGSW00YnhMYnZFMHhncUxzYzNvRlB0bm82UWlLTHlzbVQ5Mzd5a1lTSzl1dTNneDRHUGhDX2dETzRMdmRXaWRlSDRmZ3puVjg3N1QtRmxvbEhjX0tfZTluaU9zS0lWcWM5NTFDMTh2elNncmUzN0ZRdk5JTDVUMEo0MGxNM1E?oc=5&hl=en-US&gl=US&ceid=US:en",
+  "https://mongabay.co.id/2024/05/06/dua-kapal-pencuri-ikan-ditangkap-di-laut-natuna-utara-psdkp-kerugian-besar-ekologi-indonesia/",
+  "https://www.cnbcindonesia.com/news/20241225215631-4-598742/trenggono-tangkap-240-kapal-maling-ikan-di-2024-ada-dari-rusia",
+  "https://wartaekonomi.co.id/read542517/kkp-tangkap-kapal-ikan-vietnam-di-natuna-1-ton-ikan-hasil-curian-disita",
+  "https://www.cnnindonesia.com/internasional/20241111115118-113-1165215/pakar-kritik-pernyataan-indonesia-china-soal-lcs-kemlu-ri-buka-suara",
+  "https://indonesiabusinesspost.com/3267/national-resilience/fm-indonesia-does-not-recognize-china-s-nine-dash-line-claim-over-south-china-sea"
+ ],
+ "notes": "Two findings: withdraw ID202402 (a second move for the 25 Oct 2024 expulsion already in ID202401) and ID202401's issues. Everything else agreed: the survey event belongs with the expulsions in one coercive move (Chubb's CN201405 and PH201101 group a survey with its protection); novelty holds against 2023, when Indonesia only monitored CCG 5901; ongoing_through 2025 rests firmly on the March 2025 survey (ev-8af5e8fd2b) and only weakly on ev-dd4f9413bc. The three statements of November-December 2024 restore the position after the 9 November joint statement and threaten nothing: routine, declarative, rightly rejected. Fisheries: KKP's own count is one Vietnamese boat in 2023 and three in 2024, far below 2019-2021; the 4 May 2024 warning shots are not shown to be a change of method (the 2023 reports I could open do not mention shots, but shots at fleeing boats are long-standing practice), so no move. Readings taken: (1) the two Google News links cannot be opened (URL too long for the fetch proxy); I opened the articles they point to (the Polri news site and ANTARA 331441), found by search. (2) ev-c92a77c9df is a duplicate report of ev-172c2ceb83 rather than a continuation; it stays rejected either way, so no finding. (3) Statements located at 'South China Sea' with precision 'feature' and no coordinates follow the convention used across events.csv; no finding. Sources: mongabay.co.id redirects in a loop; cnbcindonesia, wartaekonomi, cnnindonesia and indonesiabusinesspost/3267 were refused by the fetch tool (permission request unanswered); ev-1873f7e15f, ev-efae97a1aa and ev-a9b24bbd02 were judged from their excerpts, ev-59bb4f8410 from its second source (The Star/Reuters). For the maintainer, outside this packet's records: the notes 'continuation of ev-...' that name a rejected event never extend a move (queue.py pass 3 skips a lead without a move). The seizure chain of 2020-2025 ends at ID201901, whose ongoing_through is still 2020; the monitoring chain (ev-89d99da096 back to ev-39f2da0c71) ends at ID202001, still 2021."
+}

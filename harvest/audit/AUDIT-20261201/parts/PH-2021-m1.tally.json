@@ -1,0 +1,37 @@
+{
+ "records_reviewed": 8,
+ "moves": 3,
+ "events": 5,
+ "findings_by_field": {
+  "ongoing_through": 1,
+  "issues": 1,
+  "source": 6
+ },
+ "sources_unreachable": [
+  "https://news.abs-cbn.com/news/07/12/20/west-ph-sea-award-is-non-negotiable-dfa-says-on-4th-anniv-of-legal-victory"
+ ],
+ "judged_from_excerpt": [],
+ "single_source_searched": [
+  "ev-440bd74cbf",
+  "ev-776ef4a3f8",
+  "ev-a10d2ca4d8"
+ ],
+ "sources_proposed": {
+  "ev-440bd74cbf": [
+   "https://newsinfo.inquirer.net/1421253/duterte-says-he-will-send-warships-to-west-ph-sea-when-china-starts-drilling-oil-taking-other-resources-there",
+   "https://www.rfa.org/english/news/china/philippines-southchinasea-04202021155625.html"
+  ],
+  "ev-776ef4a3f8": [
+   "https://dfa.gov.ph/statement-remarks-apc/27141-statement-of-secretary-of-foreign-affairs-teodoro-l-locsin-jr-on-the-4th-anniversary-of-the-issuance-of-the-award-in-the-south-china-sea-arbitration"
+  ],
+  "ev-a10d2ca4d8": [
+   "https://www.aljazeera.com/amp/news/2020/9/23/duterte-invokes-the-hague-ruling-against-china-in-un-address",
+   "https://www.thestar.com.my/aseanplus/aseanplus-news/2020/09/23/duterte-affirms-arbitral-win-vs-china-before-un-its-now-part-of-international-law"
+  ],
+  "ev-f1dd420b1a": [
+   "https://www.pna.gov.ph/articles/1172456"
+  ]
+ },
+ "left_single_source": [],
+ "notes": "All five first sources opened (the ABS-CBN URL listed as unreachable was a candidate second source that redirected; not retried). PH202102 coercive agreed: a conditional threat to deploy navy ships is a stated consequence under the binding ruling; the review note's reliance on 'bloodshed' is misplaced (that passage concedes the occupied areas cannot be retaken) but the type stands on 'I will send my gray ships there to stake a claim'. Date 2021-04-19 confirmed (address 'last Monday'). PH202001: the move description gives only the September UNGA speech although the move opens with the July statements (first public call on China to comply under Duterte, per AMTI); wording only, no finding. ev-776ef4a3f8 summary says Locsin called on China to comply; the DFA text says compliance in good faith 'would be consistent with the obligations of the Philippines and China' - softer, no coding change. ev-a10d2ca4d8: speech aired late 22 Sept New York time / early 23 Sept Manila; date 22 kept. PH202002: the Philstar article names SC 59, 72 and 75 but not Reed/Recto Bank; SC 59 lies off south-west Palawan and may fall in another sub-region than 6 - not checked against the polygons, no finding. ongoing_through 2022 reads the duration as the last year the lifted moratorium was in effect (suspended 6 April 2022); 2021 is the alternative if the year of suspension is not counted. The DFA page's heading is split over several lines; the title proposed joins them. The Al Jazeera URL is the /amp/ form as fetched. The PNA excerpt is the part of the sentence returned verbatim (the fetch elided words after 'suspension')."
+}

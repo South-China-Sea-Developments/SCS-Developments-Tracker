@@ -1,0 +1,46 @@
+[
+ {
+  "kind": "event",
+  "id": "ev-f8d6830dbb",
+  "field": "decision",
+  "current": "rejected",
+  "proposed": "accept into MY202001",
+  "reasoning": "Rule F: merge into an existing move of the same claimant and year; a continuation-reject is for later-year events of an earlier move. In November 2020 the RMN sent KD Keris to guard the Petronas-licensed Gunnlod rig after CCG 5402 closed on it: the same method as MY202001 (RMN guarding Petronas-contracted drilling against the CCG), same year. The note names ev-84bd1bb58f, itself a rejected 2019 event, so the reject extends no move. Accepting it adds sub-region 10 to MY202001 (a move edit the maintainer would make with it).",
+  "evidence": "'KD Keris, which steamed straight from Sabah to the Gunnlod'; 'approached to within 2 nautical miles of the rig' (https://amti.csis.org/china-and-malaysia-in-another-staredown-over-offshore-drilling/)",
+  "chubb": "None comparable in the set; Chubb's grouping practice (CN200701, one move carrying every rights-protection patrol of the year) supports one move for the year's escorts of drilling.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "event",
+  "id": "ev-555225be3d",
+  "field": "decision",
+  "current": "rejected",
+  "proposed": "accept into MY201701",
+  "reasoning": "Rule F: a same-year event of an existing move is merged, not rejected as continuation of an earlier year. MY201701 (2017, coercive, fisheries, MV, sub-regions 7 and 10) already rests on the 2017 detentions of Vietnamese boats (108 of 133); this MMEA figure for 2017 (102 boats, up from 65) is the same enforcement in the same year and the same Sarawak waters. The note names ev-399cfad81d, a rejected 2016 event, so nothing is extended. Low confidence because many detentions were in undisputed waters, a point that bears on MY201701 as much as on this event.",
+  "evidence": "'totalling 102 so far, from 62 boats in 2015 and 65 boats last year.' (https://www.pressreader.com/malaysia/the-borneo-post/20171021/281565176000224)",
+  "chubb": "PH201405 (PH detains Chinese fishers at Half Moon Shoal): coercive, physical, fisheries, as MY201701 is coded.",
+  "confidence": "low"
+ },
+ {
+  "kind": "event",
+  "id": "ev-b5c1b8b1a7",
+  "field": "decision",
+  "current": "rejected",
+  "proposed": "accept into MY201501",
+  "reasoning": "Rule F: same claimant, same year, same intensification. MY201501 (2015, declarative) has Shahidan Kassim announcing protests to Beijing over the CCG ship at Luconia; this August 2015 statement by the same minister that notes were being sent almost weekly over the same ships is that practice carried out. The note names ev-9ef41fd44d, a rejected 2014 event, so the reject extends nothing and the evidence of the protests leaves the record.",
+  "evidence": "'sending diplomatic notes almost every week' (https://www.malaymail.com/news/malaysia/2015/11/04/beting-patinggi-ali-belongs-to-malaysia-not-subject-to-overlapping-claims-s/999357)",
+  "chubb": "None comparable in the set (CN201101, a year's increase in repeated sovereignty claims coded as one declarative move, is the nearest).",
+  "confidence": "medium"
+ },
+ {
+  "kind": "event",
+  "id": "ev-fe1ec8c654",
+  "field": "decision",
+  "current": "rejected",
+  "proposed": "accept into MY201502",
+  "reasoning": "The answer is not only a summary: it reports a physical act, Malaysia removing a wooden structure with foreign writing at Beting Patinggi Ali because the area is Malaysia's. Chubb codes the removal of a rival's markers as a demonstrative, physical, administrative move (PH199303, PH199503, PH200303). Undated within the December 2015 answer, it is best joined to MY201502 (2015 RMN control at Luconia, whose event ev-497b14cfd4 cites the same Hansard) rather than lost; the alternative is reconsider as a new 2015 demonstrative novelty move (physical; administrative; MC; sub-region 10). Judged from the excerpt: the Hansard page was truncated before Shahidan's answer.",
+  "evidence": "'struktur daripada kayu ... ada tulisan asing'; 'Itu kita buang sebab ini kawasan kita.' (https://hansard.parlimen.gov.my/ms-MY/hansard/dewan-negara/2015-12-14)",
+  "chubb": "PH199303, PH199503, PH200303 (removal of PRC markers): demonstrative, physical, administrative, PC; PH199701 folds marker removal into a coercive on-water control move.",
+  "confidence": "low"
+ }
+]

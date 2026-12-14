@@ -1,0 +1,13 @@
+{
+ "reviewer_model": "claude-opus-5-5",
+ "records_reviewed": 30,
+ "moves": 0,
+ "events": 30,
+ "findings_by_field": {"decision": 1},
+ "sources_unreachable": [],
+ "judged_from_excerpt": ["ev-df2ff8fda9","ev-8cf559f861","ev-b73209ee3a","ev-8c3dff1b5b","ev-3416105bdb","ev-73c18aadce","ev-c22227b9dd","ev-a7cbb22494","ev-7297605ce2","ev-3756193d89","ev-5246e8120b","ev-4574ae4c43","ev-c4bb3394b5","ev-3560ee4bd1","ev-c7f033d95a","ev-b3a00a44aa","ev-c995d82196","ev-caeb6e9933","ev-b31cb64a99","ev-7d70f0f685","ev-7cd6864e49","ev-be22ccbe21","ev-3a64632f5a","ev-8894d63346","ev-85fce8ad11","ev-cf957696c3","ev-436bf217f8","ev-694aeef72a","ev-2318cd96ea"],
+ "single_source_searched": [],
+ "sources_proposed": {},
+ "left_single_source": [],
+ "notes": "All 30 records are rejected events (none merged), so no single-source search applied. One source opened (ev-9c6d62057b, MFA 18 Sep 2019, stored copy). To settle that note I grepped data/events.csv once for the lead ev-7364114379 (accepted, CN201902). Readings and observations: (1) ev-8c3dff1b5b (April 2018 fleet review): the review note's reason 'outside of the South China Sea' is factually wrong (waters off Sanya are the SCS; Reuters calls it a show of force in the disputed SCS), but the rejection stands on other grounds: a fleet review off Hainan's coast is not in disputed waters, and record scale alone is not a change of method against CN201701 (2017 Liaoning drills); no finding, maintainer may wish to correct the note. (2) Several continuation notes name an event rather than a move (ev-df2ff8fda9 -> ev-625213d311 = CN201802; ev-7297605ce2 -> ev-11e6c8d7a8 = CN201609; ev-c22227b9dd -> ev-c2627ecb81; ev-b73209ee3a -> ev-0934929e97): if queue decide only advances ongoing_through for a move_id, these may not have moved the target moves' ongoing_through (CN201802 already 2020, CN201609 2016 vs a 2017 continuation, CN201704 already 2018) - for chain-sweep. (3) ev-c995d82196: date_end 2018-07-30 is the disclosure date; the act is H2 2017. (4) Multi-feature Spratly events (ev-73c18aadce, ev-c4bb3394b5, ev-b3a00a44aa, ev-2318cd96ea) carry sub-region 8 although Subi is 5 and Mischief 6; immaterial for rejected events. (5) CN201501 (Chubb, radio warnings to leave) is typed demonstrative though rule G treats such warnings as coercive; Chubb's row is guarded, noted only."
+}

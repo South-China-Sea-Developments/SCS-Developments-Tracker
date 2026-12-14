@@ -1,0 +1,46 @@
+{
+ "records_reviewed": 30,
+ "moves": 0,
+ "events": 30,
+ "findings_by_field": {
+  "decision": 1
+ },
+ "sources_unreachable": [
+  "https://thestar.com.my/news/regional/2020/01/08/indonesia-to-send-120-fishermen-to-natuna"
+ ],
+ "judged_from_excerpt": [
+  "ev-1446920cd4",
+  "ev-23d91fb5b9",
+  "ev-6a6c38585b",
+  "ev-89a7c2dcf9",
+  "ev-2f7bb1478d",
+  "ev-ed50c6b9db",
+  "ev-8a99f7b256",
+  "ev-4610eaed84",
+  "ev-9c9a8bcede",
+  "ev-dceab18de2",
+  "ev-7326de379c",
+  "ev-513803d5d6",
+  "ev-433c825f3d",
+  "ev-57d6723d07",
+  "ev-63d7872263",
+  "ev-1022594932",
+  "ev-3ba3d55bb4",
+  "ev-29ff83c313",
+  "ev-1e0efdfa96",
+  "ev-1a41921e8b",
+  "ev-f37027dca4",
+  "ev-dd021d9ea0",
+  "ev-80d81293ae",
+  "ev-cf6460705c",
+  "ev-971339b446",
+  "ev-156343700b",
+  "ev-b5c063aa94",
+  "ev-e142237919",
+  "ev-b30f806eed"
+ ],
+ "single_source_searched": [],
+ "sources_proposed": {},
+ "left_single_source": [],
+ "notes": "All 30 records are rejected events; 29 judged from excerpt, note and reference moves, and I agree with them. ev-a2d85c0cb2: opened its first cited source and two uncited ones found by one search; the Star URL was blocked (approval not answered). The checker refuses source findings on a rejected event, so the two supporting sources are given only in the decision finding's evidence and should be added if the event is accepted: https://jateng.antaranews.com/berita/296990/29-kapal-pantura-tiba-di-natuna (ANTARA Jawa Tengah, 2020-03-10) and https://kabar24.bisnis.com/read/20200309/15/1211029/amankan-kedaulatan-pemerintah-kirim-30-kapal-besar-ke-natuna (Bisnis Indonesia, 2020-03-09); their quotations were returned by the fetcher's summary, not checked against raw page text. Readings taken: continuation notes name lead events, not moves, and I did not look the leads up (outside the chunk); I read the chains as Vietnamese-boat seizures 2020-2023 -> ID201901, naval deployments 2021-2023 -> ID202001, mass sinkings 2017-2019 -> ID201501, statements 2020 -> the December 2019 protest. Outside the chunk, for the maintainer: if those readings hold, the reference moves' ongoing_through look short (ID201901 at 2020 against continuations noted to 2023; ID202001 at 2021 against 2022 and 2023; ID201501 at 2016 against sinkings to 2019), possibly because notes naming an event id do not advance the move. ev-29ff83c313 (December 2019 'strong protest', headline-only Google News stub) is noted 'Routine statement'; the rejection stands on the stub alone, but the protest itself looks like part of ID201902's episode rather than routine. Event sub-region 10 is used for Natuna waters although rules D/J say Natuna lies outside the ten polygons; left as is, since the accepted moves do the same."
+}

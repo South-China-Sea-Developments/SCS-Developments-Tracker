@@ -1,0 +1,40 @@
+{
+ "records_reviewed": 36,
+ "moves": 36,
+ "events": 0,
+ "reviewer_model": "none (mechanical)",
+ "findings_by_field": {
+  "ongoing_through": 36
+ },
+ "sources_unreachable": [],
+ "notes": {
+  "chubb_moves_not_proposed": [
+   [
+    "CN201002",
+    2021,
+    2022
+   ],
+   [
+    "PH201302",
+    2018,
+    2019
+   ],
+   [
+    "PH201406",
+    2016,
+    2018
+   ],
+   [
+    "VN199202",
+    2016,
+    2024
+   ],
+   [
+    "VN200903",
+    2016,
+    2026
+   ]
+  ],
+  "skipped_already_have_a_finding": []
+ }
+}

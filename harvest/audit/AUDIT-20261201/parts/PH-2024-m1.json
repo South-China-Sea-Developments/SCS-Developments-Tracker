@@ -1,0 +1,90 @@
+[
+ {
+  "kind": "move",
+  "id": "PH202406",
+  "field": "type",
+  "current": "coercive",
+  "proposed": "declarative",
+  "reasoning": "Rules §G: \"A law is declarative\"; administrative coercion is limited by the binding ruling to baselines that \"upgrade disputed waters to sovereign territorial seas\" and ADIZs. The Maritime Zones Act defines the zones under UNCLOS, writes the 2016 award and the name West Philippine Sea into law, and the Sea Lanes Act designates three lanes through the archipelago; the source reports no new baselines, no territorial sea drawn round a disputed feature, no penalty or consequence for other states. The archipelagic baselines stay those of the 2009 law. A claim without a threat of punishment is declarative however strong. The compiler's own suggestion was declarative (high).",
+  "evidence": "\"clearly define the Philippines' territorial waters, aligning the law to the [UNCLOS]\"; \"officially recognizes the 2016 South China Sea arbitral award\"; \"defined which sea lanes and air routes can be legally taken\" — https://philstar.com/music/2024/11/08/2398591/marcos-signs-laws-strengthening-territorial-rights-west-philippine-sea",
+  "chubb": "Chubb names as administrative coercion only baselines that \"upgrade disputed waters to sovereign territorial seas\" and ADIZs (IS). He treats the PRC's 1998 EEZ and Continental Shelf Law as writing claims \"into its domestic law\" (IS) and the Philippines' 2009 Baselines Law as a move \"oriented toward bolstering political support\" (SR99, p. 25), not as coercion. Nothing in the chunk's comparison set is a law.",
+  "confidence": "high"
+ },
+ {
+  "kind": "move",
+  "id": "PH202406",
+  "field": "issues",
+  "current": "administrative",
+  "proposed": "administrative, politics",
+  "reasoning": "Rules §H: tick every issue that applies; politics is \"the views and actions of domestic and international audiences toward the dispute\". The laws bind every future administration to the 2016 award and legislate the name West Philippine Sea, and were presented as giving the claim \"more teeth\": acts aimed at audiences as much as at administration.",
+  "evidence": "\"would give the country's claim over the West Philippine Sea more teeth\"; officials \"regardless of the administration would have to uphold the 2016 ruling\" — https://philstar.com/music/2024/11/08/2398591/marcos-signs-laws-strengthening-territorial-rights-west-philippine-sea",
+  "chubb": "SR99, p. 25: the 2009 Baselines Law is the one Philippine move of the 2000s \"oriented toward bolstering political support for its position\" (the politics issue). PH201402 and PH201406 (declarative) both carry administrative and politics.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "move",
+  "id": "PH202406",
+  "field": "ongoing_through",
+  "current": "2024",
+  "proposed": "2025",
+  "reasoning": "Rules §K: do not leave ongoing_through at the move's year \"for a law, a structure or an administrative arrangement that is plainly still in force\". RA 12064 and RA 12065 were signed on 8 November 2024 and have not been repealed; 2025 is the latest year the other moves of this chunk reach (later if the series is carried into 2026).",
+  "evidence": "\"signed into law two measures\" on \"Friday, November 8\" — https://philstar.com/music/2024/11/08/2398591/marcos-signs-laws-strengthening-territorial-rights-west-philippine-sea",
+  "chubb": "IS: declarative acts \"typically stay in effect in perpetuity unless actively renounced\"; laws and arrangements \"remain in place until abolished or abandoned\". PH201402 and PH201406 run past their own year.",
+  "confidence": "high"
+ },
+ {
+  "kind": "move",
+  "id": "PH202402",
+  "field": "ongoing_through",
+  "current": "2024",
+  "proposed": "2025",
+  "reasoning": "Rules §K: an administrative arrangement plainly still in force does not end in its own year. The National Maritime Council created by EO 57 kept operating: its chairman and spokesman spoke for it on 15 September 2024 (event ev-0d1ef93d8b of this chunk), and the order has not been revoked. 2025 is the latest year reached by the chunk's other moves.",
+  "evidence": "EO 57 \"renamed and reorganized the National Coast Watch Council (NCWC) as the National Maritime Council\" — https://philstar.com/headlines/2024/04/01/2344396/president-marcos-signs-order-maritime-security ; the NMC said the Philippines \"would maintain its presence over Escoda Shoal\" — https://philstar.com/headlines/2024/09/16/2385541/brp-teresa-magbanua-leaves-escoda-shoal",
+  "chubb": "IS: arrangements \"remain in place until abolished or abandoned\". PH201402 (declarative, domestic) is ongoing through 2015, a year past its own.",
+  "confidence": "high"
+ },
+ {
+  "kind": "move",
+  "id": "PH202405",
+  "field": "dyads",
+  "current": "PC",
+  "proposed": "PC PV PM",
+  "reasoning": "Rules §I: actor first, \"then every state whose claim the act impinges on\"; a claim over the Spratly area as a whole bears on every claimant there. An extended continental shelf west of Palawan lies beyond 200 nm in the Spratly area (the move's own sub-regions are 6 and 7, Spratly NE and SE), where Vietnam and Malaysia claim features and lodged their own shelf submission in 2009. The source names only China, so the two added dyads rest on the rule and the geography, not on a quoted passage.",
+  "evidence": "\"to register the country's entitlement to an extended continental shelf (ECS) in the West Palawan Region\" — https://www.philstar.com/headlines/2024/06/15/2363098/philippines-seeks-un-approval-extend-its-boundary-west-philippine-sea",
+  "chubb": "Appendix, Dyadic and issue analysis: areas that \"touch upon the EEZ and continental shelf claims of the Philippines as well as Vietnam\" were \"coded as both (P) and (V)\"; a claim to the Spratlys as a whole takes M, P and V. No shelf submission in the chunk's comparison set.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "move",
+  "id": "PH202403",
+  "field": "issues",
+  "current": "military, administrative",
+  "proposed": "military, administrative, fisheries",
+  "reasoning": "Rules §H: \"Tick every domain and issue that applies\". The move holds event ev-b257d8b70a, a BFAR mission to resupply Filipino fishermen at Escoda Shoal; the like cases at Scarborough (PH202306, PH202401), where state vessels supply fishermen, both carry fisheries.",
+  "evidence": "BFAR's Datu Sanday was on \"a humanitarian mission to resupply Filipino fishermen with diesel, food and medical supplies\" — https://philstar.com/headlines/2024/08/26/2380596/chinese-vessels-ram-philippines-ship-near-escoda",
+  "chubb": "Chubb's constant-presence cases (CN201303 Second Thomas, CN201407 Luconia) are demonstrative, physical, administrative only; none of them includes a fisheries-support mission, so none comparable on this point.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "move",
+  "id": "PH202403",
+  "field": "description",
+  "current": "The Philippine Coast Guard deployed its largest vessel, the 97-metre BRP Teresa Magbanua, to Escoda Shoal to deter suspected Chinese reclamation after a 18 April survey found crushed coral dumped there; by 11 May it had been on station 26 days and it stayed about five months until its withdrawal on 15 September 2024.",
+  "proposed": "The Philippine Coast Guard deployed its largest vessel, the 97-metre BRP Teresa Magbanua, to Escoda Shoal in mid-April to deter suspected Chinese reclamation, which a PCG survey on 18 April then documented; by 11 May it had been on station 26 days and it stayed about five months until its withdrawal on 15 September 2024.",
+  "reasoning": "The description puts the deployment after the 18 April survey, but its own event starts on 15 April and the source's count (26 days as of Saturday 11 May) puts the ship at the shoal before the survey. The order of the two facts is wrong against the source and against the record's date.",
+  "evidence": "\"has stayed in the area for 26 days as of Saturday\"; survey \"last April 18\" — https://philstar.com/headlines/2024/05/12/2354465/pcg-another-shoal-ruined-reclamation",
+  "chubb": "none comparable",
+  "confidence": "medium"
+ },
+ {
+  "kind": "event",
+  "id": "ev-48d7163252",
+  "field": "summary",
+  "current": "The Philippine Coast Guard deployed its largest vessel, the 97-metre BRP Teresa Magbanua, to Escoda Shoal to deter suspected Chinese reclamation after a 18 April survey found crushed coral dumped there; by 11 May it had been on station 26 days and it stayed about five months until its withdrawal on 15 September 2024.",
+  "proposed": "The Philippine Coast Guard deployed its largest vessel, the 97-metre BRP Teresa Magbanua, to Escoda Shoal in mid-April to deter suspected Chinese reclamation, which a PCG survey on 18 April then documented; by 11 May it had been on station 26 days and it stayed about five months until its withdrawal on 15 September 2024.",
+  "reasoning": "Same error as the move's description: the summary says the ship was sent after the 18 April survey, while the event's own start date (15 April) and the source's 26-day count place the deployment before it.",
+  "evidence": "\"has stayed in the area for 26 days as of Saturday\"; survey \"last April 18\" — https://philstar.com/headlines/2024/05/12/2354465/pcg-another-shoal-ruined-reclamation",
+  "chubb": "none comparable",
+  "confidence": "medium"
+ }
+]

@@ -1,0 +1,38 @@
+{
+ "records_reviewed": 12,
+ "moves": 4,
+ "events": 8,
+ "reviewer_model": "claude-fable-5-2",
+ "findings_by_field": {
+  "summary": 1,
+  "description": 2,
+  "ongoing_through": 2,
+  "source": 3,
+  "place": 1,
+  "issues": 1,
+  "subregions": 1,
+  "dyads": 1
+ },
+ "sources_unreachable": [
+  "https://files.pca-cpa.org/pcadocs/The%20Philippines'%20Written%20Responses%20on%20Itu%20Aba%20(25%20April%202016)%20(Annexes%20893-913).pdf"
+ ],
+ "judged_from_excerpt": [],
+ "single_source_searched": [
+  "ev-0f2946457c",
+  "ev-a0fbce106d",
+  "ev-aecd64893a"
+ ],
+ "sources_proposed": {
+  "ev-0f2946457c": [
+   "https://www.globalsecurity.org/wmd/library/news/taiwan/2012/taiwan-120507-cna01.htm",
+   "https://www.globalsecurity.org/wmd/library/news/taiwan/2011/taiwan-110612-cna02.htm"
+  ],
+  "ev-aecd64893a": [
+   "https://cybsbox.cy.gov.tw/CYBSBoxSSL/edoc/download/64497"
+  ]
+ },
+ "left_single_source": [
+  "ev-a0fbce106d"
+ ],
+ "notes": "TW201101: the sources show no marines returned in 2011 (marine training of the CGA garrisons instead); summary and description corrected, type kept demonstrative/novelty, but the maintainer may prefer to withdraw the move as a weak act. Dyads not filed pending the ruling on Taiwan's dyads: TW201101 RA (Pratas and Taiping: would be RC RP RV) and TW200801 RA RV RP (would be RC RP RV); TW200901 RA kept (claim to all four groups, like CN200503). TW200701 dyads RC -> RC RP RV was filed because it is not an RA case (the Taiping event adds P and V). TW200801 ongoing_through 2008 looks short (airstrip and air force detachment stay in place) but no source read here shows a later year, so no finding. TW200701: the Control Yuan report gives both 17 and 19 January 2007 for the park; 17 January kept. ev-201ba334c7: PCA PDF failed (client error), judged from the record's second source (Control Yuan report), which opened. taiwantt.org.tw and taiwan.nps.gov.tw first answered 'provenance required' and opened after one title search each (three searches used). ev-a0fbce106d: two searches found no second authoritative report of the 9 May 2009 statement (only the CNA copy already cited); the boca.gov.tw MOFA pages found are 2011 statements, outside this chunk. Sub-region tests by ray-casting on the geojson (no shapely): Taiping -> 5, 16.0N 114.5E -> 4, Pratas -> none. Source finding for ev-aecd64893a: the Control Yuan page has no title line or date; title built from its 案由, pub_date empty."
+}

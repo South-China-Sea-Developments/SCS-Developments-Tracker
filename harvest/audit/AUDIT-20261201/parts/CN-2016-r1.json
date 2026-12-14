@@ -1,0 +1,9 @@
+[
+ {"kind": "event", "id": "ev-5a17d118f5", "field": "place",
+  "current": "Riji Jiao (Ladd Reef) | 8.11667 | 111.00000 | feature | 9",
+  "proposed": "Riji Jiao (Ladd Reef) | 8.66583 | 111.67667 | feature | 3",
+  "reasoning": "Placement is a lookup, coordinates over a feature name (rules §J). The event carries the stale Wikidata position of Ladd Reef (gazetteer.csv), which the project's own gazetteer_extra.csv corrects to 8.66583, 111.67667 ('Wikidata had it ~95 km off'); that point falls in polygon 3 (Central W) of mavd_subregions.geojson, not 9 (Nam Con Son). Decision (reject, continuation of CN198705) unaffected.",
+  "evidence": "data/reference/gazetteer_extra.csv, ladd-reef: 'position: Wikipedia, Ladd Reef (8°39′57″N 111°40′36″E)'; point-in-polygon test: 8.66583N 111.67667E -> Location_Number 3; 8.11667N 111.0E -> 9.",
+  "chubb": "none comparable",
+  "confidence": "high"}
+]

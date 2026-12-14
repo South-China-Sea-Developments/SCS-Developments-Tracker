@@ -1,0 +1,79 @@
+[
+ {
+  "kind": "move",
+  "id": "PH201601",
+  "field": "issues",
+  "current": "administrative, politics",
+  "proposed": "politics",
+  "reasoning": "Administrative is \"the state's civilian administrative capacities over the area\" (rules H). The three events are statements on the arbitral award and on the terms of talks with China, made in Manila and at ASEM: they address audiences' views of the dispute (politics) and change nothing in Philippine administration of the area.",
+  "evidence": "\"welcomes the issuance\" of the Award; \"exercise restraint and sobriety\" (https://riyadhpe.dfa.gov.ph/newsroom/press-releases/2762-pr-114-2016); rejection of talks \"outside of the arbitral ruling\" (https://www.philstar.com/headlines/2016/07/19/1604466/philippines-rejects-talks-not-based-arbitral-ruling-china-warns-confrontation)",
+  "chubb": "PH201301 (notice of arbitration, 2013): declarative, diplomatic, issue politics only, PC. PH201202 and PH201401 (public campaign, rhetoric): politics only.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "event",
+  "id": "ev-0611c0f83f",
+  "field": "summary",
+  "current": "Two Philippine Coast Guard ships, the newly acquired BRP Tubbataha and the BFAR-type monitoring, control and surveillance vessel MCS 3010, arrived at Panatag (Scarborough) Shoal on 5 November 2016 to conduct patrols, on the directive of Transportation Secretary Tugade for the PCG to patrol the Philippine EEZ, the first Philippine government patrol there since Filipino fishermen regained access.",
+  "proposed": "Two Philippine Coast Guard ships, the newly acquired BRP Tubbataha and the BFAR-type monitoring, control and surveillance vessel MCS 3010, arrived at Panatag (Scarborough) Shoal on 5 November 2016 to conduct patrols, on the directive of Transportation Secretary Tugade for the PCG to patrol the Philippine EEZ; the PCG spokesman said patrols at the shoal had resumed in August 2016 after a three-year hiatus (Kyodo).",
+  "reasoning": "The cited Philippine Star report does not say this was the first government patrol since fishermen regained access; a Kyodo report of the same announcement has the PCG spokesman dating the resumption of patrols to August 2016. The novelty against 2015 (no patrols) stands; the unsupported 'first' claim should go.",
+  "evidence": "\"the patrols resumed in August after a three-year hiatus\" (https://abs-cbn.com/news/11/08/16/philippines-resumes-coast-guard-patrols-at-disputed-shoal)",
+  "chubb": "none comparable",
+  "confidence": "medium"
+ },
+ {
+  "kind": "move",
+  "id": "PH201602",
+  "field": "description",
+  "current": "Two Philippine Coast Guard ships, the newly acquired BRP Tubbataha and the BFAR-type monitoring, control and surveillance vessel MCS 3010, arrived at Panatag (Scarborough) Shoal on 5 November 2016 to conduct patrols, on the directive of Transportation Secretary Tugade for the PCG to patrol the Philippine EEZ, the first Philippine government patrol there since Filipino fishermen regained access.",
+  "proposed": "Two Philippine Coast Guard ships, the newly acquired BRP Tubbataha and the BFAR-type monitoring, control and surveillance vessel MCS 3010, arrived at Panatag (Scarborough) Shoal on 5 November 2016 to conduct patrols, on the directive of Transportation Secretary Tugade for the PCG to patrol the Philippine EEZ; the PCG spokesman said patrols at the shoal had resumed in August 2016 after a three-year hiatus (Kyodo).",
+  "reasoning": "Same as the summary finding on ev-0611c0f83f: the 'first patrol since fishermen regained access' clause is not in the cited source, and Kyodo reports the PCG spokesman saying patrols resumed in August 2016 after a three-year hiatus. The intensification (novelty: patrols at the shoal resumed, none in 2015) is then stated from the sources.",
+  "evidence": "\"the patrols resumed in August after a three-year hiatus\" (https://abs-cbn.com/news/11/08/16/philippines-resumes-coast-guard-patrols-at-disputed-shoal)",
+  "chubb": "none comparable",
+  "confidence": "medium"
+ },
+ {
+  "kind": "event",
+  "id": "ev-0611c0f83f",
+  "field": "source",
+  "current": "https://www.philstar.com/headlines/2016/11/08/1640554/2-coast-guard-ships-arrive-panatag",
+  "proposed": "https://abs-cbn.com/news/11/08/16/philippines-resumes-coast-guard-patrols-at-disputed-shoal | Philippines resumes coast guard patrols at disputed shoal | ABS-CBN News (Kyodo News) | 2016-11-08 | en | the patrols resumed in August after a three-year hiatus",
+  "reasoning": "Kyodo news agency report carried by ABS-CBN; reports the same PCG announcement and adds that patrols had resumed after a three-year hiatus, the basis of the novelty criterion; relied on by the summary and description findings.",
+  "evidence": "https://abs-cbn.com/news/11/08/16/philippines-resumes-coast-guard-patrols-at-disputed-shoal (see excerpt)",
+  "chubb": "",
+  "confidence": "medium"
+ },
+ {
+  "kind": "event",
+  "id": "ev-0611c0f83f",
+  "field": "source",
+  "current": "https://www.philstar.com/headlines/2016/11/08/1640554/2-coast-guard-ships-arrive-panatag",
+  "proposed": "https://www.gmanetwork.com/news/news/nation/587810/philippine-ships-start-patrolling-scarborough-shoal/story/ | Philippine ships start patrolling Scarborough Shoal | GMA News Online | 2016-11-07 | en | Two Philippine Coast Guard (PCG) ships are now patrolling the Scarborough Shoal",
+  "reasoning": "National news organisation reporting the PCG commandant's announcement a day before the cited report; independently confirms the two ships' arrival 'last Saturday' (5 November).",
+  "evidence": "https://www.gmanetwork.com/news/news/nation/587810/philippine-ships-start-patrolling-scarborough-shoal/story/ (see excerpt)",
+  "chubb": "",
+  "confidence": "medium"
+ },
+ {
+  "kind": "event",
+  "id": "ev-f9ecc84c77",
+  "field": "source",
+  "current": "https://www.philstar.com/headlines/2016/07/19/1604466/philippines-rejects-talks-not-based-arbitral-ruling-china-warns-confrontation",
+  "proposed": "https://globalnation.inquirer.net/141546/manila-rejects-beijing-condition-for-talks | Manila rejects Beijing condition for talks | Philippine Daily Inquirer | 2016-07-20 | en | bilateral negotiations but outside of and in disregard of the arbitral ruling",
+  "reasoning": "Newspaper of record; gives Yasay's own words on Wang Yi's proposal and his rejection of it at the ASEM summit in Mongolia.",
+  "evidence": "https://globalnation.inquirer.net/141546/manila-rejects-beijing-condition-for-talks (see excerpt)",
+  "chubb": "",
+  "confidence": "high"
+ },
+ {
+  "kind": "event",
+  "id": "ev-920f4be045",
+  "field": "source",
+  "current": "https://www.philstar.com/headlines/2016/12/20/1655206/philippines-not-deviating-arbitral-court-ruling-scs",
+  "proposed": "https://globalnation.inquirer.net/?p=150895 | Yasay: Duterte won't deviate from South China Sea ruling | Philippine Daily Inquirer | 2016-12-19 | en | he will not deviate from the four corners of the ruling",
+  "reasoning": "Newspaper of record, published on the day of the statement (19 December 2016); quotes Yasay's statement directly.",
+  "evidence": "https://globalnation.inquirer.net/?p=150895 (see excerpt)",
+  "chubb": "",
+  "confidence": "high"
+ }
+]

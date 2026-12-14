@@ -1,0 +1,33 @@
+{
+ "records_reviewed": 13,
+ "moves": 4,
+ "events": 9,
+ "findings_by_field": {
+  "type": 1,
+  "ongoing_through": 2,
+  "domains": 2,
+  "place": 1,
+  "source": 1
+ },
+ "sources_unreachable": [
+  "https://www.thejakartapost.com/news/2017/07/18/indonesia-shrugs-off-chinas-protest-over-north-natuna-seas-name",
+  "https://mongabay.co.id/2019/02/28/vietnam-negara-dominan-pelaku-iuuf-di-laut-indonesia/"
+ ],
+ "judged_from_excerpt": [
+  "ev-a490d1574c"
+ ],
+ "single_source_searched": [
+  "ev-fe9e0db5e6",
+  "ev-12bf9726c5"
+ ],
+ "sources_proposed": {
+  "ev-12bf9726c5": [
+   "https://www.thejakartapost.com/news/2019/04/30/indonesia-vietnam-clash-again-sea.html"
+  ]
+ },
+ "left_single_source": [
+  "ev-fe9e0db5e6"
+ ],
+ "reviewer_model": "claude-fable-5-2",
+ "notes": "Three Jakarta Post URLs first answered that they needed approval; two opened after a title search listed the same URL (2019-02-27, 2017-07-15), the third (2017-07-18) then failed at its site, so ev-a490d1574c was judged from its excerpts. ev-fe9e0db5e6: the only further candidate found (Mongabay Indonesia, 2019-02-28) redirected in a loop and was not read; left single-source. ID201801 subregions: I would code none (Selat Lampa on Natuna Besar is west of polygon 10, which starts near 108.4E), but the checker refuses an empty subregions value, so only the event's place finding carries it; the move's sub-region should follow if that is taken. The other events (North Natuna EEZ waters, about 5-6N 108.5-109E) fall inside polygon 10 on a point test, so their sub-region 10 stands, although the guide's section D says the Natuna waters lie outside the ten polygons: the guide and the geojson disagree there. ID201801 as an act: AMTI (cited by the record) argues the base is not mainly about China and it stands on undisputed territory; I left the acceptance and the IC dyad, low doubt, for the maintainer. ev-12bf9726c5: RFA says the deputy ambassador was summoned, The Jakarta Post names Ambassador Pham Vinh Quang; summary left as is. ev-03fee649f2: RFA body says at least 65 Chinese ships (63 fishing boats and two coast guard vessels), and does not mention the 31 December blocking, which rests on Tempo (not opened). RFA writes the corvette's name as KRI TPD-381. ID201701 ongoing_through: 2019 is the latest year the chunk's sources show the name in official use; no source finding added since the passage is in a source already cited in the chunk for another event. The pub_date of the Jakarta Post protest article under ev-c750c4bf67 is 2019-12-30 on the page although its URL says 2020/01/01 (record already has 2019-12-30). Reading taken: the move's type findings follow the binding ruling that naming without presence is declarative."
+}

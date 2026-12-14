@@ -1,0 +1,68 @@
+[
+ {
+  "kind": "move",
+  "id": "ID199303",
+  "field": "dyads",
+  "current": "IU",
+  "proposed": "IA",
+  "reasoning": "Guide §I: \"Don't use U for 'no particular target' — that is A\"; U is reserved for the US. The exercise names no adversary: the scenario enemy operates from an unnamed Spratly base and the officer addresses 'regional countries' at large. No US link appears. Judged from the record's excerpt and summary (the FBIS text could not be opened).",
+  "evidence": "Record summary: drill meant 'to make regional countries aware of the need to respect their neighbours' sovereignty'; excerpt: 'intercepted and destroyed a cargo ship and a tanker near Kayuara Island' (https://archive.org/download/micro_IA1176901_1084/micro_IA1176901_1084_djvu.txt, not reachable in this job)",
+  "chubb": "None comparable in the set; Chubb's appendix rule gives A to acts with 'implications for states at large', military exercises among them.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "event",
+  "id": "ev-11f379bf83",
+  "field": "date",
+  "current": "1991-09-01 | 1991-09-30 | month",
+  "proposed": "1991-09-17 | 1991-09-17 | day",
+  "reasoning": "The ANTARA item is dated 19 September 1991 (a Thursday) and says the deportation took place 'on Tuesday', i.e. 17 September 1991; the day is recoverable, so month precision understates the source. Judged from the record's excerpt (the FBIS text could not be opened).",
+  "evidence": "'deported to their home country on Tuesday after serving a two-month prison term' (https://archive.org/download/micro_IA1176901_0500/micro_IA1176901_0500_djvu.txt, excerpt as held in the record)",
+  "chubb": "none comparable",
+  "confidence": "medium"
+ },
+ {
+  "kind": "move",
+  "id": "ID199101",
+  "field": "domains",
+  "current": "domestic, physical",
+  "proposed": "physical",
+  "reasoning": "Domestic is 'laws, directives, administrative changes, and propaganda aimed at the home population' (guide §H). The act is the seizure of boats in Natuna waters and the punishment of their crews: a real-world enforcement action, with the trial as its sequel, not a measure aimed at the home audience. Chubb codes arrests followed by charges as physical only.",
+  "evidence": "'deported to their home country on Tuesday after serving a two-month prison term' (record excerpt, FBIS-EAS-91-182)",
+  "chubb": "PH199504 (62 PRC fishers detained, charges pressed, arraignment in court): coercive, domains physical only. PH199101 and PH199202 (arrests of fishers): physical only.",
+  "confidence": "low"
+ },
+ {
+  "kind": "move",
+  "id": "ID198301",
+  "field": "ongoing_through",
+  "current": "1985",
+  "proposed": "2026",
+  "reasoning": "Guide §K: do not leave ongoing_through short 'for a law ... plainly still in force'; declarative acts 'stay in effect in perpetuity unless actively renounced'. Law No. 5 of 1983 has not been repealed: the state audit board's legal database lists its status as in force. 2026 is the latest year the data carry.",
+  "evidence": "JDIH BPK entry for the law, Status field: 'Berlaku' (https://peraturan.bpk.go.id/Details/46985/uu-no-5-tahun-1983)",
+  "chubb": "CN198804 (Hainan Province established, 1988) and CN199601 (marine research rules, 1996) both run to 2015, the end of Chubb's data.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "event",
+  "id": "ev-7453dbabf6",
+  "field": "source",
+  "current": "https://jdih.kemenkeu.go.id/api/download/fulltext/1983/5TAHUN~1983UU.htm ; https://static.un.org/depts/los/LEGISLATIONANDTREATIES/STATEFILES/IDN.htm",
+  "proposed": "https://peraturan.bpk.go.id/Details/46985/uu-no-5-tahun-1983 | Undang-undang (UU) Nomor 5 Tahun 1983 tentang Zona Ekonomi Eksklusif Indonesia | JDIH BPK (Badan Pemeriksa Keuangan Republik Indonesia) |  | id | Undang-undang (UU) Nomor 5 Tahun 1983 tentang Zona Ekonomi Eksklusif Indonesia",
+  "reasoning": "Official legal database of Indonesia's state audit board; it adds what the two cited sources lack, the law's current status (in force) beside its enactment date of 18 October 1983, and supports the ongoing_through finding on ID198301.",
+  "evidence": "https://peraturan.bpk.go.id/Details/46985/uu-no-5-tahun-1983 (see excerpt)",
+  "chubb": "",
+  "confidence": "medium"
+ },
+ {
+  "kind": "move",
+  "id": "ID198002",
+  "field": "ongoing_through",
+  "current": "1980",
+  "proposed": "1983",
+  "reasoning": "Guide §K: declarative legal acts stay in effect unless renounced. The 1980 proclamation was not withdrawn; the 1983 law cites it as standing in its first recital and then replaces it as the legal basis (ID198301). It therefore ran at least until 1983, when the statute takes over.",
+  "evidence": "'pada tanggal 21 Maret 1980 telah dikeluarkan Pengumuman Pemerintah' (https://jdih.kemenkeu.go.id/api/download/fulltext/1983/5TAHUN~1983UU.htm); 'Declaration by the Government of Indonesia concerning the Exclusive Economic Zone of Indonesia, 21 March 1980' (https://static.un.org/depts/los/LEGISLATIONANDTREATIES/STATEFILES/IDN.htm)",
+  "chubb": "CN198804 and CN199601 (domestic legal and administrative acts) run to the end of Chubb's data; statements such as PH199201 stay in their year.",
+  "confidence": "medium"
+ }
+]

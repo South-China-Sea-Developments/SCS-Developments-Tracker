@@ -1,0 +1,17 @@
+{
+ "records_reviewed": 16,
+ "moves": 7,
+ "events": 9,
+ "findings_by_field": {
+  "type": 1,
+  "ongoing_through": 1,
+  "subregions": 1,
+  "dyads": 1,
+  "issues": 1,
+  "description": 1,
+  "intensification_criterion": 1
+ },
+ "sources_unreachable": [],
+ "judged_from_excerpt": [],
+ "notes": "All nine first sources opened (through WebFetch, which returns a small model's answer, not page text; quotes in evidence are those it returned in quotation marks or the chunk's own excerpts). Readings taken: (1) CN202401 kept as a frequency move on the 1,652 to 1,939 ship-day figures, but it is borderline: AMTI calls 2024 patrols largely consistent with past years, puts the Scarborough rise down mostly to AIS data quality, gives no 2023 figure for Luconia, and shows Second Thomas falling (302 to 263 days); the real rise is Vanguard Bank (221 to 354, against 310 in 2022). The maintainer may want the description to lean on Vanguard Bank and Thitu only. Its event carries Luconia's coordinates with precision 'feature' under a five-feature name; left as is. Its ongoing_through 2024 not tested against 2025 patrol data (no source in the chunk). (2) CN202402 kept declarative under the binding ruling (administrative coercion limited to baselines and ADIZs); its move ticks sub-regions 2-10 while its event has none, left as either is allowed for a general declarative; 'CCG Order No. 3' is not in the Philstar source, which gives only the title. ongoing_through proposed as 2026 because 21 moves in data/moves.csv already run to 2026. (3) CN202407: sub-region 10 checked by point-in-polygon for the East Natuna block and holds, despite the guide's remark that Natuna waters lie outside the polygons. The source gives only 21 October and 'three times' in a week; I recall Bakamla dating the entries 21, 24 and 25 October, which would make date_end 2024-10-25, but could not confirm from the fetched source, so no finding. (4) CN202404: 'Manila filed a diplomatic protest' is not in the Tribune article (the AFP 'reported the incident to the Department of Foreign Affairs'); no coding effect. Chubb coded radio challenges to aircraft (CN201501) demonstrative; flares in an aircraft's path are physical interference, so coercive stands. (5) ev-932ccb56fc: the Tribune article names CCG 5205 for the first ram and 5202 for the second and third; the summary credits all three to 5205 (the chunk's excerpt itself says 5202); possibly a typo in the source, no coding effect. ev-6567e6e397: the source has 21551 ramming and other CCG ships firing water cannon. ev-3c31156a99's review note says the source could not be fetched; it opened now and supports the summary. (6) Consistency outside the chunk: the 2023 moves CN202301, CN202305, CN202306 tick diplomatic as well as physical because their descriptions include the Foreign Ministry's defence; the 2024 moves CN202403 and CN202405 had the same kind of statements ('professional and restrained'; vessels 'illegally entered') and tick physical only. One of the two practices should be made uniform. (7) I read the sub-region geojson and two columns of data/moves.csv (read-only) beyond the files named in the brief, to settle the Natuna polygon and the latest ongoing year."
+}

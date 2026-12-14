@@ -1,0 +1,44 @@
+{
+ "records_reviewed": 15,
+ "moves": 7,
+ "events": 8,
+ "reviewer_model": "claude-fable-5-2",
+ "findings_by_field": {
+  "type": 1,
+  "subregions": 1,
+  "description": 1,
+  "summary": 1,
+  "source": 5
+ },
+ "sources_unreachable": [],
+ "judged_from_excerpt": [],
+ "single_source_searched": [
+  "ev-5166e52f1d",
+  "ev-b0585d4e3a",
+  "ev-62ee135542",
+  "ev-0934929e97",
+  "ev-7f733197fe",
+  "ev-4876258964"
+ ],
+ "sources_proposed": {
+  "ev-5166e52f1d": [
+   "https://www.thejakartapost.com/news/2018/05/19/chinese-bombers-make-debut-landing-on-disputed-south-china-sea-runway.html"
+  ],
+  "ev-b0585d4e3a": [
+   "https://en.qdnd.vn/vietnam-s-seas-and-islands/vietnam-resolutely-opposes-china-s-activities-in-bombay-reef-499287"
+  ],
+  "ev-62ee135542": [
+   "https://www.chinadaily.com.cn/a/201705/02/WS59bb9417a310d4d9ab7eabd2.html"
+  ],
+  "ev-0934929e97": [
+   "https://www.voanews.com/a/repsol-drilling-suspended-vietnam-oil-block-disputed-south-china-sea/3970412.html"
+  ],
+  "ev-7f733197fe": [
+   "https://www.philstar.com/headlines/2017/08/10/1727520/photos-disprove-chinas-claim-halting-land-reclamation"
+  ]
+ },
+ "left_single_source": [
+  "ev-4876258964"
+ ],
+ "notes": "All eight first sources opened (several from the fetcher's stored copies). Coordinates tested against mavd_subregions.geojson by point-in-polygon: Woody, Bombay Reef and North Island fall in 2, Gaven Reef in 5, Block 136-03 in 9; all stated sub-regions hold. ev-4876258964 left single-source: the one agency page found (CNBC, 2017-12-15 in its URL) showed no title or date when read, so nothing proposed. Pages read and not proposed: Philstar 2018-11-21 on Bombay Reef (adds nothing beyond AMTI), Inquirer on the bombers (no date on page), CNBC 2017-07-23 on Repsol (no title or date shown), ABS-CBN 2017-08-11 (same content as Philstar), Lawfare 2017-03-07 (Ku and Mirasola; title not shown whole). Readings taken and doubts not filed as findings: (1) CN201703 criterion 'frequency' for a ban a month longer: none of the three criteria fits well; kept. Lawfare (Ku and Mirasola, 7 March 2017) reads the 2017 moratorium as 'consistent with its past practice' but confirms it runs north of the 12th parallel and covers Scarborough, which supports dyads CV CP and sub-regions 1-4; the maintainer may want to weigh whether a longer ban is an intensification at all. (2) CN201705: AMTI's page is a February 2017 post updated 9 August 2017 and says the North Island reclamation began in 2016 (washed out by a typhoon in October 2016) and Triton imagery dates from November 2016; the description itself says 'continuing'. Whether 2017 is a year-on-year intensification (scope) against 2016 Paracel work that the dataset never coded is open; I kept it, low certainty. Event ev-4876258964 also covers Spratly construction, which continues Chubb's CN201504 (ongoing through 2020); its summary says 'reclamation continued at North, Tree and Triton' where AMTI's year-end page reports buildings and radar towers there (dredging and reclamation at Tree only). (3) CN201804: the description says Vietnam and the Philippines protested; none of the three pages read (AMTI, AFP, Inquirer) reports either protest, only the US criticism. Unverified, not a coding matter. AMTI's page meta description gives 17 May for the announcement, the text 18 May. (4) CN201704: the RFA page gives no date for Fan Changlong cutting short his visit (start date 2017-06-18 rests on other knowledge) and says Repsol was ordered out 'last week', i.e. the week of 17 July, with the report on 24 July. (5) CN201805: Bombay Reef was 'largely untouched' with a decades-old lighthouse, not wholly untouched; a fixed platform is a structure that §K says stays open until removed, but no source read shows it after December 2018, so no ongoing_through finding. (6) CN201806 agrees with Chubb's CN201305 (Cowpens: coercive, physical, military, CU). The Philstar/AFP page carries no Chinese statement; the MFA page (second source) was not opened. (7) CN201701 subregions: I would have proposed none; the checker refuses an empty value, so the finding proposes Chubb's 2-10 pattern (CN201302) and names 'none' as the alternative."
+}

@@ -1,0 +1,23 @@
+{
+ "records_reviewed": 13,
+ "moves": 2,
+ "events": 11,
+ "findings_by_field": {
+  "issues": 1,
+  "description": 1,
+  "summary": 1
+ },
+ "sources_unreachable": [
+  "https://www.taiwannews.com.tw/en/news/6373923",
+  "https://www.taiwannews.com.tw/en/news/6157464",
+  "https://www.taiwannews.com.tw/en/news/6102502",
+  "https://www.taiwannews.com.tw/en/news/6201126",
+  "https://news.pts.org.tw/article/770439",
+  "https://www.mofa.gov.tw/News_Content.aspx?n=96&s=119166",
+  "https://en.mofa.gov.tw/News_Content.aspx?n=1329&s=119173",
+  "https://www.mofa.gov.tw/News_Content.aspx?n=97&s=120647",
+  "https://www.cga.gov.tw/GipOpen/wSite/ct?xItem=162921&ctNode=1279&mp=999",
+  "https://www.cga.gov.tw/GipOpen/wSite/ct?xItem=164647&ctNode=1279&mp=999"
+ ],
+ "notes": "13 records: 2 moves, 5 events in them, 6 other events (all rejected as continuations). 3 findings. Sources: taiwannews.com.tw answered client_error on every 2025 page; mofa.gov.tw, en.mofa.gov.tw, cga.gov.tw and news.pts.org.tw were blocked by a fetch permission request nobody answered, so the two MOFA statements and the firing notices were judged from their excerpts and notes (after two CGA notice pages were refused, the other two Taiping notice pages and the PDFs were not tried). Focus Taiwan 202503210013 gave its lead paragraph only (paywall). ev-80e8827849 was checked against its third and fourth sources and against the Taipei Times report of the same CGA briefing (not a packet source); ev-6bed3c3961 has one source, unreachable, and was judged from its excerpt, with ANI/Tribune of 23 Jun 2025 confirming the 111-incident and seven-seizure figures. Readings taken: (1) TW202501 is kept as novelty: no CGA response to a CCG ship near Pratas is known for 2024, though AMTI shows CCG ships there that year; under Chubb's counterfactual a coder could hold that Taipei would have answered the same way in 2024, and the maintainer may want to weigh that. (2) Its fishing-boat events are kept in the move and the fisheries flag proposed; the alternative is to take ev-6bed3c3961 out as routine enforcement. (3) Not raised as findings because they are conventions running through all Taiwan rows, not these records alone: Pratas moves carry sub-region 4 although Pratas lies outside the ten polygons (the validator refuses a project move without a sub-region, and rereview cannot propose an empty one); Pratas events carry no coordinates because the gazetteer types Pratas as an island group; Taiping moves use dyad RA (TW202502 here) where the guide's sentence on Itu Aba gives C, P and V; and continuation notes name an earlier event, not a move, so no move's ongoing_through is carried forward by the quarterly-drill and MOFA-statement rejections (the Taiping drill chain ends at a 2023 event; TW201606 stands at 2017). TW202502: TVBS says the Panshi footage was 'first revealed', which the description's 'first publicised berthing' renders correctly; agreed as coded."
+}

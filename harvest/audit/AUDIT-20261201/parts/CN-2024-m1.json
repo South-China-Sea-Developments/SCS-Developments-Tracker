@@ -1,0 +1,79 @@
+[
+ {
+  "kind": "move",
+  "id": "CN202406",
+  "field": "type",
+  "current": "force",
+  "proposed": "coercive",
+  "reasoning": "Binding ruling (rules §G): 'Violence against people or vessels is coercive, however severe', and it names this very record as coercive, not force. The crew was boarded and beaten and the catch taken; no feature changed hands (China has held the Paracels since 1974).",
+  "evidence": "'The Chinese personnel beat the crew with iron bars' (https://www.rfa.org/english/news/southchinasea/philippines-south-china-sea-china-vietnam-10042024150348.html); the article reports no change of control of any feature.",
+  "chubb": "All 18 MATS force cases are takings of a feature (CN201205 Scarborough is force because the shoal was seized); no Chubb case codes violence against a crew as force.",
+  "confidence": "high"
+ },
+ {
+  "kind": "move",
+  "id": "CN202402",
+  "field": "ongoing_through",
+  "current": "2024",
+  "proposed": "2026",
+  "reasoning": "Rules §K: do not leave ongoing_through at the move's year for a law plainly still in force; such acts 'remain in place until abolished or abandoned'. The regulation took effect on 15 June 2024 and nothing shows a repeal; other moves in the data already run to 2026.",
+  "evidence": "Regulations 'which will take effect on June 15' (https://philstar.com/headlines/2024/05/17/2355883/china-mobilizes-coast-guard-detain-trespassers-south-china-sea-without-trial).",
+  "chubb": "CN199601 (1996 State Council research rules, CA) and CN201209 (2012 Hainan board-and-search rules, CA) are carried as ongoing to the end of the data (2015, 2016), not closed in their own year.",
+  "confidence": "high"
+ },
+ {
+  "kind": "move",
+  "id": "CN202401",
+  "field": "subregions",
+  "current": "10",
+  "proposed": "4, 5, 6, 9, 10",
+  "reasoning": "Rules §J: tick each sub-region the move's acts fall in. The move's own description and its event name patrols at Scarborough (4), Thitu (5), Second Thomas (6), Vanguard Bank (9) and Luconia (10); only Luconia's sub-region is ticked, and the largest rise is at Vanguard Bank (221 to 354 days). Point-in-polygon check against mavd_subregions.geojson confirms the five zones.",
+  "evidence": "'Patrols observed in 2024 amounted to 1,939 ship days' (https://amti.csis.org/china-coast-guard-patrols-in-2024-an-exercise-in-futility/); the article gives per-feature counts for Scarborough, Second Thomas, Thitu, Vanguard Bank and Luconia.",
+  "chubb": "Chubb ticks the zone of each patrolled feature: CN201301 Luconia patrols 10, CN201303 Second Thomas presence 6, CN201407 Luconia presence 10.",
+  "confidence": "high"
+ },
+ {
+  "kind": "move",
+  "id": "CN202401",
+  "field": "dyads",
+  "current": "CA",
+  "proposed": "CP CV CM",
+  "reasoning": "Rules §I: a feature-specific act implicates the claimants to that feature; A is for acts bearing on states at large (airspace rules, exercises in unspecified waters). These patrols are counted at named features: Scarborough, Thitu and Second Thomas (Philippines), Vanguard Bank (Vietnam), Luconia (Malaysia).",
+  "evidence": "AMTI counts patrol days at Scarborough, Thitu, Second Thomas, Vanguard Bank and Luconia, with runs through Vietnamese and Malaysian oil and gas areas (https://amti.csis.org/china-coast-guard-patrols-in-2024-an-exercise-in-futility/).",
+  "chubb": "CN201301 (patrols encompass Luconia) CM; CN201407 (permanent presence at Luconia) CM; CN201303 (constant presence at Second Thomas) CP. None of Chubb's feature patrols is CA.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "move",
+  "id": "CN202405",
+  "field": "issues",
+  "current": "military",
+  "proposed": "military, administrative",
+  "reasoning": "Rules §H: administrative is 'the state's civilian administrative capacities over the area', and military is not to be ticked for coast-guard activity unless it bears on a military advantage. All three events are coast guard action against Philippine civilian-agency ships (two PCG patrol vessels, a BFAR fisheries ship, the PCG flagship stationed at the shoal), so the contest is over civilian presence at Sabina; military can stay for the supply run to the Patag and Lawak outposts.",
+  "evidence": "'another CCG ship rammed the port and starboard sides of the BRP Bagacay' (https://www.gmanetwork.com/news/topstories/nation/917562/us-condemns-china-s-dangerous-maneuvers-in-latest-collisions-at-escoda-shoal/story); 'ship 21551 rammed Datu Sanday on its port side' (https://www.philstar.com/headlines/2024/08/25/2380489/china-coast-guard-vessels-ram-bfar-ship-headed-escoda-shoal); 'rammed the starboard side of the BRP Teresa Magbanua' (https://tribune.net.ph/2024/08/31/china-vessel-rams-thrice-unprovocative-phl-ship-at-escoda).",
+  "chubb": "CN201303 (constant presence at Second Thomas) is administrative only; CN201501 (challenges near the Spratly outposts) is administrative and military. The project's own CN202307 (2023, Thitu) is administrative, military.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "move",
+  "id": "CN202405",
+  "field": "description",
+  "current": "China Coast Guard ships collided with and rammed the Philippine Coast Guard vessels BRP Cape Engaño and BRP Bagacay near Sabina Shoal while they were en route to Patag and Lawak islands, holing the Cape Engaño's deck and damaging the Bagacay.",
+  "proposed": "China Coast Guard ships extended ramming and water-cannon attacks on Philippine government vessels to Sabina (Escoda) Shoal in August 2024: on 19 August they collided with and rammed the Philippine Coast Guard's BRP Cape Engaño and BRP Bagacay, en route to Patag and Lawak islands, holing the Cape Engaño's deck; on 25 August ship 21551 rammed the fisheries bureau's BRP Datu Sanday while other ships fired water cannon; on 31 August the coast guard flagship BRP Teresa Magbanua, stationed at the shoal since April, was rammed three times and holed.",
+  "reasoning": "Checklist item 11: the description is written from the sources 'with the intensification named'. The move carries three events (19, 25 and 31 August) but its description is the first event's summary alone; it omits the ramming of the ship stationed at the shoal and does not say what the scope criterion rests on.",
+  "evidence": "'ship 21551 rammed Datu Sanday on its port side' (https://www.philstar.com/headlines/2024/08/25/2380489/china-coast-guard-vessels-ram-bfar-ship-headed-escoda-shoal); 'rammed the starboard side of the BRP Teresa Magbanua for the second and third times' (https://tribune.net.ph/2024/08/31/china-vessel-rams-thrice-unprovocative-phl-ship-at-escoda).",
+  "chubb": "none comparable",
+  "confidence": "medium"
+ },
+ {
+  "kind": "move",
+  "id": "CN202407",
+  "field": "intensification_criterion",
+  "current": "novelty",
+  "proposed": "scope",
+  "reasoning": "Rules §E: novelty is a method 'unseen in previous time periods'; scope is the same method 'applied over a broader geographic area'. Coast guard interference with another state's hydrocarbon work was already a 2023 move (CN202302, Petronas at Luconia, coercive, energy). In 2024 it reached Indonesia's North Natuna Sea survey: a wider area and a new target, not a new method. The chunk codes the like case CN202405 (ramming carried to Sabina) as scope.",
+  "evidence": "Ship 5402 'disrupted the Arwana 3D Seismic Data Survey and Processing activities'; under Jokowi 'similar confrontations with Chinese coast guard ships were not uncommon' (https://www.benarnews.org/english/news/indonesian/ship-response-10292024154131.html).",
+  "chubb": "none comparable (Chubb's rows carry no criterion)",
+  "confidence": "medium"
+ }
+]

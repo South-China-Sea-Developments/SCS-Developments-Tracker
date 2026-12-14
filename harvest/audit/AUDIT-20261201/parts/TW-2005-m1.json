@@ -1,0 +1,35 @@
+[
+ {
+  "kind": "move",
+  "id": "TW200501",
+  "field": "description",
+  "current": "After the PRC survey ship Tanbao entered waters around the Pratas from 3 May 2005, Taiwan on 4 May demanded that the Chinese exploration vessel leave and the Coast Guard sent a ship to the area; President Chen later said the Coast Guard's intervention made two Chinese survey intrusions that May end.",
+  "proposed": "In 2005 Taiwan's Coast Guard turned to confronting PRC vessels and fishermen around the Pratas: in February its detachment scuffled with PRC fishermen trying to build a shelter on the island; on 4 May Taiwan demanded that the PRC survey ship Tanbao leave and sent a Coast Guard ship; on 26-27 May it told Beijing to recall the research vessel Fen Dou No. 4 and a Coast Guard vessel threatened to board it; on 28 July President Chen visited the island and inaugurated the Coast Guard's Fifth Maritime Patrol Squad.",
+  "reasoning": "Guide checklist 11: description written from the sources, with the intensification named. The current text is the summary of one event (Tanbao, 4 May) of four; it omits the threat to board Feng-Dow No. 4 on 27 May, the act that most clearly carries the coercive type, and the February scuffle and July visit.",
+  "evidence": "\"a Taiwan Coast Guard vessel threatened to board the PRC research vessel Feng-Dow No. 4\" (https://wikileaks.jcvignoli.com/cable_05TAIPEI2655); \"They only left after vessels from the Coast Guard Administration intervened.\" (https://english.president.gov.tw/NEWS/2009)",
+  "chubb": "CN200702 and CN200602: Chubb's descriptions name each incident of a multi-incident coercive move.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "move",
+  "id": "TW200501",
+  "field": "issues",
+  "current": "military, energy",
+  "proposed": "administrative, energy, fisheries",
+  "reasoning": "Guide H: do not tick military for a coast-guard act unless it bears on a military advantage; the acts are Coast Guard enforcement of jurisdiction (administrative) against an oil exploration ship (energy) and against PRC fishermen landing on the island (fisheries). No source shows a military actor or military advantage.",
+  "evidence": "\"Taiwan identified the ship as the Tanbao, a government-owned oil exploration vessel\" (https://www.taipeitimes.com/News/front/archives/2005/05/05/2003253186); \"the Coast Guard had scuffled with PRC fishermen attempting to construct a temporary shelter\" (https://wikileaks.jcvignoli.com/cable_05TAIPEI2655)",
+  "chubb": "CN200702 (CMS operations against foreign drilling, ramming): administrative, energy. CN200602 (survey escort fending off vessels): energy. Neither carries military.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "event",
+  "id": "ev-4b1f445596",
+  "field": "source",
+  "current": "https://www.globalsecurity.org/wmd/library/news/taiwan/2004/taiwan-040420-cna03.htm",
+  "proposed": "https://www.philstar.com/headlines/2004/04/22/247184/vietnam-envoy-summoned-over-spratlys-boat-tours/amp/ | Vietnam envoy summoned over Spratlys boat tours | Philstar.com | 2004-04-22 | en | China, Taiwan and the Philippines responded swiftly, accusing Hanoi of heightening tensions",
+  "reasoning": "The Philippine Star, a national newspaper, carrying an AFP passage: an independent report that Taiwan protested Vietnam's Spratly boat tour in April 2004. It confirms the protest only; it does not report the two call-ins of Vietnam's representative or the defence ministry's statement, which rest on CNA alone.",
+  "evidence": "https://www.philstar.com/headlines/2004/04/22/247184/vietnam-envoy-summoned-over-spratlys-boat-tours/amp/ (see excerpt)",
+  "chubb": "",
+  "confidence": "low"
+ }
+]

@@ -1,0 +1,13 @@
+[
+ {
+  "kind": "event",
+  "id": "ev-9c6d62057b",
+  "field": "decision",
+  "current": "rejected",
+  "proposed": "accept into CN201902",
+  "reasoning": "The review note itself decides 'same move as ev-7364114379', and ev-7364114379 is the accepted lead event of CN201902 (Haiyang Dizhi 8 survey and harassment of Block 06-01 near Vanguard Bank). A same-move decision on an accepted lead should be a merge/accept into that move (rules F: merge into a move formed from another candidate); only a merge whose lead was rejected is rejected with it (#133), which is not the case here. The status 'rejected' with an empty move contradicts the note. The 18 September statement answers Vietnam's protest over Haiyang Dizhi 8 and defends the operation as lawful in Chinese jurisdiction, i.e. it is part of the same coercive episode that CN201902's description already summarises ('blamed Vietnam's unilateral drilling'). No new move needed; type of CN201902 (coercive) unaffected.",
+  "evidence": "'sovereign rights and jurisdiction over adjacent waters of Wan'an Tan'; 'Chinese operations in waters under Chinese jurisdiction ... are lawful' (https://govt.chinadaily.com.cn/s/201909/18/WS5d876d12498ebcb1905796b4/foreign-ministry-spokesperson-geng-shuangs-regular-press-conference-on-september-18-2019.html); data/events.csv: ev-7364114379 has move_id CN201902.",
+  "chubb": "CN201405 (HYSY-981, coercive) folds the accompanying official statements into the one coercive move rather than coding them separately; CN201104 (Reed Bank, coercive) likewise one move per confrontation.",
+  "confidence": "high"
+ }
+]

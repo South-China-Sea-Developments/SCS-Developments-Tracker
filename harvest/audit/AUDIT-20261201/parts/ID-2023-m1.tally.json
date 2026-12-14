@@ -1,0 +1,51 @@
+{
+ "records_reviewed": 16,
+ "moves": 5,
+ "events": 11,
+ "findings_by_field": {
+  "domains": 2,
+  "subregions": 2,
+  "place": 4,
+  "source": 6,
+  "type": 1,
+  "ongoing_through": 1,
+  "date": 1
+ },
+ "sources_unreachable": [
+  "https://peraturan.bpk.go.id/Details/206049/perpres-no-41-tahun-2022"
+ ],
+ "judged_from_excerpt": [],
+ "single_source_searched": [
+  "ev-e75b9338a8",
+  "ev-2c8286f52c",
+  "ev-d58dd0d126",
+  "ev-b7895e69d6",
+  "ev-39f2da0c71",
+  "ev-9a0f9944d1",
+  "ev-fbc674a7d4"
+ ],
+ "sources_proposed": {
+  "ev-e75b9338a8": [
+   "https://www.thestar.com.my/aseanplus/aseanplus-news/2023/01/03/indonesia-approves-us3bil-development-plan-for-south-china-sea-gas-block"
+  ],
+  "ev-2c8286f52c": [
+   "https://gorontalo.antaranews.com/berita/194365/presiden-tetapkan-strategi-pertahanan-indonesia-di-laut-natuna"
+  ],
+  "ev-d58dd0d126": [
+   "https://www.rfa.org/english/news/china/drilling-12012021174345.html"
+  ],
+  "ev-b7895e69d6": [
+   "https://www.malaymail.com/news/world/2021/12/01/china-protests-indonesian-drilling-military-exercises/2025121"
+  ],
+  "ev-39f2da0c71": [
+   "https://newsinfo.inquirer.net/1209138/indonesia-beefs-up-patrols-after-china-fishing-boat-spat"
+  ],
+  "ev-9a0f9944d1": [
+   "https://setkab.go.id/en/govt-reinforces-indonesias-sovereignty-in-south-china-sea/"
+  ]
+ },
+ "left_single_source": [
+  "ev-fbc674a7d4"
+ ],
+ "notes": "All record sources opened (the globalsecurity.org reprint that the review notes say returned HTTP 402 opened here and bears out both ID202002 excerpts and the 12 June date). ev-fbc674a7d4 left single-source: the search found only the same RFA/BenarNews article at its original address (https://www.rfa.org/english/news/china/indonesia-southchinasea-06182020201345.html, not fetched; same text, so not proposed, though it would be a sounder citation than the reprint), an undated VOV page that quotes the minister but not the note, and the ISEAS commentary, which does not mention the 12 June note. Sub-region: tested with a point-in-polygon check on mavd_subregions.geojson; no coordinates are proposed. The Tuna block is taken at about 6.3N from AMTI's '140 nm north of Natuna Besar'; if the maintainer holds coordinates for the block, they settle it. Readings taken and left unchanged: ID202001 stays demonstrative although Bakamla said 'We expelled them' on 8 Jan 2020 and ships were radioing the Chinese coast guard to leave: the expulsions continue coercive ID201902 (ongoing through 2020), the 2020 move is the military surge, and Chubb coded radio demands to leave (CN201501) and escorted surveys (PH201101) demonstrative. Its 'frequency' criterion rests on a stated comparison (three then eight warships plus F-16s against two Navy ships on 31 Dec 2019); 'scope' or 'novelty' would not fit better. ID202101 stays demonstrative on the same Chubb practice (pursuit at under 1 nm, no warning or blocking reported by AMTI). The review note on ev-9a0f9944d1 ('possible duplicate of ev-8e08535a13') is not borne out: it is a distinct act of 8 Jan. ID202301: the approval may predate the 2 Jan 2023 announcement (the sources date only the announcement), left as is. ev-d58dd0d126: RFA puts China's note about two months before 1 Dec 2021, which could narrow the July-November range; not proposed as a date finding because the reply itself is undated. ev-22b4b17494: RFA gives a closest approach of 1.7 nm as of 15 Sep, AMTI 400 yards later; the summary follows AMTI, no change. ID202201 ongoing_through is proposed as 2026 (current year) without verification of the regulation's status. Outside the chunk: RFA/BenarNews reports of January 2023 (China coast guard patrolling the Tuna field site; Indonesia sending a warship to monitor CCG 5901) appeared in the search and may be candidates for ID-2023 if not already harvested."
+}

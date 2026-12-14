@@ -1,0 +1,33 @@
+{
+ "records_reviewed": 14,
+ "moves": 5,
+ "events": 9,
+ "findings_by_field": {
+  "subregions": 1,
+  "description": 1,
+  "ongoing_through": 4,
+  "summary": 1,
+  "source": 1
+ },
+ "sources_unreachable": [],
+ "judged_from_excerpt": [
+  "ev-bf789d0b90"
+ ],
+ "single_source_searched": [
+  "ev-9c42da2ce6",
+  "ev-9f9440c451",
+  "ev-ab41b48cf2",
+  "ev-0c82302a59"
+ ],
+ "sources_proposed": {
+  "ev-9c42da2ce6": [
+   "https://www.upnm.edu.my/images/CDiSS/MALAYSIA_AND_SOUTH_CHINA_SEA_POLICY_STRATEGY_AND_RISKS.pdf"
+  ]
+ },
+ "left_single_source": [
+  "ev-9f9440c451",
+  "ev-ab41b48cf2",
+  "ev-0c82302a59"
+ ],
+ "notes": "Readings taken: ev-9c42da2ce6 cites the same PDF twice and was treated as single-source. Record count taken from the chunk (14): 5 moves and 9 events. All five moves' type, domains, issues, dyads and criterion left as coded: occupation of an unoccupied feature is force as in Chubb's CN199406 and PH197801; MY198401 construction on an already held reef is demonstrative as CN198202. Sub-regions tested by point-in-polygon: Ardasier 7, Mariveles 8, Swallow 7, Amboyna 8, all as recorded. Not tested against a gazetteer (none named in the brief): Swallow Reef is recorded at 7.50000 N 113.75000 E, which looks rounded (the reef is usually given near 7.37 N 113.84 E), and Mariveles at 113.83333 E; both sit about 0.12-0.13 degrees from the 7/8 boundary, so a correction could matter for Mariveles; worth a gazetteer check, no finding filed. ongoing_through proposals use 2021 (Lai et al.) for the three occupation/station moves, while MY199901 outside this chunk stands at 2019 from the NST piece: the maintainer may prefer one year for all. MY198402's 2026 is not sourced to a dated page (FAOLEX record undated), filed low. MY198302 shows ongoing_through 1985 in records and 1984 in the reference list of the same chunk (chain-sweep matter, not filed). NST 2019 dates Station Lima's setting up 'three years later in April' (1986), contradicting Lai et al. and the UPNM volume (17 April 1984); 1984 kept. ev-31edb3d6f9 has date_start 1986-09-01 with day precision though the source gives only September 1986 (no finding: changes nothing in coding). The Hansard 1983-07-26 page needed a second read at offset 100000; Hansard 1983-10-12 (ev-bf789d0b90, two sources, not lead) was not opened. Searches for second sources of the August 1983 exercises (The Age, 12 Sep 1983), the Abang Abu Bakar statement (NST, 16 Sep 1983) and the 26 July 1983 Amboyna answer turned up nothing authoritative that describes the act: CIA reading-room hit and DTIC JPRS 83774 opened and found irrelevant; UPNM volume read to character 200000 of 463383 without those items."
+}

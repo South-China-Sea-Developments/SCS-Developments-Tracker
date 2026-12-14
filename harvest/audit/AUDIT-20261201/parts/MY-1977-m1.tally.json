@@ -1,0 +1,15 @@
+{
+ "records_reviewed": 4,
+ "moves": 2,
+ "events": 2,
+ "findings_by_field": {
+  "subregions": 1,
+  "dyads": 1
+ },
+ "sources_unreachable": [],
+ "judged_from_excerpt": [],
+ "single_source_searched": [],
+ "sources_proposed": {},
+ "left_single_source": [],
+ "notes": "Both events cite two or more sources, so no second-source search was due. First sources opened: Lai-Kuik-Amy PDF (both events; excerpts' substance confirmed: early 1975 tri-service expedition, markers incl. Pulau Kecil Amboyna; signage re-erected 11 October 1977, Vietnamese marker dated 1976 left untouched), plus the 1977 US cable and the UMS abstract; the NST and Durham pages were not opened (not first sources). Readings taken: (1) MY197702's follow-on surveys are undated in Lai et al.; I kept them in 1977 as the record does and proposed sub-regions 7 and 10 on that basis; the alternative is to cut them from the description. Feature positions were taken from data/reference/gazetteer.csv and tested against the polygons; Hayor Reef is not in the gazetteer and was not placed. (2) MY197501: the UMS abstract says sovereignty monuments were set up 'seawal tahun 1975' at Pulau Layang Layang and four reefs (sub-region 7), while Lai et al. name only Amboyna for 1975 and date the monuments to 1980 (Operation Tugu); I left the move at 8, but the maintainer may want 7 added or the abstract's excerpt re-read. (3) Issues military+administrative on both moves left as coded: Chubb coded a sovereignty marker as administrative only (CN198002) but a PLA survey as administrative, military (CN197501); the tri-service character supports the current coding. (4) The date conflict 1977 (Lai et al., backed by the cable of 19 October 1977) against 1978 (NST 2019, Dzurek 1996) is resolved correctly for 1977. Lai et al. also record Vietnam's occupation of Amboyna on 2 June 1978, consistent with ongoing_through 1977. ev-4093c90634's actors field lists RMN hydrographers, though Lai et al. credit Malaysian troops with the signage (no coding effect)."
+}

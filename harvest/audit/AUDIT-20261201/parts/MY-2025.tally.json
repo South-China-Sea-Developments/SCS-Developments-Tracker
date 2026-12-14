@@ -1,0 +1,10 @@
+{
+  "records_reviewed": 7,
+  "moves": 0,
+  "events": 7,
+  "findings_by_field": {"decision": 1},
+  "sources_unreachable": [
+    "https://downloads-hansard.parlimen.gov.my/dewanrakyat/dr_2025-02-26.csv"
+  ],
+  "notes": "The packet has no project moves and an empty Chubb comparison set; all 7 records are rejected events, and I agree with 6 of the rejections. One finding, low confidence: ev-a324c22be9 (reconsider), where the note covers only the undated protest notes and not the minister's statement that patrols were intensified; Chubb's PH201103 is the like case. That event's note is also what carried MY202401 (a move of the MY-2024 packet, not reviewed here) through 2025, on wording that gives no 2025 date for any note; I filed nothing on the move itself. Sources: 6 of 7 first sources opened; the Hansard CSV for ev-2c55128b38 came back as binary and is its only source, so that record was judged from its excerpt and summary. The Borneo Post page for ev-9c2f8e1dc5, which the importer could not fetch, opened and matches the excerpt. Points seen that change no coding, so no finding: (a) ev-7e83b8215c's summary says Petronas brought partners in, but AMTI says Idemitsu bought its 40 percent from SK Earthon, a company-to-company transfer; (b) ev-2b4c500a42 is noted as a continuation of ev-564cd566e3, itself rejected for unclear assertive intent, and lies off Miri where Vietnam has no claim; (c) the continuation notes name events rather than moves and, except ev-a324c22be9, their leads have no move, so they extended nothing; the monitoring chain from ev-6a19ca049d runs back through yearly rejects to MY201502, whose ongoing_through is still 2016; (d) AMTI reports a 2025 deepwater discovery (Megah, block 3K) for which the set has no 2025 event. Ambiguity taken: I read 'reconsider' as fitting a candidate that needs a count before a move can be formed, since the form has no way to propose a different reject note."
+}

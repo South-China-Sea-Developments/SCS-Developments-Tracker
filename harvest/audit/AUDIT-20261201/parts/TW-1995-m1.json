@@ -1,0 +1,68 @@
+[
+ {
+  "kind": "move",
+  "id": "TW199301",
+  "field": "subregions",
+  "current": "4",
+  "proposed": "2, 3, 4, 5, 6, 7, 8, 9, 10",
+  "reasoning": "Rule J: tick each sub-region the acts fall in; a general declarative may have none. The Guidelines claim the Pratas, Macclesfield Bank, Paracels, Spratlys and all waters inside the historic-waters line; nothing singles out polygon 4 (Central E), and none of the three events is located there. `none` is not available because the events are unlocated (ruling of 2026-12-08), so the move should carry the same line-wide set as the like cases in the chunk: TW199101 (historic-waters claim at Bandung) and TW199204 (South China Sea Task Force), both 2-10.",
+  "evidence": "Control Yuan report: \"南海歷史性水域界線內之海域為我國管轄之海域\" (https://cybsbox.cy.gov.tw/CYBSBoxSSL/edoc/download/38766)",
+  "chubb": "none comparable in the comparison set (all demonstrative); the project's own like cases TW199101 and TW199204 carry 2-10.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "move",
+  "id": "TW199301",
+  "field": "ongoing_through",
+  "current": "1994",
+  "proposed": "2005",
+  "reasoning": "Rule K: a law or administrative arrangement plainly still in force is not left at the move's year; such acts \"remain in place until abolished or abandoned\". The move's own source (already cited on ev-ca42aa19a0) says the Guidelines, their implementation table and the Task Force charter ceased to apply on 15 December 2005 (ROC year 94); the claim they state therefore ran through 2005, not 1994.",
+  "evidence": "Control Yuan report: \"於 94 年 12 月 15 日停止適用\" (https://cybsbox.cy.gov.tw/CYBSBoxSSL/edoc/download/38766)",
+  "chubb": "none comparable in the comparison set; Chubb's rule that declarative acts \"typically stay in effect in perpetuity unless actively renounced\" [IS].",
+  "confidence": "high"
+ },
+ {
+  "kind": "move",
+  "id": "TW199401",
+  "field": "domains",
+  "current": "domestic",
+  "proposed": "domestic, physical",
+  "reasoning": "Rule H: physical is \"real-world actions undertaken in the geography that is subject to the dispute\". The move is typed demonstrative and its events include a state vessel sampling water, plankton and fish around Taiping Island on 21-23 April 1994 (ev-a7dc0e9405) and land surveys carried out on Taiping; those are acts in the disputed geography, so physical applies beside domestic. The PCA annex did not open; judged from the record's excerpt and from Dzurek, who records Vietnam's May 1994 accusation about the surveys.",
+  "evidence": "Record excerpt (PCA Annex 900): \"departing on April 15, Year 83 of the Republic [1994] to Taiping Island sea region\"; Dzurek: Vietnam accused the PRC and Taiwan of coordinating Spratly surveys (https://dur.ac.uk/media/durham-university/research-/research-centres/ibru-centre-for-borders-research/maps-and-databases/publications-database/Maritime-Briefings-(Vol.-2-no.-1).pdf)",
+  "chubb": "CN198902 (CAS comprehensive surveys, 1989): demonstrative, physical.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "move",
+  "id": "TW199401",
+  "field": "issues",
+  "current": "administrative",
+  "proposed": "administrative, fisheries",
+  "reasoning": "Rule H: tick every issue that applies. ev-a7dc0e9405 is a Council of Agriculture fishery training vessel surveying water quality, plankton and fish in Taiping waters: a fisheries-resource survey, so fisheries applies beside administrative. Judged from the record's excerpt (PCA annex did not open).",
+  "evidence": "Record summary and excerpt of ev-a7dc0e9405 (PCA Annex 900, Council of Agriculture, 'Fishery Training No. 2').",
+  "chubb": "CN198902 (CAS surveys, 1989): issues administrative, energy, fisheries.",
+  "confidence": "low"
+ },
+ {
+  "kind": "move",
+  "id": "TW199401",
+  "field": "description",
+  "current": "In 1994, under the South China Sea Policy Guidelines' implementation plan, the government completed land surveys and land registration of Dongsha (Pratas) Island and Taiping Island.",
+  "proposed": "In 1994, under the South China Sea Policy Guidelines' implementation plan, the government completed land surveys and land registration of Dongsha (Pratas) Island and Taiping Island; from 15 April the Council of Agriculture sent the training vessel 'Fishery Training No. 2' to survey water quality, plankton and fish around Taiping Island (sampling there on 21-23 April), which Vietnam protested in May as coordinated with PRC surveys; and around 17 October the Ministry of Transportation and Communications announced that it would equip the weather station on Itu Aba, saying Taiwan would never renounce its sovereignty claim.",
+  "reasoning": "Checklist 11: the description is written from the sources with the intensification named. The move holds three events (land registration, the April fishery and water survey, the October weather-station announcement) but its description gives only the first, so the physical survey that makes the move demonstrative in the physical domain is invisible in the move record.",
+  "evidence": "Control Yuan: \"83 年辦竣東沙島及太帄島之土地測量與登記\" (https://cybsbox.cy.gov.tw/CYBSBoxSSL/edoc/download/38766); Dzurek: \"Taiwan would never renounce its claim of sovereignty\" (https://dur.ac.uk/media/durham-university/research-/research-centres/ibru-centre-for-borders-research/maps-and-databases/publications-database/Maritime-Briefings-(Vol.-2-no.-1).pdf)",
+  "chubb": "none comparable",
+  "confidence": "medium"
+ },
+ {
+  "kind": "move",
+  "id": "TW199503",
+  "field": "subregions",
+  "current": "4",
+  "proposed": "5",
+  "reasoning": "Rule J: tick the sub-regions the acts fall in; do not put Pratas in a polygon it is not in. The announced patrol was to the ROC-held Spratlys (Taiping Island, which tests inside polygon 5) and the Pratas (outside all ten polygons); the boats in fact reached only the Pratas. Nothing in the move lies in polygon 4 (Central E: Macclesfield, Scarborough). `none` is not available because the event is unlocated (ruling of 2026-12-08), so the sub-region should be that of the announced Spratly destination, 5.",
+  "evidence": "Dzurek: \"they would send patrol boats to the Spratlys\" (https://dur.ac.uk/media/durham-university/research-/research-centres/ibru-centre-for-borders-research/maps-and-databases/publications-database/Maritime-Briefings-(Vol.-2-no.-1).pdf); geojson test: Taiping 10.375 N 114.36667 E in polygon 5, Pratas 20.70 N 116.72 E in none.",
+  "chubb": "none comparable",
+  "confidence": "low"
+ }
+]

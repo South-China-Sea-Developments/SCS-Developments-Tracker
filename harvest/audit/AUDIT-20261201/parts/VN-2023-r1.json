@@ -1,0 +1,12 @@
+[
+ {"kind": "event", "id": "ev-f6b48b3f69", "field": "decision", "current": "rejected", "proposed": "accept into VN202201",
+  "reasoning": "Grouping (§F): one intensification shown by many incidents is one move with many events. The maintainer's note reads 'same move as ev-3b1c74a5c2'; that lead is accepted in VN202201 (scope: dredging spread to further features in the second half of 2022), and the sibling event from the same AMTI sentence, ev-63abb5d67e (Alison Reef, December 2022), is accepted into VN202201. The #133 rule (rejected with its lead) does not apply, since the lead was accepted; the rejection looks like a slip in applying the sitting.",
+  "evidence": "\"Dredging then started at Discovery Great Reef in October\" https://amti.csis.org/vietnams-major-spratly-expansion/ (opened, 2022-12-14)",
+  "chubb": "CN201504 (PRC Spratly island building intensifies further): one demonstrative move carrying the whole campaign across features.",
+  "confidence": "high"},
+ {"kind": "event", "id": "ev-7549b98a31", "field": "place", "current": "Whitsun Reef, Spratly Islands |  |  | subregion | 6", "proposed": "Whitsun Reef, Spratly Islands | 9.96667 | 114.65000 | feature | 5",
+  "reasoning": "Placement is a lookup, coordinates over a feature name (§J). The same reef is placed at 9.96667, 114.65000, feature precision, sub-region 5 in ev-af4203e8fc (same statement series, two weeks earlier); here it carries no coordinates, subregion precision and sub-region 6. A named reef is a feature, and the two records should agree.",
+  "evidence": "ev-af4203e8fc current place: Whitsun Reef ... | 9.96667 | 114.65000 | feature | 5; source wording 'Ba Dau (Whitsun) Reef, Truong Sa (Spratly) archipelago' https://e.vnexpress.net/news/news/vietnam-closely-monitoring-whitsun-reef-situation-foreign-ministry-4260181.html (not opened; from the excerpt and review note)",
+  "chubb": "none comparable",
+  "confidence": "medium"}
+]

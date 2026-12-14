@@ -1,0 +1,21 @@
+{
+ "records_reviewed": 13,
+ "events": 13,
+ "reviewer_model": "claude-opus-5-5",
+ "findings_by_field": {
+  "source": 4
+ },
+ "sources_unreachable": [],
+ "left_single_source": [
+  "ev-79ad7dc38f",
+  "ev-4c7703f020",
+  "ev-bfe68cac9e",
+  "ev-b883f85b55",
+  "ev-1526955fc1",
+  "ev-ede1f26e03",
+  "ev-a831186d56",
+  "ev-b436f17e62",
+  "ev-63abb5d67e"
+ ],
+ "notes": "Four second-originator sources proposed, each excerpt confirmed verbatim by a second fetch. ev-4876258964: CNA report of the PRC's own year-end account (People's Daily Overseas Edition) of 290,000 sq m built in 2017 (medium: figure for the SCS outposts as a whole). ev-6978330d80: UN DOALOS deposit record M.Z.N. 165.2024.LOS (page shows no date of its own, pub_date empty). ev-36cf3c00a8: RMN Notice to Mariners 60(T)*/2023 for the jacket installation 8 Mar-30 Apr 2023 (medium: does not cover CCG 5901). Left single source: ev-79ad7dc38f (Hiu 004 seizure, 22 Apr 2008; Jakarta Post 6 May 2008 mentions 17 vessels but not this seizure); ev-4c7703f020 (16 Nov 2013 aerial operation, no other outlet found); ev-bfe68cac9e (Malaysia's note HA 41/09, only UN copies; SCMP/Inquirer pieces cover the 2020 note); ev-b883f85b55 (Anifah 4 Nov 2015: Borneo Post and Malaysiakini carry the same Bernama story); ev-1526955fc1 (2005 Nansha satellite tracking station, no other account found); ev-ede1f26e03 (Ma 23 May 2013 remarks, no CNA/Taipei Times/Presidential Office account found); ev-a831186d56 (22 Jun 2020 Pratas marines: Focus Taiwan is the same CNA story; SCMP/Taipei Times cover the later July-August deployment, ministry declined comment); ev-b436f17e62 and ev-63abb5d67e (AMTI imagery analyses; news coverage only cites AMTI)."
+}

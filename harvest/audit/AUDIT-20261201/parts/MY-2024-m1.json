@@ -1,0 +1,101 @@
+[
+ {
+  "kind": "event",
+  "id": "ev-b088992f0c",
+  "field": "move",
+  "current": "MY202402",
+  "proposed": "MY202403",
+  "reasoning": "Rule F: one move per intensification; 'one intensification shown by many incidents is one move with many events'. Jerun (July) and Kasawari (August) are the same 2024 change: new gas fields off Sarawak brought into production, both coded demonstrative, physical, energy, MC, sub-region 10, criterion scope. AMTI treats them together as producing fields the China Coast Guard passes. I would carry both events in one move (MY202403, its description widened to name Jerun); MY202402 would then be empty. Counting two moves doubles one expansion of exploitation in the claimant-year.",
+  "evidence": "AMTI names Timi, Kasawari and Jerun together as producing fields, CCG passing 'as close as 1,000 meters'. https://amti.csis.org/a-well-oiled-machine-chinese-patrols-at-luconia-shoals/ ; The Star, 9 July 2024: 'commenced gas production from its Jerun field'. https://thestar.com.my/business/business-news/2024/07/09/sapuraomv-delivers-first-gas-from-jerun-platform-in-malaysia ; DayakDaily, 21 August 2024: Kasawari first gas 'recently'. https://dayakdaily.com/200km-offshore-sarawak-petronas-kasawari-field-begins-first-gas-production-at-200-mln-cubic-feet-daily",
+  "chubb": "VN200802: Chubb put two separate 2008 ExxonMobil deals over different blocks in one demonstrative energy move. CN200701: one move carrying every patrol.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "event",
+  "id": "ev-b088992f0c",
+  "field": "place",
+  "current": "Jerun field, SK408 production sharing contract |  |  | feature | ",
+  "proposed": "Jerun field, SK408 production sharing contract |  |  | feature | 10",
+  "reasoning": "Rule J: an event's sub-region follows its place. The move is coded sub-region 10 and the like event in this chunk (Kasawari first gas, ev-eac0b5d654) carries 10 without coordinates; the Jerun event carries none. The Star does not locate the field, but AMTI places the Jerun platform among the Sarawak fields around Luconia Shoals that Chinese coast guard ships pass. No coordinates proposed: none is in the sources.",
+  "evidence": "AMTI names Jerun with Timi and Kasawari as producing fields near Luconia, CCG 'as close as 1,000 meters'. https://amti.csis.org/a-well-oiled-machine-chinese-patrols-at-luconia-shoals/ ; The Star: gas piped to the E11RB hub and on to Bintulu. https://thestar.com.my/business/business-news/2024/07/09/sapuraomv-delivers-first-gas-from-jerun-platform-in-malaysia",
+  "chubb": "none comparable",
+  "confidence": "medium"
+ },
+ {
+  "kind": "move",
+  "id": "MY202302",
+  "field": "issues",
+  "current": "military, energy",
+  "proposed": "energy",
+  "reasoning": "Rule H: military is 'obtaining an advantage in the event of armed conflict'; don't tick it for a patrol 'unless it bears on a military advantage'. The only military element is a three-day stop by KD Badik on passage from the peninsula to Sabah, which kept west of the platform, away from CCG 5901. That is presence beside an energy project, not a military advantage.",
+  "evidence": "AMTI: KD Badik 'stopped at Kasawari on March 19', last AIS there 22 March; no confrontation reported. https://amti.csis.org/perilous-prospects-tensions-flare-at-malaysian-vietnamese-oil-and-gas-fields/",
+  "chubb": "PH201101 (Reed Bank survey resumed with coast guard ships, surveillance planes and navy escort): issues energy only. CN201005 (survey ship with large escort fleet): energy only.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "move",
+  "id": "MY202302",
+  "field": "domains",
+  "current": "physical",
+  "proposed": "domestic, diplomatic, physical",
+  "reasoning": "Rule H: tick every domain that applies; a statement is never physical. The move holds two events: the platform works (physical) and the Prime Minister's answer in the Dewan Rakyat (domestic) reporting what he told China's leaders in Beijing, that the area is Malaysian and Petronas will continue (diplomatic). With that event in the move, its domains are not physical alone. The move's description also leaves the statement out.",
+  "evidence": "Al Jazeera: Anwar told his Chinese counterparts 'therefore Petronas will continue its exploration activities there'. https://www.aljazeera.com/economy/2023/4/25/malaysian-energy-needs-clash-with-china-claims-in-south-china-sea",
+  "chubb": "PH201001 (Reed Bank licence conversion plus works): domestic, physical. CN201207 (CNOOC block offer): domestic, diplomatic. PH201101 (survey plus escort order): physical only.",
+  "confidence": "low"
+ },
+ {
+  "kind": "event",
+  "id": "ev-36cf3c00a8",
+  "field": "place",
+  "current": "Kasawari gas field, block SK316, about 25 nautical miles southeast of Luconia Shoals | 5.90000 | 112.55000 | feature | 10",
+  "proposed": "Kasawari gas field, block SK316, about 25 nautical miles southeast of Luconia Shoals |  |  | feature | 10",
+  "reasoning": "Rule J: 'Don't invent coordinates'. The point 5.9N 112.55E does not fit the event's own place name: it sits at the northern end of the Luconia Shoals group (as I read the charts, the shoals run about 5.0 to 6.0N near 112.5E), well over 200 km from the nearest Sarawak coast, while the sources put the field 25 nm south-east of the shoals and about 200 km offshore. It looks like a gazetteer match on 'Luconia Shoals', not the field. No source gives the field's position, so I would leave the coordinates blank, as the 2024 Kasawari event (ev-eac0b5d654) does; the sub-region stays 10.",
+  "evidence": "AMTI: Kasawari 'lies 25 nautical miles to the southeast of Luconia Shoals'. https://amti.csis.org/perilous-prospects-tensions-flare-at-malaysian-vietnamese-oil-and-gas-fields/ ; Al Jazeera: about 200 km off the coast of Sarawak. https://www.aljazeera.com/economy/2023/4/25/malaysian-energy-needs-clash-with-china-claims-in-south-china-sea ; DayakDaily: 'approximately 200km off the coast of Sarawak'. https://dayakdaily.com/200km-offshore-sarawak-petronas-kasawari-field-begins-first-gas-production-at-200-mln-cubic-feet-daily",
+  "chubb": "none comparable",
+  "confidence": "medium"
+ },
+ {
+  "kind": "move",
+  "id": "MY202202",
+  "field": "type",
+  "current": "demonstrative",
+  "proposed": "declarative",
+  "reasoning": "Rule G: an administrative act 'with no presence attached' is declarative ('changes in domestic administrative arrangements governing the disputed area'); it is demonstrative only when it manifests jurisdiction on the ground (a court case, a post office, resettlement). A parliamentary resolution renaming a trust fund and widening what it may pay for is a domestic financial arrangement; the upkeep of outermost features it may fund would be the demonstrative act when carried out. The binding ruling treats a reorganisation of administrative units as declarative. Domain domestic fits declarative (SR99 n. 24). The Hansard file could not be read; judged from the record's excerpt and summary.",
+  "evidence": "Record excerpt (Hansard, 4 August 2022): 'pemulihan pulau entiti paling terkeluar'; source unreadable (binary). https://downloads-hansard.parlimen.gov.my/dewanrakyat/dr_2022-08-04.csv",
+  "chubb": "PH201402 (Manila names Second Thomas Shoal a permanent government installation): declarative, domestic, administrative and politics. CN198302 (naming of 287 features): declarative. Demonstrative non-physical cases in the comparison set are contracts and block offers (VN200602, VN200802, CN201207), not funding arrangements.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "move",
+  "id": "MY202201",
+  "field": "ongoing_through",
+  "current": "2022",
+  "proposed": "2026",
+  "reasoning": "Rule K: don't leave ongoing_through at the move's year for a law or arrangement 'plainly still in force'; declarative acts 'typically stay in effect in perpetuity unless actively renounced'. The baselines deposit stands: the DOALOS page, read on 2 December 2026, still lists it, with no withdrawal or replacement. 2026 is the latest year in the data.",
+  "evidence": "DOALOS Malaysia page, as it stands today: 'M.Z.N.159.2022.LOS of 2 August 2022'; later entries are Singapore's communication and a 2024 US letter. https://www.un.org/depts/los/LEGISLATIONANDTREATIES/STATEFILES/MYS.htm",
+  "chubb": "PH201301 (arbitration notice, 2013) runs to 2015 and VN201403 (Statement of Interest, 2014) to 2016, the end of Chubb's coverage; one-off remarks (PH201401) end in their year.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "event",
+  "id": "ev-d78e824e39",
+  "field": "summary",
+  "current": "During 2023 Petronas and its partners drilled 25 new exploration wells in Malaysia's offshore areas, the highest annual total since 2015, producing 19 discoveries and two appraisal successes amounting to over 1 billion barrels of oil equivalent, much of it in the Sarawak basin around Luconia Shoals inside China's nine-dash line.",
+  "proposed": "During 2023 Petronas and its partners drilled 25 new exploration wells in Malaysia's offshore areas, the highest annual total since 2015, producing 19 discoveries and two appraisal successes amounting to over 1 billion barrels of oil equivalent; AMTI reports the total in its account of Chinese patrols at Luconia Shoals off Sarawak and does not say how many of the wells lie inside China's nine-dash line.",
+  "reasoning": "Summary against the source: the closing clause ('much of it in the Sarawak basin around Luconia Shoals inside China's nine-dash line') is not in the AMTI article as fetched, which gives the Malaysia-wide total without saying where the wells were; the extractor's own note says the same. The clause carries the place, the sub-region and the MC dyad, and the frequency figure (25, highest since 2015) is a national count, not a count for the disputed area, so the text should say what the source does and does not establish. Read through the fetcher's rendering of the page, hence low confidence.",
+  "evidence": "AMTI: '25 new wells (the highest annual total since 2015) leading to 19 discoveries'; no location given for the wells. https://amti.csis.org/a-well-oiled-machine-chinese-patrols-at-luconia-shoals/",
+  "chubb": "none comparable",
+  "confidence": "low"
+ },
+ {
+  "kind": "move",
+  "id": "MY202301",
+  "field": "description",
+  "current": "During 2023 Petronas and its partners drilled 25 new exploration wells in Malaysia's offshore areas, the highest annual total since 2015, producing 19 discoveries and two appraisal successes amounting to over 1 billion barrels of oil equivalent, much of it in the Sarawak basin around Luconia Shoals inside China's nine-dash line.",
+  "proposed": "During 2023 Petronas and its partners drilled 25 new exploration wells in Malaysia's offshore areas, the highest annual total since 2015, producing 19 discoveries and two appraisal successes amounting to over 1 billion barrels of oil equivalent; AMTI reports the total in its account of Chinese patrols at Luconia Shoals off Sarawak and does not say how many of the wells lie inside China's nine-dash line.",
+  "reasoning": "Summary against the source: the closing clause ('much of it in the Sarawak basin around Luconia Shoals inside China's nine-dash line') is not in the AMTI article as fetched, which gives the Malaysia-wide total without saying where the wells were; the extractor's own note says the same. The clause carries the place, the sub-region and the MC dyad, and the frequency figure (25, highest since 2015) is a national count, not a count for the disputed area, so the text should say what the source does and does not establish. Read through the fetcher's rendering of the page, hence low confidence. Same text as the event's summary (ev-d78e824e39).",
+  "evidence": "AMTI: '25 new wells (the highest annual total since 2015) leading to 19 discoveries'; no location given for the wells. https://amti.csis.org/a-well-oiled-machine-chinese-patrols-at-luconia-shoals/",
+  "chubb": "none comparable",
+  "confidence": "low"
+ }
+]

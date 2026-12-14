@@ -1,0 +1,178 @@
+[
+ {
+  "kind": "move",
+  "id": "VN201901",
+  "field": "subregions",
+  "current": "8",
+  "proposed": "5, 8",
+  "reasoning": "Rule J: tick each sub-region the move's acts fall in. Sin Cowe Island is one of the two lead features of the move; its gazetteer coordinates (9.88333, 114.31667) fall in the polygon Location_Number 5 (Spratly NW) of mavd_subregions.geojson, as do Namyit Island (10.18167, 114.36) and Grierson Reef / Sin Cowe East (9.905, 114.56167). West Reef, Pearson, Spratly Island, East and Alison Reefs test in 8.",
+  "evidence": "AMTI: \"West Reef and Sin Cowe Island have seen the most drastic changes\" (https://amti.csis.org/vietnam-shores-up-its-spratly-defenses/); point-in-polygon test of data/reference/gazetteer.csv coordinates.",
+  "chubb": "VN201501 (Vietnam's Spratly reclamation, West Reef and others) is coded sub-regions 5, 8.",
+  "confidence": "high"
+ },
+ {
+  "kind": "move",
+  "id": "VN201901",
+  "field": "ongoing_through",
+  "current": "2019",
+  "proposed": "2020",
+  "reasoning": "Rule K: the last year the behaviour continued. The source itself shows the construction running through 2020: Sin Cowe work began in 2019 and was finished only by a November 2020 image, and the other upgrades are shown in 2020 imagery; the move's own event ends 2020-11-30.",
+  "evidence": "AMTI: \"over the last two years\"; Sin Cowe work \"began in 2019\"; November 2020 image suggests \"major work has finished\" (https://amti.csis.org/vietnam-shores-up-its-spratly-defenses/).",
+  "chubb": "CN201403 (Spratly island building) is carried ongoing through the following year.",
+  "confidence": "high"
+ },
+ {
+  "kind": "move",
+  "id": "VN201902",
+  "field": "domains",
+  "current": "physical",
+  "proposed": "diplomatic, physical",
+  "reasoning": "Rule H: tick every domain that applies; diplomatic is statements directed at international audiences outside the disputed area. Two of the move's four events are Foreign Ministry acts in Hanoi (the diplomatic note to the Indonesian embassy with the demand for release and compensation, ev-cccc26b994; the 9 May press-briefing protest, ev-aa98acba48), beside the two at-sea interceptions.",
+  "evidence": "Hanoi Times: \"Vietnam demanded Jakarta to treat the fishermen well, immediately release the fishermen\" (https://hanoitimes.vn/indonesia-stirs-up-south-china-sea-by-arresting-vietnam-fishermen-ramming-boat-623.html).",
+  "chubb": "PH201404 (resupply run at Second Thomas Shoal with invited media) is coded diplomatic and physical.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "move",
+  "id": "VN201903",
+  "field": "domains",
+  "current": "physical",
+  "proposed": "diplomatic, physical",
+  "reasoning": "Rule H: tick every domain that applies. Six of the move's eight events are diplomatic acts outside the area: Foreign Ministry demands of 19 July, 22 August, 12 September and 3 October with notes of protest, the party-channel demand in Guiyang, and the Foreign Minister's statement at the ASEAN-China meeting in Bangkok; only the shadowing and the rig extension are physical.",
+  "evidence": "VNA: \"withdraw all vessels from her waters\" (https://en.vietnamplus.vn/vietnam-demands-china-to-end-violations-in-waters-post156432.vnp); Government Portal: \"Such activities seriously threaten the legitimate rights\" (https://en.baochinhphu.vn/vn-expresses-grave-concerns-over-recent-developments-in-east-sea-11135789.htm).",
+  "chubb": "PH201404 is coded diplomatic and physical; none of Chubb's comparison cases with a protest campaign attached is coded physical alone on that ground, though CN201406 (survey, physical only) is the actor's act with the rival's protest.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "event",
+  "id": "ev-cccc26b994",
+  "field": "date",
+  "current": "2019-05-02 | 2019-05-02 | day",
+  "proposed": "2019-04-30 | 2019-04-30 | day",
+  "reasoning": "The event date is the date of the act, not of the report. The record takes the Hanoi Times publication date (2 May); VnExpress, published 30 April (page time, 1 May in Hanoi), reports the spokesperson's demand as made on Tuesday (30 April) and the note as already sent.",
+  "evidence": "VnExpress: \"Vietnam's Foreign Ministry has since sent a diplomatic note to the Indonesian embassy\" (https://e.vnexpress.net/news/news/vietnam-demands-indonesia-release-fishermen-arrested-in-delimitation-area-3916906.html).",
+  "chubb": "none comparable",
+  "confidence": "medium"
+ },
+ {
+  "kind": "event",
+  "id": "ev-cccc26b994",
+  "field": "source",
+  "current": "https://hanoitimes.vn/indonesia-stirs-up-south-china-sea-by-arresting-vietnam-fishermen-ramming-boat-623.html",
+  "proposed": "https://e.vnexpress.net/news/news/vietnam-demands-indonesia-release-fishermen-arrested-in-delimitation-area-3916906.html | Vietnam demands Indonesia release fishermen arrested in delimitation area | VnExpress International | 2019-04-30 | en | Vietnam's Foreign Ministry has since sent a diplomatic note to the Indonesian embassy",
+  "reasoning": "National newspaper reporting the spokesperson's statement two days before the cited Hanoi Times piece; it dates the statement (Tuesday 30 April), supports the date finding, and gives Vietnam's account (Fisheries Resources Surveillance vessel 213, waters under delimitation). Page shows 30 April 2019 (US Pacific time); its metadata 1 May 2019 +07.",
+  "evidence": "https://e.vnexpress.net/news/news/vietnam-demands-indonesia-release-fishermen-arrested-in-delimitation-area-3916906.html : see excerpt",
+  "chubb": "",
+  "confidence": "medium"
+ },
+ {
+  "kind": "event",
+  "id": "ev-aa98acba48",
+  "field": "source",
+  "current": "https://hanoitimes.vn/vietnam-protests-indonesias-sinking-of-13-vietnamese-fishing-boats-619.html",
+  "proposed": "https://en.baochinhphu.vn/vn-asks-indonesia-to-treat-vietnamese-fishing-vessels-fishermen-humanely-11135135.htm | VN asks Indonesia to treat Vietnamese fishing vessels, fishermen humanely | Viet Nam Government Portal (baochinhphu.vn) | 2019-05-10 | en | contrary to the UN Convention on the Law of the Sea (UNCLOS) 1982",
+  "reasoning": "Official government portal report of the 9 May press conference by spokesperson Le Thi Thu Hang: the claimant's own text of the statement, where the record has only the Hanoi Times.",
+  "evidence": "https://en.baochinhphu.vn/vn-asks-indonesia-to-treat-vietnamese-fishing-vessels-fishermen-humanely-11135135.htm : see excerpt",
+  "chubb": "",
+  "confidence": "high"
+ },
+ {
+  "kind": "event",
+  "id": "ev-fb28aaa9a2",
+  "field": "source",
+  "current": "https://amti.csis.org/china-risks-flare-up-over-malaysian-vietnamese-gas-resources/",
+  "proposed": "https://www.iseas.edu.sg/wp-content/uploads/2019/09/ISEAS_Perspective_2019_69.pdf | The Vanguard Bank Incident: Developments and What Next? | ISEAS - Yusof Ishak Institute | 2019-09-04 | en | despatching more vessels in an effort to outnumber the Chinese",
+  "reasoning": "Established research institute (ISEAS Perspective 2019/69, Lye Liang Fook and Ha Hoang Hop); independent of AMTI, it describes Vietnam's stepped-up vessel presence at Vanguard Bank from early July 2019 and the dispatch of the frigate Quang Trung in mid-August.",
+  "evidence": "https://www.iseas.edu.sg/wp-content/uploads/2019/09/ISEAS_Perspective_2019_69.pdf : see excerpt",
+  "chubb": "",
+  "confidence": "high"
+ },
+ {
+  "kind": "event",
+  "id": "ev-fb28aaa9a2",
+  "field": "source",
+  "current": "https://amti.csis.org/china-risks-flare-up-over-malaysian-vietnamese-gas-resources/",
+  "proposed": "https://www.euronews.com/2019/10/24/chinese-ship-heads-away-from-vietnam-after-disputed-surveys-in-south-china-sea | Chinese ship heads away from Vietnam after disputed surveys in South China Sea | Reuters (published by Euronews) | 2019-10-24 | en | left Vietnamese-controlled waters on Thursday after more than three months",
+  "reasoning": "Reuters agency report (Hanoi dateline) carried by Euronews: it gives the end of the standoff, Thursday 24 October 2019, the record's end date, which the cited AMTI page does not state (AMTI gives 23 October for the exit from the EEZ).",
+  "evidence": "https://www.euronews.com/2019/10/24/chinese-ship-heads-away-from-vietnam-after-disputed-surveys-in-south-china-sea : see excerpt",
+  "chubb": "",
+  "confidence": "medium"
+ },
+ {
+  "kind": "event",
+  "id": "ev-f90be28b1e",
+  "field": "date",
+  "current": "2019-07-18 | 2019-07-18 | day",
+  "proposed": "2019-07-25 | 2019-07-25 | day",
+  "reasoning": "The event date is the date of the act. Tuoi Tre, the paper the cited Maritime Executive piece relies on, reports on Saturday 27 July that the Southern Vietnam Maritime Safety Corporation issued the notice \"on Thursday\", that is 25 July 2019; SCMP also has the notice issued on Thursday. Nothing in the sources puts it on 18 July, and the Maritime Executive article is dated 26 July.",
+  "evidence": "Tuoi Tre News, 27 July 2019: notice issued \"on Thursday\"; \"would be extended until September 15, instead of ending on July 30\" (https://news.tuoitre.vn/vietnam-extends-operation-of-east-vietnam-sea-oil-rig-amid-beijings-harassment-at-sea-10350793.htm); SCMP: notice issued Thursday (https://www.scmp.com/news/china/diplomacy/article/3020186/south-china-sea-vietnam-extends-operation-oil-rig-vanguard).",
+  "chubb": "none comparable",
+  "confidence": "medium"
+ },
+ {
+  "kind": "event",
+  "id": "ev-f90be28b1e",
+  "field": "source",
+  "current": "https://maritime-executive.com/article/ignoring-china-vietnam-extends-offshore-drilling-campaign",
+  "proposed": "https://news.tuoitre.vn/vietnam-extends-operation-of-east-vietnam-sea-oil-rig-amid-beijings-harassment-at-sea-10350793.htm | Vietnam extends operation of East Vietnam Sea oil rig amid Beijing's harassment at sea | Tuoi Tre News | 2019-07-27 | en | would be extended until September 15, instead of ending on July 30",
+  "reasoning": "National newspaper and the original report behind the cited Maritime Executive article: it names the issuer (Southern Vietnam Maritime Safety Corporation), the day of the notice (Thursday, 25 July) and its terms; supports the date finding.",
+  "evidence": "https://news.tuoitre.vn/vietnam-extends-operation-of-east-vietnam-sea-oil-rig-amid-beijings-harassment-at-sea-10350793.htm : see excerpt",
+  "chubb": "",
+  "confidence": "high"
+ },
+ {
+  "kind": "event",
+  "id": "ev-a2c8e5b86b",
+  "field": "source",
+  "current": "https://en.vietnamplus.vn/vietnam-demands-china-to-end-violations-in-waters-post156432.vnp",
+  "proposed": "https://www.aljazeera.com/news/2019/7/19/vietnam-demands-china-withdraw-vessel-from-south-china-sea | Vietnam demands China withdraw vessel from South China Sea | Al Jazeera | 2019-07-19 | en | Vietnam has called on China to remove an oil exploration ship from disputed waters",
+  "reasoning": "International news organisation reporting the spokesperson's Friday 19 July demand naming Haiyang Dizhi 8, independent of the Vietnamese state agency the record cites.",
+  "evidence": "https://www.aljazeera.com/news/2019/7/19/vietnam-demands-china-withdraw-vessel-from-south-china-sea : see excerpt",
+  "chubb": "",
+  "confidence": "medium"
+ },
+ {
+  "kind": "event",
+  "id": "ev-ab3c9bf51b",
+  "field": "source",
+  "current": "https://hanoitimes.vn/in-china-hanoi-demands-beijing-to-respect-vietnamese-sovereignty-in-south-china-sea-46255.html",
+  "proposed": "https://news.tuoitre.vn/top-party-member-asks-china-to-respect-vietnams-rights-at-sea-after-eez-infringement-10350732.htm | Top Party member asks China to respect Vietnam's rights at sea after EEZ infringement | Tuoi Tre News | 2019-07-22 | en | He requested China to respect Vietnam's rights and legitimate interests at sea",
+  "reasoning": "National newspaper reporting Vo Van Thuong's request in Guiyang on Sunday 21 July 2019; it places the request in his meeting with Huang Kunming, where the cited Hanoi Times names Zhao Leji, so it also bears on the summary.",
+  "evidence": "https://news.tuoitre.vn/top-party-member-asks-china-to-respect-vietnams-rights-at-sea-after-eez-infringement-10350732.htm : see excerpt",
+  "chubb": "",
+  "confidence": "medium"
+ },
+ {
+  "kind": "event",
+  "id": "ev-f262f441ca",
+  "field": "source",
+  "current": "https://en.baochinhphu.vn/vn-expresses-grave-concerns-over-recent-developments-in-east-sea-11135789.htm",
+  "proposed": "https://vietnam.vnanet.vn/english/deputy-pm-voices-concern-over-developments-in-east-sea-at-amm-52/423291.html | Deputy PM voices concern over developments in East Sea at AMM-52 | Vietnam News Agency (Vietnam Pictorial) | 2019-08-01 | en | Chinese geological survey vessel group Haiyang Dizhi 8's activities violating Vietnam's exclusive economic zone",
+  "reasoning": "National news agency report of Pham Binh Minh's 31 July statement at the ASEAN-China Foreign Ministers' Meeting in Bangkok.",
+  "evidence": "https://vietnam.vnanet.vn/english/deputy-pm-voices-concern-over-developments-in-east-sea-at-amm-52/423291.html : see excerpt",
+  "chubb": "",
+  "confidence": "medium"
+ },
+ {
+  "kind": "event",
+  "id": "ev-a8e85a50aa",
+  "field": "source",
+  "current": "https://en.baochinhphu.vn/vn-demands-china-immediately-withdraw-vessels-from-eez-11135963.htm",
+  "proposed": "https://e.vnexpress.net/news/news/get-vessels-out-of-vietnamese-waters-vietnam-tells-china-again-3971472.html | Get vessels out of Vietnamese waters, Vietnam tells China again | VnExpress International | 2019-08-22 | en | has asked China to withdraw its oil survey vessel and escorts from Vietnamese waters",
+  "reasoning": "National newspaper reporting the 22 August press meeting and the group's return near Vanguard Bank on 13 August, beside the government portal the record cites.",
+  "evidence": "https://e.vnexpress.net/news/news/get-vessels-out-of-vietnamese-waters-vietnam-tells-china-again-3971472.html : see excerpt",
+  "chubb": "",
+  "confidence": "medium"
+ },
+ {
+  "kind": "event",
+  "id": "ev-dc695724a5",
+  "field": "source",
+  "current": "https://www.mofa.gov.vn/en/tt_baochi/pbnfn/ns191003214402",
+  "proposed": "https://en.baochinhphu.vn/china-must-stop-serious-violations-withdraw-vessels-from-vns-waters-11136300.htm | China must stop serious violations, withdraw vessels from VN's waters | Viet Nam Government Portal (baochinhphu.vn) | 2019-10-03 | en | China must immediately stop serious violations and withdraw its survey ship Haiyang Dizhi 8",
+  "reasoning": "Official government portal report of the 3 October press briefing; a second official text beside the ministry page, which the first review could not open (HTTP 404).",
+  "evidence": "https://en.baochinhphu.vn/china-must-stop-serious-violations-withdraw-vessels-from-vns-waters-11136300.htm : see excerpt",
+  "chubb": "",
+  "confidence": "high"
+ }
+]

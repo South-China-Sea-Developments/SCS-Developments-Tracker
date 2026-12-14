@@ -1,0 +1,35 @@
+[
+ {
+  "kind": "event",
+  "id": "ev-fc5872ffac",
+  "field": "decision",
+  "current": "rejected",
+  "proposed": "reconsider",
+  "reasoning": "The note makes the June 2026 restart of the Tuna gas development a continuation of ev-8af5e8fd2b, Pertamina's March 2025 seismic survey of another block (East Natuna), which is itself a continuation of ID202401. It is a different act, and no open move covers it: the Tuna development move ID202301 has ongoing_through 2023, the project stalled in 2025 when the operator announced its exit, and it restarted in 2026 with the energy ministry's stated backing. Guide II.E: a method \"absent in the previous year is new again when it reappears\"; Chubb's appendix counts recurring surveys as \"three separate cases of intensification\". With the Arwana III licence (ev-7b87238a9f, May) and the Natuna D-Alpha award (ev-515aa42946, September), 2026 shows three state-sanctioned steps to develop the shelf inside the nine-dash line, against one seismic survey in 2025. I would form one 2026 move from the three, this event leading: demonstrative (development with a foreign state company, cf. \"signing agreements with third parties over resource development\"), domains domestic + diplomatic (no work at sea is reported yet, only engineering), issue energy, dyad IC, criterion novelty, sub-region 10 (and 9 if the Tuna block lies north of 6 N; I could not verify its coordinates). ev-a2bab04f8c (the SCMP headline) is a second report of this event and would be its duplicate. Caution: none of the Indonesian sources frames the restart as a sovereignty act; the test is the act, not the motive (guide I.2). If the continuation reading is kept instead, ID202401's ongoing_through should read 2026: the queue did not extend it because these notes name rejected events.",
+  "evidence": "AMTI, 16 Nov 2026 (https://amti.csis.org/tapping-out-or-tapping-in-south-china-sea-oil-and-gas-in-2026/): the Russian partner \"stayed on, however, and resumed development in June 2026\"; Indonesia \"has pushed forward development of the area\". S&P Global, 15 May 2026 (https://www.spglobal.com/energy/en/news-research/latest-news/crude-oil/051526-russias-zarubezhneft-to-resume-work-on-indonesias-tuna-block-in-june-indonesia-minister): Deputy Energy Minister Yuliot Tanjung says the government \"will provide support for the continuation of this project\". Indonesia Business Post, 24 Jul 2026 (https://indonesiabusinesspost.com/6998/energy-and-resources/indonesia-revives-us-3-07-billion-natuna-gas-project-despite-chinas-objections): Prime Group, the new operator, confirms activities have resumed; recruitment for front-end engineering, engineering from September; Beijing has \"repeatedly protested\" exploration there. SCMP headline, 22 Jul 2026: \"Indonesia restarts South China Sea gas project Beijing opposed\" (page not reachable).",
+  "chubb": "Chubb codes each new step in licensing or developing a disputed block as its own case in its own year, not as a continuation of earlier survey work: PH199802 (Malampaya development contract; demonstrative, domestic + diplomatic); PH201101 (Reed Bank survey and escort) and PH201104 (contracting round) are separate 2011 cases and PH201204 (bids accepted) another in 2012; VN200802 (agreement with Exxon; demonstrative, diplomatic); CN201207 (CNOOC offers blocks; demonstrative).",
+  "confidence": "medium"
+ },
+ {
+  "kind": "event",
+  "id": "ev-7b87238a9f",
+  "field": "decision",
+  "current": "rejected",
+  "proposed": "reconsider",
+  "reasoning": "Licensing a new exploration block is not a continuation of a seismic survey of another block: the note names ev-8af5e8fd2b, Pertamina's March 2025 East Natuna survey. The energy ministry announced the winner of Arwana III, a new block \"just south of Tuna\" inside the nine-dash line, on 20 May 2026, with a 3D seismic commitment. Chubb coded each such award as a case in its own year (below). I would merge this event into the 2026 energy move proposed under ev-fc5872ffac (on its own, an award to a domestic company is declarative in Chubb's practice; the move takes the highest type of its acts). Weaker than the lead: the block was put out to tender in the 2025 bid rounds, so the offer, which the set does not hold, precedes 2026, and the ministry's release says nothing of the dispute. The date could be 2026-05-20, day.",
+  "evidence": "AMTI, 16 Nov 2026 (https://amti.csis.org/tapping-out-or-tapping-in-south-china-sea-oil-and-gas-in-2026/): \"a new exploration block just south of Tuna, Arwana III, was licensed to Indonesia's Prime Energy in May 2026\". Ditjen Migas, 22 May 2026 (https://migas.esdm.go.id/post/Pemerintah-Umumkan-4-Pemenang-Lelang-Wilayah-Kerja-Dengan-Total-Komitmen-Investasi-USD-43-5-Juta): winners of the 2025 phase II-III rounds announced on 20 May 2026; Arwana III to PT Prime Natuna Eksploitasi dan Produksi, 300 sq km of 3D seismic committed.",
+  "chubb": "PH201204 (bids accepted for Areas 3 and 4 inside the nine-dash line): \"Given to domestic companies, so declarative and administrative\"; it is a 2012 case although the round was launched in 2011 (PH201104). PH200202 and PH200601 (service contracts awarded) and VN200404 (nine blocks offered) are declarative cases of their own years.",
+  "confidence": "low"
+ },
+ {
+  "kind": "event",
+  "id": "ev-515aa42946",
+  "field": "decision",
+  "current": "rejected",
+  "proposed": "reconsider",
+  "reasoning": "The award of the Natuna D-Alpha working area, by ministerial decree of 17 September 2026, is a licensing act: a different method from the 2025 seismic survey the note names (ev-8af5e8fd2b), and a further step on the block where the October 2024 standoff took place (it commits the winner to seismic work and two wells). Chubb coded such awards as cases of their own year. I would merge it into the 2026 energy move proposed under ev-fc5872ffac. AMTI says only \"in September\"; the decree confirms 2026, and the date could be 2026-09-17, day. As with Arwana III, the Indonesian reports do not mention the dispute.",
+  "evidence": "AMTI, 16 Nov 2026 (https://amti.csis.org/tapping-out-or-tapping-in-south-china-sea-oil-and-gas-in-2026/): \"the contract was ultimately awarded in September to Indonesian firm PT Nations\". Indonesia Business Post, 18 Sep 2026 (https://indonesiabusinesspost.com/7384/energy-and-resources/prabowos-brother-hashim-wins-us-103m-natuna-oil-block-bid): Decree No. 108.K/MG.4/DJM/2026 of 17 September 2026; PT Nations Petroleum (Arsari Group); US$103.3 million firm commitment; 10,291 sq km, formerly part of the East Natuna block.",
+  "chubb": "PH201204: bids accepted from domestic companies, \"so declarative and administrative\", a case of its own year; PH200202 (Reed Bank contract awarded) and PH200601 (SC 59 awarded) likewise; CN199203 (Crestone concession) demonstrative.",
+  "confidence": "low"
+ }
+]

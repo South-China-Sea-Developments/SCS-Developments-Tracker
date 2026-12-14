@@ -1,0 +1,35 @@
+[
+ {
+  "kind": "move",
+  "id": "MY202002",
+  "field": "dyads",
+  "current": "MC",
+  "proposed": "MC MP",
+  "reasoning": "Guide I: actor first, then every state whose claim the act impinges on. The move's second event (ev-b6735182ed) is Note Verbale HA 30/20, which answers the Philippines' note of 6 March 2020 and rejects the Philippine maritime claims from the Kalayaan Island Group; the move therefore bears on the Philippines as well as China.",
+  "evidence": "\"categorically rejects the excessive maritime claims arising from the Kalayaan Island Group\" https://www.un.org/Depts/los/clcs_new/submissions_files/mys_12_12_2019/2020_08_27_MYS_NV_UN_003.pdf",
+  "chubb": "none comparable in the set; MY201903 (the submission these notes defend) carries MC MV MP",
+  "confidence": "high"
+ },
+ {
+  "kind": "move",
+  "id": "MY202002",
+  "field": "description",
+  "current": "Malaysia's Permanent Mission to the UN circulated Note Verbale HA 26/20 dated 29 July 2020, responding to China's note CML/14/2019 on Malaysia's continental shelf submission; it rejected in its entirety the content of China's note, rejected China's claims to historic rights or other sovereign rights and jurisdiction within the nine-dash line as exceeding the limits of UNCLOS, and stated that China's claim to the maritime features in the South China Sea has no basis under international law.",
+  "proposed": "Malaysia's Permanent Mission to the UN circulated Note Verbale HA 26/20 dated 29 July 2020, responding to China's note CML/14/2019 on Malaysia's continental shelf submission; it rejected in its entirety the content of China's note, rejected China's claims to historic rights or other sovereign rights and jurisdiction within the nine-dash line as exceeding the limits of UNCLOS, and stated that China's claim to the maritime features in the South China Sea has no basis under international law. By Note Verbale HA 30/20, circulated on 27 August 2020 in reply to the Philippines' note of 6 March 2020, it also categorically rejected the Philippines' maritime claims arising from the Kalayaan Island Group and stated that it has never recognised the Philippine claim to Sabah.",
+  "reasoning": "The description repeats the first event only; the move carries a second accepted event against another claimant (the Philippines), which is what supports the MP dyad and sub-region 7. Checklist 11: description written from the sources.",
+  "evidence": "\"Malaysia has never recognized the Republic of the Philippines' claim to the Malaysian state of Sabah\" https://www.un.org/Depts/los/clcs_new/submissions_files/mys_12_12_2019/2020_08_27_MYS_NV_UN_003.pdf ; UN page lists Malaysia's communications of 29 Jul 2020 and 27 Aug 2020 https://www.un.org/Depts/los/clcs_new/submissions_files/submission_mys_12_12_2019.html",
+  "chubb": "none comparable",
+  "confidence": "medium"
+ },
+ {
+  "kind": "event",
+  "id": "ev-72ddbf3ab3",
+  "field": "source",
+  "current": "https://www.malaymail.com/news/malaysia/2019/05/08/malaysia-issues-protest-note-to-vietnam-over-repeated-encroachments/1751031",
+  "proposed": "https://www.kln.gov.my/web/nam_windhoek/post/ambassador-of-vietnam-summoned-to-the-ministry-of-foreign-affairs | Ministry of Foreign Affairs Malaysia - Windhoek | Ministry of Foreign Affairs, Malaysia | 2019-05-08 | en | handed over a protest note, expressing the Malaysian government’s objection to the repeated encroachments",
+  "reasoning": "Single-source event. This is the Ministry of Foreign Affairs' own press release (official text of the claimant), carried on a Malaysian mission page; it gives the summons, the protest note and the sovereignty/UNCLOS wording first-hand, where the record cites only a news report of it. Title is the page's own title (the fetch returned no separate article headline); date is the release's dateline (the page's posting stamp reads 07 May 2019).",
+  "evidence": "https://www.kln.gov.my/web/nam_windhoek/post/ambassador-of-vietnam-summoned-to-the-ministry-of-foreign-affairs (see excerpt)",
+  "chubb": "",
+  "confidence": "medium"
+ }
+]

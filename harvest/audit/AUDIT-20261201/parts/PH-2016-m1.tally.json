@@ -1,0 +1,33 @@
+{
+ "records_reviewed": 6,
+ "moves": 2,
+ "events": 4,
+ "findings_by_field": {
+  "issues": 1,
+  "summary": 1,
+  "description": 1,
+  "source": 4
+ },
+ "sources_unreachable": [],
+ "judged_from_excerpt": [],
+ "single_source_searched": [
+  "ev-f9ecc84c77",
+  "ev-920f4be045",
+  "ev-0611c0f83f"
+ ],
+ "sources_proposed": {
+  "ev-f9ecc84c77": [
+   "https://globalnation.inquirer.net/141546/manila-rejects-beijing-condition-for-talks"
+  ],
+  "ev-920f4be045": [
+   "https://globalnation.inquirer.net/?p=150895"
+  ],
+  "ev-0611c0f83f": [
+   "https://abs-cbn.com/news/11/08/16/philippines-resumes-coast-guard-patrols-at-disputed-shoal",
+   "https://www.gmanetwork.com/news/news/nation/587810/philippine-ships-start-patrolling-scarborough-shoal/story/"
+  ]
+ },
+ "left_single_source": [],
+ "reviewer_model": "claude-fable-5-2",
+ "notes": "The DFA Riyadh page (ev-290de934db first source) first answered that it needed approval; one title search listed the same URL and the second fetch opened it, so the event's review note ('could not be fetched; excerpt not checked') can be lifted: the page carries the statement, dated 12 July 2016, released 14 July. Scarborough coordinates (15.18333, 117.76667) tested against mavd_subregions.geojson: inside polygon 4 only. PH201601 keeps sub-regions 4-8 (events unlocated; same as Chubb's PH201301). Readings taken: PH201601 left as a novelty move although the 12 July statement is mild and the arbitration itself is Chubb's PH201301 (ongoing through 2015); insisting on the award as the basis of talks is a new legal position, but the maintainer may see a continuation of PH201301. Its description covers only the first of its three events (no finding: wording). ev-f9ecc84c77 date 16 July kept: sources say only 'last weekend' at ASEM (15-16 July), stated publicly on 19 July. Kyodo's 'resumed in August' (PCG spokesman Balilo) suggests PH201602 may have begun before 5 November; no earlier patrol event is in the chunk, so no date finding. An official text for ev-920f4be045 exists at https://dfa.gov.ph/newsroom/dfa-releases/11332-statement-of-secretary-perfecto-r-yasay-jr-on-recent-news-articles-on-the-award-of-the-arbitral-tribunal (dated 19 December 2016, contains 'he will not deviate from the four corners of the ruling'), not proposed because the page as fetched shows no title of its own. The Inquirer page globalnation.inquirer.net/?p=148740 on the deployment shows no date and was not proposed. Fetches of the Inquirer and DFA pages were answered from stored copies."
+}

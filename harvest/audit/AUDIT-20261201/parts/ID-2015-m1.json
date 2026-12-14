@@ -1,0 +1,79 @@
+[
+ {
+  "kind": "move",
+  "id": "ID201401",
+  "field": "domains",
+  "current": "diplomatic, physical",
+  "proposed": "domestic, diplomatic",
+  "reasoning": "Rule H: a statement is never physical, and 'actions that occur in the physical domain are, at a minimum, demonstrative'. The move is declarative and both events are statements of plans: Moeldoko to ANTARA during his China visit (diplomatic setting, Indonesian agency) and Moeldoko at Pontianak on 8 May 2014 (domestic). Nothing was done at sea or on Natuna in either source.",
+  "evidence": "'TNI ... berencana menambah kekuatan di sekitar perairan Natuna' https://www.antaranews.com/berita/421262/tni-akan-tambah-kekuatan-di-natuna ; 'The plan to promote the naval base ... has been incorporated in the strategic plan' https://en.antaranews.com/news/93948/w-kalimantan-naval-base-to-be-promoted-to-naval-main-base",
+  "chubb": "PH199401 (De Villa on invoking the US treaty): declarative, diplomatic only; PH201205: declarative, domestic and diplomatic. No declarative case in the set carries physical.",
+  "confidence": "high"
+ },
+ {
+  "kind": "move",
+  "id": "ID201502",
+  "field": "dyads",
+  "current": "IU",
+  "proposed": "IA",
+  "reasoning": "Rule I: 'Don't use U for no particular target; that is A'; U is kept for the US. The base upgrade, the Sekatung drone and the Natuna budget are justified by South China Sea tension, illegal fishing and unsettled boundaries in general; no source names the United States as the state borne on, and none names one target.",
+  "evidence": "'dalam mencegah masih maraknya pencurian ikan, dan ketegangan di laut di Cina Selatan' https://www.antaranews.com/berita/511046/kasal-resmikan-lantamal-xii-pontianak ; Mahfudz cites China-US rivalry as cause of tension, https://www.antaranews.com/berita/519437/dpr-setujui-rp450-miliar-antisipasi-ketegangan-lcs",
+  "chubb": "CN201002 (PLA exercises in unspecified waters, demonstrative, military): CA.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "event",
+  "id": "ev-35e97bc7d1",
+  "field": "place",
+  "current": "Natuna (military base) |  |  | subregion | 10",
+  "proposed": "Natuna Besar (TNI base) | 3.91659 | 108.20204 | feature | ",
+  "reasoning": "Ruling of 2026-12-08: Natuna Besar itself lies outside polygon 10. The budget is for the TNI base on Natuna island (air base runway, naval port), a land facility on Natuna Besar; the gazetteer's natuna-besar point (3.91659, 108.20204) tests outside all ten polygons of mavd_subregions.geojson (polygon 10's western edge is near 109.2E at that latitude).",
+  "evidence": "'penguatan pangkalan TNI di Natuna' ; 'pangkalan udara, runway dan juga pelabuhan kapal TNI AL' https://www.antaranews.com/berita/519437/dpr-setujui-rp450-miliar-antisipasi-ketegangan-lcs",
+  "chubb": "none comparable",
+  "confidence": "medium"
+ },
+ {
+  "kind": "event",
+  "id": "ev-499f08d5bc",
+  "field": "place",
+  "current": "Tanjung Pedas, Anambas Islands, Riau Islands |  |  | feature | 10",
+  "proposed": "Tanjung Pedas, Anambas Islands, Riau Islands |  |  | feature | ",
+  "reasoning": "Ruling of 2026-12-08: waters clearly west of polygon 10 are outside. The boats were sunk off Tanjung Pedas in Anambas Regency and had been caught about 73 km east of Tarempa; Tarempa is recorded at 03°12'N 106°11'E in data/reference/place_translations.csv, and that point, and one 73 km east of it (about 106.84E), test outside all ten polygons (polygon 10 reaches no further west than 108.35E). No coordinates are proposed because the source gives none for the sinking.",
+  "evidence": "'di perairan Tanjung Pedas, Kabupaten Kepulauan Anambas, Kepulauan Riau' https://www.antaranews.com/berita/467727/pemerintah-tenggelamkan-tiga-kapal-ikan-asing-ilegal",
+  "chubb": "none comparable",
+  "confidence": "medium"
+ },
+ {
+  "kind": "event",
+  "id": "ev-011cac594b",
+  "field": "source",
+  "current": "https://www.antaranews.com/berita/518467/tni-tempatkan-satu-drone-di-natuna",
+  "proposed": "https://www.kemhan.go.id/?p=1951 | Menhan Tinjau Pos Pamtas di Pulau Sekatung, Pulau Terdepan Dekat Dengan Laut Cina Selatan | Kementerian Pertahanan Republik Indonesia | 2015-09-18 | id | meninjau Pos Pengamanan Perbatasan di Pulau Sekatung",
+  "reasoning": "The Defence Ministry's own account of the minister's 16 September 2015 inspection of the Sekatung border post: an official text confirming the visit, its date and the place (it does not mention the drone).",
+  "evidence": "https://www.kemhan.go.id/?p=1951 : see excerpt",
+  "chubb": "",
+  "confidence": "high"
+ },
+ {
+  "kind": "event",
+  "id": "ev-35e97bc7d1",
+  "field": "source",
+  "current": "https://www.antaranews.com/berita/519437/dpr-setujui-rp450-miliar-antisipasi-ketegangan-lcs",
+  "proposed": "https://www.cnnindonesia.com/nasional/20151004152451-20-82681/geliat-tni-membangun-armada-maritim-jokowi/ | Geliat TNI Membangun Armada Maritim Jokowi | CNN Indonesia | 2015-10-05 | id | menyetujui usul realokasi anggaran Rp450 miliar untuk memperkuat pangkalan TNI di Natuna",
+  "reasoning": "A national news outlet's independent report of Commission I's approval of the Rp450 billion reallocation for the Natuna base, set in the wider 2015 defence budget; it gives no exact day for the approval.",
+  "evidence": "https://www.cnnindonesia.com/nasional/20151004152451-20-82681/geliat-tni-membangun-armada-maritim-jokowi/ : see excerpt",
+  "chubb": "",
+  "confidence": "medium"
+ },
+ {
+  "kind": "event",
+  "id": "ev-2a1f165417",
+  "field": "source",
+  "current": "https://www.antaranews.com/berita/421262/tni-akan-tambah-kekuatan-di-natuna",
+  "proposed": "https://jamestown.org/indonesia-avoids-open-territorial-dispute-despite-concerns/ | Indonesia Avoids Open Territorial Dispute, Despite Concerns | The Jamestown Foundation | 2014-07-03 | en | announced in Beijing that Indonesia would station additional forces around the Natuna waters",
+  "reasoning": "An established research institute's analysis (Prashanth Parameswaran) that reports Moeldoko's February 2014 announcement in Beijing and places it in Indonesia's response to the nine-dash line; it cites ANTARA of 27 February but adds the analytical context.",
+  "evidence": "https://jamestown.org/indonesia-avoids-open-territorial-dispute-despite-concerns/ : see excerpt",
+  "chubb": "",
+  "confidence": "medium"
+ }
+]

@@ -1,0 +1,90 @@
+[
+ {
+  "kind": "move",
+  "id": "CN202302",
+  "field": "type",
+  "current": "coercive",
+  "proposed": "demonstrative",
+  "reasoning": "Guide §G: a patrol is demonstrative; it is coercive only when \"conveying a clear threat or warning to others\" (radio warnings, shadowing with intent, blocking). AMTI reports CCG 5901 approaching the fixed Kasawari platform site and observing; it reports no radio challenge, no blocking, no interference with the installation, and the Malaysian navy ship kept to the other side to avoid contact. The description's word \"shadowed\" is not the source's. The like case from the same article, CN202202 (CCG passes through Vietnamese concessions, with a 10-metre encounter), is coded demonstrative. Independent of the withdraw finding on this move.",
+  "evidence": "\"operating near construction at Kasawari\"; \"observing operations east of the platform\"; KD Badik \"stayed west of the platform to avoid direct contact\" (https://amti.csis.org/perilous-prospects-tensions-flare-at-malaysian-vietnamese-oil-and-gas-fields/)",
+  "chubb": "CN201104 (CMS ships confront Philippine survey vessels at Reed Bank) coercive: a confrontation; CN201303 (constant presence at Second Thomas, per the guide) demonstrative: presence without interference. This case is nearer the second.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "move",
+  "id": "CN202302",
+  "field": "withdraw",
+  "current": "accepted",
+  "proposed": "withdraw",
+  "reasoning": "Guide §E: novelty is \"a new method of advancing the claim, unseen in previous time periods\"; more of the same because there was more to react to is not a move. The lead source presents CCG patrols at Luconia and near Malaysian oil and gas projects as a standing practice and Kasawari as a repeat target; the suggestion note itself says \"Same practice as at Kasawari in 2021\". What changed in 2023 is Petronas's platform installation (and the size of the cutter), not China's method. No number or stated comparison supports frequency, and the place is the same (no scope). Low confidence because the source dates none of the earlier patrols to 2022 specifically; if nothing comparable is known for 2022 the method is \"new again\" and the move stands.",
+  "evidence": "Luconia is \"a regular location of CCG patrols\"; CCG ships there \"consistently patrol nearby Malaysian oil and gas projects\"; Kasawari \"has been no stranger to attention from the CCG\" (https://amti.csis.org/perilous-prospects-tensions-flare-at-malaysian-vietnamese-oil-and-gas-fields/)",
+  "chubb": "none comparable (Chubb's appendix example: 2007 fisheries enforcement entered only because the method changed)",
+  "confidence": "low"
+ },
+ {
+  "kind": "event",
+  "id": "ev-83ec9a2151",
+  "field": "date",
+  "current": "2023-05-07 | 2023-06-30 | day",
+  "proposed": "2023-05-07 | 2023-05-26 | day",
+  "reasoning": "A day-precision end date must come from a source. Neither source of the record gives a departure date; the suggestion note says the June end is approximate and \"date not verified\", so 30 June is a placeholder. The last day the record's sources attest the flotilla in Vietnam's EEZ is 26 May 2023 (The Star/Reuters, publication day). From memory only, not opened here and to be verified before use: Reuters reported in early June 2023 that the ship and escorts left Vietnam's EEZ on the night of 5 June; if the maintainer confirms that report, 2023-06-05 is the better end date.",
+  "evidence": "Xiang Yang Hong 10 \"began operating in Vietnam's EEZ on May 7\"; research ship and five escorts still in the EEZ on May 26; no departure date given (https://thestar.com.my/aseanplus/aseanplus-news/2023/05/26/chinese-ships-ignore-vietnam-demand-to-leave-area-close-to-russian-run-gas-fields)",
+  "chubb": "none comparable",
+  "confidence": "medium"
+ },
+ {
+  "kind": "move",
+  "id": "CN202304",
+  "field": "dyads",
+  "current": "CV CR",
+  "proposed": "CV",
+  "reasoning": "Guide §I, from Chubb's appendix: a feature-specific act implicates the claimants to that feature, \"Paracels → V\"; R is added only where an act concretely touches Taiping, Pratas or the ROC's claim, \"not automatically\". The guide's own Paracels example (the Benfold statement) carries CU and CV, no R. The source names Taiwan only in the list of claimants and reports a Vietnamese protest and no Taiwanese reaction. Consistency within the chunk: Scarborough (CN202305), which Taiwan also claims, is coded CP alone.",
+  "evidence": "Vietnam's spokeswoman: \"all activities in the Paracel Islands conducted without Vietnamese permission are violations\"; Taiwan mentioned only as a claimant, no Taiwanese reaction reported (https://www.rfa.org/english/news/southchinasea/triton-airstrip-08162023123123.html)",
+  "chubb": "CN201405 (HYSY-981 off Triton Island) CV; CN200702 (Paracels drilling incident) CV: Chubb codes PRC acts in the Paracels against Vietnam only.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "move",
+  "id": "CN202305",
+  "field": "issues",
+  "current": "military, fisheries",
+  "proposed": "administrative, fisheries",
+  "reasoning": "Guide §H: military is \"obtaining an advantage in the event of armed conflict\"; \"Don't tick military for a coast-guard patrol unless it bears on a military advantage\". Both events are China Coast Guard measures against Filipino fishing boats and the fisheries bureau's supply vessels at Scarborough (barrier, radio warnings citing Chinese domestic law, water cannon): civilian law-enforcement control of access to a fishing ground, which is the administrative issue (\"civilian administrative capacities over the area\") plus fisheries. No navy unit and no military facility is involved.",
+  "evidence": "barrier set when a BFAR vessel came to supply fishermen; four CCG ships issued 15 radio warnings (https://www.rfa.org/english/news/southchinasea/china-barrier-09242023202307.html); BFAR vessels hit by water cannon \"at least eight times\" supplying over 30 fishing boats (https://www.benarnews.org/english/news/philippine/southchinasea-ramming-12102023091909.html)",
+  "chubb": "CN200502 (maritime police fire on Vietnamese fishers) ticks administrative and fisheries, with military for lethal gunfire; CN201405 and CN200702 tick administrative for law-enforcement fleets. None ticks military for coast-guard action without weapons.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "move",
+  "id": "CN202307",
+  "field": "withdraw",
+  "current": "accepted",
+  "proposed": "withdraw",
+  "reasoning": "Guide §E: a move needs novelty, frequency or scope against the previous year; \"Don't form a move because it is the first such act you have seen\", and frequency needs \"a number or a stated comparison\". The source reports a one-day sighting of anchored and loitering vessels and the Philippine Coast Guard itself calls the presence \"continuing\"; it gives no earlier count and does not call the presence new or larger. Nothing in the record shows a new method (militia anchored near the Thitu cays with a CCG ship, no interference reported), so no criterion is established; as coded it reads as a snapshot of a standing presence. The event would go back to a candidate (or a continuation, if the maintainer identifies the earlier move) unless a source gives a 2022 comparison.",
+  "evidence": "PCG: \"continuing unauthorized presence\"; ships \"loitering\", militia anchored at Cay 3 and Cay 4; no earlier figures or comparison given (https://philstar.com/headlines/2023/03/05/2249361/chinese-vessels-spotted-near-pag-asa-island)",
+  "chubb": "none comparable in the set (the set's cases are coercive); the appendix requires a change against the previous year, not a level.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "move",
+  "id": "CN202201",
+  "field": "subregions",
+  "current": "6",
+  "proposed": "4, 6",
+  "reasoning": "Guide §J: tick each sub-region the move's acts fall in. The move has two events: SC 75 west of Palawan (sub-region 6) and CCG 5203 shadowing the Legend, first about 60 nm northwest of Luzon (outside the ten polygons) and on 6-9 April about 70 nm west of Luzon. Points 70 nm west of Luzon between 15N and 17N fall in the Scarborough/offshore-Luzon polygon (sub-region 4) of data/reference/mavd_subregions.geojson (checked by point-in-polygon on approximate positions; the source gives no coordinates). The move's sub-regions cover only the SC 75 event.",
+  "evidence": "Legend \"about 60 nm northwest of Luzon\" on 23 March; on 6 April moved to about 70 nm west of Luzon, CCG 5203 returned to shadow it (https://amti.csis.org/three-rounds-of-coercion-in-philippine-waters/)",
+  "chubb": "none comparable",
+  "confidence": "medium"
+ },
+ {
+  "kind": "move",
+  "id": "CN202201",
+  "field": "issues",
+  "current": "energy",
+  "proposed": "administrative, energy",
+  "reasoning": "Guide §H: tick every issue that applies. Only the SC 75 event is about energy. The Legend was on a joint Philippine-Taiwanese scientific cruise mapping earthquake and tsunami hazards; shadowing an authorised marine scientific survey in the Philippine EEZ contests civilian jurisdiction over the area (the administrative issue), not energy. With both events in the move, energy alone describes half of it.",
+  "evidence": "joint project \"to map geologic features that could trigger earthquakes and tsunamis\"; CCG 5203 shadowed at 2-3 nm; CCG 4201 \"closely followed\" the SC 75 survey ships (https://amti.csis.org/three-rounds-of-coercion-in-philippine-waters/)",
+  "chubb": "VN200301 (Vietnamese navy impeding a Chinese scientific research ship) administrative, military; CN201405 and CN200702 (energy operations with law-enforcement fleets) administrative, energy; CN201104 (survey confrontation at Reed Bank) energy only.",
+  "confidence": "medium"
+ }
+]

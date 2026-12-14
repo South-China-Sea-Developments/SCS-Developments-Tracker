@@ -1,0 +1,145 @@
+[
+ {
+  "kind": "move",
+  "id": "CN202501",
+  "field": "subregions",
+  "current": "4",
+  "proposed": "4, 6",
+  "reasoning": "Guide §J: \"Tick each of the ten sub-regions the move's acts fall in.\" The frequency rise this move records is at Scarborough Shoal (sub-region 4) and at Sabina Shoal (sub-region 6): the description itself says Sabina \"nearly tripled to 405\", and the tracker places Sabina in 6 (ev-e4449a7b92, CN202405). Only 4 is ticked. Ship-days at Second Thomas, Thitu, Luconia and in the south-west fell, so 5 and 10 are not proposed.",
+  "evidence": "AMTI: in 2025 the CCG shifted to \"focus its efforts on Scarborough Shoal and Sabina Shoal\"; ship-days Scarborough 516 to 1,099, Sabina 139 to 405; Second Thomas 288 to 131, Thitu 281 to 51, Luconia 364 to 257, south-west 351 to 240. https://amti.csis.org/eyes-on-the-prize-ccg-patrols-prioritize-scarborough-in-2025/",
+  "chubb": "Chubb ticks the place where presence rose: CN201303 (constant presence at Second Thomas, 2013) has sub-region 6; CN201301 and CN201407 (Luconia) have 10.",
+  "confidence": "high"
+ },
+ {
+  "kind": "move",
+  "id": "CN202501",
+  "field": "dyads",
+  "current": "CA",
+  "proposed": "CP",
+  "reasoning": "Appendix, dyads: A is for \"implications for states at large\", such as exercises \"in unspecified waters\"; an act in \"an identifiable geographical area\" takes the dyads of the claimants to that area. These patrols are counted at six named places, and the whole 2025 rise is at Scarborough and Sabina, both facing the Philippines; the counts at Luconia, Thitu, Second Thomas and the south-western area fell, so nothing intensified toward Malaysia, Vietnam or Indonesia. Hence CP. If the maintainer reads the move as the whole six-place patrol programme and not its increase, Chubb's form would be CP CV CM CI; CA fits neither reading.",
+  "evidence": "AMTI: total 1,939 to 2,183 ship-days, the increase coming from Scarborough (516 to 1,099) and Sabina (139 to 405); the south-western patrol made \"only short trips (totaling 42 calendar days) to Vanguard Bank\". https://amti.csis.org/eyes-on-the-prize-ccg-patrols-prioritize-scarborough-in-2025/",
+  "chubb": "Chubb's region-wide patrol increases (CN200801, CN200902, CN201102, CN201202) are CB CM CP CV CI, never CA. Place-specific presence takes one dyad: CN201303 Second Thomas CP; CN201301 and CN201407 Luconia CM. His CA cases are exercises in unspecified waters (CN201002).",
+  "confidence": "medium"
+ },
+ {
+  "kind": "move",
+  "id": "CN202501",
+  "field": "issues",
+  "current": "administrative, energy",
+  "proposed": "administrative",
+  "reasoning": "SR99 p. 20: administrative is \"the state's civilian administrative capacities over the area\"; energy needs a bearing on energy resources. Energy came with the 2024 patrol move, whose rise was at Vanguard Bank beside Vietnam's oil and gas blocks. In 2025 the rise is at Scarborough and Sabina, where no energy activity is at stake, while the patrols near the oil and gas areas (Vanguard Bank, Luconia) fell. The suggestion's energy flag was carried over from 2024 and no source for 2025 supports it.",
+  "evidence": "AMTI: south-western area 351 to 240 ship-days with \"only short trips\" to Vanguard Bank \"to keep tabs on Vietnamese oil and gas activity\"; Luconia 364 to 257; Scarborough and Sabina up. https://amti.csis.org/eyes-on-the-prize-ccg-patrols-prioritize-scarborough-in-2025/",
+  "chubb": "Chubb's patrol and presence moves carry administrative alone: CN200701, CN200801, CN201301, CN201303, CN201407. Energy appears only where a survey or a rig is the act (CN201005, CN201405).",
+  "confidence": "medium"
+ },
+ {
+  "kind": "event",
+  "id": "ev-68a528aa95",
+  "field": "date",
+  "current": "2025-04-26 | 2025-04-26 | day",
+  "proposed": "2025-04-01 | 2025-04-30 | month",
+  "reasoning": "Guide §C: \"Cross-check each candidate against a second source where one exists.\" 26 April 2025 is the day Chinese state television reported the landing; the Chinese reports themselves place the landing in mid-April without a day. The date should be April 2025 at month precision. The record's Philstar source stands alone in giving the 26th.",
+  "evidence": "Three reports opened for this audit put the landing in mid-April, not on the 26th. USNI News: \"In mid-April, a China Coast Guard team landed at Sandy Cay\" (https://news.usni.org/2025/04/27/philippine-forces-land-on-contested-south-china-sea-feature). Manila Bulletin, quoting the Global Times report: the personnel landed \"in mid-April\" (https://mb.com.ph/2025/4/27/china-declares-sovereign-jurisdiction-over-sandy-cay-report). NBC: Global Times photos show officers \"on Tiexian Reef in mid-April\", published three days before the Philippine landing of Sunday 27 April (https://www.nbcnews.com/world/china/china-philippines-both-plant-flags-disputed-sandbar-rcna203256). The record's own source (Philstar, 28 April) gives 26 April, which is the day CCTV carried the report.",
+  "chubb": "Chubb dates a landing or marker-laying by when it happened where known (CN201105: markers laid 24 May 2011, protest 31 May) and by the year alone where it is not (CN199502).",
+  "confidence": "high"
+ },
+ {
+  "kind": "event",
+  "id": "ev-68a528aa95",
+  "field": "summary",
+  "current": "China Coast Guard personnel landed on Sandy Cay (Tiexian Jiao) near Philippine-held Thitu Island to 'enforce maritime management and exercise sovereign jurisdiction', unfurled the Chinese flag in what CCTV called a 'vow of sovereignty', and left; Philippine personnel landed with their flag the next day.",
+  "proposed": "In mid-April 2025 China Coast Guard personnel landed on Sandy Cay (Tiexian Jiao) near Philippine-held Thitu Island to 'enforce maritime management and exercise sovereign jurisdiction', unfurled the Chinese flag in what CCTV called a 'vow of sovereignty', and left; Chinese state media reported the landing on 24-26 April, and Philippine personnel landed on the three cays with their flag on 27 April.",
+  "reasoning": "Guide §L: write the description \"from the sources\". The summary's sequence, a Chinese landing with the Philippine landing \"the next day\", rests on the 26 April date, which is the date of the CCTV report. The landing was in mid-April and the Philippine landing on 27 April came after the Chinese reports, roughly ten days after the act. The correction matters to the action-reaction reading of the two landings.",
+  "evidence": "Three reports opened for this audit put the landing in mid-April, not on the 26th. USNI News: \"In mid-April, a China Coast Guard team landed at Sandy Cay\" (https://news.usni.org/2025/04/27/philippine-forces-land-on-contested-south-china-sea-feature). Manila Bulletin, quoting the Global Times report: the personnel landed \"in mid-April\" (https://mb.com.ph/2025/4/27/china-declares-sovereign-jurisdiction-over-sandy-cay-report). NBC: Global Times photos show officers \"on Tiexian Reef in mid-April\", published three days before the Philippine landing of Sunday 27 April (https://www.nbcnews.com/world/china/china-philippines-both-plant-flags-disputed-sandbar-rcna203256). The record's own source (Philstar, 28 April) gives 26 April, which is the day CCTV carried the report.",
+  "chubb": "none comparable",
+  "confidence": "medium"
+ },
+ {
+  "kind": "move",
+  "id": "CN202503",
+  "field": "description",
+  "current": "China Coast Guard personnel landed on Sandy Cay (Tiexian Jiao) near Philippine-held Thitu Island to 'enforce maritime management and exercise sovereign jurisdiction', unfurled the Chinese flag in what CCTV called a 'vow of sovereignty', and left; Philippine personnel landed with their flag the next day.",
+  "proposed": "In mid-April 2025 China Coast Guard personnel landed on Sandy Cay (Tiexian Jiao) near Philippine-held Thitu Island to 'enforce maritime management and exercise sovereign jurisdiction', unfurled the Chinese flag in what CCTV called a 'vow of sovereignty', and left; Chinese state media reported the landing on 24-26 April, and Philippine personnel landed on the three cays with their flag on 27 April.",
+  "reasoning": "Guide §L: the description gives the \"date (to the month where known)\" and is written \"from the sources\". The description has no date and says Philippine personnel landed \"the next day\", which follows the event's 26 April date, the day of the CCTV report. The landing was in mid-April; the Philippine landing was on 27 April, after the Chinese reports of 24-26 April. Type, dyad and criterion are unaffected.",
+  "evidence": "Three reports opened for this audit put the landing in mid-April, not on the 26th. USNI News: \"In mid-April, a China Coast Guard team landed at Sandy Cay\" (https://news.usni.org/2025/04/27/philippine-forces-land-on-contested-south-china-sea-feature). Manila Bulletin, quoting the Global Times report: the personnel landed \"in mid-April\" (https://mb.com.ph/2025/4/27/china-declares-sovereign-jurisdiction-over-sandy-cay-report). NBC: Global Times photos show officers \"on Tiexian Reef in mid-April\", published three days before the Philippine landing of Sunday 27 April (https://www.nbcnews.com/world/china/china-philippines-both-plant-flags-disputed-sandbar-rcna203256). The record's own source (Philstar, 28 April) gives 26 April, which is the day CCTV carried the report.",
+  "chubb": "Chubb's descriptions open with the date of the act (CN201105: \"2011, May 24: PRC ships lay markers at Iroquois Reef\"), and he coded marker-laying demonstrative, CP, as here.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "move",
+  "id": "CN202504",
+  "field": "issues",
+  "current": "fisheries",
+  "proposed": "administrative, fisheries",
+  "reasoning": "SR99 p. 20: issues are non-exclusive, and administrative is \"the state's civilian administrative capacities over the area\". The lead event of 22 May was not a fisheries matter: the BFAR vessels carried a scientific team collecting sand samples at Pag-asa Cays 1 to 3, and the coast guard acted against that civilian research presence. Fisheries holds for the BFAR vessels of 12 October, so both issues apply.",
+  "evidence": "GMA: BFAR called it a \"routine mission\" with a scientific team to collect sand samples for marine scientific research; the CCG said it took \"control measures\" against vessels that \"illegally intruded\". https://www.gmanetwork.com/news/topstories/nation/947001/chinese-ship-water-cannoned-sideswiped-ph-vessel-in-sandy-cay-bfar/story/",
+  "chubb": "CN200803 (interference with Vietnamese continental shelf surveys) is administrative, politics. Chubb's coast guard coercion cases in fisheries carry both flags: CN201203, CN201304 and CN201502 are administrative, fisheries.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "move",
+  "id": "CN202505",
+  "field": "type",
+  "current": "demonstrative",
+  "proposed": "declarative",
+  "reasoning": "Chubb's Table 1 puts \"domestic legislation and administrative measures\" under declarative, and the guide's ruling makes an administrative act \"with no presence attached\" declarative, becoming demonstrative only when it \"manifests jurisdiction on the ground\". The State Council's approval of 10 September is a designation on paper: no area was yet announced, no body or installation set up, and it names no penalty for foreign vessels. The move's only domain is domestic, and the tracker coded the same reserve's 2026 management measures (CN202606) and the 2024 Scarborough baselines (CN202408) declarative. The 13 October radio challenge is the standing blocking of Philippine missions at the shoal under a new label, as the patrol events sit under CN202408. If the type is kept because of that event, the domains must then read domestic, physical.",
+  "evidence": "Xinhua, 10 Sep 2025: the State Council approved the reserve; scope and zones to be announced later; authorities to strengthen \"supervision and law enforcement\"; no mention of foreign vessels. https://english.news.cn/20250910/12bcf399c57b4756b0bb2462e2c26b0e/c.html Philstar, 14 Oct 2025: CCG ships said Filipino boats could damage the \"environmental reserve\"; the convoy completed its deliveries. https://www.philstar.com/headlines/2025/10/14/2479851/first-time-china-used-nature-reserve-barring-access-scarborough",
+  "chubb": "CN201206 (State Council establishes Sansha City, 2012): declarative, domestic. CN198804 (Hainan Province, 1988): declarative. CN201209 (Hainan board-and-search rules, 2012): declarative. Chubb's domestic demonstrative cases grant something concrete: CN200404, an exploration permit to PetroChina.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "move",
+  "id": "CN202505",
+  "field": "ongoing_through",
+  "current": "2025",
+  "proposed": "2026",
+  "reasoning": "Guide §K: don't leave ongoing_through at the move's year for \"a law, a structure or an administrative arrangement that is plainly still in force\". The reserve was not withdrawn: on 1 August 2026 four authorities issued management measures for it, which the tracker records as CN202606.",
+  "evidence": "Xinhua, 1 Aug 2026: \"In September 2025, China formally approved to establish the Huangyan Dao National Nature Reserve\"; management rules issued jointly by four authorities. https://english.news.cn/20260801/b0ea8ece30a245719aa0217843bd5025/c.html",
+  "chubb": "Chubb leaves administrative arrangements open until abolished: CN201206 (Sansha City, 2012) ongoing through 2015; CN199601 (1996 research rules) through 2015; CN198804 (Hainan Province) through 2015.",
+  "confidence": "high"
+ },
+ {
+  "kind": "move",
+  "id": "CN202508",
+  "field": "ongoing_through",
+  "current": "2025",
+  "proposed": "2026",
+  "reasoning": "Guide §K: don't leave ongoing_through at the move's year for \"a law, a structure or an administrative arrangement that is plainly still in force\". The commercial centre opened on 25 December 2025, six days before the year ended, and Vietnam's objection of 9 January 2026 was to a facility then in operation; nothing suggests it closed. Judged from the excerpts: neither source page (Sputnik, SCMP) could be opened.",
+  "evidence": "Sputnik excerpt: \"12月25日，三沙市永兴岛首家商业中心盛大开业\" (https://sputniknews.cn/20260111/1069260264.html, published 11 Jan 2026 on Vietnam's objection). SCMP excerpt: the centre \"opened to business on Thursday, according to the local government\".",
+  "chubb": "PH201203 (Philippines opens a school on Thitu, June 2012) is ongoing through 2015; CN201306 (first tourist cruise to the Paracels, 2013) through 2017. Chubb keeps civilian facilities and services open while they run.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "event",
+  "id": "ev-ff965c459e",
+  "field": "decision",
+  "current": "rejected",
+  "proposed": "reconsider",
+  "reasoning": "The note rejects it as outside the South China Sea. Guide §D says Pratas lies \"outside the ten polygons but inside the dispute\", so an event there \"carries no sub-region and still counts\"; the source places the island in the South China Sea. The like case went the other way: Taiwan's response to these same coast guard entries was accepted on 2026-12-01 as TW202501, citing this AMTI article. Reconsider as a new 2025 move: demonstrative (patrols around a rival-held island, no confrontation reported on China's side), physical, administrative, dyad CR, no sub-region, criterion frequency: 25 patrol days in 2024 against 60 in 2025.",
+  "evidence": "AMTI: Pratas \"lies at the northern edge of the South China Sea\", administered by Taiwan; patrols on 25 days in 2024, \"an even more dramatic rise to 60 days in 2025\"; up to 23 vessels in the contiguous zone. https://amti.csis.org/patrolling-pratas-from-peripheral-concern-to-a-new-normal/",
+  "chubb": "No PRC case at Pratas in MATS. Like acts elsewhere are demonstrative with the one dyad of the place: CN201301 (patrols begin to take in Luconia Shoals, CM), CN201303 (constant presence at Second Thomas, CP). The guide gives R where an act concretely touches the Pratas.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "event",
+  "id": "ev-92b326ec43",
+  "field": "decision",
+  "current": "rejected",
+  "proposed": "reconsider",
+  "reasoning": "The note makes it a continuation of CN202407, a coast guard ship disrupting Pertamina's seismic survey (coercive). This event is another kind of act: a state research vessel working at three points in Indonesia's jurisdiction with coast guard ships, no interference reported. Guide §E: a method \"absent in the previous year is new again when it reappears\", and no 2024 move in the reference set has a Chinese research vessel in Natuna waters. Research vessels in a rival's zone were made moves elsewhere (CN202303, CN202603), and CN202608 codes this presence at Natuna as a 2026 novelty. Reconsider as a possible 2025 move (demonstrative, physical, administrative, CI, sub-region 10, novelty) once 2024 is checked; as a continuation it should in any case not extend a coercive move. Judged from the excerpts: neither source page could be opened.",
+  "evidence": "IOJI excerpt: \"a Chinese oceanographic research vessel, Nan Feng, at three different points in the North Natuna Sea\" (https://oceanjusticeinitiative.org/press-release-illegal-fishing-foreign-vessel-intrusions-and-submarine-cable-damage-in-indonesias-waters-and-jurisdiction/). 9DashLine excerpt: \"repeated operations by the Chinese research vessel Nan Feng and CCG ships\" (https://www.9dashline.com/article/the-grey-zone-of-interest-how-china-tests-indonesias-south-china-sea-strategy).",
+  "chubb": "CN201406 (two PRC hydrographic ships operate in Reed Bank, 2014): demonstrative, physical, administrative, one dyad. CN200301 (research ship sent to the Spratlys, 2003): demonstrative. Chubb's Natuna cases CN201004 and CN201304 are coercive because a ship forced a release, which is not reported here.",
+  "confidence": "low"
+ },
+ {
+  "kind": "event",
+  "id": "ev-515e8e3480",
+  "field": "decision",
+  "current": "rejected",
+  "proposed": "reconsider",
+  "reasoning": "It was rejected only because its merge lead, ev-e4a7d5de65 (a survey off Vietnam's coast), was rejected on a Vietnamese precedent: the reviewer's link is to Hai Yang Dizhi 26 in the Gulf of Tonkin in 2024. That precedent says nothing about research ships at Scarborough Shoal, another dyad and sub-region, so this event was never put beside China's 2024 conduct there (guide §E). Like acts were made moves: CN202603 (research vessel at Iroquois Reef) and CN202604 (research platform at Scarborough). Reconsider as a possible 2025 move (demonstrative, physical, administrative, CP, sub-region 4, novelty) if no Chinese research ship worked at the shoal in 2024 and an official source confirms it: the reports trace to one private tracker, and the guide asks \"stricter evidentiary standards\" for recent events.",
+  "evidence": "GMA, 21 Aug 2025, relaying Ray Powell: \"Xiang Yang Hong 10 deep-sea research ship arrived 15 August\"; both ships \"operating south of the shoal\"; PCG and Navy \"yet to respond as of posting time\". https://www.gmanetwork.com/news/topstories/nation/956531/2-chinese-research-ships-operating-in-bajo-de-masinloc/story The reviewer's precedent is dated 12 June 2024 and concerns the Gulf of Tonkin: https://maritime-executive.com/article/vietnam-protests-illegal-activities-of-chinese-reef-survey-vessel",
+  "chubb": "CN201406 (two PRC hydrographic ships operate in Reed Bank, Philippines protests, 2014): demonstrative, physical, administrative, CP. CN200102 (navy vessels and a survey ship sighted at Scarborough Shoal, 2001): demonstrative, CP.",
+  "confidence": "low"
+ }
+]

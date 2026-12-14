@@ -1,0 +1,112 @@
+[
+ {
+  "kind": "move",
+  "id": "ID199401",
+  "field": "domains",
+  "current": "domestic, physical",
+  "proposed": "diplomatic",
+  "reasoning": "The act is the signing of an agreement with a foreign company, in Jakarta, not work at the field. The guide lists 'signing agreements with third parties over resource development' among the non-physical demonstrative acts, and the diplomatic domain covers acts 'in cooperation with foreign actors' that take place outside the disputed area. Nothing in the sources shows activity at D-Alpha in 1994 (the accord cleared the way for a study), and nothing is aimed at the home population.",
+  "evidence": "NYT/IHT excerpt in the record: 'signed an agreement with Indonesia to proceed' (https://www.nytimes.com/1994/11/17/business/worldbusiness/17iht-gas.html, not openable, judged from excerpt); OGJ 21 Nov 1994: accord 'clears the way for a study' (https://www.ogj.com/home/article/17211477/exxon-unit-plans-big-indonesian-lng-export-project)",
+  "chubb": "CN199203 (1992 award of the WAB-21 concession to Crestone): demonstrative, domain diplomatic only, issue energy.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "event",
+  "id": "ev-7fd58a53ba",
+  "field": "place",
+  "current": "Natuna D-Alpha gas field (East Natuna), South China Sea |  |  | subregion | 10",
+  "proposed": "Natuna D-Alpha gas field (East Natuna), South China Sea | 4.91490 | 109.05100 | feature | 10",
+  "reasoning": "Placement is a lookup, a feature name over a guess (guide J). The event names a gazetteer feature (east-natuna-field, alias 'Natuna D-Alpha', gazetteer_extra.csv); its coordinates 4.9149 N, 109.051 E were tested against mavd_subregions.geojson and fall inside polygon 10, so the sub-region stands and the precision is feature.",
+  "evidence": "data/reference/gazetteer_extra.csv: east-natuna-field, 4.91490, 109.05100; point-in-polygon test: Location_Number 10 (Far South).",
+  "chubb": "none comparable",
+  "confidence": "medium"
+ },
+ {
+  "kind": "event",
+  "id": "ev-7fd58a53ba",
+  "field": "source",
+  "current": "https://www.nytimes.com/1994/11/17/business/worldbusiness/17iht-gas.html",
+  "proposed": "https://www.ogj.com/home/article/17211477/exxon-unit-plans-big-indonesian-lng-export-project | EXXON UNIT PLANS BIG INDONESIAN LNG EXPORT PROJECT | Oil & Gas Journal | 1994-11-21 | en | Exxon Corp. last week disclosed an agreement",
+  "reasoning": "The event rests on one source, which could not be opened in this audit. The Oil & Gas Journal, the industry's journal of record, reported the same accord within the week (issue of 21 Nov 1994): the parties (Esso Exploration & Production Natuna and Pertamina), the field's position in the southern South China Sea about 800 miles north of Jakarta, the cost of up to $40 billion, and that the accord clears the way for a study rather than starting work at the field.",
+  "evidence": "https://www.ogj.com/home/article/17211477/exxon-unit-plans-big-indonesian-lng-export-project : see excerpt",
+  "chubb": "",
+  "confidence": "medium"
+ },
+ {
+  "kind": "move",
+  "id": "ID199301",
+  "field": "issues",
+  "current": "administrative, politics",
+  "proposed": "politics",
+  "reasoning": "The administrative issue is 'the state's civilian administrative capacities over the area'. A diplomatic note asking China to clarify its map changes nothing in Indonesia's administration of the Natuna waters; it bears on the politics of the dispute only. ID199501, the 1995 public statements about the same note, is coded politics alone.",
+  "evidence": "FBIS/ANTARA excerpt in the record: 'We submitted the diplomatic note soon after a Chinese delegate distributed a maritime map' (archive.org FBIS-EAS-95-069, not openable, judged from excerpt)",
+  "chubb": "PH199302 (Romulo's 1993 statement calling out China) and PH199203: declarative, diplomatic, issue politics only.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "move",
+  "id": "ID199302",
+  "field": "subregions",
+  "current": "10",
+  "proposed": "none",
+  "reasoning": "Maintainer's ruling of 2026-12-08: a move whose accepted events all lie outside the ten sub-regions has none, and in the Natuna area Natuna Besar itself is outside polygon 10. The move's only event is the resettlement of families on the Natuna Islands, an act on land; the gazetteer feature it names (natuna-islands, 3.9 N, 108.1 E; natuna-besar, 3.91659 N, 108.20204 E) was tested against mavd_subregions.geojson and lies outside all ten polygons (polygon 10 begins at about 108.35 E).",
+  "evidence": "data/reference/gazetteer_extra.csv: natuna-islands 3.90000, 108.10000; point-in-polygon test: in none of the ten. Storey excerpt in the record: '3,000 families would be resettled on the Natuna Islands'.",
+  "chubb": "none comparable",
+  "confidence": "medium"
+ },
+ {
+  "kind": "event",
+  "id": "ev-502251531b",
+  "field": "place",
+  "current": "Natuna Islands |  |  | subregion | 10",
+  "proposed": "Natuna Islands | 3.90000 | 108.10000 | feature | ",
+  "reasoning": "Follows the subregions finding on ID199302 (ruling of 2026-12-08): the resettlement is on the islands themselves, a gazetteer feature (natuna-islands) whose coordinates lie outside all ten polygons, so the event carries no sub-region; the precision is feature, with the gazetteer's coordinates.",
+  "evidence": "data/reference/gazetteer_extra.csv: natuna-islands 3.90000, 108.10000; point-in-polygon test against mavd_subregions.geojson: in none.",
+  "chubb": "none comparable",
+  "confidence": "medium"
+ },
+ {
+  "kind": "move",
+  "id": "ID199302",
+  "field": "dyads",
+  "current": "IU",
+  "proposed": "IA",
+  "reasoning": "Guide I: 'Don't use U for \"no particular target\" — that is A; reserve U for the US'. The resettlement was reported as protecting the islands from would-be rival claimants, none named (and it was announced in May 1993, before the Chinese map at Surabaya in August); nothing in it concerns the United States. States at large is A.",
+  "evidence": "Move description, after Storey (2000) citing Reuters 15 May 1993: 'to help protect the islands from would-be rival claimants' (source URL over 250 characters, not fetched; judged from excerpt)",
+  "chubb": "CN199601 (rules with implications for states at large): dyad CA; PH199203, PH199801: PA.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "move",
+  "id": "ID199502",
+  "field": "intensification_criterion",
+  "current": "novelty",
+  "proposed": "frequency",
+  "reasoning": "Frequency is behaviour 'more frequent than in previous time periods, for example an increase in patrol activity'; novelty is 'a new method'. The source reports no new method: the Air Force chief said air patrols had 'lately intensified', which is a stated comparison with the earlier level, and military presence around the Natunas was already a practice (ID199303, the 1993 exercise, open through 1994). The statements of readiness grouped with it are not a new method either.",
+  "evidence": "Suara Karya excerpt in the record: 'the Indonesian Air Force has lately intensified surveillance' (archive.org FBIS-EAS-95-071, not openable, judged from excerpt)",
+  "chubb": "none comparable in the set; the guide's own example of frequency is 'an increase in patrol activity'.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "move",
+  "id": "ID199502",
+  "field": "domains",
+  "current": "physical",
+  "proposed": "domestic, physical",
+  "reasoning": "Domains are non-exclusive. Two of the move's three events are statements by the armed forces commander at home: to the House's Commission I on 20 February and to the press in Surabaya on 30 May, on ABRI's readiness to defend Indonesian territory. That is the domestic domain (acts 'aimed at the home population'); only the air patrols are physical.",
+  "evidence": "RRI excerpts in the record: 'ABRI is ready to face any eventuality' (FBIS-EAS-95-034); 'it is therefore ABRI's duty to defend it' (FBIS-EAS-95-104); neither page openable, judged from excerpts",
+  "chubb": "PH199201 (Chief of Staff Abadia warns the Philippines will fight for its claims): domains domestic, diplomatic.",
+  "confidence": "low"
+ },
+ {
+  "kind": "event",
+  "id": "ev-254f046a37",
+  "field": "place",
+  "current": "South China Sea |  |  | feature | 10",
+  "proposed": "South China Sea |  |  | subregion | 10",
+  "reasoning": "'South China Sea' is not a feature and has no gazetteer point; the statement to Commission I names no place more exact than the sea, so the precision cannot be feature. The move's other events carry 'subregion'; the sub-region is kept because the event is unlocated and the move's patrols concern the Natuna waters.",
+  "evidence": "Record's own location_name 'South China Sea' and excerpt: 'if the dispute has any impact on Indonesia's sovereignty' (FBIS-EAS-95-034, not openable)",
+  "chubb": "none comparable",
+  "confidence": "medium"
+ }
+]

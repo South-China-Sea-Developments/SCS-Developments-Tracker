@@ -1,0 +1,79 @@
+[
+ {
+  "kind": "move",
+  "id": "VN202501",
+  "field": "subregions",
+  "current": "8",
+  "proposed": "5, 8",
+  "reasoning": "Rule J: tick each sub-region the move's acts fall in. Four of the eight newly dredged features (Collins, Landsdowne and Grierson Reefs on Union Banks, Petley Reef on Tizard Bank) fall in the Spratly NW polygon (5) of data/reference/mavd_subregions.geojson; Alison, East, West Reefs, Amboyna Cay and Barque Canada fall in Spratly SW (8). The move's two events carry a single point each in 8, so the move inherited 8 only.",
+  "evidence": "\"eight features previously untouched by the current round of reclamation\" https://amti.csis.org/no-islet-left-behind-vietnam-reclaims-land-at-every-remaining-spratly-outpost/ ; point-in-polygon lookup: Collins 9.77N 114.25E, Landsdowne 9.77N 114.37E, Grierson 9.90N 114.57E, Petley 10.41N 114.58E all in Location_Number 5.",
+  "chubb": "VN201501 (Vietnam's 2015 Spratly reclamation, naming West Reef, Collins, Discovery Great, Barque Canada) is coded sub-regions 5, 8.",
+  "confidence": "high"
+ },
+ {
+  "kind": "move",
+  "id": "VN202502",
+  "field": "type",
+  "current": "coercive",
+  "proposed": "declarative",
+  "reasoning": "Binding ruling (G): a reorganisation of the administrative units governing the islands is a \"change in domestic administrative arrangements\", declarative; coercive needs a threat or punishment. Converting the Hoang Sa and Truong Sa districts into special zones in a nationwide reform threatens no one; the source reports only the new unit and its Party cell. The compiler's suggested type was declarative; the domestic domain also fits a declarative act.",
+  "evidence": "\"Hoang Sa is the only special zone of Da Nang following the reorganisation\" https://vietnamnet.vn/en/party-cell-of-hoang-sa-special-zone-to-officially-operate-from-july-1-2414162.html (no threat, penalty or foreign state mentioned in the article).",
+  "chubb": "Chubb lists \"changes in domestic administrative arrangements governing the disputed area\" as declarative [IS]; he limits administrative coercion to baselines over disputed waters and ADIZs. No like case in the comparison set.",
+  "confidence": "high"
+ },
+ {
+  "kind": "move",
+  "id": "VN202502",
+  "field": "subregions",
+  "current": "2",
+  "proposed": "2, 5, 6, 7, 8",
+  "reasoning": "Rule J: tick each sub-region the acts fall in. The move's own description covers two units: Hoang Sa (Paracels, 2) and Truong Sa (the Spratly archipelago, 5-8). Only the Paracels are ticked. Reading taken: the Truong Sa unit governs Vietnam's claim to the whole archipelago, so all four Spratly sub-regions; if only Vietnamese-held features are meant, at least 5 and 8.",
+  "evidence": "\"Vietnam has 11 island districts: Van Don, Co To, Cat Hai, Truong Sa, Hoang Sa\" https://vietnamnet.vn/en/vietnam-to-establish-13-special-districts-after-administrative-restructuring-2392117.html (record excerpt; this second source was not opened).",
+  "chubb": "None comparable in the set for an administrative act; PH201501 shows Chubb ticking 4-8 for an act not tied to one place.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "move",
+  "id": "VN202502",
+  "field": "dyads",
+  "current": "VA",
+  "proposed": "VC VP VM",
+  "reasoning": "Rule I: a feature-specific act implicates the claimants to that feature; a claim to the Spratlys as a whole implicates the other Spratly claimants; A is for acts bearing on states at large (airspace rules, exercises in unspecified waters). An administrative unit for the Paracels bears on China's claim, one for the Spratlys on China's, the Philippines' and Malaysia's. That the reform was nationwide and untargeted does not make the dyad A: dyads record whose claim is impinged on, not intent. R not added (no concrete touch on Taiping).",
+  "evidence": "\"Hoang Sa is the only special zone of Da Nang\" https://vietnamnet.vn/en/party-cell-of-hoang-sa-special-zone-to-officially-operate-from-july-1-2414162.html ; Truong Sa listed among the island districts in the record's second source excerpt.",
+  "chubb": "Chubb's appendix rule: Paracels -> the other Paracel claimant; Spratlys as a whole -> M, P, V (for a PRC act). None comparable in the set.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "move",
+  "id": "VN202502",
+  "field": "ongoing_through",
+  "current": "2025",
+  "proposed": "2026",
+  "reasoning": "Rule K: do not leave ongoing_through at the move's year for an administrative arrangement plainly still in force; such acts \"remain in place until abolished or abandoned\". The special zones took effect on 1 July 2025 and nothing in the record or sources suggests they were abolished in 2026.",
+  "evidence": "\"will begin official operations from July 1\" https://vietnamnet.vn/en/party-cell-of-hoang-sa-special-zone-to-officially-operate-from-july-1-2414162.html ; no 2026 source in the record (inference from the duration rule).",
+  "chubb": "Chubb: declarative acts \"typically stay in effect in perpetuity unless actively renounced\" [IS]. None comparable in the set.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "move",
+  "id": "VN202503",
+  "field": "type",
+  "current": "coercive",
+  "proposed": "declarative",
+  "reasoning": "Rule G and the binding ruling: a law is declarative; only baselines \"that upgrade disputed waters to sovereign territorial seas\" are coercive. The Gulf of Tonkin was delimited by the 2000 Viet Nam-China agreement and the announcement ties the baseline to that agreement, so no disputed waters are upgraded and no threat to those entering is discernible. The compiler's suggested type was declarative. Should be decided consistently with how the project codes China's March 2024 Gulf of Tonkin baseline (outside this chunk).",
+  "evidence": "\"delimitation of the Gulf of Tonkin signed between Viet Nam and China in 2000\" and \"aims to excercise Viet Nam's rights and obligations under the 1982\" UNCLOS https://en.baochinhphu.vn/viet-nam-announces-baseline-in-gulf-of-tonkin-111250221211429833.htm (no enforcement measure or warning in the article).",
+  "chubb": "Chubb's coercive example is \"baselines that upgrade disputed waters to sovereign territorial seas\" [IS]; the test is whether the waters are disputed. None comparable in the set (the Philippines' 2009 Baselines Law is in his data; its type was not checked).",
+  "confidence": "medium"
+ },
+ {
+  "kind": "move",
+  "id": "VN202503",
+  "field": "ongoing_through",
+  "current": "2025",
+  "proposed": "2026",
+  "reasoning": "Rule K: do not leave ongoing_through at the move's year for a law plainly still in force; such acts \"remain in place until abolished or abandoned\". The baseline declared on 21 February 2025 is a standing legal act and nothing suggests it was withdrawn in 2026.",
+  "evidence": "\"The baseline serves as a legal foundation for defining Viet Nam's maritime boundaries\" https://en.baochinhphu.vn/viet-nam-announces-baseline-in-gulf-of-tonkin-111250221211429833.htm ; no 2026 source in the record (inference from the duration rule).",
+  "chubb": "Chubb: declarative acts \"typically stay in effect in perpetuity unless actively renounced\" [IS]. None comparable in the set.",
+  "confidence": "medium"
+ }
+]

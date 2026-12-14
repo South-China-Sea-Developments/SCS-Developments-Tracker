@@ -1,0 +1,19 @@
+{
+ "records_reviewed": 5,
+ "moves": 0,
+ "events": 5,
+ "findings_by_field": {},
+ "sources_unreachable": [],
+ "judged_from_excerpt": [
+  "ev-aebcf80784",
+  "ev-97f039013e",
+  "ev-5a19a7908f",
+  "ev-ad6025c42d",
+  "ev-9ffde24ddf"
+ ],
+ "single_source_searched": [],
+ "sources_proposed": {},
+ "left_single_source": [],
+ "reviewer_model": "claude-opus-5-5",
+ "notes": "All five events are rejected; no sources opened (no rejection looked wrong, and the single-source search does not apply to rejected events). Coordinates tested against mavd_subregions.geojson: Spratly Island -> 8, Taiping -> 5, Woody -> 2, all as recorded. Four MOFA protests (Sansha election/patrols, Taiwan drill at Itu Aba, PLAN commemoration, Woody Island air route) are declarative continuations of VN199202 (Chubb, UN/MOFA protest practice, ongoing_through already 2016): agreed. ev-97f039013e (AMTI, Spratly Island runway lengthening, 57 acres, hangars, Nov 2016): rejection agreed, since Chubb's VN201501 already covers Spratly Island reclamation 'enabling a runway extension completed the following year'. Outside the chunk: that event's note says only 'just extending an already recorded assertive move' and does not name VN201501, so queue decide did not advance VN201501's ongoing_through, which stays 2015 although its own description and this AMTI source (pub. 2016-11-15) show the work continuing in 2016; the maintainer may wish to set VN201501 ongoing_through to 2016 (with a corrections.csv line, as the row is Chubb's). The chain-sweep job will not catch this, because the note is not a 'continuation of' note. Reading taken: ev-ad6025c42d's subregion 2 for a statement about both archipelagos has no coding effect on a rejected event; no finding."
+}

@@ -1,0 +1,68 @@
+[
+ {
+  "kind": "event",
+  "id": "ev-63ecfe12e9",
+  "field": "source",
+  "current": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNemJ0emx6R3hKTkdqRUtGWEc2dFlWTnRJLWlFOF9BUEZzZ0hTQzN2TGZ2R0pBX05Xd0xFX0ZWWWN3bkJRUFVFeWJGMkpRNkZmd0dEcU5Ga1NmUlBqLVdDRVdQYlBZOFREUVBmRHAwTjh0czhBWlhxOEJ3Z2lJbHNmYkJKMUtkUnF1RmllZGszcFo0M0xOamxJdFNxY0M5a0tTSE8tV2ZSMlRZOHNNc3VlZ3JVYzJXSzdTVnRoNzRpS1NHdjQtN1pWcHhkS0pZSVA2VEE?oc=5&hl=en-US&gl=US&ceid=US:en",
+  "proposed": "https://www.inquirer.net/?p=492597 | PCG deploys assets vs Chinese ship over 'unauthorized' research | INQUIRER.net | 2026-10-11 | en | the vessels were dispatched directly to confront the Chinese vessel Tan Suo Yi Hao",
+  "reasoning": "Philippine Daily Inquirer (newspaper of record), an originator independent of the Facebook post behind the Google News stub; it reports the Tan Suo Yi Hao sighted off Hubo Reef on 11 October 2026 and the PCG deploying aircraft and vessels against it, and replaces reliance on a headline-only stub.",
+  "evidence": "https://www.inquirer.net/?p=492597 - see excerpt",
+  "chubb": "",
+  "confidence": "high"
+ },
+ {
+  "kind": "event",
+  "id": "ev-8f0fcd63d9",
+  "field": "source",
+  "current": "https://www.un.org/depts/los/clcs_new/submissions_files/submission_mysvnm_33_2009.htm ; https://www.un.org/depts/los/clcs_new/submissions_files/mysvnm33_09/idn_2010re_mys_vnm_e.pdf",
+  "proposed": "https://www.thejakartapost.com/news/2014/04/09/indonesia-south-china-sea-and-11109-dashed-lines | Indonesia, South China Sea and the 11/10/9-dashed lines | The Jakarta Post | 2014-04-09 | en | diplomatic note to the UN secretary-general on July 8, 2010",
+  "reasoning": "The Jakarta Post (Indonesian newspaper of record), in a piece by Indonesian diplomat Arif Havas Oegroseno; independent of UN DOALOS, it confirms Indonesia's note of 8 July 2010 to the UN Secretary-General saying the dashed-line map lacked international legal basis and was tantamount to upsetting UNCLOS 1982.",
+  "evidence": "https://www.thejakartapost.com/news/2014/04/09/indonesia-south-china-sea-and-11109-dashed-lines - see excerpt",
+  "chubb": "",
+  "confidence": "high"
+ },
+ {
+  "kind": "event",
+  "id": "ev-acee3a30bb",
+  "field": "source",
+  "current": "https://www.antaranews.com/berita/524435/kkp-tenggelamkan-54-kapal-tni-al-49 ; https://www.antaranews.com/berita/523654/susi-tenggelamkan-delapan-kapal-pekan-depan ; https://bali.antaranews.com/berita/80131/maritime-affairs-ministry-sinks-54-ships-in-2015",
+  "proposed": "https://mongabay.co.id/2015/10/20/penenggelaman-kapal-asing-bukti-indonesia-serius-perangi-illegal-fishing/amp/ | Penenggelaman Kapal Asing, Bukti Indonesia Serius Perangi Illegal Fishing | Mongabay Indonesia | 2015-10-20 | id | Peneggelaman 4 kapal Vietnam yang dilakukan di Perairan Pulau Datuk, Mempawah, Kalimantan Barat",
+  "reasoning": "Mongabay Indonesia, an established Indonesian news outlet with its own reporter (Rahmadi R), independent of ANTARA; it reports the sinking of four Vietnamese boats off Pulau Datuk, Mempawah (Pontianak area), on Monday 19 October 2015 and the planned sinking of two Vietnamese and one Thai boat in Batam. Medium confidence because Mongabay is a specialist environmental news site rather than a newspaper of record; no Jakarta Post/Tempo/Kompas report of the completed sinking was found (the Jakarta Post of 19 Oct 2015 only announces planned sinkings).",
+  "evidence": "https://mongabay.co.id/2015/10/20/penenggelaman-kapal-asing-bukti-indonesia-serius-perangi-illegal-fishing/amp/ - see excerpt (photo caption dated Senin 19/10/15)",
+  "chubb": "",
+  "confidence": "medium"
+ },
+ {
+  "kind": "event",
+  "id": "ev-8e08535a13",
+  "field": "source",
+  "current": "https://rfa.org/english/news/china/indonesia-natuna-01072020170050.html ; https://www.rfa.org/english/news/china/indonesia-natuna-01062020171056.html",
+  "proposed": "https://www.thejakartapost.com/news/2020/01/07/air-force-to-fly-jet-fighters-to-natuna-waters.html | Air Force to fly jet fighters to Natuna waters | The Jakarta Post | 2020-01-07 | en | fly four jet fighters from Squadron 16 of Roesmin Nurjadin Air Force Base",
+  "reasoning": "The Jakarta Post (Indonesian newspaper of record), independent of RFA/BenarNews; it reports on 7 January 2020 that the Air Force was flying four F-16s from Roesmin Nurjadin airbase in Pekanbaru, Riau, to patrol Natuna waters, quoting the base commander that the four F-16s depart on Tuesday.",
+  "evidence": "https://www.thejakartapost.com/news/2020/01/07/air-force-to-fly-jet-fighters-to-natuna-waters.html - see excerpt",
+  "chubb": "",
+  "confidence": "high"
+ },
+ {
+  "kind": "event",
+  "id": "ev-46b228ca2c",
+  "field": "source",
+  "current": "https://www.philstar.com/headlines/2023/09/24/2298691/pcg-chinas-floating-barrier-bars-filipino-fishers-bajo-de-masinloc",
+  "proposed": "https://globalnation.inquirer.net/?p=219702 | PCG: China installs floating barrier southeast of Bajo de Masinloc | INQUIRER.net | 2023-09-24 | en | installing a floating barrier in the southeast part of Bajo de Masinloc",
+  "reasoning": "Philippine Daily Inquirer (newspaper of record), independent of Philstar; it reports the PCG-BFAR patrol aboard BRP Datu Bankaw on 22 September 2023 that recorded a roughly 300-metre floating barrier in the southeast part of Bajo de Masinloc, publicised by PCG spokesperson Tarriela on 24 September.",
+  "evidence": "https://globalnation.inquirer.net/?p=219702 - see excerpt",
+  "chubb": "",
+  "confidence": "high"
+ },
+ {
+  "kind": "event",
+  "id": "ev-01ecb01378",
+  "field": "source",
+  "current": "https://www.taiwannews.com.tw/en/news/6445893 ; https://www.taiwannews.com.tw/en/news/6334096",
+  "proposed": "https://gcaptain.com/taiwan-upgrades-maritime-patrol-capacity-for-vulnerable-south-china-sea-outpost/ | Taiwan Upgrades Maritime Patrol Capacity for Vulnerable South China Sea Outpost | Reuters (republished by gCaptain) | 2026-09-24 | en | a newly-built 100-tonne-class patrol boat has been formally stationed at Pratas",
+  "reasoning": "Reuters wire story (Ben Blanchard, Taipei), credited in full on gCaptain, independent of Taiwan News; it reports that after a wharf project was completed in July a newly built 100-tonne-class CGA patrol boat was formally stationed at Pratas (Dongsha).",
+  "evidence": "https://gcaptain.com/taiwan-upgrades-maritime-patrol-capacity-for-vulnerable-south-china-sea-outpost/ - see excerpt",
+  "chubb": "",
+  "confidence": "high"
+ }
+]

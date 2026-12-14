@@ -1,0 +1,9 @@
+{"reviewer_model": "claude-opus-5-5",
+ "records_reviewed": 4, "moves": 0, "events": 4,
+ "findings_by_field": {"place": 1},
+ "sources_unreachable": [],
+ "judged_from_excerpt": ["ev-2d721ef662", "ev-fdfd60d45e", "ev-71c4cfd8e3", "ev-5a17d118f5"],
+ "single_source_searched": [],
+ "sources_proposed": {},
+ "left_single_source": [],
+ "notes": "All four events are rejected; no source opened, since no rejection looked wrong (brief: source search never for rejected events). ev-2d721ef662 (CCG presence at Scarborough, continuation of CN201205) agreed; Scarborough point tested in polygon 4. ev-fdfd60d45e (Joint Sea 2016 off Zhanjiang) agreed: exercise in undisputed Chinese coastal waters with a non-claimant, fails act test (4). ev-71c4cfd8e3 and ev-5a17d118f5 (FM statements opposing Vietnamese occupation/construction, continuation of CN198705) agreed on decision; reading taken: CN198705 is Chubb's 1987 'criticism by name' of the Philippines (dyad CP) and these 2016 statements name no country, so the fit as continuation is loose, but either way they are routine declarative statements that meet no intensification criterion, so reject stands; CN198705 ongoing_through is already 2016. Spratly Island point tested in polygon 8. Outside the chunk: gazetteer.csv still holds the stale Ladd Reef position (8.11667, 111.0, sub-region 9) that gazetteer_extra.csv corrects; other events placed at Ladd Reef from the base gazetteer may carry sub-region 9 wrongly."}

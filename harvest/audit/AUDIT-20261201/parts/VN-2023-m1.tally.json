@@ -1,0 +1,50 @@
+{
+ "records_reviewed": 16,
+ "moves": 4,
+ "events": 12,
+ "findings_by_field": {
+  "subregions": 4,
+  "dyads": 4,
+  "decision": 2,
+  "ongoing_through": 2,
+  "source": 5
+ },
+ "sources_unreachable": [],
+ "judged_from_excerpt": [],
+ "single_source_searched": [
+  "ev-4bbbd60711",
+  "ev-4c57ab1b2e",
+  "ev-fa1f65f942",
+  "ev-ef55bcc6ff",
+  "ev-3b1c74a5c2",
+  "ev-5a58916c07",
+  "ev-63abb5d67e",
+  "ev-8529060eb8",
+  "ev-0ad7a0a152",
+  "ev-10e94cf67d"
+ ],
+ "sources_proposed": {
+  "ev-4bbbd60711": [
+   "https://amti.csis.org/vietnam-ramps-up-spratly-island-dredging/"
+  ],
+  "ev-4c57ab1b2e": [
+   "https://www.rfa.org/english/news/southchinasea/vietnam-reef-11062023032009.html"
+  ],
+  "ev-3b1c74a5c2": [
+   "https://thestar.com.my/aseanplus/aseanplus-news/2022/12/15/vietnam-in-big-push-to-expand-south-china-sea-outposts-us-think-tank"
+  ],
+  "ev-8529060eb8": [
+   "https://www.rfa.org/english/news/vietnam/pearson-reef-vietnam-10222021200048.html",
+   "https://www.rfa.org/english/news/vietnam/southchinasea-construction-11152021143032.html"
+  ]
+ },
+ "left_single_source": [
+  "ev-fa1f65f942",
+  "ev-ef55bcc6ff",
+  "ev-5a58916c07",
+  "ev-63abb5d67e",
+  "ev-0ad7a0a152",
+  "ev-10e94cf67d"
+ ],
+ "notes": "All first sources opened (three AMTI reports, RFA 2023-04-19, AMTI on the note verbale, Hanoi Times 311848; the UN CLCS page also opened). Readings taken: 'Central Reef' in AMTI is Central London Reef (gazetteer central-london-reef, sub-region 8). Dyads for Vietnam's reclamation proposed as VC after Chubb's VN201501; the appendix's outpost rule mirrored would give VC VP, and several features are also claimed by Malaysia, so the maintainer may prefer a wider set, but VA is not it. The two rejections proposed in VN202302 and the ongoing_through changes go together (continuation of VN202201); if the maintainer keeps the two events in the move, its description (now only South and Central Reef) would need to cover them. ongoing_through of VN202302 not judged: 2024 records are outside the chunk (AMTI and RFA search results point to further acceleration in 2024, likely a new move). Not raised as findings: ev-fa1f65f942 holds two features in different sub-regions (South Reef 5, Central Reef 8) under one coordinate; ev-5a58916c07 likewise (Cornwallis South 8, Ladd Reef 3 by gazetteer_extra; gazetteer.csv still carries the old Ladd position in 9); ev-8625be0575 has place precision 'feature' with no coordinates or sub-region; AMTI's December 2022 report also dates dredging at Discovery Great Reef to October 2022, which no event records; the Hanoi Times page 311848 shows no publication date although the record gives 2020-04-21, and it does not say that notes 24 and 25 answer Malaysia and the Philippines as the event summary states; VN202001's issue 'administrative' is doubtful beside Chubb's VN201403 (politics only). Source search: RFA 2023-11-17 and RFA 2022-12-15 were read and not proposed (they only relay AMTI; the first does not mention South or Central Reef). No second source found for the single-feature dredging starts (Barque Canada 2021 and 2022, Tennent, Cornwallis South/Ladd, Alison, South/Central Reef). Excerpts for proposed sources were taken from WebFetch's quoted passages; pages were stored copies in two cases."
+}

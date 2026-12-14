@@ -1,0 +1,112 @@
+[
+ {
+  "kind": "event",
+  "id": "ev-493737c321",
+  "field": "decision",
+  "current": "accepted",
+  "proposed": "reject",
+  "reasoning": "Rule D(4): the act must concern the South China Sea claim. Lorenzana's order to accost and drive away survey ships is tied to Benham Rise, east of Luzon, in every report read; Reed Bank appears only as a place where ships were seen in 2016, which reports a sighting and asserts nothing. Without the order no assertive act in the South China Sea remains.",
+  "evidence": "Gulf News/AFP: 'accost them and drive them away\" from Benham Rise' (https://gulfnews.com/world/asia/philippines/chinese-survey-ships-entering-philippine-territory-manila-1.1991031); Manila Shimbun: 'drive them away also from the eastern side of the Philippines' (https://www.manila-shimbun.com/category/english/news228442.html); BusinessMirror, same wording (https://businessmirror.com.ph/navy-to-drive-away-chinese-survey-ships-off-benham-rise/)",
+  "chubb": "none comparable",
+  "confidence": "medium"
+ },
+ {
+  "kind": "move",
+  "id": "PH201702",
+  "field": "withdraw",
+  "current": "accepted",
+  "proposed": "withdraw",
+  "reasoning": "The move's only event is an order about Benham Rise, outside the South China Sea (rule D(4)); the Reed Bank part is a reported sighting, not an act. If the maintainer keeps the move, note that an order to 'accost and drive away' is a threat to expel, coercive under the binding ruling, not declarative.",
+  "evidence": "Gulf News/AFP: 'accost them and drive them away\" from Benham Rise' (https://gulfnews.com/world/asia/philippines/chinese-survey-ships-entering-philippine-territory-manila-1.1991031)",
+  "chubb": "CN201406 codes the Chinese survey at Reed Bank (2014), not the Philippine remarks about it",
+  "confidence": "medium"
+ },
+ {
+  "kind": "move",
+  "id": "PH201702",
+  "field": "domains",
+  "current": "domestic, physical",
+  "proposed": "domestic",
+  "reasoning": "If the move is kept: 'Don't tick physical for a statement made in a capital'; and a declarative move cannot be physical (SR99 n. 24). The act is a remark to reporters in Manila; nothing was done at sea.",
+  "evidence": "Gulf News/AFP: 'I have ordered the navy that if they see this service ship this year' (https://gulfnews.com/world/asia/philippines/chinese-survey-ships-entering-philippine-territory-manila-1.1991031)",
+  "chubb": "none comparable",
+  "confidence": "high"
+ },
+ {
+  "kind": "move",
+  "id": "PH201803",
+  "field": "ongoing_through",
+  "current": "2019",
+  "proposed": "2020",
+  "reasoning": "Rule K: estimate the last year the behaviour continued. The defence secretary said in May 2020 that the ramp was still being built and the runway works would take another year.",
+  "evidence": "RFA/BenarNews 2020-05-22: 'Only the beaching ramp is 95 percent finished' (https://www.rfa.org/english/news/china/philippines-southchinasea-05222020090358.html)",
+  "chubb": "PH201302 (Second Thomas repairs) runs as one move through 2018 while construction went on",
+  "confidence": "medium"
+ },
+ {
+  "kind": "event",
+  "id": "ev-24c7bbf5e2",
+  "field": "source",
+  "current": "https://amti.csis.org/under-pressure-philippine-construction-paramilitary-response/",
+  "proposed": "https://www.rfa.org/english/news/china/philippines-southchinasea-05222020090358.html | Philippine Defense Chief: Repairs on South China Sea Island Not Yet Finished | Radio Free Asia | 2020-05-22 | en | Only the beaching ramp is 95 percent finished",
+  "reasoning": "Supports the ongoing_through finding on PH201803: an international broadcaster quoting the defence secretary on the state of the ramp in 2020. [Coordinator check 2026-12-08: page re-read; headline, date (where the page shows one) and excerpt confirmed verbatim.]",
+  "evidence": "https://www.rfa.org/english/news/china/philippines-southchinasea-05222020090358.html (see excerpt)",
+  "chubb": "",
+  "confidence": "medium"
+ },
+ {
+  "kind": "event",
+  "id": "ev-24c7bbf5e2",
+  "field": "source",
+  "current": "https://amti.csis.org/under-pressure-philippine-construction-paramilitary-response/",
+  "proposed": "https://www.rfa.org/english/news/china/ships-02082019142041.html | Manila Undeterred by Chinese Ships Near South China Sea Isle | Radio Free Asia | 2019-02-08 | en | coincided with the start of the Philippine construction activities in the area",
+  "reasoning": "Second source for a single-source event: an international broadcaster with the defence secretary's own confirmation of the ramp works and of the Chinese vessels' arrival when they started. [Coordinator check 2026-12-08: page re-read; headline, date (where the page shows one) and excerpt confirmed verbatim.]",
+  "evidence": "https://www.rfa.org/english/news/china/ships-02082019142041.html (see excerpt)",
+  "chubb": "",
+  "confidence": "medium"
+ },
+ {
+  "kind": "event",
+  "id": "ev-4e36a01e40",
+  "field": "source",
+  "current": "https://www.npr.org/sections/thetwo-way/2017/04/06/522891024/duterte-orders-philippine-army-to-occupy-disputed-islands-in-south-china-sea",
+  "proposed": "https://globalnation.inquirer.net/154483/philippines-fortify-spratly-islands-occupies | Philippines to fortify Spratly islands it occupies | Philippine Daily Inquirer |  | en | I must build bunkers there or houses and provisions for habitation.",
+  "reasoning": "Second source for a single-source event: a newspaper of record giving Duterte's order in his own words, at the Palawan camp on 6 April 2017. The page shows no publication date. [Coordinator check 2026-12-08: page re-read; headline, date (where the page shows one) and excerpt confirmed verbatim.]",
+  "evidence": "https://globalnation.inquirer.net/154483/philippines-fortify-spratly-islands-occupies (see excerpt)",
+  "chubb": "",
+  "confidence": "medium"
+ },
+ {
+  "kind": "event",
+  "id": "ev-82537c51ee",
+  "field": "source",
+  "current": "https://newsinfo.inquirer.net/896099/navy-starts-delivery-of-construction-supplies-on-pagasa-island",
+  "proposed": "https://philstar.com/headlines/2017/05/11/1698964/philippines-sends-troops-supplies-disputed-island/amp | Philippines sends troops, supplies to disputed island | Philstar.com (Associated Press) | 2017-05-11 | en | troops and initial supplies arrived on Pag-asa island last week",
+  "reasoning": "Second source for a single-source event whose own page is undated: an AP report dated 11 May 2017 quoting the Western Command chief, which fixes the delivery in early May 2017 and confirms the month coded. [Coordinator check 2026-12-08: page re-read; headline, date (where the page shows one) and excerpt confirmed verbatim.]",
+  "evidence": "https://philstar.com/headlines/2017/05/11/1698964/philippines-sends-troops-supplies-disputed-island/amp (see excerpt)",
+  "chubb": "",
+  "confidence": "high"
+ },
+ {
+  "kind": "event",
+  "id": "ev-ed54657e51",
+  "field": "source",
+  "current": "https://www.gmanetwork.com/news/topstories/nation/632272/phl-starts-construction-near-china-s-man-made-islands-in-disputed-waters/story/",
+  "proposed": "https://globalnation.inquirer.net/?p=161508 | PH hopes to finish beaching ramp in Spratlys by early 2018 | Philippine Daily Inquirer | 2017-11-07 | en | The construction of a beaching ramp is the first stage of the upgrade",
+  "reasoning": "Second source for a single-source event: a newspaper of record's own report of the same day, quoting the defence department's spokesperson rather than the Reuters text the record cites. [Coordinator check 2026-12-08: page re-read; headline, date (where the page shows one) and excerpt confirmed verbatim.]",
+  "evidence": "https://globalnation.inquirer.net/?p=161508 (see excerpt)",
+  "chubb": "",
+  "confidence": "medium"
+ },
+ {
+  "kind": "event",
+  "id": "ev-a9e0b91394",
+  "field": "place",
+  "current": "Thitu Island, Kalayaan Island Group |  |  | subregion | 5",
+  "proposed": "Thitu Island | 11.05222 | 114.28333 | feature | 5",
+  "reasoning": "Placement is a lookup, 'coordinates over a feature name': the announced works are on one named island, which the gazetteer holds; its point falls in polygon 5 (tested against mavd_subregions.geojson). The sister event of the same day carries these coordinates.",
+  "evidence": "Philippine Star 2017-04-23: 'construction of new facilities on Kalayaan Island' (https://philstar.com/headlines/2017/04/23/1688022/troops-upgrade-kalayaan-facilities); gazetteer row pag-asa-island",
+  "chubb": "none comparable",
+  "confidence": "medium"
+ }
+]

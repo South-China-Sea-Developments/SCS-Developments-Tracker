@@ -1,0 +1,41 @@
+{
+ "chunk": "CN-2016-m1",
+ "reviewer_model": "claude-fable-5-2",
+ "records_reviewed": 15,
+ "moves": 6,
+ "events": 9,
+ "findings_by_field": {
+  "dyads": 4,
+  "subregions": 1,
+  "source": 6
+ },
+ "sources_unreachable": [],
+ "judged_from_excerpt": [],
+ "single_source_searched": [
+  "ev-a31de4d44e",
+  "ev-e502919087",
+  "ev-f9e3216299",
+  "ev-e30c993d81",
+  "ev-050fffbf7e"
+ ],
+ "sources_proposed": {
+  "ev-a31de4d44e": [
+   "https://www.rand.org/pubs/commentary/2016/08/china-signals-resolve-with-bomber-flights-over-the.html"
+  ],
+  "ev-e502919087": [
+   "https://globalnation.inquirer.net/?p=142444"
+  ],
+  "ev-f9e3216299": [
+   "https://www.chinadaily.com.cn/china/2016twosession/2016-03/13/content_23844198.htm",
+   "https://www.scmp.com/news/china/diplomacy-defence/article/1924477/china-floats-plans-international-maritime-legal-centre"
+  ],
+  "ev-e30c993d81": [
+   "https://www.thejakartapost.com/news/2016/08/03/china-top-court-clarifies-law-at-sea"
+  ],
+  "ev-050fffbf7e": [
+   "https://www.pacom.mil/Media/News/News-Articles/Article/1035113/statement-by-pentagon-press-secretary-peter-cook-on-return-of-us-navy-unmanned/"
+  ]
+ },
+ "left_single_source": [],
+ "notes": "All nine first sources opened with WebFetch (several as stored copies); for CN201606's first event only the first source (MFA statement) was opened, so the dyads finding quotes the record's own excerpt of the Government Statement. Every proposed excerpt was confirmed verbatim by a second WebFetch. Pages showing no date (Inquirer, SCMP) have an empty pub_date. Not proposed: Japan Times pages of 2016-07-19 and 2016-08-06 (relevant Reuters/Xinhua-based text, but the fetched pages show neither headline nor date, so no title could be taken from the page); VOA 2016-08-06 (same AP text as the Philstar source, adds nothing); China Daily URLs on the covid-19.chinadaily.com.cn host (404). Readings and observations without a finding: (1) CN201610 sub-region 4: the event has no coordinates; a point 50 nm on a north-west bearing from the mouth of Subic Bay (about 15.38N 119.62E, my own computation, not from a source) falls outside every polygon (polygon 4's eastern limit is about 119.49E), while a point slightly further west falls in 4. With 'about 50 nautical miles' the position is within a few miles of the boundary, so the move's sub-region 4 rests on an assumed position; left for the maintainer to rule rather than proposed. The event's place precision 'feature' with no coordinates also looks off for an offshore bearing-and-distance position. (2) CN201607 sub-region 4 only: the 6 August event covers 'the Spratly Islands' with no coordinates, so no Spratly sub-region was proposed; RAND (proposed source) reports publicised H-6K flights over Fiery Cross Reef (tested: sub-region 8) since early May 2016, which would support adding 8 if such a flight were made an event, and also means the July Scarborough overflight was not the first publicised H-6K flight over a disputed feature that year (still novel against 2015). The Philstar source of ev-a31de4d44e does not carry the 18 July announcement in the summary and description; the RAND page does. The move description omits the August patrol. (3) CN201606, ev-96b902d9ec: the cited MFA press conference does not carry Liu Zhenmin's own ADIZ remark (a reporter paraphrases it and the spokesperson corrects the wording: 'Whether to set up an ADIZ or not depends on our judgment of the situation'); the SCIO briefing is not cited. A conditional right to declare an ADIZ states no punishment, so declarative stands under the binding ruling; a coder could read it as a threat. (4) CN201608: ev-f9e3216299 (Zhou Qiang, 13 March) is a general statement on maritime courts; in the sources Zhou names no sea and cites a 2014 case near the East China Sea islets, so its tie to the South China Sea claim rests on press framing; kept, since the maintainer joined it to the move and the August interpretation is equally general. The interpretation was issued on Monday 1 August and took effect on 2 August (Jakarta Post/China Daily); the event date of 2 August was left. As a judicial interpretation still in force it probably should not have ongoing_through 2016 (guide K), but no source read here shows a later year, so none proposed. CA kept as the interpretation covers all waters under PRC jurisdiction. (5) CN201609 sub-regions 5, 6, 8 confirmed: gazetteer coordinates of the seven outposts tested against the polygons (Subi 5, Mischief 6, Fiery Cross and Cuarteron 8; Gaven, Hughes, Johnson South 5 per gazetteer). Scarborough coordinates test to 4. (6) CN201610: the Pentagon statement dates the return 19 December (Washington time); the record's 20 December matches local time and was left. (7) CN201605 sub-region finding is low confidence: the alternative is no sub-region, the location being undisclosed."
+}

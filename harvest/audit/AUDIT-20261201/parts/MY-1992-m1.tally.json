@@ -1,0 +1,49 @@
+{
+ "records_reviewed": 16,
+ "moves": 6,
+ "events": 10,
+ "findings_by_field": {
+  "subregions": 1,
+  "dyads": 2,
+  "domains": 1,
+  "ongoing_through": 2,
+  "place": 1,
+  "date": 2,
+  "source": 2
+ },
+ "sources_unreachable": [
+  "https://hansard.parlimen.gov.my/ms-MY/hansard/dewan-rakyat/1991-11-28",
+  "https://hansard.parlimen.gov.my/ms-MY/hansard/dewan-rakyat/1991-12-05",
+  "https://hansard.parlimen.gov.my/ms-MY/hansard/dewan-negara/1988-03-29",
+  "https://hansard.parlimen.gov.my/ms-MY/hansard/dewan-rakyat/1988-06-27",
+  "https://hansard.parlimen.gov.my/ms-MY/hansard/dewan-rakyat/1988-11-11"
+ ],
+ "judged_from_excerpt": [
+  "ev-d8796cd77e",
+  "ev-d61240caad",
+  "ev-75acd56f14",
+  "ev-3564d1c46f",
+  "ev-ee70ffbd17"
+ ],
+ "single_source_searched": [
+  "ev-bf3d440b45",
+  "ev-50de0edf83",
+  "ev-75acd56f14",
+  "ev-7d4224d75d"
+ ],
+ "sources_proposed": {
+  "ev-50de0edf83": [
+   "https://www.upnm.edu.my/images/CDiSS/MALAYSIA_AND_SOUTH_CHINA_SEA_POLICY_STRATEGY_AND_RISKS.pdf"
+  ],
+  "ev-7d4224d75d": [
+   "https://www.upnm.edu.my/images/CDiSS/MALAYSIA_AND_SOUTH_CHINA_SEA_POLICY_STRATEGY_AND_RISKS.pdf"
+  ]
+ },
+ "left_single_source": [
+  "ev-bf3d440b45",
+  "ev-d8796cd77e",
+  "ev-3564d1c46f",
+  "ev-75acd56f14"
+ ],
+ "notes": "The five Hansard pages (hansard.parlimen.gov.my) were refused by WebFetch (PROVENANCE_REQUIRED, permission unanswered); two title searches did not list those URLs, so the five events resting on them were judged from the record's excerpts. Lai-Kuik-Amy, Dzurek (first 100,000 characters) and the CDiSS book (first 100,000 characters) were read after searches listed them. Readings taken: ev-75acd56f14 and ev-7d4224d75d cite one URL twice and were treated as single-source. ev-d8796cd77e and ev-3564d1c46f (single Hansard source) were not searched separately, to keep to the search budget; no second source was seen for them, nor for the May 1992 royal visit (ev-bf3d440b45), which the CDiSS and Dzurek extracts read do not mention. Observations without a finding: (1) Dyads are uneven across the Swallow Reef moves: MY198701 and MY198901 carry MV MC MP, MY199101 and MY199203 (and MY199201 outside the chunk) carry MV MC MR without P; Lai et al. give the reef a Philippine name (Celerio Reef) and guide I gives P and V for acts at Spratly outposts, so P may be missing from the 1991-92 moves, but the Hansard debate that names the protesting neighbours could not be opened, so nothing was proposed. (2) MARSAL: Lai et al. date the research station to 1987, the CDiSS chapter speaks of a 'TLL Fisheries and Marine Research Center' opened to foreign researchers by the 1987 Cabinet decision, and an NST article (nst.com.my, 'How Malaysia's five naval stations at Spratlys were built', no date shown) dates MARSAL to July 2004; the summary of ev-7d4224d75d follows Lai. (3) Dzurek p. 22 records a February 1988 statement by Malaysia's Deputy Foreign Minister that the islands and atolls are under Malaysian sovereignty, earlier than the 29 March 1988 answers that lead MY198801; no event in the chunk carries it. (4) MY198802: the Taiwanese-vessel event (ev-8674f800be) is not in the move's description; Hansard counts cited in the record (3 Taiwanese boats in 1986, 1 in 1987, 7 in 1988) could support a frequency reading or a continuation; the dyads finding takes the event as staying. (5) The ongoing_through findings propose 2021 as the latest year the cited source attests; the series' convention for an end year is the maintainer's. (6) The CDiSS PDF's title page gives Ilham Pena Publishing, November 2020; the existing sources row gives CDiSS and 2020-01-01."
+}

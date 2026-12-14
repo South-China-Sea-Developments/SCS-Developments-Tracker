@@ -1,0 +1,17 @@
+{
+ "records_reviewed": 16,
+ "moves": 6,
+ "events": 10,
+ "findings_by_field": {
+  "dyads": 2,
+  "issues": 1,
+  "description": 2,
+  "decision": 1,
+  "domains": 1
+ },
+ "sources_unreachable": [],
+ "judged_from_excerpt": [
+  "ev-c00bfcbcbb"
+ ],
+ "notes": "All ten first sources opened; ev-c00bfcbcbb's CNA page shows only its opening paragraph (paywall), so that event was judged from it and the excerpt. NOT EXPRESSIBLE AS FINDINGS, FOR THE MAINTAINER: moves TW202301, TW202102 and TW202001 carry subregions 4, but every one of their events is at the Pratas Islands, which the guide (sections D and J) puts outside the ten polygons with no sub-region; I would code all three with no sub-region (high confidence). The checker refuses an empty subregions proposal (it requires numbers 1-10), so the three findings were taken out of the findings file and are recorded here only. Readings taken: (1) That reading rests on a point-in-polygon test of Pratas Island against data/reference/mavd_subregions.geojson (result: in none of the ten polygons). (2) TW202301 type kept demonstrative: the intensification is the two ministers' visit; the patrol boat chasing four Chinese trawlers is enforcement against foreign boats (coercive in kind) but the source does not say they were expelled and presents it as routine coast guard work the ministers watched, not as the change. If the maintainer counts the chase as an act of the move, the type would be coercive. The source gives the report date (13 September 2023) only, not the visit's own day. (3) TW202401: agree with the move standing in 2024 on the first berthing of a 1,000-tonne cutter and the January acceptance, as no 2023 move records the works (the maintainer's own review note raises this); the first source (Newtalk) supports the ceremony, cost and Tsai's absence only, the Miaoli and acceptance details rest on the other sources' excerpts. Rule K says a structure plainly still in place should not keep ongoing_through at the move's year; no source named here shows 2025, so no finding, but the wharf's ongoing_through 2024 should move forward when a later year is reviewed. (4) TW202101: the Pratas runway reconstruction (construction, Pratas) and the Taiping garrison increase (deployment, Taiping) were kept as one move ('strengthening the islands' defences in 2021'); a coder could split the runway off as its own novelty move. (5) TW202001 ongoing_through 2020 not tested: whether the marines stayed on Pratas into 2021 is not in the sources named. ev-2d967b5f45's review note points to a possible duplicate, ev-8649852916, which is outside this chunk and was not checked; its date range (27 July to 4 August) crosses two months under 'month' precision. (6) TW201901 kept RP and declarative: a demand to halt with no stated consequence. Systematic, outside single-record findings: all six events at Pratas have blank coordinates and location precision 'unknown' although Pratas Island is a named feature (about 20.70N 116.72E); a gazetteer entry with coordinates and no sub-region would put them on the map. Every move description in the chunk is a copy of its lead event's summary; description findings were written only for the two multi-event moves where that leaves acts out."
+}
