@@ -197,7 +197,10 @@ source beside it (it is often the primary record), never in its place (maintaine
 warns, `SOURCE_LANGUAGE`). A second source counts only if it comes from another originator: two pieces from one
 outlet, a wire story and its reprint, or two telegrams of one government are one source. An event resting on
 one independent source is flagged, not refused, since a niche act before about 2000 may have only one account
-(maintainer, 2026-12-14; the validator warns, `SINGLE_SOURCE`).
+(maintainer, 2026-12-14; the validator warns, `SINGLE_SOURCE`). Commentary and op-eds are not sources: an analysis in The Diplomat,
+ASPI's Strategist, War on the Rocks, the Lowy Interpreter, East Asia Forum or a newspaper's opinion page may stay
+beside an event as context, but it is not counted, toward independence or toward the English-or-Chinese rule
+(maintainer, 2026-12-14). Reporting, official texts, imagery reports and scholarship still count.
 **Why.** "Each was cross-checked with other sources where available, and considered with specific regard
 to possible motivations that could bias the source of the information. Several candidate cases from the
 main timeline were set aside pending possible future confirmation" [App, *Verification*]. Those set-aside

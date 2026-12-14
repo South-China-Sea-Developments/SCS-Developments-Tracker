@@ -342,3 +342,31 @@ def test_two_pieces_from_one_outlet_count_as_one_source(tmp_path):
     assert any("ev-a" in w and "2020" in w for w in single)       # two pieces, one outlet
     assert not any("ev-b" in w for w in single)                    # two originators
     assert not any("ev-c" in w for w in single)                    # Chubb's own events are not flagged
+
+
+def test_commentary_is_kept_but_not_counted(tmp_path):
+    """Maintainer, 2026-12-14: commentary and op-eds (The Diplomat, ASPI, War on the Rocks...) are not counted."""
+    from pipeline.validate import is_commentary, warnings
+    assert is_commentary({"url": "https://thediplomat.com/2016/05/x", "publisher": "The Diplomat"})
+    assert is_commentary({"url": "https://www.aspistrategist.org.au/why", "publisher": "ASPI The Strategist"})
+    assert is_commentary({"url": "https://www.thejakartapost.com/opinion/2020/01/x", "publisher": "The Jakarta Post"})
+    assert not is_commentary({"url": "https://www.reuters.com/world/x", "publisher": "Reuters"})
+
+    def write(name, rows):
+        with open(tmp_path / f"{name}.csv", "w", newline="", encoding="utf-8") as f:
+            w = csv.DictWriter(f, fieldnames=list(rows[0]))
+            w.writeheader()
+            w.writerows(rows)
+
+    write("moves", [{"move_id": "ID201601", "coded_by": "project"}])
+    write("events", [{"event_id": "ev-d", "move_id": "ID201601", "status": "accepted", "date_start": "2016-06-17"},
+                     {"event_id": "ev-e", "move_id": "ID201601", "status": "accepted", "date_start": "2016-06-20"}])
+    write("sources", [
+        {"event_id": "ev-d", "url": "https://www.reuters.com/a", "publisher": "Reuters", "title": "", "language": "en"},
+        {"event_id": "ev-d", "url": "https://thediplomat.com/a", "publisher": "The Diplomat", "title": "", "language": "en"},
+        {"event_id": "ev-e", "url": "https://thediplomat.com/b", "publisher": "The Diplomat", "title": "", "language": "en"}])
+    w = warnings(tmp_path)
+    assert any("ev-d" in x and "rests on one independent source (reuters)" in x for x in w)
+    assert any("ev-e" in x and "only on commentary" in x for x in w)
+    assert any("ev-e" in x and "SOURCE_LANGUAGE" in x for x in w)   # commentary does not make it checkable either
+
