@@ -1,0 +1,57 @@
+[
+ {
+  "kind": "move",
+  "id": "TW198802",
+  "field": "dyads",
+  "current": "RV RC",
+  "proposed": "RC RP RV",
+  "reasoning": "Guide §I: 'a Taiwanese act regarding Itu Aba implicates C, P and V'. Resupply, reinforcement and exercises all concern the Itu Aba garrison; the Philippines claims the island too. The like moves in the chunk (TW198803, TW198701, TW198101) carry RC RP RV.",
+  "evidence": "'In April Taipei reinforced its garrison on Itu Aba.' (Hurwitt 1993, record excerpt; archive.org copy not reachable). 'resupplying its garrison on Itu Aba' (Dzurek 1996, read at dur.ac.uk IBRU copy)",
+  "chubb": "Chubb: Spratly outpost acts take P and V (CN198805 is CV only, a PRC reef); the guide's rule for R on Itu Aba adds C.",
+  "confidence": "high"
+ },
+ {
+  "kind": "move",
+  "id": "TW198801",
+  "field": "dyads",
+  "current": "RV RC",
+  "proposed": "RC RM RP RV",
+  "reasoning": "Guide §I: a claim to the Spratlys as a whole takes M, P, V, and a Taiwanese act regarding Itu Aba takes C, P, V. The move's events are a refutation of Malaysia's Spratly claim (ev-64905309eb), a reassertion of sovereignty over the Spratlys, and a pledge to defend Taiping against any aggressor.",
+  "evidence": "'February 1988 - ROC Minister of National Defense refutes' [Malaysia's claims] (Smith 1994, record excerpt); 'Taiwan reacted, in March, by reasserting its sovereignty' (Dzurek 1996); 'defend Taiping island against any aggressor' (Smith, record excerpt). archive.org copies not reachable; Dzurek read at the IBRU copy.",
+  "chubb": "CN198801 (1988 spike in sovereignty assertions, declarative): CM CP CR CV; CN198701: CM CP CV.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "move",
+  "id": "TW198801",
+  "field": "subregions",
+  "current": "5",
+  "proposed": "5, 6, 7, 8",
+  "reasoning": "Guide §J: 'a declarative move about the claim in general takes the sub-regions the claim covers'. The move reasserts sovereignty over the Spratlys as a whole and refutes Malaysia's claim, whose features lie in the southern Spratlys, not only around Taiping (5, tested against the polygons).",
+  "evidence": "'Taiwan reacted, in March, by reasserting its sovereignty' (Dzurek 1996); ev-64905309eb place 'Spratly Islands', Malaysia's continental-shelf features (Smith 1994, record excerpt)",
+  "chubb": "CN198801 and CN198701 (Spratly/SCS sovereignty assertions): 2, 5, 6, 7, 8, 10; CN198705: 4, 5, 6, 7, 8.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "event",
+  "id": "ev-3c246a4303",
+  "field": "place",
+  "current": "Pratas Islands |  |  | unknown | ",
+  "proposed": "Pratas Island | 20.70222 | 116.72750 | feature | 4",
+  "reasoning": "The source places the monument on the main island, so the place is a feature, not unknown. Coordinates are the gazetteer's (gazetteer_extra.csv, pratas-islands); tested against the ten polygons they fall in none, nearest is 4 (Central E), as the ruling of 2026-12-09 gives for Pratas.",
+  "evidence": "'A national monument and a corridor were set up on the main island on June 30, 1989' https://www.npf.org.tw/3/6120",
+  "chubb": "none comparable",
+  "confidence": "medium"
+ },
+ {
+  "kind": "event",
+  "id": "ev-0129e2fab8",
+  "field": "source",
+  "current": "https://www.cna.com.tw/news/afe/201910020065.aspx",
+  "proposed": "https://news.pts.org.tw/article/448680 | 經部:太平島若有油 開發商三更半夜都來 | 公視新聞網 (Public Television Service) | 2019-10-02 | zh-Hant | 中油曾在民國70年到太平島鑽一口地質探勘井",
+  "reasoning": "Taiwan's public broadcaster, a national news outlet; besides the minister's written report it carries his spoken answer and the CPC chairman's own statement that the company drilled the well in ROC year 70, confirming the year and the result independently of the CNA text.",
+  "evidence": "https://news.pts.org.tw/article/448680 : see excerpt",
+  "chubb": "",
+  "confidence": "medium"
+ }
+]

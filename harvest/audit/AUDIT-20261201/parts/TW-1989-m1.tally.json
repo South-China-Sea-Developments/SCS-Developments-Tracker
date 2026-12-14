@@ -1,0 +1,48 @@
+{
+ "records_reviewed": 15,
+ "moves": 6,
+ "events": 9,
+ "findings_by_field": {
+  "dyads": 2,
+  "subregions": 1,
+  "place": 1,
+  "source": 1
+ },
+ "sources_unreachable": [
+  "https://archive.org/download/DTIC_ADA280214/DTIC_ADA280214_djvu.txt",
+  "https://archive.org/download/DTIC_ADA272828/DTIC_ADA272828_djvu.txt",
+  "https://files.pca-cpa.org/pcadocs/The%20Philippines'%20Written%20Responses%20on%20Itu%20Aba%20(25%20April%202016)%20(Annexes%20893-913).pdf"
+ ],
+ "judged_from_excerpt": [
+  "TW198801",
+  "ev-64905309eb",
+  "ev-d59f49c55e",
+  "TW198802",
+  "ev-7d30c44a35",
+  "ev-796225e21a",
+  "ev-82a9f45ac0",
+  "TW198701",
+  "ev-fd03bb7e94"
+ ],
+ "single_source_searched": [
+  "ev-64905309eb",
+  "ev-796225e21a",
+  "ev-82a9f45ac0",
+  "ev-7ac9737971",
+  "ev-fd03bb7e94",
+  "ev-0129e2fab8"
+ ],
+ "sources_proposed": {
+  "ev-0129e2fab8": [
+   "https://news.pts.org.tw/article/448680"
+  ]
+ },
+ "left_single_source": [
+  "ev-64905309eb",
+  "ev-796225e21a",
+  "ev-82a9f45ac0",
+  "ev-7ac9737971",
+  "ev-fd03bb7e94"
+ ],
+ "notes": "Both archive.org DTIC texts redirect to a dn*.ca.archive.org host that WebFetch held for an approval nobody answered (PROVENANCE_REQUIRED); the PCA annex PDF likewise. Not retried. Dzurek 1996 was read at the IBRU copy (dur.ac.uk), the same work the records already cite via the PCA filing: it confirms 'Taiwan reacted, in March, by reasserting its sovereignty and resupplying its garrison on Itu Aba' and has no Taiwanese refutation of Malaysia in February 1988 (ev-64905309eb rests on Smith's one line alone). Opened and confirmed: npf.org.tw/3/6120 (30 June 1989 monument on the main island), CNA 2019-10-02 (CPC well, ROC year 70, 523 m, no month), CGA Nansha PDF (stele side inscription 77-12-12). The CGA Nansha PDF does not mention the fishermen service station. Coordinates tested: Taiping (10.375, 114.36667) falls in polygon 5; Pratas (20.70222, 116.7275) in none, nearest 4. TW198901: a Control Yuan investigation report (https://cybsbox.cy.gov.tw/CYBSBoxSSL/edoc/download/3126, abridged, undated, site visits 2010-2011) captions the Dongsha stele '南海屏障碑(民國78年6月30日立碑)': it confirms from an official text that the 30 June 1989 monument is the 南海屏障 stele, which the description now rests on Wikipedia for; not filed as a finding because it changes no coding, and the phrase was not re-verified by a second fetch. Readings taken: TW198801 kept declarative: 'fight to the last man to defend Taiping against any aggressor' is a pledge to defend the garrison if attacked, read as a claim without a threat directed at a rival; a coder applying IS n. 27 (deterrent threats are coercive) could type it coercive, for the maintainer to weigh. ev-64905309eb (February, aimed at Malaysia, before the clash) sits in a move described as post-clash; kept as one move of verbal reassertion in 1988 (Chubb's CN198801 groups a year's assertions), but the dyads and sub-regions then need M and the wider Spratlys, and the description does not cover it. TW198802's description covers only the April reinforcement, not its lead event (March emergency resupply) or the August exercises; ev-796225e21a's 'possible duplicate of ev-7d30c44a35' note is not borne out by Hurwitt's excerpts, which separate mid-March resupply from April reinforcement. TW198803 ongoing_through left at 1988: Chubb leaves marker moves at their year (CN199201, CN198704). Second-source searches for the five events left single-source found only pages that do not describe the act (MND geodesy paper, LTN article saying only '1980s', ETtoday not proposed as not a newspaper of record)."
+}
