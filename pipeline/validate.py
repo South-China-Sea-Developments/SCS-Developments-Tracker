@@ -394,6 +394,22 @@ def originator(source: dict) -> str:
     return host
 
 
+# Commentary and op-eds are not counted as sources (maintainer, 2026-12-14): kept as context, never as evidence.
+# Outlets that publish mainly analysis are matched by address; an opinion page of a newspaper by its path or label.
+_COMMENTARY_URL = re.compile(r"thediplomat\.com|aspistrategist\.org|warontherocks\.com|lowyinstitute\.org/the-interpreter|"
+                             r"eastasiaforum\.org|fulcrum\.sg|iseas\.edu\.sg/media/commentar|rand\.org/pubs/commentary|"
+                             r"rsis\.edu\.sg/rsis-publication/.*commentar|/opinion/|/opinions/|/commentary/|/commentaries/|"
+                             r"/op-ed|/editorial", re.I)
+_COMMENTARY_LABEL = re.compile(r"\b(op-ed|opinion|commentary|editorial)\b", re.I)
+
+
+def is_commentary(source: dict) -> bool:
+    """A piece of commentary or an op-ed (The Diplomat, ASPI's Strategist, War on the Rocks, the Lowy Interpreter,
+    East Asia Forum, a newspaper's opinion page): kept beside an event as context, but not counted as a source."""
+    return bool(_COMMENTARY_URL.search(source.get("url") or "")
+                or _COMMENTARY_LABEL.search(f"{source.get('publisher') or ''} {source.get('title') or ''}"))
+
+
 def warnings(data_dir: Path) -> list[str]:
     """Checks that do not fail the run. SINGLE_SOURCE: an event of a project move resting on one independent source.
     SOURCE_LANGUAGE: every accepted or merged event should have at least one
@@ -401,7 +417,8 @@ def warnings(data_dir: Path) -> list[str]:
     The original-language source stays; an English or Chinese one is added beside it."""
     _, events = _read_csv(data_dir / "events.csv")
     _, sources = _read_csv(data_dir / "sources.csv")
-    readable = {s["event_id"] for s in sources if (s.get("language") or "").strip().lower()[:2] in ("en", "zh")}
+    readable = {s["event_id"] for s in sources
+                if (s.get("language") or "").strip().lower()[:2] in ("en", "zh") and not is_commentary(s)}
     cited = {s["event_id"] for s in sources}
     out = [f"WARN: SOURCE_LANGUAGE: events {e['event_id']} ({e['move_id']}) has no English or Chinese source; "
            "add one beside the original so it can be checked without a translator"
@@ -413,12 +430,18 @@ def warnings(data_dir: Path) -> list[str]:
     project = {m["move_id"] for m in moves if m.get("coded_by") == "project"}
     by_event: dict[str, set] = {}
     for s in sources:
-        by_event.setdefault(s["event_id"], set()).add(originator(s))
-    out += [f"WARN: SINGLE_SOURCE: events {e['event_id']} ({e['move_id']}, {e['date_start'][:4]}) rests on one "
-            f"independent source ({next(iter(by_event[e['event_id']]))}); add a second from another outlet if one exists"
-            for e in events
-            if e["status"] in ("accepted", "merged") and e["move_id"] in project
-            and len(by_event.get(e["event_id"], ())) == 1]
+        if not is_commentary(s):
+            by_event.setdefault(s["event_id"], set()).add(originator(s))
+    for e in events:
+        if e["status"] not in ("accepted", "merged") or e["move_id"] not in project or e["event_id"] not in cited:
+            continue
+        found = by_event.get(e["event_id"], set())
+        if len(found) == 1:
+            out.append(f"WARN: SINGLE_SOURCE: events {e['event_id']} ({e['move_id']}, {e['date_start'][:4]}) rests on one "
+                       f"independent source ({next(iter(found))}); add a second from another outlet if one exists")
+        elif not found:
+            out.append(f"WARN: SINGLE_SOURCE: events {e['event_id']} ({e['move_id']}, {e['date_start'][:4]}) rests only on "
+                       "commentary, which is not counted; add a report or an official text")
     return out
 
 
