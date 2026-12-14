@@ -1,0 +1,46 @@
+[
+ {
+  "kind": "move",
+  "id": "ID197901",
+  "field": "domains",
+  "current": "diplomatic, physical",
+  "proposed": "domestic, diplomatic",
+  "reasoning": "Physical is 'real-world actions undertaken in the geography that is subject to the dispute'. The move's five events are a tender, three contract signings in Jakarta and two ministerial statements; none of the five cables reports seismic work or drilling in the blocs in 1979 (the September cable mentions only Agip's earlier well and a plan to expand the Natuna Island base). Contract awards by the state oil company to foreign firms are domestic and diplomatic, as Chubb coded like acts; the type stays demonstrative (agreements with third parties over resource development).",
+  "evidence": "'PERTAMINA SIGNED A REGULAR PRODUCTION SHARING CONTRACT WITH GULF OIL' https://search.wikileaks.org/plusd/cables/1979JAKART16637_e.html ; 'NOVEMBER 30 PERTAMINA AND MARATHON SIGNED A PRODUCTION SHARING CONTRACT' https://search.wikileaks.org/plusd/cables/1979JAKART19190_e.html ; no field work reported in https://search.wikileaks.org/plusd/cables/1979JAKART14422_e.html",
+  "chubb": "PH197601 (Reed Bank service contract signed, 1976): demonstrative, domestic + diplomatic; CN198201 (PRC contract with US companies, Gulf of Tonkin): demonstrative, domestic + diplomatic; physical appears only once drilling starts (PH197602: diplomatic + physical).",
+  "confidence": "medium"
+ },
+ {
+  "kind": "event",
+  "id": "ev-bbef893415",
+  "field": "source",
+  "current": "https://search.wikileaks.org/plusd/cables/1979JAKART14422_e.html",
+  "proposed": "https://journals.csis.or.id/index.php/analisis/article/download/749/493/1109 | Penetapan Batas Landas Kontinen Indonesia-Vietnam: Aspek Ekonomi, Strategis dan Keamanan | Analisa (CSIS Jakarta) | 1984-12 | id | mengecam keras Pertamina yang telah mengundang perusahaan-perusahaan minyak asing",
+  "reasoning": "Established research institute (CSIS Jakarta, Analisa). The event rests on one US cable; the article independently records that Pertamina invited foreign oil companies to explore the Natuna waters still in dispute, as quoted from Vietnam's official statement of 29 November 1979. It adds the Vietnamese protest of the tender; it does not give the tender's date.",
+  "evidence": "https://journals.csis.or.id/index.php/analisis/article/download/749/493/1109 : see excerpt",
+  "chubb": "",
+  "confidence": "medium"
+ },
+ {
+  "kind": "event",
+  "id": "ev-6855d9320a",
+  "field": "source",
+  "current": "https://search.wikileaks.org/plusd/cables/1979JAKART16637_e.html",
+  "proposed": "https://journals.csis.or.id/index.php/analisis/article/download/749/493/1109 | Penetapan Batas Landas Kontinen Indonesia-Vietnam: Aspek Ekonomi, Strategis dan Keamanan | Analisa (CSIS Jakarta) | 1984-12 | id | Marathon Petroleum Natuna Ltd., Gulf Coy., Amoseas Indonesia, Mobil Oil",
+  "reasoning": "Established research institute (CSIS Jakarta, Analisa). The event rests on one US cable, which does not itself say Bloc A lies in the disputed area; the article lists Gulf among the companies with which Pertamina concluded exploration agreements in late 1979 and early 1980 in the Natuna waters Vietnam called disputed. It gives no signing day.",
+  "evidence": "https://journals.csis.or.id/index.php/analisis/article/download/749/493/1109 : see excerpt",
+  "chubb": "",
+  "confidence": "medium"
+ },
+ {
+  "kind": "event",
+  "id": "ev-a4530c96dd",
+  "field": "source",
+  "current": "https://search.wikileaks.org/plusd/cables/1979JAKART19810_e.html ; https://search.wikileaks.org/plusd/cables/1979JAKART19810_e.html",
+  "proposed": "https://journals.csis.or.id/index.php/analisis/article/download/749/493/1109 | Penetapan Batas Landas Kontinen Indonesia-Vietnam: Aspek Ekonomi, Strategis dan Keamanan | Analisa (CSIS Jakarta) | 1984-12 | id | pada akhir 1979 dan awal 1980, Pertamina telah mengadakan perjanjian kerjasama",
+  "reasoning": "Established research institute (CSIS Jakarta, Analisa). The event cites one cable twice, so it rests on one source; the article records that Pertamina went on concluding exploration agreements in late 1979 and early 1980, naming Amoseas Indonesia and Mobil Oil, after Vietnam's protest. It gives no signing day and does not report Subroto's remark.",
+  "evidence": "https://journals.csis.or.id/index.php/analisis/article/download/749/493/1109 : see excerpt",
+  "chubb": "",
+  "confidence": "medium"
+ }
+]

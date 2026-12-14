@@ -1,0 +1,32 @@
+{
+ "records_reviewed": 15,
+ "moves": 5,
+ "events": 10,
+ "findings_by_field": {
+  "domains": 1,
+  "source": 3
+ },
+ "sources_unreachable": [],
+ "judged_from_excerpt": [],
+ "single_source_searched": [
+  "ev-bbef893415",
+  "ev-6855d9320a",
+  "ev-26d27c646d",
+  "ev-a4530c96dd"
+ ],
+ "sources_proposed": {
+  "ev-bbef893415": [
+   "https://journals.csis.or.id/index.php/analisis/article/download/749/493/1109"
+  ],
+  "ev-6855d9320a": [
+   "https://journals.csis.or.id/index.php/analisis/article/download/749/493/1109"
+  ],
+  "ev-a4530c96dd": [
+   "https://journals.csis.or.id/index.php/analisis/article/download/749/493/1109"
+  ]
+ },
+ "left_single_source": [
+  "ev-26d27c646d"
+ ],
+ "notes": "All eight first sources opened (WikiLeaks PlusD cables); second sources of events were not opened. Readings taken: ev-a4530c96dd counted as single-source because its two source rows are the same URL (a duplicate row in data/sources.csv worth collapsing). The one further source proposed for three events is the CSIS Analisa article already cited on ev-339a3ca551; it supports the tender and the contracts only in general terms (late 1979 and early 1980, companies named), not the exact days. Searches found no authoritative second source for Mochtar's statement (ev-26d27c646d); candidates that did not open as content: UW-Madison Minerals Yearbook pages (browser not allowed), two CIA reading-room pages (shell only); the 1981 Christian Science Monitor piece does not cover the 1979 contracts. Observations without a finding: (a) ev-26d27c646d: cable Jakarta 19502 as read through the fetcher dates Mochtar's other remarks to 6 December and to the parliamentary commission but does not expressly attach the date or the audience to the remark on Vietnam's protest; the day precision and 'told the Commission' rest on inference and deserve a look at the cable's full text. (b) ID197901's description repeats only the lead event (the September tender); it does not mention the contracts signed on 16 October, 30 November and 11 December, Vietnam's protest or the two ministers' statements, which are the substance of the move. (c) ID197403's description likewise covers only the second event, not the 30 April letter to all contractors. (d) ID197402: the cable gives 'signal GVN not to harass offshore drilling' as the embassy's reading of the buildup, with no warning communicated to Saigon, so demonstrative stands rather than coercive. (e) ID197403 coercive stands: a stated consequence ('position in Indonesia jeopardized') put to a company holding a rival's concession. (f) ID197701 declarative stands: threatening to drop a joint communique is not a threat of punishment. (g) ID197401 novelty rests on the early-1974 gas discovery and drilling; the cable does not say whether Agip drilled in the overlap in 1973, and the reference set has no 1973 energy activity. No event has coordinates, so no polygon test applied; sub-region 10 follows the ruling of 2026-12-09."
+}
