@@ -165,7 +165,7 @@ on. Jobs `catchup-s1`..`s7` (Opus) searched the 90 for a second independent sour
 (batches 94-97; one excerpt trimmed to stay under 15 words). 50 were left single-source; the shared web-search
 budget ran out near the end of s5-s7, so a few of those were not searched to the end.
 Commentary (maintainer, 2026-12-14): secondary analysis and op-eds are not sources, even from The Diplomat, ASPI or
-War on the Rocks; existing ones stay as context but are not counted (`is_commentary`, PR #219). Imagery reports
+War on the Rocks; existing ones stay as context but are not counted (`is_commentary`, PR #219, merged 2026-12-14). Imagery reports
 (AMTI) and scholarship are not covered. The pending row AUDIT-20261201:ev-3f0b4a8af5:source:f01d9ded (The
 Diplomat) carries a note saying so; ev-1b7562aeac's Jakarta Post piece is commentary under a news address and is
 not caught by the rule's patterns.
