@@ -158,7 +158,7 @@ Indonesian): ev-934fda52f2, ev-59b17deec7, ev-e5f5cfa5e2, ev-72d1ab239f, ev-9d3d
 
 ## Independent sources (maintainer, 2026-12-14)
 Sources are counted by originator, not URL: one outlet, a wire story and its reprints, or one government's
-telegrams count once (`pipeline.validate.originator`, PR #218, SINGLE_SOURCE warning: flagged, never refused,
+telegrams count once (`pipeline.validate.originator`, PR #218 merged 2026-12-14, SINGLE_SOURCE warning: flagged, never refused,
 since a niche act before about 2000 may have only one account). After the sitting of 2026-12-14 (#217), 157
 project events rested on one originator: 67 before 2000 (flagged only, at the maintainer's word) and 90 from 2000
 on. Jobs `catchup-s1`..`s7` (Opus) searched the 90 for a second independent source: 40 proposed and filed
