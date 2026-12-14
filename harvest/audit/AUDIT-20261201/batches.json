@@ -13692,5 +13692,43 @@
     "fldfqbvxrV0gWXnOT": "undecided"
    }
   }
+ ],
+ [
+  {
+   "fields": {
+    "fldxVoT40U6c8YjJR": "AUDIT-20261201:ID197301:ongoing_through",
+    "fldAWlqCGuzfFvQ9q": "move",
+    "fldEueixqATojA8MX": "ID197301",
+    "fldlegw6Hok3Vffx8": "ID",
+    "fldj3fzMuJeAg0Nrs": "1973",
+    "fldk6Brf934jWJoi4": "ongoing_through",
+    "fldIzgxZucsqyZ67L": "1973",
+    "fldUCuBtMUeU5AMG8": "2023",
+    "fld3FUpxOvRcPS3jn": "Rule K: do not leave ongoing_through at the move's year for a law plainly still in force; such acts 'remain in place until abolished or abandoned'. The record's own second source shows Law 1/1973 stayed in force until Law 16/2023 on the Continental Shelf revoked it in May 2023, so the statutory claim ran through 2023, not 1973. This rests on the source, not on a chain of continuation notes.",
+    "fldLNKEDNLcHZGvvr": "pasal.id marks the law as revoked from 12 May 2023 by UU 16/2023 (https://pasal.id/peraturan/uu/uu-no-1-tahun-1973)",
+    "fldAeztfk1EYEofB7": "Chubb's declarative laws and administrative acts in the comparison set run to 2015, the end of his data (PH197201, CN198302, CN198804, VN197505).",
+    "fldKc2iU5ksoa0hLI": "medium",
+    "fldwl7ABRAv6LyFpD": "AUDIT-20261201",
+    "fldfqbvxrV0gWXnOT": "undecided"
+   }
+  },
+  {
+   "fields": {
+    "fldxVoT40U6c8YjJR": "AUDIT-20261201:ID197301:dyads",
+    "fldAWlqCGuzfFvQ9q": "move",
+    "fldEueixqATojA8MX": "ID197301",
+    "fldlegw6Hok3Vffx8": "ID",
+    "fldj3fzMuJeAg0Nrs": "1973",
+    "fldk6Brf934jWJoi4": "dyads",
+    "fldIzgxZucsqyZ67L": "IA",
+    "fldUCuBtMUeU5AMG8": "IV",
+    "fld3FUpxOvRcPS3jn": "Rule I: write every state whose claim the act impinges on; A is for implications for states at large (airspace rules, exercises in unspecified waters). The move is in the tracker only because the shelf the law covers overlaps South Vietnam's 1971 shelf claim north of Natuna (its own description, and sub-region 10); the claim impinged on is Vietnam's, as in ID197201 (IV) the year before. Malaysia's shelf boundary there was settled by agreement in 1969, so no M.",
+    "fldLNKEDNLcHZGvvr": "Pasal 2 vests 'Penguasaan penuh dan hak eksklusif' over the shelf's resources in the State (https://pasal.id/peraturan/uu/uu-no-1-tahun-1973); 1974 cables show the same shelf disputed with the GVN (https://search.wikileaks.org/plusd/cables/1974JAKART05102_b.html)",
+    "fldAeztfk1EYEofB7": "VN197505, a country-wide domestic oil and gas resolution, is coded VC, not VA; PH197201, CN198302 and CN198804, domestic administrative acts, name the rival claimants rather than A.",
+    "fldKc2iU5ksoa0hLI": "low",
+    "fldwl7ABRAv6LyFpD": "AUDIT-20261201",
+    "fldfqbvxrV0gWXnOT": "undecided"
+   }
+  }
  ]
 ]
