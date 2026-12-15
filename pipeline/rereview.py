@@ -302,6 +302,19 @@ def _check_source(row: dict, change: dict, sources: list[dict]) -> None:
         raise FindingError(f"{row['event_id']} already cites {url}")
 
 
+def _check_proposed_source(rid: str, src: dict) -> None:
+    """A source a reviewer proposes must be readable without a translator and must be a source, not
+    commentary (maintainer, 2026-12-14; coding guide §C). The maintainer's own edit is not held to this:
+    he may still add an original-language primary text beside an English or Chinese one."""
+    from pipeline.validate import is_commentary
+    lang = (src.get("language") or "").strip().lower()
+    if lang[:2] not in ("en", "zh"):
+        raise FindingError(f"{rid} source: a proposed source must be in English or Chinese, got language {lang!r}")
+    if is_commentary(src):
+        raise FindingError(f"{rid} source: {src.get('url')} is commentary or an op-ed, which is kept as context "
+                           "but is not a source; propose a report, an official text, an imagery report or scholarship")
+
+
 def _new_source_id(eid: str, sources: list[dict]) -> str:
     used = {x["source_id"] for x in sources}
     n = 1
@@ -341,6 +354,7 @@ def check_finding(f: dict, moves: dict, events: dict, sources: list[dict] | None
     change = parse(kind, field, f.get("proposed", ""), moves, row)
     if field == "source":
         _check_source(row, change, sources or [])
+        _check_proposed_source(rid, change["__source__"])
     if _norm(f.get("proposed")) == _norm(now):
         raise FindingError(f"{rid} {field}: the proposal repeats the current value")
     if not _norm(f.get("reasoning")):

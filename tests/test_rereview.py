@@ -240,3 +240,18 @@ def test_subregions_none_is_refused(data):
     with pytest.raises(rereview.FindingError):
         rereview.parse("move", "subregions", "none", {m["move_id"]: m}, m)
 
+
+
+def test_a_proposed_source_must_be_english_or_chinese_and_not_commentary(data):
+    moves = {m["move_id"]: m for m in table(data, "moves")}
+    events = {e["event_id"]: e for e in table(data, "events")}
+    sources = table(data, "sources")
+    ev = next(e for e in events.values() if e["status"] == "accepted" and e["extractor"])
+    base = {"kind": "event", "id": ev["event_id"], "field": "source",
+            "current": rereview.render("event", ev, "source", sources), "reasoning": "a second account", "confidence": "high"}
+    ok = dict(base, proposed="https://example.org/report | A report | Example Daily | 2024-01-02 | en | the act itself")
+    assert rereview.check_finding(ok, moves, events, sources)["field"] == "source"
+    for proposed in ("https://example.org/berita | Laporan | Contoh | 2024-01-02 | id | tindakan itu",
+                     "https://thediplomat.com/2024/01/x | An analysis | The Diplomat | 2024-01-02 | en | the act itself"):
+        with pytest.raises(rereview.FindingError):
+            rereview.check_finding(dict(base, proposed=proposed), moves, events, sources)

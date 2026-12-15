@@ -200,7 +200,10 @@ one independent source is flagged, not refused, since a niche act before about 2
 (maintainer, 2026-12-14; the validator warns, `SINGLE_SOURCE`). Commentary and op-eds are not sources: an analysis in The Diplomat,
 ASPI's Strategist, War on the Rocks, the Lowy Interpreter, East Asia Forum or a newspaper's opinion page may stay
 beside an event as context, but it is not counted, toward independence or toward the English-or-Chinese rule
-(maintainer, 2026-12-14). Reporting, official texts, imagery reports and scholarship still count.
+(maintainer, 2026-12-14). Reporting, official texts, imagery reports and scholarship still count. A source added to give an
+event its second independent account must itself be in English or Chinese, so that it helps the reader the
+first rule serves; the checker refuses a reviewer's `source` finding in any other language, or one that is
+commentary (maintainer, 2026-12-14).
 **Why.** "Each was cross-checked with other sources where available, and considered with specific regard
 to possible motivations that could bias the source of the information. Several candidate cases from the
 main timeline were set aside pending possible future confirmation" [App, *Verification*]. Those set-aside
