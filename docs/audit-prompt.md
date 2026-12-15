@@ -82,6 +82,11 @@ these instructions:
   <why it is authoritative and what it adds>, "evidence": <the passage and its URL>, "chubb": "",
   "confidence": ...}`; pub_date is YYYY, YYYY-MM or YYYY-MM-DD (or empty), language a code (en, vi, zh-Hant).
   Several `source` findings on one event are allowed, one per URL.
+  **Language and kind (2026-12-14).** A source you propose must be in English or Chinese (`language` en… or
+  zh…), and must not be commentary or an op-ed (The Diplomat, ASPI Strategist, War on the Rocks, the Lowy
+  Interpreter, East Asia Forum, Fulcrum, an opinion page): `pipeline.rereview rows` refuses both. A second
+  source counts only if it comes from another originator than the event's existing ones (not a reprint of the
+  same wire story, not a second piece from the same outlet).
 - A rejected event you would accept: propose `accept into MOVE_ID` when it belongs to an existing move,
   or `reconsider` when it would need a new move (say what that move would be in the reasoning). An accepted
   event you would reject: `reject`; when every event of a move should go, write one `withdraw` finding on
