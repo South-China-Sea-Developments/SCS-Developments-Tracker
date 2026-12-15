@@ -1,0 +1,31 @@
+{
+ "run_id": "20261215-CN-TanSuo2",
+ "presorted_by": "claude-session/claude-opus-5-5",
+ "date": "2026-12-15",
+ "items": [
+  {
+   "event_id": "ev-9bbd5f0164",
+   "disposition": "new_move",
+   "of": "",
+   "criterion": "scope",
+   "group": "CN2026-tansuo2-luzon",
+   "reason": "China's 2026 research-ship move (CN202603) is demonstrative and its water-cannon and ramming moves (CN202405, CN202607) target Philippine government ships in the Spratlys; here the CCG uses water cannon to shield a Chinese survey in waters northwest of Luzon, east of Pratas, a wider area and a new purpose. Novelty is defensible too (first coercion to protect marine scientific research)."
+  },
+  {
+   "event_id": "ev-fa52c9c2a8",
+   "disposition": "same_move",
+   "of": "ev-9bbd5f0164",
+   "criterion": "",
+   "group": "CN2026-tansuo2-luzon",
+   "reason": "The embassy's and foreign ministry's defence of the 5 December survey and water cannon use, claiming the waters as under Chinese jurisdiction; statements defending an act go with that act's move."
+  },
+  {
+   "event_id": "ev-55cd7b9224",
+   "disposition": "unclear",
+   "of": "",
+   "criterion": "",
+   "group": "",
+   "reason": "Leans toward adding it as an event of CN202603 (Chinese research ships surveying the Philippine EEZ without consent, 2026, demonstrative): same practice, same year, here northwest of Luzon, with AMTI's count of at least 10 vessels. Check whether CN202603 should also take sub-region 4."
+  }
+ ]
+}
