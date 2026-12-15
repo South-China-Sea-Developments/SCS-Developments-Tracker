@@ -902,6 +902,9 @@ searched in this pass — the obvious second pass for 1972, 1977 and the PD 1596
 - **19–20 Jan 1974 — ROC position on the Paracels battle** ○ only the 18 Jan statement exists; MOFA and the media
   downplayed the battle and a Pratas "comfort mission" was reportedly cancelled (Taipei 602, 30 Jan 1974).
 - **5–8 Feb 1974 — ROC reply to Manila** ▲ date range inferred.
+- **4 Feb 1974 — Nationalist protest recorded by Keesing's (March 1974)** ◆ a separate act from the 1 Feb UPI
+  remarks; found by the AUDIT-20261201 reviewer of TW 1980; may be the same note as the 5–8 Feb reply above,
+  so check before adding.
 - **1974–75 — reinforcement of the Taiping garrison** ◆ no dated source; Taipei 827 (8 Feb 1974) says "not been
   withdrawn or strengthened", Taipei 508 gives 200–300 men.
 - **Jul–Aug 1974 — Navy-run Pratas weather station seeking NOAA supplies** ○ pre-1970 station, cooperative with the
@@ -923,7 +926,9 @@ searched in this pass — the obvious second pass for 1972, 1977 and the PD 1596
 - **Jun 1978 — ROC response to Philippine PD 1596 (Kalayaan)** ◆ none found.
 - **6 Sep 1979 — territorial-sea/EEZ decree** ▲ in the set; names no SCS feature; the Presidential Office text not
   found. **1979 — Pratas placed under Kaohsiung** ▲ Hung only; date and instrument unverified; the Coast Guard
-  history implies a later step.
+  history implies a later step. *AUDIT-20261201 (2026-12-14):* a Control Yuan investigation report dates the
+  transfer of Dongsha and the Spratlys to Kaohsiung to July 1979 (filed for re-review as a date and a source
+  for ev-4b2e001dec); the Coast Guard's May 1999 date is the house-number plate, already TW199902.
 - **Dec 1979 — ROC response to Malaysia's 21 Dec 1979 map** ◆ none found.
 - **Not machine-checkable** — PDF excerpts (Yorac, PCA Annex 910, CGA Dongsha, Presidential Office Gazette 2198 —
   CJK compatibility characters normalised, Keesing's, Fordham via CORE).
