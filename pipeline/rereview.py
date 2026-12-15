@@ -28,7 +28,8 @@ Your value):
                          ten takes the nearest, guide §J)
          dyads           Chubb's letter pairs, space-separated: "CV CP"
          intensification_criterion   novelty | frequency | scope
-         ongoing_through a year
+         ongoing_through a year (a known end: the move loses the [in force] mark), or "in force" (the move is
+                         still in force: it takes the current year and the mark, pipeline/inforce.py)
          description     free text
          withdraw        current "accepted"; proposed "withdraw": the move is removed and its accepted
                          events are rejected with it
@@ -196,9 +197,18 @@ def parse(kind: str, field: str, value: str, moves: dict[str, dict], row: dict) 
                 raise FindingError(f"intensification_criterion must be one of {', '.join(schema.INTENSIFICATION_CRITERIA)}")
             return {"intensification_criterion": v}
         if field == "ongoing_through":
+            from pipeline import inforce
+            notes = row.get("ongoing_through_notes", "")
+            if v.lower() == "in force":
+                return {"ongoing_through": str(max(inforce.data_year(), int(row.get("year") or 0))),
+                        "ongoing_through_notes": inforce.marked_notes(notes)}
             if not re.fullmatch(r"\d{4}", v) or int(v) < int(row.get("year") or 0):
-                raise FindingError(f"ongoing_through must be a year no earlier than the move's ({row.get('year')}), got {v!r}")
-            return {"ongoing_through": v}
+                raise FindingError(f"ongoing_through must be a year no earlier than the move's ({row.get('year')}) "
+                                   f"or 'in force', got {v!r}")
+            change = {"ongoing_through": v}
+            if inforce.is_in_force(row):
+                change["ongoing_through_notes"] = inforce.unmarked_notes(notes)
+            return change
         if field == "description":
             if not v:
                 raise FindingError("an empty description")

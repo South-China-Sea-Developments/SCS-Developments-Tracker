@@ -445,7 +445,14 @@ Chubb's MAVD diminished column also records a few *conciliatory* acts for the Ph
 of an assertive practice.
 **Don't.** Don't leave `ongoing_through` at the move's year for a law, a structure or an administrative
 arrangement that is plainly still in force — those "remain in place until abolished or abandoned" [IS,
-*Layers*]. Don't infer diminishment across a decade of missing sources; say the level is unknown.
+*Layers*]. Such a move runs to the last year of the data (2026 when this was written), not to the year
+of the latest source that mentions it, and carries the mark `[in force]` at the start of its
+`ongoing_through_notes`; each January `python -m pipeline.inforce roll-forward` (the `roll forward` workflow)
+moves every marked move to the new year in a pull request (maintainer, 2026-12-14). A known end — repeal,
+withdrawal, abandonment, the structure removed — gives that year and drops the mark. In a re-review finding,
+`ongoing_through: in force` sets the mark and the current year; a year sets the year and drops it. Behaviour
+that must be repeated to continue (patrols, exercises, seizures, statements) is never marked: it runs only as
+far as the evidence of it. Don't infer diminishment across a decade of missing sources; say the level is unknown.
 
 ### L. Write the description
 
