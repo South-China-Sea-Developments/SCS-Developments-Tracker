@@ -411,7 +411,8 @@ def is_commentary(source: dict) -> bool:
 
 
 def warnings(data_dir: Path) -> list[str]:
-    """Checks that do not fail the run. SINGLE_SOURCE: an event of a project move resting on one independent source.
+    """Checks that do not fail the run. IN_FORCE_BEHIND: a move still in force lags the calendar year.
+    SINGLE_SOURCE: an event of a project move resting on one independent source.
     SOURCE_LANGUAGE: every accepted or merged event should have at least one
     source in English or Chinese, so that a reader can check it without a translator (maintainer, 2026-12-14).
     The original-language source stays; an English or Chinese one is added beside it."""
@@ -427,6 +428,13 @@ def warnings(data_dir: Path) -> list[str]:
     # SINGLE_SOURCE: an event of a project move that rests on one independent originator (maintainer, 2026-12-14).
     # Flagged, not refused: a niche act before about 2000 may have only one account.
     _, moves = _read_csv(data_dir / "moves.csv")
+    # IN_FORCE_BEHIND: a move marked [in force] whose ending year lags the calendar (pipeline/inforce.py)
+    from pipeline import inforce
+    now = inforce.data_year()
+    out += [f"WARN: IN_FORCE_BEHIND: moves {m['move_id']} is marked {inforce.MARK} but runs only through "
+            f"{m['ongoing_through']}; run `python -m pipeline.inforce roll-forward` (the January workflow does)"
+            for m in moves if m.get("status") == "accepted" and inforce.is_in_force(m)
+            and (m.get("ongoing_through") or "0").isdigit() and int(m.get("ongoing_through") or 0) < now]
     project = {m["move_id"] for m in moves if m.get("coded_by") == "project"}
     by_event: dict[str, set] = {}
     for s in sources:
