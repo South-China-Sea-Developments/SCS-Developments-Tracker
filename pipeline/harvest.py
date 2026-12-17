@@ -341,6 +341,7 @@ def fetch_source(src: dict, out_dir: Path, since: str = "", known: set[str] | No
         rec = {"capture_id": cid, "source_id": src["id"], "source_name": src["name"], "language": src["language"],
                "claimants": src["claimants"], "url": d["url"], "guid": d["guid"], "title": d["title"],
                "published": d["published"], "feed_summary": d["feed_summary"],
+               "strict_relevance": bool(src.get("collect")),   # a general feed with "latest news" boxes: relevance.is_relevant
                "fetched_at": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"),
                "status": None, "final_url": "", "content_type": "", "text": "", "error": ""}
         try:
