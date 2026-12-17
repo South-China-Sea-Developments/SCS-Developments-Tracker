@@ -12,5 +12,8 @@ harvest/runs/
 harvest/recordings/
 harvest/prompts/
 harvest/state.json
+harvest/pending/
+harvest/collect-log.json
+harvest/collect-cache.json
 harvest/summary.md
 !harvest/manual/

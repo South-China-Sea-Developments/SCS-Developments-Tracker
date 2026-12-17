@@ -42,12 +42,15 @@ pushed to `harvest/<run_id>`. Touch nothing else: not `data/`, not `main`.
    `/tmp/ps-$R.prev.json` as `[{"event_id": …, "date_start": …, "claimant": …, "summary": …}, …]`.
    No such run: skip `--prev` in step 3.
 
-3. **Judge** (one subagent per about 20 candidates; fewer is fine for a small run). Each subagent gets:
+3. **Judge** (one subagent per about 20 candidates; fewer is fine for a small run). **The subagents run
+   on Fable** (maintainer, 2026-12-17: the weekly task runs on Opus, and the pre-sort is the one step that
+   reasons, so it keeps Fable): start each with the `Agent` tool's `model` set to `fable`. If `fable` is
+   refused, use the model you run as, and say so in the report and in `presorted_by`. Each subagent gets:
    the full text of the "Rules" below; the context file; the previous run's candidates; and these
    sections of `docs/coding-guide.md` to read first: Part I §1, Part II §D, §E (the intensification test),
    §F (grouping) and §K (duration). It writes its items, and you merge them into one file:
    ```
-   {"run_id": "<R>", "presorted_by": "claude-session/<model id you run as>", "date": "<YYYY-MM-DD>",
+   {"run_id": "<R>", "presorted_by": "claude-session/<the subagents' model: fable, or the model id you run as>", "date": "<YYYY-MM-DD>",
     "items": [{"event_id": …, "disposition": …, "of": …, "criterion": …, "group": …, "reason": …}, …]}
    ```
    written to `harvest/presort/$R.json` in the worktree.

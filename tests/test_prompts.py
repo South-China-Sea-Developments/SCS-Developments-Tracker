@@ -118,16 +118,17 @@ def test_unanswered_prompts_are_failures_and_deferred_ones_are_retried(tmp_path)
     report = json.loads((out / "run.json").read_text(encoding="utf-8"))
     assert report["documents"] == 7 and report["deferred"] == len(index["deferred"])
     errors = {f["capture_id"]: f["error"] for f in report["failures"]}
-    assert all(errors[d] == "deferred: over this run's document cap; fetched again next run" for d in deferred_ids)
+    assert all(errors[d] == "deferred: over this run's document cap; stored with the state for the next run" for d in deferred_ids)
     assert sum(1 for e in errors.values() if e.startswith("no answer")) == 2       # the two selected but unanswered
     assert report["extractor"].startswith("claude-code/claude-sonnet-5-5@prompt-")
     assert sum(s["irrelevant"] for s in report["by_source"].values()) == report["irrelevant"]
     assert sum(s["documents"] for s in report["by_source"].values()) == 7 - report["irrelevant"]
-    # the state mechanism retries every failure, so deferred and unanswered documents come back next run
-    state = tmp_path / "state.json"
-    caps = harvest.load_captures(FIX / "captures")
-    state.write_text(json.dumps({"seen": [c["guid"] for c in caps]}), encoding="utf-8")
-    assert ops.drop_failed(state, report, FIX / "captures") == len(report["failures"])
+    # every failure is stored with the state (a window of days would no longer list it), so deferred and
+    # unanswered documents are read next run without being fetched again
+    pending = tmp_path / "pending"
+    removed, stored = ops.carry_over(pending, "r", report, FIX / "captures")
+    assert removed == 0 and stored == len(report["failures"]) == len(list(pending.glob("*/*.json")))
+    assert all(json.loads(f.read_text(encoding="utf-8"))["carried_from"] == "r" for f in pending.glob("*/*.json"))
 
 
 # ---------------------------------------------------------------------------
@@ -178,6 +179,10 @@ def test_select_shares_the_cap_across_sources_newest_first():
     assert len(sel) == 7 and deferred == []
     sel, irrelevant, deferred = relevance.select(caps, max_documents=2, everything=True)
     assert len(sel) == 2 and irrelevant == [] and len(deferred) == 6
+    # a document carried over from an earlier run's cap goes first, so a busy week cannot push it back again
+    caps[0]["carried_from"] = "20261214T0717"
+    sel, _, deferred = relevance.select(caps, max_documents=3)
+    assert ids(sel)[0] == "news0" and "news0" not in ids(deferred) and len(sel) == 3
 
 
 # ---------------------------------------------------------------------------

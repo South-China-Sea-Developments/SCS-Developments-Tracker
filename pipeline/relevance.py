@@ -9,7 +9,8 @@ dropped document is lost, so the term list errs wide.
 
 `select` also applies a per-run cap, taken round-robin across sources (newest first within each),
 so that a few busy news feeds cannot crowd out the agency listings; the documents over the cap are
-deferred and fetched again next run (the state mechanism retries them), the irrelevant ones are not."""
+deferred: the run stores them with the harvest state and the next run reads them first (`carried_from`),
+the irrelevant ones are not."""
 from __future__ import annotations
 
 import re
@@ -82,15 +83,18 @@ def _newest_first(captures: list[dict]) -> list[dict]:
 def select(captures: list[dict], max_documents: int = 0, everything: bool = False) -> tuple[list[dict], list[dict], list[dict]]:
     """(selected captures, irrelevant captures, deferred captures). The cap is shared round-robin
     across sources, each source's documents newest first, so every source with documents gets a
-    prompt before any source gets a second; max_documents 0 means no cap; everything=True skips
+    prompt before any source gets a second (documents carried over from an earlier run come first); max_documents 0 means no cap; everything=True skips
     the relevance filter (every document gets a prompt)."""
     relevant = captures if everything else [c for c in captures if is_relevant(c)]
     chosen = {id(c) for c in relevant}
     irrelevant = [c for c in captures if id(c) not in chosen]
+    # documents carried over from an earlier run's cap go first, so a busy week cannot push them back again
+    selected: list[dict] = [c for c in relevant if c.get("carried_from")][: max_documents or None]
+    first = {id(c) for c in selected}
     by_source: dict[str, list[dict]] = {}
     for c in _newest_first(relevant):
-        by_source.setdefault(c.get("source_id", ""), []).append(c)
-    selected: list[dict] = []
+        if id(c) not in first:
+            by_source.setdefault(c.get("source_id", ""), []).append(c)
     queues = [by_source[s] for s in sorted(by_source)]
     while queues and (not max_documents or len(selected) < max_documents):
         for q in list(queues):

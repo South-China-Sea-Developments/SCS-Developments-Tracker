@@ -1,5 +1,6 @@
 {
- "_doc": "Source registry for the harvester. kind: rss (feed items, each linked article captured) or html_list (a listing page; links matching link_pattern are captured). status: active; blocked_from_cloud (the site refuses requests from cloud egress, kept for a future fetch route or manual capture); needs_work (reachable but the parser does not yet find articles). cadence is advisory for the scheduler (ticket 07). Probe results are refreshed with `python -m pipeline.harvest probe`. kind: archive (ticket 12): a place a coder looks for 1970-2015 — chronology, yearbook, government, press_archive, scholarly or legal_deposit (archive_kind) — with coverage [start, end|null], access (open | free_registration | paywalled | library), how_to_use and reachable_from_cloud; status archival; never fetched by the harvester.",
+ "_doc": "Source registry for the harvester. kind: rss (feed items, each linked article captured) or html_list (a listing page; links matching link_pattern are captured). status: active; blocked_from_cloud (the site refuses requests from cloud egress, kept for a future fetch route or manual capture); needs_work (reachable but the parser does not yet find articles). cadence is advisory for the scheduler (ticket 07). Probe results are refreshed with `python -m pipeline.harvest probe`. kind: archive (ticket 12): a place a coder looks for 1970-2015 — chronology, yearbook, government, press_archive, scholarly or legal_deposit (archive_kind) — with coverage [start, end|null], access (open | free_registration | paywalled | library), how_to_use and reachable_from_cloud; status archival; never fetched by the harvester. window_days (2026-12-17): the weekly run reads every item dated within this many days (Google News searches day by day, other feeds without their item cap); set it to 30 if the run becomes monthly. collect: \"hourly\" marks a feed that holds less than a day of items, read every hour by the collection workflow (.github/workflows/collect.yml), which stores the items about the sea with the harvest state for the next run.",
+ "window_days": 7,
  "sources": [
   {
    "id": "amti",
@@ -286,6 +287,7 @@
   },
   {
    "id": "my_malaymail",
+   "collect": "hourly",
    "name": "Malay Mail (Malaysia news feed)",
    "kind": "rss",
    "url": "https://www.malaymail.com/feed/rss/malaysia",
@@ -301,6 +303,7 @@
   },
   {
    "id": "my_fmt",
+   "collect": "hourly",
    "name": "Free Malaysia Today (nation feed)",
    "kind": "rss",
    "url": "https://cms.freemalaysiatoday.com/category/nation/feed",
@@ -316,6 +319,7 @@
   },
   {
    "id": "id_antara",
+   "collect": "hourly",
    "name": "ANTARA (terkini, Indonesian)",
    "kind": "rss",
    "url": "https://www.antaranews.com/rss/terkini.xml",
@@ -331,6 +335,7 @@
   },
   {
    "id": "id_antara_en",
+   "collect": "hourly",
    "name": "ANTARA English",
    "kind": "rss",
    "url": "https://en.antaranews.com/rss/news.xml",
@@ -346,6 +351,7 @@
   },
   {
    "id": "tw_cna",
+   "collect": "hourly",
    "name": "Central News Agency (politics, Chinese)",
    "kind": "rss",
    "url": "https://feeds.feedburner.com/rsscna/politics",
@@ -361,6 +367,7 @@
   },
   {
    "id": "tw_ltn",
+   "collect": "hourly",
    "name": "Liberty Times (politics)",
    "kind": "rss",
    "url": "https://news.ltn.com.tw/rss/politics.xml",
@@ -376,6 +383,7 @@
   },
   {
    "id": "tw_taipei_times",
+   "collect": "hourly",
    "name": "Taipei Times",
    "kind": "rss",
    "url": "https://www.taipeitimes.com/xml/index.rss",
@@ -423,6 +431,7 @@
   },
   {
    "id": "my_bharian",
+   "collect": "hourly",
    "name": "Berita Harian (Malay)",
    "kind": "rss",
    "url": "https://www.bharian.com.my/feed",
@@ -438,6 +447,7 @@
   },
   {
    "id": "my_utusan",
+   "collect": "hourly",
    "name": "Utusan Malaysia (Malay)",
    "kind": "rss",
    "url": "https://www.utusan.com.my/feed/",

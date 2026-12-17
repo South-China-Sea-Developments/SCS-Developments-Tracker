@@ -212,19 +212,122 @@ def test_a_remote_that_cannot_be_asked_is_an_error_not_an_empty_state(remote_and
         ops.state_push(a, "r")
 
 
-def test_documents_whose_extraction_failed_are_retried_next_run(tmp_path):
-    caps = tmp_path / "captures" / "src"
-    caps.mkdir(parents=True)
-    (caps / "a.json").write_text(json.dumps({"capture_id": "capA", "guid": "guid-a", "text": "x"}), encoding="utf-8")
-    (caps / "b.json").write_text(json.dumps({"capture_id": "capB", "guid": "guid-b", "text": "x"}), encoding="utf-8")
-    (tmp_path / "captures" / "fetch-report.json").write_text("{}", encoding="utf-8")
-    state = tmp_path / "state.json"
-    state.write_text(json.dumps({"seen": ["guid-a", "guid-b", "guid-c"]}), encoding="utf-8")
-    report = {"failures": [{"capture_id": "capB", "error": "max_tokens"}]}
-    assert ops.drop_failed(state, report, tmp_path / "captures") == 1
-    assert json.loads(state.read_text())["seen"] == ["guid-a", "guid-c"]
-    assert ops.drop_failed(state, {"failures": []}, tmp_path / "captures") == 0
-    assert ops.drop_failed(state, report, None) == 0
+def _capture(d: Path, source: str, cid: str, guid: str, **extra) -> Path:
+    (d / source).mkdir(parents=True, exist_ok=True)
+    f = d / source / f"{cid}.json"
+    f.write_text(json.dumps({"capture_id": cid, "guid": guid, "source_id": source, "text": "x", **extra}), encoding="utf-8")
+    return f
+
+
+def test_documents_not_read_this_run_are_stored_for_the_next(tmp_path):
+    """A deferred or failed document is stored with the state (a window of days would no longer list it);
+    a stored document this run took is removed from the store, unless it was deferred again."""
+    caps, pending = tmp_path / "captures", tmp_path / "pending"
+    _capture(caps, "src", "capA", "guid-a")
+    _capture(caps, "src", "capB", "guid-b")
+    _capture(caps, "src", "capC", "guid-c")
+    (caps / "fetch-report.json").write_text("{}", encoding="utf-8")
+    _capture(pending, "src", "capC", "guid-c", collected_at="2026-10-14T03:23:00+00:00")   # stored earlier, read now
+    _capture(pending, "other", "capZ", "guid-z")                                          # collected after this run started
+    report = {"failures": [{"capture_id": "capB", "error": "deferred: over this run's document cap"}]}
+    assert ops.carry_over(pending, "r9", report, caps) == (1, 1)
+    assert sorted(p.relative_to(pending).as_posix() for p in pending.rglob("*.json")) == ["other/capZ.json", "src/capB.json"]
+    assert json.loads((pending / "src/capB.json").read_text())["carried_from"] == "r9"
+    assert ops.carry_over(pending, "r9", report, None) == (0, 0)
+
+
+def test_stored_documents_travel_through_the_state_branch(remote_and_clone):
+    bare, a, b = remote_and_clone
+    (a / "harvest").mkdir()
+    (a / "harvest/state.json").write_text(json.dumps({"seen": ["guid-a", "guid-b"]}), encoding="utf-8")
+    caps = a / "caps"
+    _capture(caps, "src", "capA", "guid-a")
+    _capture(caps, "src", "capB", "guid-b")
+    ops.state_push(a, "r1", {"failures": [{"capture_id": "capB", "error": "deferred"}]}, now=NOW, captures_dir=caps)
+    assert ops.state_pull(b)
+    assert [p.name for p in (b / "harvest/pending/src").iterdir()] == ["capB.json"]
+    assert json.loads((b / "harvest/state.json").read_text())["seen"] == ["guid-a", "guid-b"]
+    # the next run reads it: it leaves the store
+    ops.state_push(b, "r2", {"failures": []}, now=NOW, captures_dir=b / "harvest/pending")
+    files = subprocess.run(["git", "-C", str(bare), "ls-tree", "-r", "--name-only", ops.STATE_BRANCH], capture_output=True, text=True).stdout.split()
+    assert not [f for f in files if f.startswith("pending/")]
+    assert ops.state_pull(a) and not (a / "harvest/pending").exists()
+
+
+def test_a_push_refused_because_another_pushed_first_is_retried(remote_and_clone):
+    """The hourly collection and the weekly run share the state branch: a push that loses the race is
+    redone on top of the new head, keeping both."""
+    bare, a, b = remote_and_clone
+    (b / "harvest").mkdir()
+    (b / "harvest/state.json").write_text('{"seen": []}', encoding="utf-8")
+    ops.state_push(b, "r0", None, now=NOW)
+    calls = []
+
+    def apply(wt):
+        calls.append(1)
+        if len(calls) == 1:   # someone else pushes while this one is writing
+            ops.state_push(b, "r1", None, now=NOW)
+        (wt / "note.txt").write_text(f"attempt {len(calls)}", encoding="utf-8")
+
+    assert ops.commit_to_state_branch(a, ops.STATE_BRANCH, apply, "test") is True
+    assert len(calls) == 2
+    log = subprocess.run(["git", "-C", str(bare), "show", f"{ops.STATE_BRANCH}:runs.jsonl"], capture_output=True, text=True).stdout
+    assert [json.loads(l)["run_id"] for l in log.splitlines()] == ["r0", "r1"]
+    assert subprocess.run(["git", "-C", str(bare), "show", f"{ops.STATE_BRANCH}:note.txt"], capture_output=True, text=True).stdout == "attempt 2"
+
+
+def _feed(listing: dict[str, list[tuple[str, str]]]):
+    """A stand-in for harvest.fetch_source: listing[source] = [(guid, text), ...]."""
+    from pipeline import harvest
+
+    def fetch(src, out_dir, since="", known=None, sleep=0.5, until=""):
+        items = listing.get(src["id"], [])
+        rep = {"source": src["id"], "listed": len(items), "captured": 0, "skipped": 0, "document_errors": 0, "errors": [],
+               "oldest": "", "full_days": [], "listed_guids": [g for g, _ in items]}
+        for guid, text in items:
+            if guid in (known or set()):
+                rep["skipped"] += 1
+                continue
+            d = Path(out_dir) / src["id"]
+            d.mkdir(parents=True, exist_ok=True)
+            cid = harvest.capture_id(guid)
+            (d / f"{cid}.json").write_text(json.dumps({"capture_id": cid, "guid": guid, "source_id": src["id"], "title": "",
+                                                       "text": text}), encoding="utf-8")
+            rep["captured"] += 1
+        return rep
+    return fetch
+
+
+def test_hourly_collection_stores_documents_about_the_sea_and_logs_gaps(remote_and_clone, tmp_path, monkeypatch):
+    from pipeline import harvest
+    bare, a, b = remote_and_clone
+    reg = tmp_path / "sources.json"
+    reg.write_text(json.dumps({"sources": [
+        {"id": "wire", "kind": "rss", "status": "active", "collect": "hourly", "url": "u", "name": "W", "language": "en", "claimants": []},
+        {"id": "weekly", "kind": "rss", "status": "active", "url": "u", "name": "X", "language": "en", "claimants": []}]}), encoding="utf-8")
+    listing = {"wire": [("g1", "Coast guard ships at Scarborough Shoal."), ("g2", "A budget speech.")],
+               "weekly": [("w1", "South China Sea")]}
+    monkeypatch.setattr(harvest, "fetch_source", _feed(listing))
+    cache = tmp_path / "cache.json"
+    t0 = dt.datetime(2026, 12, 17, 10, 23, tzinfo=dt.timezone.utc)
+    out = ops.collect(a, cache, now=t0, registry=reg)
+    assert out["stored"] == 1 and out["wrote_branch"] and out["gaps"] == [] and set(out["sources"]) == {"wire"}
+    files = subprocess.run(["git", "-C", str(bare), "ls-tree", "-r", "--name-only", ops.STATE_BRANCH], capture_output=True, text=True).stdout.split()
+    assert f"pending/wire/{harvest.capture_id('g1')}.json" in files and "collect-log.json" in files
+    # an hour later: nothing new, the same day, so the branch is left alone
+    out = ops.collect(a, cache, now=t0 + dt.timedelta(hours=1), registry=reg)
+    assert out["stored"] == 0 and not out["wrote_branch"]
+    # the feed then rolled over entirely between two collections: a gap, written at once
+    listing["wire"] = [("g7", "Fishing boats near Second Thomas Shoal.")]
+    out = ops.collect(a, cache, now=t0 + dt.timedelta(hours=5), registry=reg)
+    assert out["gaps"] == ["wire"] and out["stored"] == 1 and out["wrote_branch"]
+    log = json.loads(subprocess.run(["git", "-C", str(bare), "show", f"{ops.STATE_BRANCH}:collect-log.json"], capture_output=True, text=True).stdout)
+    assert log["sources"]["wire"]["days"]["2026-12-17"] == {"runs": 3, "gaps": 1, "failed": 0}
+    # the weekly run takes the stored documents, and a lost cache does not store them twice
+    assert ops.state_pull(b) and len(list((b / "harvest/pending/wire").glob("*.json"))) == 2
+    cache.unlink()
+    out = ops.collect(a, cache, now=t0 + dt.timedelta(hours=6), registry=reg)
+    assert out["stored"] == 0
 
 
 def test_run_log_records_sources_with_errors():

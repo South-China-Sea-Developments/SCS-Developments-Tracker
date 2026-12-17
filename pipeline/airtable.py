@@ -51,7 +51,7 @@ import urllib.request
 from pathlib import Path
 from typing import Any
 
-from pipeline import places, schema
+from pipeline import places, schema, sourcerule
 from pipeline.chips import (
     CLAIMANT_COLOURS,
     DOMAIN_COLOURS,
@@ -73,7 +73,7 @@ BATCH = 10
 DECISIONS = ["undecided", "merge", "new_move", "duplicate", "reject"]
 CRITERIA = list(schema.INTENSIFICATION_CRITERIA)
 FLAGS = ["Excerpt not checked", "Excerpt not found", "Source unreachable", "Possible duplicate", "Date approximate",
-         "Low confidence", "Type uncertain", "Needs a second source"]
+         "Low confidence", "Type uncertain", "Needs a second source", "No English or Chinese source", "Headline only"]
 DATASET_STATUSES = ["In review", "Decision recorded", "Pulled into dataset", "Merged", "Published on site", "Closed without change"]
 RUN_TYPES = ["Weekly harvest", "Backfill", "Manual", "Catch-up"]
 RUN_VERDICTS = ["Pass", "Partial", "Failed", "No candidates"]
@@ -370,7 +370,7 @@ def records_for_run(data_dir: Path, run_id: str, pr: int | None = None, run_reco
             "suggestion_reasoning": e["suggestion_reasoning"],
             "machine_note": "\n".join(x for x in (e["review_note"], places.note(guess)) if x),
             "possible_duplicate_of": dup, "presort": presort,
-            "flags": flags_for(e) or None, "dataset_status": "In review", "run": [run_record] if run_record else None,
+            "flags": [f for f in FLAGS if f in set(flags_for(e)) | set(sourcerule.flags(srcs))] or None, "dataset_status": "In review", "run": [run_record] if run_record else None,
             "previous_year_moves": _moves_text(it["previous_year_moves"]), "same_year_moves": _moves_text(it["same_year_moves"]),
             "decision": "undecided", "duplicate_of": dup, "reviewer": reviewer or None,
             "new_type": e["suggested_type"] or None, "new_dyads": e["suggested_dyads"],

@@ -324,7 +324,7 @@ class Extractor:
                 events.append(norm[0]); sources.append(norm[1])
         return events, sources, i, o
 
-    DEFERRED = "deferred: over this run's document cap; fetched again next run"
+    DEFERRED = "deferred: over this run's document cap; stored with the state for the next run"
 
     def extract_all(self, captures: list[dict], existing_events: list[dict] | None = None,
                     selection: dict | None = None) -> tuple[list[dict], list[dict], dict]:

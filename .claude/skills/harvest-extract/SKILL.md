@@ -33,7 +33,7 @@ object itself, as above, not as an escaped string; no code fence, no prose. Writ
 `"stop_reason": "max_tokens"` only if you had to stop before finishing it. Every answer in the run
 carries the same `"model"` string, the one in `index.json`; if `answer_format.model` is a
 placeholder, use the second word of `$ARGUMENTS`, and failing that `claude-code/unknown`. The
-pipeline rejects a file that is not valid JSON and fetches that document again next run.
+pipeline rejects a file that is not valid JSON and stores that document with the state for the next run.
 
 **How to work.**
 
@@ -46,7 +46,7 @@ pipeline rejects a file that is not valid JSON and fetches that document again n
    write, do the batches yourself, one document at a time.
 3. When every batch is done, list `harvest/recordings/<run_id>/` with Glob and compare with
    `index.json`: answer any prompt still missing yourself. A prompt without an answer file is
-   recorded as a failure by the pipeline and fetched again next run, so a missing answer is a
+   recorded as a failure by the pipeline and stored with the state for the next run, so a missing answer is a
    wasted document, never a corrupted one.
 4. Do not run the pipeline, do not commit, do not touch anything outside
    `harvest/recordings/<run_id>/`. The workflow (or the person in the session) runs
