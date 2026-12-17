@@ -1,6 +1,6 @@
 # The weekly scheduled task's prompt
 
-The Claude-app scheduled task "SCS Tracker weekly cycle (apply, harvest, push)" (created 2026-10-26 as the weekly harvest; `CRON_TZ=America/New_York 17 2 * * 1`, automatic approval, push notifications on) sends the text below at every firing. It is recorded here verbatim so the task can be recreated on any account (`docs/handoff.md`). Keep this file and the live task in step: when one changes, change the other. Last changed 2026-12-01: step B5a pre-sorts every new run (`.claude/skills/harvest-presort/SKILL.md`), and step C3 pre-sorts a waiting run that has none before pushing it. **Proposed 2026-12-08, not yet in the live task** (the maintainer pastes it in himself; this file is ahead of the task until he does): step A3 makes copies for the Re-review rows decided *edit* without a value and applies the edit copies marked Ready (`pipeline/edits.py`), step C1 counts the `Edits` table in the room, and the report names the copies.
+The Claude-app scheduled task "SCS Tracker weekly cycle (apply, harvest, push)" (created 2026-10-26 as the weekly harvest; `CRON_TZ=America/New_York 17 2 * * 1`, automatic approval, push notifications on) sends the text below at every firing. It is recorded here verbatim so the task can be recreated on any account (`docs/handoff.md`). Keep this file and the live task in step: when one changes, change the other. Last changed 2026-12-01: step B5a pre-sorts every new run (`.claude/skills/harvest-presort/SKILL.md`), and step C3 pre-sorts a waiting run that has none before pushing it. Changed 2026-12-17 (the maintainer, in session): the task runs on Opus 5.5 (`claude-opus-5-5`; the pre-sort's judging on Fable helpers, per its skill), the cap is 250, step B5 adds second sources (`.claude/skills/harvest-sources/SKILL.md`), and the report gives each source's coverage and the source-rule counts. **Proposed 2026-12-08, not yet in the live task** (the maintainer pastes it in himself; this file is ahead of the task until he does): step A3 makes copies for the Re-review rows decided *edit* without a value and applies the edit copies marked Ready (`pipeline/edits.py`), step C1 counts the `Edits` table in the room, and the report names the copies.
 
 ---
 
@@ -13,7 +13,7 @@ Rules. Decision 07 (amended 2026-11-19): a decision the maintainer recorded in A
 - Python 3.12+ with the project installed: `pip install -e . -q` if `python -m pipeline.validate --help` fails. `gh` is authenticated as the maintainer; pushes go to branches only. `gh pr` subcommands do not work through the proxy; use `gh api`.
 - Read first: `docs/airtable-workbench.md` ("After review: archive and clear"), README.md section "Extraction without an API key", `.claude/skills/harvest-extract/SKILL.md` (the skill steps B3–B4 follow) and `.claude/skills/harvest-presort/SKILL.md` (the skill step B5a follows).
 - Airtable: base `appK9OckCTV15vQwx`, Candidates `tbl1jZACWLq6FXPOq`, Runs `tblLK3YqY7mDL2QqW`, through the Airtable connector tools (load their schemas with ToolSearch first: `list_records_for_table`, `delete_records_for_table`, `update_records_for_table`, `create_records_for_table`). Field ids on Candidates: run_id `fldZINTpPC0Ic2DSG`, event_id `fldYslClcFl43XHsR`, Decision `fldnmdasrI25UhMZk` (choice `undecided` = `selUlBV77rBPmsbZn`), Complete `fldxtFtzSLOFoALEB`, Pre-sort `fldlmfWHAwc09itis`. On Runs: run_id `fldq1sABT2lMtHj7p`, Archived on `fldQhcqhMo8wh3vRE`, Archive `fldTQRu3M4aA8fT5W`.
-- `TODAY=$(date -u +%F)`; `RUN_ID=$(date -u +%Y%m%dT%H%M)`; `MODEL` = the model id you are running as (for example `claude-fable-5-1`); the answer string is `claude-session/$MODEL`.
+- `TODAY=$(date -u +%F)`; `RUN_ID=$(date -u +%Y%m%dT%H%M)`; `MODEL` = the model id you are running as (for example `claude-opus-5-5`); the answer string is `claude-session/$MODEL`.
 
 ## Part A. Apply the maintainer's decisions
 ### A1. Which runs have decisions ready
@@ -46,16 +46,19 @@ If fetch exits non-zero ("every active source failed"), go to B8 (failure).
 
 ### B2. Prompts
 ```
-python -m pipeline.harvest prompts --captures harvest/captures/$RUN_ID --out harvest/prompts/$RUN_ID --max-documents 80 --answered-by claude-session/$MODEL
+python -m pipeline.harvest prompts --captures harvest/captures/$RUN_ID --out harvest/prompts/$RUN_ID --max-documents 250 --answered-by claude-session/$MODEL
 ```
 Note the counts it prints (documents, prompts, not about the sea, deferred). If 0 prompts were written, skip to B6 with no candidates.
 
 ### B3–B4. Answer the prompts (the skill)
 Follow `.claude/skills/harvest-extract/SKILL.md` exactly for run `$RUN_ID` (invoke the `harvest-extract` skill with the Skill tool if it is listed; otherwise follow SKILL.md by hand): `system.md` once, batches of about eight prompts per subagent, each answer written to `harvest/recordings/$RUN_ID/<key>.json` as `{"model": "claude-session/$MODEL", "text": {"events": [...]}, "stop_reason": "end_turn"}` with `model` copied verbatim from `index.json` `answer_format.model`. When all batches are done, compare the answer files with `index.json` and answer any missing prompt yourself. Touch nothing outside `harvest/recordings/$RUN_ID/`.
 
-### B5. Extract and open the review pull request
+### B5. Extract, add second sources, open the review pull request
 ```
 python -m pipeline.harvest extract --captures harvest/captures/$RUN_ID --out harvest/runs/$RUN_ID --prompts harvest/prompts/$RUN_ID --recordings harvest/recordings/$RUN_ID --run-id $RUN_ID
+```
+Then, if `.claude/skills/harvest-sources/SKILL.md` exists (since 2026-12-17, the source rule): follow it for run `$RUN_ID` (invoke the `harvest-sources` skill with the Skill tool if it is listed). It looks for further sources for every candidate (in English or Chinese, from an outlet other than the ones already cited, not commentary) and adds the ones the pipeline accepts to `harvest/runs/$RUN_ID`; a candidate left short keeps its one source and is flagged, never dropped. Note its counts for the report; if it fails, report it and go on. Then:
+```
 git config user.name "Angelo-M-SCS" ; git config user.email "$(gh api user --jq .email 2>/dev/null || echo 'noreply@github.com')"
 python -m pipeline.queue open --run harvest/runs/$RUN_ID
 ```
@@ -70,7 +73,7 @@ python -m pipeline.ops state push --run-id $RUN_ID --report harvest/runs/$RUN_ID
 python -m pipeline.ops failure-issue --resolved --run-id $RUN_ID --run-url "https://claude.ai/code (scheduled session, run $RUN_ID)"
 python -m pipeline.ops remind --maintainer Angelo-M-SCS --days 7
 ```
-Deferred documents (over the 80 cap) are retried next week by the state mechanism; that is expected.
+Documents over the 250 cap are deferred: they are stored with the state and read first next week; that is expected.
 
 ### B8. Failure
 If a part B step fails in a way you cannot repair in one retry: do not push the state; run `python -m pipeline.ops failure-issue --run-id $RUN_ID --run-url "https://claude.ai/code (scheduled session, run $RUN_ID)" --status failed --detail "<what failed, the command and its last lines of output>"`, put the failure at the top of the report, and go on to part C (older waiting runs can still be pushed).
@@ -115,7 +118,7 @@ D1. `mkdir -p /tmp/context`; `list_records_for_table` on Candidates, `fieldIds` 
 ## Part E. Report
 Send one message with SendUserMessage (load it with ToolSearch), in this order:
 1. **Applied (part A):** the sitting's pull request; per run, the counts (new moves, merges, duplicates, rejects); the runs folded in and their review pull requests closed; the rows cleared; the held-back merges with their leads; the refused runs with the error text; the `✗` rows left for the maintainer; or "nothing to apply". With A3: re-review rows applied, kept and skipped, with the skipped rows' reasons; the edit copies applied (record and fields), with no change, or left with a problem (and the problem), and the copies made for the findings decided *edit* without a value, or that the room did not allow them. Then the one-line reminder that the site rebuilds from `main` within minutes.
-2. **Harvested (part B):** run id; documents fetched per source (from `harvest/captures/$RUN_ID/fetch-report.json`); prompts written / not about the sea / deferred; candidates and possible duplicates (from `harvest/runs/$RUN_ID/run.json`); failures with their errors; the pull request number, or "no candidates"; the pre-sort's counts per disposition (continuation, same move, new move, duplicate, unclear), or why there is none; whether the state was pushed; anything odd (sources that failed, prompts you could not answer, the stash from step 0).
+2. **Harvested (part B):** run id; documents fetched per source (from `harvest/captures/$RUN_ID/fetch-report.json`), with each source's `coverage` line where the report has one ("full window" or the gap) and the `stored` documents (collected hourly or carried over); prompts written / not about the sea / deferred; candidates and possible duplicates (from `harvest/runs/$RUN_ID/run.json`); failures with their errors; the second-source step's counts (candidates meeting the source rule, flagged with one source, flagged with no English or Chinese source), or why there are none; the pull request number, or "no candidates"; the pre-sort's counts per disposition (continuation, same move, new move, duplicate, unclear), or why there is none; whether the state was pushed; anything odd (sources that failed, prompts you could not answer, the stash from step 0).
 3. **Pushed (part C):** the room found, each run pushed (candidates, batches, Runs row id, whether its rows carry a pre-sort) and each run still waiting with its need.
 4. **Refreshed (part D):** the number of rows whose move lists were refreshed and any that still differ.
 No other output is needed.

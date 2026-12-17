@@ -4,7 +4,11 @@ Stages, each a command:
   probe    check every registered source is reachable and report
   fetch    fetch new items from active sources into a capture folder (one JSON file per document);
            --since filters feed items by publication date (listing pages carry no dates); --state keeps
-           the guids of documents already captured with text so they are not fetched again
+           the guids of documents already captured with text so they are not fetched again. Without --since
+           the window is the registry's window_days (items dated before it are skipped; Google News
+           searches are read day by day); documents stored with the state (harvest/pending/, from the
+           hourly collection or over an earlier run's cap) are added to the capture folder; each source's
+           report carries a coverage line
   extract  turn a capture folder into candidate events + sources in the canonical schema
   run      fetch then extract
   archives list the archival sources for the 1970-2015 backfill (kind "archive"), offline
@@ -223,38 +227,106 @@ def capture_id(url: str) -> str:
     return hashlib.sha256(url.encode("utf-8")).hexdigest()[:12]
 
 
-def fetch_source(src: dict, out_dir: Path, since: str = "", known: set[str] | None = None, sleep: float = 0.5) -> dict:
-    """Fetch one source's new documents into out_dir/<source_id>/. Returns a small report."""
+GOOGLE_LIMIT = 100   # a Google News search feed returns at most this many items per query
+
+
+def load_settings(path: Path = REGISTRY) -> dict:
+    """The registry's run-wide settings (everything but the source list), e.g. window_days."""
+    return {k: v for k, v in json.loads(Path(path).read_text(encoding="utf-8")).items() if k not in ("sources", "_doc")}
+
+
+def window_start(days: int, today: dt.date | None = None) -> str:
+    """The first day of a window of `days` days ending today (UTC): items dated before it are skipped."""
+    return ((today or dt.datetime.now(dt.timezone.utc).date()) - dt.timedelta(days=days)).isoformat()
+
+
+def is_google_search(url: str) -> bool:
+    u = urllib.parse.urlsplit(url)
+    return u.netloc == "news.google.com" and u.path.startswith("/rss/search")
+
+
+def google_day_url(url: str, day: str) -> str:
+    """The search feed limited to one day: Google ranks a search feed by relevance and cuts it at 100
+    items, so a window is read one day at a time (no day of the South China Sea search comes near 100)."""
+    u = urllib.parse.urlsplit(url)
+    nxt = (dt.date.fromisoformat(day) + dt.timedelta(days=1)).isoformat()
+    q = [(k, f"{v} after:{day} before:{nxt}" if k == "q" else v) for k, v in urllib.parse.parse_qsl(u.query, keep_blank_values=True)]
+    return urllib.parse.urlunsplit(u._replace(query=urllib.parse.urlencode(q)))
+
+
+def _days(since: str, until: str) -> list[str]:
+    d, end, out = dt.date.fromisoformat(since), dt.date.fromisoformat(until), []
+    while d <= end:
+        out.append(d.isoformat())
+        d += dt.timedelta(days=1)
+    return out
+
+
+def fetch_source(src: dict, out_dir: Path, since: str = "", known: set[str] | None = None, sleep: float = 0.5,
+                 until: str = "") -> dict:
+    """Fetch one source's new documents into out_dir/<source_id>/. Returns a small report.
+
+    With `since` (the window's first day), a feed's items dated before it are skipped and the
+    item cap no longer applies to the rest, and a Google News search is read one day at a time from
+    `since` to `until` (default today). The report's `oldest` (the oldest item the feed offered) and
+    `full_days` (days at Google's 100-item limit) are what the coverage line is made from."""
     known = known or set()
-    report = {"source": src["id"], "listed": 0, "captured": 0, "skipped": 0, "document_errors": 0, "errors": []}
+    report = {"source": src["id"], "listed": 0, "captured": 0, "skipped": 0, "document_errors": 0, "errors": [],
+              "oldest": "", "full_days": []}
     sdir = out_dir / src["id"]
     sdir.mkdir(parents=True, exist_ok=True)
-    try:
-        status, ctype, body, final = http_get(src["url"])
-    except Exception as e:  # network-level failure
-        report["errors"].append(f"{src['url']}: {e}")
-        return report
-    if status != 200:
-        report["errors"].append(f"{src['url']}: HTTP {status}")
-        return report
+    google = src["kind"] == "rss" and since and is_google_search(src["url"])
+    if google:
+        items, final = [], src["url"]
+        for day in _days(since, until or dt.datetime.now(dt.timezone.utc).date().isoformat()):
+            try:
+                status, _, body, _ = http_get(google_day_url(src["url"], day))
+                if status != 200:
+                    report["errors"].append(f"{day}: HTTP {status}")
+                    continue
+                got = parse_rss(body)
+            except Exception as e:  # network or parse failure for that day only
+                report["errors"].append(f"{day}: {e}"[:200])
+                continue
+            if len(got) >= GOOGLE_LIMIT:
+                report["full_days"].append(day)
+            items.extend(got)
+            time.sleep(sleep)
+    else:
+        try:
+            status, ctype, body, final = http_get(src["url"])
+        except Exception as e:  # network-level failure
+            report["errors"].append(f"{src['url']}: {e}")
+            return report
+        if status != 200:
+            report["errors"].append(f"{src['url']}: HTTP {status}")
+            return report
 
     docs: list[dict] = []
     if src["kind"] == "rss":   # --since applies to feed items only; listing pages carry no dates
-        try:
-            items = parse_rss(body)
-        except ET.ParseError as e:
-            report["errors"].append(f"{src['url']}: feed parse error {e}")
-            return report
-        for it in items[: src.get("max_items", 20)]:
+        if not google:
+            try:
+                items = parse_rss(body)
+            except ET.ParseError as e:
+                report["errors"].append(f"{src['url']}: feed parse error {e}")
+                return report
+        report["oldest"] = min((d for d in (parse_date(it["published"]) for it in items) if d), default="")
+        taken: set[str] = set()
+        for it in (items if since else items[: src.get("max_items", 20)]):
             pub = parse_date(it["published"])
             if since and pub and pub < since:
                 continue
             link = urllib.parse.urljoin(final, it["link"])     # feeds may carry relative links
-            docs.append({"url": link, "guid": it["guid"] or link, "title": it["title"],
+            guid = it["guid"] or link
+            if guid in taken:                                    # the same article on two days of a search
+                continue
+            taken.add(guid)
+            docs.append({"url": link, "guid": guid, "title": it["title"],
                          "published": pub, "feed_summary": it["summary"]})
     else:
         for url in list_links(body, final, src["link_pattern"], src.get("max_items", 20)):
             docs.append({"url": url, "guid": url, "title": "", "published": "", "feed_summary": ""})
+    report["listed_guids"] = [d["guid"] for d in docs]   # for the hourly collection's gap check; not written to reports
     report["listed"] = len(docs)
 
     for d in docs:
@@ -294,14 +366,80 @@ def fetch_source(src: dict, out_dir: Path, since: str = "", known: set[str] | No
     return report
 
 
+def collected_coverage(log: dict | None, source_id: str, since: str, today: str) -> str:
+    """Coverage of a feed read hourly by the collection (`pipeline.ops collect`): every day of the
+    window before today needs collection runs, and no run may have found the feed rolled over
+    entirely since the previous one. Today is covered by this run's own fetch."""
+    days = ((log or {}).get("sources", {}).get(source_id, {}) or {}).get("days", {})
+    missing = [d for d in _days(since, today)[:-1] if not days.get(d, {}).get("runs")]
+    gaps = {d: days[d]["gaps"] for d in _days(since, today) if days.get(d, {}).get("gaps")}
+    if not missing and not gaps:
+        return "full window (collected hourly)"
+    parts = []
+    if missing:
+        parts.append(f"no hourly collection on {len(missing)} day(s) ({', '.join(missing)})")
+    if gaps:
+        parts.append("feed rolled over between collections " + ", ".join(f"{d} ({n}x)" for d, n in gaps.items()))
+    return "gaps: " + "; ".join(parts)
+
+
+def coverage(report: dict, src: dict, since: str, today: str, log: dict | None = None) -> str:
+    """One line per source for the run's report: did this fetch see every item of the window?"""
+    if src["kind"] != "rss":
+        return f"undated listing (its latest {src.get('max_items', 20)} links)" if not report["errors"] else "failed: " + report["errors"][0][:120]
+    if not since:
+        return ""
+    if src.get("collect"):
+        return collected_coverage(log, src["id"], since, today)
+    if is_google_search(src["url"]):
+        if report["errors"]:
+            return f"gaps: {len(report['errors'])} day(s) of the search failed ({report['errors'][0][:80]})"
+        if report["full_days"]:
+            return "gaps: days at Google's 100-item limit " + ", ".join(report["full_days"])
+        return "full window"
+    if report["errors"]:
+        return "failed: " + report["errors"][0][:120]
+    oldest = report.get("oldest")
+    if not oldest:
+        return "undated feed"
+    if oldest < since:
+        return "full window"
+    return f"gaps: the feed reached back only {(dt.date.fromisoformat(today) - dt.date.fromisoformat(oldest)).days} day(s)"
+
+
+def take_pending(pending: Path, out: Path) -> dict[str, list[str]]:
+    """Copies the stored documents waiting with the state (collected hourly, or over an earlier
+    run's cap) into this run's capture folder. Returns {source_id: [guid, ...]}."""
+    taken: dict[str, list[str]] = {}
+    if not pending.is_dir():
+        return taken
+    for f in sorted(pending.glob("*/*.json")):
+        rec = json.loads(f.read_text(encoding="utf-8"))
+        dest = out / f.parent.name / f.name
+        dest.parent.mkdir(parents=True, exist_ok=True)
+        if not dest.exists():
+            dest.write_text(f.read_text(encoding="utf-8"), encoding="utf-8")
+        taken.setdefault(f.parent.name, []).append(rec.get("guid", ""))
+    return taken
+
+
 def cmd_fetch(args) -> int:
     out = Path(args.out)
     out.mkdir(parents=True, exist_ok=True)
     only = set(args.only.split(",")) if args.only else None
+    today = dt.datetime.now(dt.timezone.utc).date().isoformat()
+    window = load_settings(args.registry).get("window_days")
+    since = args.since or (window_start(int(window)) if window else "")
     known = set()
     state_path = Path(args.state) if args.state else None
     if state_path and state_path.exists():
         known = set(json.loads(state_path.read_text(encoding="utf-8")).get("seen", []))
+    pending = take_pending(state_path.parent / "pending", out) if state_path else {}
+    known |= {g for gs in pending.values() for g in gs}
+    log_path = state_path.parent / "collect-log.json" if state_path else None
+    log = json.loads(log_path.read_text(encoding="utf-8")) if log_path and log_path.exists() else None
+    if pending:
+        print(f"{sum(map(len, pending.values()))} stored document(s) taken from the state (collected hourly or carried over)")
     reports = []
     for src in load_registry(args.registry):
         if src["kind"] == "archive":
@@ -310,12 +448,18 @@ def cmd_fetch(args) -> int:
             continue
         if src["status"] != "active" or (only and src["id"] not in only):
             continue
-        r = fetch_source(src, out, since=args.since, known=known, sleep=args.sleep)
+        r = fetch_source(src, out, since=since, known=known, sleep=args.sleep)
+        r.pop("listed_guids", None)
+        r["stored"] = len(pending.get(src["id"], []))
+        r["coverage"] = coverage(r, src, since, today, log)
         reports.append(r)
         print(f"{src['id']:<12} listed {r['listed']:>3} captured {r['captured']:>3} skipped {r['skipped']:>3} "
-              f"document errors {r['document_errors']:>2}" + (f"  errors: {'; '.join(r['errors'])[:160]}" if r["errors"] else ""))
+              f"document errors {r['document_errors']:>2}" + (f" stored {r['stored']:>2}" if r["stored"] else "")
+              + (f"  [{r['coverage']}]" if r["coverage"] else "")
+              + (f"  errors: {'; '.join(r['errors'])[:160]}" if r["errors"] else ""))
     (out / "fetch-report.json").write_text(json.dumps({"fetched_at": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"),
-                                                       "since": args.since, "sources": reports}, indent=1), encoding="utf-8")
+                                                       "since": since, "window_days": window,
+                                                       "stored": sum(map(len, pending.values())), "sources": reports}, indent=1), encoding="utf-8")
     if state_path:
         # only documents that yielded text count as seen; failed fetches are retried next run
         seen = set(known)

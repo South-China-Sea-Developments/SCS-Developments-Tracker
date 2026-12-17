@@ -1,0 +1,49 @@
+name: collect
+
+# The hourly collection (2026-12-17). Nine of the harvest's feeds (the national news feeds marked
+# `collect: hourly` in pipeline/sources.json) hold less than a day of items, so the weekly run, which
+# reads them on Monday, would see about one day in seven. Every hour this job reads those feeds, keeps
+# the new documents about the South China Sea (pipeline.relevance) as stored documents on the
+# `harvest-state` branch (pending/), and logs per source and day how many collections ran and whether a
+# feed had rolled over entirely between two of them (collect-log.json). The weekly run takes the stored
+# documents into its capture folder (`harvest fetch`) and reports each feed's coverage. No model is used.
+# The job's memory of the items it has looked at is the Actions cache; state.json is never changed here.
+
+on:
+  schedule:
+    - cron: "23 * * * *"   # every hour at :23
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: collect
+  cancel-in-progress: false
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -e .
+      - uses: actions/cache/restore@v4
+        with:
+          path: harvest/collect-cache.json
+          key: collect-${{ github.run_id }}
+          restore-keys: collect-
+      - name: Collect
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          python -m pipeline.ops collect --cache harvest/collect-cache.json | tee collect.txt
+          { echo '```'; cat collect.txt; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/cache/save@v4
+        if: always()
+        with:
+          path: harvest/collect-cache.json
+          key: collect-${{ github.run_id }}-${{ github.run_attempt }}

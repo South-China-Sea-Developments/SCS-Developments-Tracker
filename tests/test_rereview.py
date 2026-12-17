@@ -5,7 +5,7 @@ import shutil
 
 import pytest
 
-from pipeline import rereview, validate
+from pipeline import inforce, rereview, validate
 from tests.conftest import DATA_DIR, ROOT
 
 IDS = {k: f"fld{k[:10]:_<10}xxxx"[:17] for k in rereview.COLUMNS}      # stand-in field ids
@@ -71,6 +71,10 @@ def test_render_and_parse_agree_on_every_field(data):
         if field in ("withdraw",):
             continue
         now = rereview.render("move", two, field)
+        if field == "ongoing_through" and inforce.is_in_force(two):
+            # a move in force renders its year, and a year is a known end that lifts the mark (#222);
+            # what a finding writes to leave such a move as it is is "in force"
+            now = "in force"
         change = rereview.parse("move", field, now, moves, two)
         assert all(two.get(k) == v for k, v in change.items()), field
 

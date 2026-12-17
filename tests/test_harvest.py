@@ -377,3 +377,90 @@ def test_import_checks_excerpts_and_flags_duplicates(tmp_path, monkeypatch):
     assert srcs[0]["pub_date"] == "2016-06-20" and srcs[0]["accessed_date"] and srcs[0]["language"] == ""
     report = json.loads((out / "run.json").read_text(encoding="utf-8"))
     assert report["duplicates"] == 1 and report["extractor"] == "manual:x"
+
+
+# ---- the window (2026-12-17) ----------------------------------------------------
+
+def _rss(items: list[tuple[str, str]]) -> bytes:
+    body = "".join(f"<item><title>T {g}</title><link>http://x/{g}</link><guid>{g}</guid><pubDate>{d}</pubDate></item>" for g, d in items)
+    return f'<?xml version="1.0"?><rss version="2.0"><channel><title>t</title>{body}</channel></rss>'.encode()
+
+
+def test_google_news_search_is_read_one_day_at_a_time():
+    url = "https://news.google.com/rss/search?q=%22South+China+Sea%22&hl=en-US&gl=US&ceid=US:en"
+    assert harvest.is_google_search(url) and not harvest.is_google_search("https://amti.csis.org/feed/")
+    day = harvest.google_day_url(url, "2026-12-14")
+    assert "q=%22South+China+Sea%22+after%3A2026-12-14+before%3A2026-12-15" in day and "ceid=US%3Aen" in day
+
+
+def test_a_window_reads_every_day_of_a_search_and_names_the_full_days(monkeypatch, tmp_path):
+    asked = []
+    full = [(f"f{i}", "Mon, 14 Dec 2026 10:00:00 GMT") for i in range(harvest.GOOGLE_LIMIT)]
+
+    def fake(url, timeout=0):
+        asked.append(url)
+        if "after%3A2026-12-14" in url:
+            return 200, "application/xml", _rss(full), url
+        if "after%3A2026-12-15" in url:      # the same article on two days, and one from before the window
+            return 200, "application/xml", _rss([("a", "Tue, 15 Dec 2026 08:00:00 GMT"), ("f1", "Mon, 14 Dec 2026 10:00:00 GMT"),
+                                                 ("old", "Sun, 13 Dec 2026 23:00:00 GMT")]), url
+        if "after%3A2026-12-16" in url:
+            return 500, "", b"", url
+        if url.startswith("http://x/"):
+            return 200, "text/html", b"<html><body><p>South China Sea</p></body></html>", url
+        return 200, "application/xml", _rss([]), url
+
+    monkeypatch.setattr(harvest, "http_get", fake)
+    src = {"id": "g", "name": "G", "kind": "rss", "url": "https://news.google.com/rss/search?q=x", "language": "en", "claimants": [], "max_items": 30}
+    r = harvest.fetch_source(src, tmp_path, since="2026-12-14", until="2026-12-16", sleep=0)
+    assert len([u for u in asked if "news.google.com" in u]) == 3
+    assert r["listed"] == harvest.GOOGLE_LIMIT + 1 and r["full_days"] == ["2026-12-14"] and r["errors"] == ["2026-12-16: HTTP 500"]
+    assert harvest.coverage(r, src, "2026-12-14", "2026-12-16").startswith("gaps: 1 day(s) of the search failed")
+    r["errors"] = []
+    assert harvest.coverage(r, src, "2026-12-14", "2026-12-16") == "gaps: days at Google's 100-item limit 2026-12-14"
+
+
+def test_a_window_lifts_the_item_cap_and_skips_older_items(monkeypatch, tmp_path):
+    feed = _rss([("n1", "Thu, 17 Dec 2026 08:00:00 GMT"), ("n2", "Wed, 16 Dec 2026 08:00:00 GMT"), ("n3", "Fri, 11 Dec 2026 08:00:00 GMT"),
+                 ("n4", "Mon, 30 Nov 2026 08:00:00 GMT")])
+    monkeypatch.setattr(harvest, "http_get", lambda url, timeout=0: (200, "application/xml", feed, url) if "feed" in url
+                        else (200, "text/html", b"<p>x</p>", url))
+    src = {"id": "f", "name": "F", "kind": "rss", "url": "https://h/feed", "language": "en", "claimants": [], "max_items": 1}
+    r = harvest.fetch_source(src, tmp_path, since="2026-12-10", sleep=0)
+    assert r["listed"] == 3 and r["oldest"] == "2026-11-30"
+    assert harvest.coverage(r, src, "2026-12-10", "2026-12-17") == "full window"
+    r2 = harvest.fetch_source(src, tmp_path / "b", sleep=0)          # no window: the cap as before
+    assert r2["listed"] == 1
+    r["oldest"] = "2026-12-16"
+    assert harvest.coverage(r, src, "2026-12-10", "2026-12-17") == "gaps: the feed reached back only 1 day(s)"
+    assert harvest.coverage(r, {**src, "kind": "html_list", "max_items": 15}, "2026-12-10", "2026-12-17") == "undated listing (its latest 15 links)"
+
+
+def test_coverage_of_a_feed_collected_hourly():
+    log = {"sources": {"wire": {"days": {"2026-12-14": {"runs": 24, "gaps": 0}, "2026-12-15": {"runs": 23, "gaps": 2},
+                                         "2026-12-16": {"runs": 24, "gaps": 0}}}}}
+    src = {"id": "wire", "kind": "rss", "collect": "hourly", "url": "u"}
+    rep = {"errors": [], "oldest": "2026-12-17", "full_days": []}
+    line = harvest.coverage(rep, src, "2026-12-13", "2026-12-17", log)
+    assert line == "gaps: no hourly collection on 1 day(s) (2026-12-13); feed rolled over between collections 2026-12-15 (2x)"
+    log["sources"]["wire"]["days"]["2026-12-13"] = {"runs": 20, "gaps": 0}
+    log["sources"]["wire"]["days"]["2026-12-15"]["gaps"] = 0
+    assert harvest.coverage(rep, src, "2026-12-13", "2026-12-17", log) == "full window (collected hourly)"
+
+
+def test_fetch_takes_the_stored_documents_and_reports_coverage(local_site, tmp_path):
+    reg = tmp_path / "sources.json"
+    reg.write_text(json.dumps({"window_days": 7, "sources": [
+        {"id": "t_rss", "name": "Test feed", "kind": "rss", "url": local_site + "/feed.xml", "language": "en", "claimants": ["PH"],
+         "max_items": 10, "status": "active"}]}), encoding="utf-8")
+    state = tmp_path / "h" / "state.json"
+    (tmp_path / "h" / "pending" / "wire").mkdir(parents=True)
+    state.write_text('{"seen": []}', encoding="utf-8")
+    (tmp_path / "h" / "pending" / "wire" / "c1.json").write_text(json.dumps({"capture_id": "c1", "guid": "gw", "source_id": "wire",
+                                                                           "text": "Scarborough", "collected_at": "x"}), encoding="utf-8")
+    out = tmp_path / "caps"
+    assert harvest.main(["fetch", "--out", str(out), "--state", str(state), "--registry", str(reg), "--sleep", "0"]) == 0
+    rep = json.loads((out / "fetch-report.json").read_text())
+    assert rep["window_days"] == 7 and rep["stored"] == 1 and (out / "wire" / "c1.json").exists()
+    assert rep["sources"][0]["coverage"].startswith(("full window", "gaps:")) and "listed_guids" not in rep["sources"][0]
+    assert "gw" in json.loads(state.read_text())["seen"]
