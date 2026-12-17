@@ -62,10 +62,29 @@ def _patterns() -> tuple[re.Pattern, list[str]]:
     return re.compile(r"(?<![a-z0-9])(?:" + "|".join(alts) + r")(?![a-z0-9])"), sorted(cjk, key=len, reverse=True)
 
 
-def is_relevant(capture: dict) -> bool:
+# Names that are also ordinary towns or firms in the claimants' own news (Batam and Pontianak, cities
+# outside the ten sub-regions; Taiping, a Malaysian town as well as Taiwan's name for Itu Aba; Triton, a
+# company as well as an island). They count in the loose test, never in the strict one.
+WEAK = {"batam", "pontianak", "taiping", "triton"}
+
+
+def _found(text: str) -> set[str]:
+    pattern, cjk = _patterns()
+    return {m.group(0) for m in pattern.finditer(_fold(text))} | {t for t in cjk if t in text}
+
+
+def is_relevant(capture: dict, strict: bool | None = None) -> bool:
     """Whether the capture's title or text names the sea, a part of it, a feature or the dispute's
     vocabulary. Looks at the whole captured text (the fetcher's 20,000-character cut), which is also
-    what the prompt carries."""
+    what the prompt carries.
+
+    Strict (a capture marked `strict_relevance`: the general national feeds read hourly, 2026-12-17):
+    their pages carry "latest news" boxes, so one name anywhere on the page proves nothing (on the first
+    collection every Antara page named Batam). The title or the feed's own summary must name a term, or
+    the page at least two different ones; the WEAK names never count."""
+    if capture.get("strict_relevance") if strict is None else strict:
+        head = _found(f"{capture.get('title', '')}\n{capture.get('feed_summary', '')}") - WEAK
+        return bool(head) or len(_found(capture.get("text", "")) - WEAK) >= 2
     text = f"{capture.get('title', '')}\n{capture.get('text', '')}"
     if not text.strip():
         return False

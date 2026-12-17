@@ -217,3 +217,20 @@ def test_skill_and_workflow_name_the_same_paths():
     assert "/harvest-extract" in wf and "--allowedTools Read,Write,Glob,Agent" in wf
     assert "python -m pipeline.harvest prompts" in wf and "--prompts" in wf
     assert "--kind waiting" in wf and "--answered-by" in wf and "--disallowedTools Bash" in wf and "id-token" not in wf
+
+
+def test_strict_relevance_for_the_feeds_read_hourly():
+    """A general news page with a "latest news" box names places in passing: on the first hourly collection
+    (2026-12-17) every Antara page named Batam. The feeds read hourly need a term in the title or the feed's
+    summary, or two different ones on the page; names that are also ordinary towns never count."""
+    sidebar = {"title": "Sidang putusan perkara korupsi ditunda", "feed_summary": "",
+               "text": "...7 jam lalu mengintip KRI Brawijaya yang singgah di Batam...", "strict_relevance": True}
+    assert relevance.is_relevant(sidebar, strict=False) and not relevance.is_relevant(sidebar)
+    town = {"title": "Father jailed for kidnapping son", "text": "the Taiping Sessions Court heard ... Taiping", "strict_relevance": True}
+    assert not relevance.is_relevant(town)
+    two = {"title": "Prabowo wants cooperation with China", "text": "... the South China Sea ... near Natuna ...", "strict_relevance": True}
+    assert relevance.is_relevant(two)
+    headline = {"title": "Bakamla usir kapal penjaga pantai China", "text": "", "strict_relevance": True}
+    assert relevance.is_relevant(headline)
+    chinese = {"title": "政院設小組護草鴞棲地", "text": "台南沙崙園區", "strict_relevance": True}   # 南沙 inside 台南沙崙
+    assert not relevance.is_relevant(chinese) and relevance.is_relevant({**chinese, "text": "海警船進入東沙海域"})
