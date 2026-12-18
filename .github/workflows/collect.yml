@@ -1,23 +1,33 @@
 name: collect
 
-# The hourly collection (2026-12-17). Nine of the harvest's feeds (the national news feeds marked
+# The hourly collection (2026-12-17; every 15 minutes since 2026-12-18). Nine of the harvest's feeds (the national news feeds marked
 # `collect: hourly` in pipeline/sources.json) hold less than a day of items, so the weekly run, which
-# reads them on Monday, would see about one day in seven. Every hour this job reads those feeds, keeps
+# reads them on Monday, would see about one day in seven. Every 15 minutes this job reads those feeds, keeps
 # the new documents about the South China Sea (pipeline.relevance) as stored documents on the
 # `harvest-state` branch (pending/), and logs per source and day how many collections ran and whether a
 # feed had rolled over entirely between two of them (collect-log.json). The weekly run takes the stored
 # documents into its capture folder (`harvest fetch`) and reports each feed's coverage. No model is used.
 # The job's memory of the items it has looked at is the Actions cache; state.json is never changed here.
 
+# How it keeps running (2026-12-18): GitHub's scheduler proved unreliable here (one hourly slot in five
+# fired on 17/18 December, then none in five hours at four slots an hour). So each run stays up for
+# close to six hours, collecting every 15 minutes, and before it ends starts the next run itself
+# (a dispatch by the job's own token), unless another is already waiting. The hourly schedule stays as
+# a restarter should the chain ever break; a scheduled run that arrives while one is collecting waits
+# for it (the concurrency group) and then carries on the chain. Cancel a run to stop the chain.
+
 on:
   schedule:
-    # every 15 minutes: GitHub drops many scheduled runs under load (on 2026-12-17/18 one hourly slot in
-    # five fired, 23 minutes late) and the busiest of these feeds roll over in 3 to 5 hours
-    - cron: "8,23,38,53 * * * *"
+    - cron: "23 * * * *"
   workflow_dispatch:
+    inputs:
+      minutes:
+        description: "How long this run keeps collecting (every 15 minutes) before starting the next"
+        default: "340"
 
 permissions:
   contents: write
+  actions: write
 
 concurrency:
   group: collect
@@ -26,7 +36,7 @@ concurrency:
 jobs:
   collect:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 358
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -38,14 +48,39 @@ jobs:
           path: harvest/collect-cache.json
           key: collect-${{ github.run_id }}
           restore-keys: collect-
-      - name: Collect
+      - name: Collect every 15 minutes
+        env:
+          MINUTES: ${{ github.event.inputs.minutes || '340' }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          python -m pipeline.ops collect --cache harvest/collect-cache.json | tee collect.txt
+          end=$(( $(date +%s) + MINUTES * 60 ))
+          while :; do
+            echo "== $(date -u +%FT%TZ)" | tee -a collect.txt
+            python -m pipeline.ops collect --cache harvest/collect-cache.json 2>&1 | tee -a collect.txt || echo "collection failed" | tee -a collect.txt
+            [ $(( $(date +%s) + 900 )) -lt "$end" ] || break
+            sleep 900
+            git pull -q --ff-only origin main || true
+          done
           { echo '```'; cat collect.txt; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
       - uses: actions/cache/save@v4
         if: always()
         with:
           path: harvest/collect-cache.json
           key: collect-${{ github.run_id }}-${{ github.run_attempt }}
+      - name: Start the next run
+        if: ${{ !cancelled() }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          waiting=0
+          for st in queued pending waiting; do
+            n=$(gh api "repos/${{ github.repository }}/actions/workflows/collect.yml/runs?status=$st" --jq '.total_count')
+            waiting=$(( waiting + n ))
+          done
+          if [ "$waiting" -eq 0 ]; then
+            gh workflow run collect.yml --repo "${{ github.repository }}" --ref main
+            echo "next run started"
+          else
+            echo "$waiting run(s) already waiting; that one carries on"
+          fi
