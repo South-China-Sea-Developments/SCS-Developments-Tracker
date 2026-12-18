@@ -11,7 +11,9 @@ name: collect
 
 on:
   schedule:
-    - cron: "23 * * * *"   # every hour at :23
+    # every 15 minutes: GitHub drops many scheduled runs under load (on 2026-12-17/18 one hourly slot in
+    # five fired, 23 minutes late) and the busiest of these feeds roll over in 3 to 5 hours
+    - cron: "8,23,38,53 * * * *"
   workflow_dispatch:
 
 permissions:
