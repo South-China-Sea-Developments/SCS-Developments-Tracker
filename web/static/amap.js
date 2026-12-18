@@ -1,12 +1,12 @@
 /* The assertiveness map (ticket 27): the ten sub-regions shaded on one ramp by the type-weighted moves of a
    five-year window (declarative 1, demonstrative 2, coercive 3, force 4) or of the build-up since the first
-   year, each with its number of moves and, for the window, an arrow when its score rose or fell against
-   the five years before. The scale is fixed across every window for the current selection, so a darker
+   year, or of a single year (2026-12-18), each with its number of moves and, for a window or a year, an
+   arrow when its score rose or fell against the five years (or the year) before. The scale is fixed across every window for the current selection, so a darker
    shade always means more, or harsher, moves. Zoomed in (or a sub-region chosen) the reefs, shoals and
    islands the moves name appear. The scores are computed here from the moves, so the filters (types,
    claimant, directed at) and the weighting switch can recombine them; web.build.window_scores is the
    reference the tests hold this to. Below the map: a timeline, the slider, the filters, decade maps, a
-   link to the view (#y2015-c-cn-at-p-t-cf-l-ed-s6-f-scarborough-shoal). */
+   link to the view (#y2015-c-cn-at-p-t-cf-l-ed-s6-f-scarborough-shoal; -c the build-up, -1 a single year). */
 (function () {
   "use strict";
   // the page's data: a shared script file (window.SCS_DATA, lighter pages 2026-11-28), or inline JSON
@@ -117,28 +117,42 @@
       maxW = Math.max(maxW, Math.max.apply(null, win[end]));
       maxC = Math.max(maxC, Math.max.apply(null, cum[end]));
     });
+    var one = {}, maxY = 0;   // single years (2026-12-18): every year from the first
+    for (var yy = FIRST_YEAR; yy <= LAST; yy++) { one[yy] = sum(yy, yy); maxY = Math.max(maxY, Math.max.apply(null, one[yy])); }
     var decades = {}, maxD = 0;
     for (var d = Math.floor(FIRST_YEAR / 10) * 10; d <= LAST; d += 10) {
       decades[d] = sum(d, Math.min(d + 9, LAST));
       maxD = Math.max(maxD, Math.max.apply(null, decades[d]));
     }
-    cache = { key: key, win: win, cum: cum, maxW: maxW, maxC: maxC, decades: decades, maxD: maxD };
+    cache = { key: key, win: win, cum: cum, maxW: maxW, maxC: maxC, one: one, maxY: maxY, decades: decades, maxD: maxD };
     return cache;
   }
-  function windowLabel(end) { return (state.mode === "cumulative" ? FIRST_YEAR : end - SPAN + 1) + "–" + end; }
-  function fiveLabel(end) { return (end - SPAN + 1) + "–" + end; }
-  function scoresAt(end) { var M = measure(); return end >= FIRST ? (state.mode === "cumulative" ? M.cum : M.win)[end] : null; }
+  // the three modes: "window" (five years to the end), "year" (the end year alone), "cumulative" (since the first)
+  function lo() { return state.mode === "year" ? FIRST_YEAR : FIRST; }          // the slider's first end
+  function stepOf() { return state.mode === "year" ? 1 : SPAN; }                // what an arrow compares with
+  function fromOf(end) { return state.mode === "cumulative" ? FIRST_YEAR : state.mode === "year" ? end : end - SPAN + 1; }
+  function spanLabel(end) { return state.mode === "year" ? String(end) : (end - SPAN + 1) + "–" + end; }   // a window or a year
+  function windowLabel(end) { return state.mode === "cumulative" ? FIRST_YEAR + "–" + end : spanLabel(end); }
+  function scoresAt(end) {
+    var M = measure();
+    if (end < lo()) return null;
+    return (state.mode === "cumulative" ? M.cum : state.mode === "year" ? M.one : M.win)[end];
+  }
   function scores() { return scoresAt(state.end); }
-  function scaleMax() { var M = measure(); return state.mode === "cumulative" ? M.maxC : M.maxW; }
+  function scaleMax() { var M = measure(); return state.mode === "cumulative" ? M.maxC : state.mode === "year" ? M.maxY : M.maxW; }
+  function ends() {   // the ends the slider and the history chart run over
+    if (state.mode !== "year") return ENDS;
+    var out = []; for (var y = FIRST_YEAR; y <= LAST; y++) out.push(y); return out;
+  }
   function fmt(v) { return Math.round(v * 10) / 10; }
   function inWindow() {
-    var from = state.mode === "cumulative" ? FIRST_YEAR : state.end - SPAN + 1;
+    var from = fromOf(state.end);
     return A.moves.filter(function (m) { return m.y >= from && m.y <= state.end && passes(m); });
   }
   function byWeight(a, b) { return b.w - a.w || b.y - a.y || (a.m < b.m ? -1 : 1); }
-  function change(n) {   // against the five years before: "up", "down" or "", with the earlier score
+  function change(n) {   // against the five years (or the year) before: "up", "down" or "", with the earlier score
     if (state.mode === "cumulative") return { dir: "", prev: null };   // a build-up only grows: no arrows
-    var now = scores()[n - 1], prevS = scoresAt(state.end - SPAN);
+    var now = scores()[n - 1], prevS = scoresAt(state.end - stepOf());
     if (!prevS) return { dir: "", prev: null };
     var prev = prevS[n - 1];
     var dir = now > prev * (1 + CHANGE) && now - prev >= 1 ? "up" : now < prev * (1 - CHANGE) && prev - now >= 1 ? "down" : "";
@@ -177,7 +191,7 @@
   function clearMarkers() { markers.forEach(function (m) { m.remove(); }); markers = []; }
   function drawMarkers(ms) {
     clearMarkers();
-    var wl = windowLabel(state.end), prevWl = fiveLabel(state.end - SPAN);
+    var wl = windowLabel(state.end), prevWl = spanLabel(state.end - stepOf());
     DATA.subregions.features.forEach(function (f) {
       var n = f.properties.n;
       var k = ms.filter(function (m) { return m.sr.indexOf(n) >= 0; }).length, ch = change(n);
@@ -358,21 +372,24 @@
     var hard = ms.filter(function (m) { return m.w >= 3; }).length;
     el("p", "amap-sum", ms.length + (ms.length === 1 ? " move" : " moves") + (extra || "") + "; " + hard + " coercive or force.", detail);
   }
-  function none(what) { return state.mode === "cumulative" ? "No " + what + " yet." : "No " + what + " in these five years."; }
+  function none(what) {
+    return state.mode === "cumulative" ? "No " + what + " yet." : state.mode === "year" ? "No " + what + " in " + state.end + "." : "No " + what + " in these five years.";
+  }
   // the selected sub-region's score at every window end, on the map's fixed scale (ticket 37); the
   // current window marked, and a click on the chart moves the map to that window
   function drawHistory(n) {
     var NS = "http://www.w3.org/2000/svg", W = 300, H = 74, L = 4, R = 4, T = 8, B = 16;
-    var max = scaleMax() || 1, xs = function (e) { return L + (W - L - R) * (e - FIRST) / Math.max(1, LAST - FIRST); };
+    var E = ends(), F0 = E[0];
+    var max = scaleMax() || 1, xs = function (e) { return L + (W - L - R) * (e - F0) / Math.max(1, LAST - F0); };
     var ys = function (v) { return T + (H - T - B) * (1 - v / max); };
-    var vals = ENDS.map(function (e) { return scoresAt(e)[n - 1]; });
-    var peak = Math.max.apply(null, vals), at = ENDS[vals.indexOf(peak)];
+    var vals = E.map(function (e) { return scoresAt(e)[n - 1]; });
+    var peak = Math.max.apply(null, vals), at = E[vals.indexOf(peak)];
     var fig = el("figure", "amap-history", undefined, detail);
     var svg = document.createElementNS(NS, "svg");
     svg.setAttribute("viewBox", "0 0 " + W + " " + H);
     svg.setAttribute("role", "img");
-    svg.setAttribute("aria-label", "Score of sub-region " + n + " for each " + (state.mode === "cumulative" ? "year since " + FIRST_YEAR : "five-year window") +
-      " ending " + FIRST + " to " + LAST + "; highest " + fmt(peak) + " (" + windowLabel(at) + ")");
+    svg.setAttribute("aria-label", "Score of sub-region " + n + " for each " + (state.mode === "cumulative" ? "year since " + FIRST_YEAR : state.mode === "year" ? "year" : "five-year window") +
+      (state.mode === "year" ? " from " : " ending ") + F0 + " to " + LAST + "; highest " + fmt(peak) + " (" + windowLabel(at) + ")");
     function add(tag, attrs, text) {
       var x = document.createElementNS(NS, tag);
       for (var k in attrs) x.setAttribute(k, attrs[k]);
@@ -384,7 +401,7 @@
     // windows past the last coded year are still being coded: drawn faint, not read as a fall
     var CODED = DATA.last_year || LAST;
     function seg(test) {
-      var pts = ENDS.map(function (e, i) { return test(e) ? xs(e).toFixed(1) + " " + ys(vals[i]).toFixed(1) : null; }).filter(Boolean);
+      var pts = E.map(function (e, i) { return test(e) ? xs(e).toFixed(1) + " " + ys(vals[i]).toFixed(1) : null; }).filter(Boolean);
       return pts.length > 1 ? "M" + pts.join("L") : "";
     }
     add("path", { d: seg(function (e) { return e <= CODED; }), "class": "line" });
@@ -393,16 +410,16 @@
       add("text", { x: W - R, y: T + 2, "class": "tick end" }, "being coded");
     }
     add("circle", { cx: xs(state.end), cy: ys(scoresAt(state.end)[n - 1]), r: 4, "class": "now" });
-    add("text", { x: L, y: H - 3, "class": "tick" }, String(FIRST));
+    add("text", { x: L, y: H - 3, "class": "tick" }, String(F0));
     add("text", { x: W - R, y: H - 3, "class": "tick end" }, String(LAST));
     add("rect", { x: 0, y: 0, width: W, height: H, "class": "hit" });
     svg.addEventListener("click", function (ev) {
       var box = svg.getBoundingClientRect(), x = (ev.clientX - box.left) * W / box.width;
-      setEnd(Math.round(FIRST + (x - L) / (W - L - R) * (LAST - FIRST)));
+      setEnd(Math.round(F0 + (x - L) / (W - L - R) * (LAST - F0)));
     });
     svg.addEventListener("mousemove", function (ev) {
       var box = svg.getBoundingClientRect(), x = (ev.clientX - box.left) * W / box.width;
-      var e = Math.max(FIRST, Math.min(LAST, Math.round(FIRST + (x - L) / (W - L - R) * (LAST - FIRST))));
+      var e = Math.max(F0, Math.min(LAST, Math.round(F0 + (x - L) / (W - L - R) * (LAST - F0))));
       svg.querySelector(".hit").textContent = "";
       cap.textContent = windowLabel(e) + ": score " + fmt(scoresAt(e)[n - 1]);
     });
@@ -425,10 +442,11 @@
   }
   function signed(v) { var r = fmt(v); return (r > 0 ? "+" : r < 0 ? "−" : "±") + Math.abs(r); }
   function drawChange(n, ch) {
-    var now = contributions(n, state.end - SPAN + 1, state.end), was = contributions(n, state.end - 2 * SPAN + 1, state.end - SPAN);
+    var before = state.end - stepOf();
+    var now = contributions(n, fromOf(state.end), state.end), was = contributions(n, fromOf(before), before);
     var box = el("details", "amap-change", undefined, detail);
     box.open = !!ch.dir;
-    el("summary", "", ch.dir ? "What moved the score" : "Compared with the five years before", box);
+    el("summary", "", ch.dir ? "What moved the score" : state.mode === "year" ? "Compared with the year before" : "Compared with the five years before", box);
     function rows(key, label, order) {
       var keys = order.filter(function (k) { return now[key][k] || was[key][k]; });
       keys.sort(function (a, b) { return Math.abs((now[key][b] || 0) - (was[key][b] || 0)) - Math.abs((now[key][a] || 0) - (was[key][a] || 0)); });
@@ -438,11 +456,11 @@
     var lead = [];
     if (byC.length && Math.abs(byC[0][1] - byC[0][2]) >= 0.5) lead.push(byC[0][0] + " (" + signed(byC[0][1] - byC[0][2]) + ")");
     if (byT.length && Math.abs(byT[0][1] - byT[0][2]) >= 0.5) lead.push((byT[0][0]).toLowerCase() + " moves (" + signed(byT[0][1] - byT[0][2]) + ")");
-    el("p", "amap-muted", "Score " + fmt(ch.prev) + " in " + fiveLabel(state.end - SPAN) + " (" + was.n + (was.n === 1 ? " move" : " moves") + "), " +
-      fmt(scores()[n - 1]) + " in " + fiveLabel(state.end) + " (" + now.n + ")." + (lead.length ? " The largest changes: " + lead.join("; by type, ") + "." : ""), box);
+    el("p", "amap-muted", "Score " + fmt(ch.prev) + " in " + spanLabel(before) + " (" + was.n + (was.n === 1 ? " move" : " moves") + "), " +
+      fmt(scores()[n - 1]) + " in " + spanLabel(state.end) + " (" + now.n + ")." + (lead.length ? " The largest changes: " + lead.join("; by type, ") + "." : ""), box);
     var tbl = el("table", "amap-change-table", undefined, box);
     var head = el("tr", "", undefined, el("thead", "", undefined, tbl));
-    ["", fiveLabel(state.end - SPAN), fiveLabel(state.end), "Change"].forEach(function (h, i) { var th = el("th", i ? "num" : "", h, head); th.scope = "col"; });
+    ["", spanLabel(before), spanLabel(state.end), "Change"].forEach(function (h, i) { var th = el("th", i ? "num" : "", h, head); th.scope = "col"; });
     var body = el("tbody", "", undefined, tbl);
     [["By claimant", byC], ["By type", byT]].forEach(function (g) {
       if (!g[1].length) return;
@@ -477,7 +495,7 @@
       else {
         summary(ms, ", score " + fmt(s[n - 1]));
         drawHistory(n);
-        if (ch.prev !== null) el("p", "amap-where", (ch.dir ? "Intensity " + ch.dir + " from " : "About as intense as in ") + fiveLabel(state.end - SPAN) + " (score " + fmt(ch.prev) + ").", detail);
+        if (ch.prev !== null) el("p", "amap-where", (ch.dir ? "Intensity " + ch.dir + " from " : "About as intense as in ") + spanLabel(state.end - stepOf()) + " (score " + fmt(ch.prev) + ").", detail);
         if (ch.prev !== null) drawChange(n, ch);
         var named = ms.filter(function (m) { return (m.f || []).length; }).length;
         el("p", "amap-hint", named ? named + " of them name a reef, shoal or island, shown on the map." : "None of them names a reef, shoal or island.", detail);
@@ -492,7 +510,9 @@
     summary(all);
     el("p", "amap-hint", state.mode === "cumulative"
       ? "Numbers: moves since " + FIRST_YEAR + ", building up year by year."
-      : "Numbers: moves in these five years. ▲ ▼ a rise or fall of a fifth or more on the five years before.", detail);
+      : state.mode === "year"
+        ? "Numbers: moves in " + state.end + ". ▲ ▼ a rise or fall of a fifth or more on the year before."
+        : "Numbers: moves in these five years. ▲ ▼ a rise or fall of a fifth or more on the five years before.", detail);
     placesLink();
   }
 
@@ -517,7 +537,7 @@
     timeline.textContent = "";
     var svg = svgEl("svg", { viewBox: "0 0 " + W + " " + (H + 12), preserveAspectRatio: "none", role: "img",
       "aria-label": "Moves per year, " + FIRST_YEAR + " to " + LAST + (state.sel !== null ? ", sub-region " + state.sel : "") + "; the years on the map are highlighted" }, timeline);
-    var from = state.mode === "cumulative" ? FIRST_YEAR : state.end - SPAN + 1;
+    var from = fromOf(state.end);
     svgEl("rect", { x: (from - FIRST_YEAR) * 6, y: 0, width: (state.end - from + 1) * 6, height: H, class: "amap-tl-band" }, svg);
     for (var y = FIRST_YEAR; y <= LAST; y++) {
       var c = counts[y], x = (y - FIRST_YEAR) * 6, base = H;
@@ -531,7 +551,7 @@
       var hit = svgEl("rect", { x: x, y: 0, width: 6, height: H, fill: "transparent", class: "amap-tl-hit" }, svg);
       var tot = c ? c.declarative + c.demonstrative + c.coercive + c.force : 0;
       svgEl("title", {}, hit).textContent = y + ": " + tot + (tot === 1 ? " move" : " moves") + (c && (c.coercive + c.force) ? ", " + (c.coercive + c.force) + " coercive or force" : "");
-      (function (yy) { hit.addEventListener("click", function () { setEnd(state.mode === "cumulative" ? yy : yy + Math.floor(SPAN / 2)); }); })(y);
+      (function (yy) { hit.addEventListener("click", function () { setEnd(state.mode === "window" ? yy + Math.floor(SPAN / 2) : yy); }); })(y);
     }
     [FIRST_YEAR, 1990, 2010, LAST].forEach(function (yy) {
       if (yy < FIRST_YEAR || yy > LAST) return;
@@ -559,7 +579,7 @@
     decadesBox.textContent = "";
     Object.keys(M.decades).map(Number).sort().forEach(function (d) {
       var vals = M.decades[d], end = Math.min(d + 9, LAST), current = state.end >= d && state.end <= d + 9;
-      var b = button("amap-decade" + (current ? " on" : ""), "", "The " + d + "s: show " + fiveLabel(end), function () { setEnd(end); });
+      var b = button("amap-decade" + (current ? " on" : ""), "", "The " + d + "s: show " + windowLabel(end), function () { setEnd(end); });
       var svg = svgEl("svg", { viewBox: "0 0 100 " + PROJ.h.toFixed(1), "aria-hidden": "true" }, b);
       PATHS.forEach(function (d0, i) {
         var v = vals[i];
@@ -584,10 +604,14 @@
       var byY = years[m.c] || (years[m.c] = {}), row = byY[m.y] || (byY[m.y] = [0, 0, 0, 0, 0, 0, 0, 0, 0, 0]);
       m.sr.forEach(function (i) { row[i - 1] += w; });
     });
-    var out = { key: key, win: {}, cum: {}, maxW: 0, maxC: 0 };
+    var out = { key: key, win: {}, cum: {}, one: {}, maxW: 0, maxC: 0, maxY: 0 };
     Object.keys(NAMES).forEach(function (c) {
       var byY = years[c] || {};
-      out.win[c] = {}; out.cum[c] = {};
+      out.win[c] = {}; out.cum[c] = {}; out.one[c] = {};
+      for (var yy = FIRST_YEAR; yy <= LAST; yy++) {
+        out.one[c][yy] = byY[yy] ? byY[yy].slice() : [0, 0, 0, 0, 0, 0, 0, 0, 0, 0];
+        out.maxY = Math.max(out.maxY, Math.max.apply(null, out.one[c][yy]));
+      }
       ENDS.forEach(function (end) {
         var w = [0, 0, 0, 0, 0, 0, 0, 0, 0, 0], k = [0, 0, 0, 0, 0, 0, 0, 0, 0, 0];
         for (var y = FIRST_YEAR; y <= end; y++) {
@@ -605,10 +629,10 @@
   var claimantsBox = $("amap-claimants");
   function renderClaimants() {
     if (!claimantsBox) return;
-    var M = measureByClaimant(), cum = state.mode === "cumulative", max = cum ? M.maxC : M.maxW;
+    var M = measureByClaimant(), cum = state.mode === "cumulative", yr = state.mode === "year", max = cum ? M.maxC : yr ? M.maxY : M.maxW;
     claimantsBox.textContent = "";
     Object.keys(NAMES).forEach(function (c) {
-      var vals = (cum ? M.cum : M.win)[c][state.end] || [], total = vals.reduce(function (a, v) { return a + v; }, 0);
+      var vals = (cum ? M.cum : yr ? M.one : M.win)[c][state.end] || [], total = vals.reduce(function (a, v) { return a + v; }, 0);
       // the visible name and score lead the button's name; the rest is read out only (accessibility, 2026-11-28)
       var b = button("amap-decade amap-claimant-map" + (state.who === c ? " on" : ""), "", "",
         function () { state.who = state.who === c ? "ALL" : c; claimSel.value = state.who; render(); });
@@ -627,18 +651,23 @@
   }
 
   // ---- the tick where Chubb's coding ends --------------------------------------------------------
-  function clampEnd(y) { return Math.min(LAST, Math.max(FIRST, y)); }
-  (function sourceTick() {
+  function clampEnd(y) { return Math.min(LAST, Math.max(lo(), y)); }
+  var sourceTick = (function () {
     var ticks = $("amap-ticks"), mats = A.mats_last_year;
-    if (!ticks || mats < FIRST || mats > LAST) return;
-    var t = el("span", "amap-tick source", undefined, ticks);
-    t.style.left = (100 * (mats - FIRST) / Math.max(1, LAST - FIRST)) + "%";
+    if (!ticks || mats < FIRST_YEAR || mats > LAST) return null;
+    return el("span", "amap-tick source", undefined, ticks);
   })();
+  function placeTick() {   // on the slider's own range, which starts earlier for single years
+    if (!sourceTick) return;
+    var mats = A.mats_last_year;
+    sourceTick.style.display = mats < lo() ? "none" : "";
+    sourceTick.style.left = (100 * (mats - lo()) / Math.max(1, LAST - lo())) + "%";
+  }
 
   // ---- the view in the address: #y2015-c-cn-at-p-t-cf-s6-f-scarborough-shoal ---------------------
   function hashFor() {
     var t = state.types.length === TYPES.length ? "" : "-t-" + state.types.map(function (x) { return TYPE_KEY[x]; }).join("");
-    return "#y" + state.end + (state.mode === "cumulative" ? "-c" : "") + (state.who !== "ALL" ? "-" + state.who.toLowerCase() : "") +
+    return "#y" + state.end + (state.mode === "cumulative" ? "-c" : state.mode === "year" ? "-1" : "") + (state.who !== "ALL" ? "-" + state.who.toLowerCase() : "") +
       (state.target ? "-at-" + state.target.toLowerCase() : "") + (state.issue ? "-i-" + ISSUE_KEY[state.issue] : "") + t +
       (state.lines.length ? "-l-" + state.lines.map(function (k) { return LINE_KEY[k]; }).join("") : "") +
       (state.sel !== null ? "-s" + state.sel : "") + (state.feat ? "-f-" + (FEATS[state.feat].p || state.feat) : "");
@@ -650,11 +679,12 @@
     return null;
   }
   function readHash() {
-    var m = /^#y(\d{4})(-c)?(?:-([a-z]{2}))?(?:-at-([a-z]))?(?:-i-([a-z]{3}))?(?:-t-([dmcf]+))?(?:-l-([edh]+))?(?:-s(\d{1,2}))?(?:-f-([a-z0-9-]+))?$/.exec(location.hash);
+    var m = /^#y(\d{4})(-c|-1)?(?:-([a-z]{2}))?(?:-at-([a-z]))?(?:-i-([a-z]{3}))?(?:-t-([dmcf]+))?(?:-l-([edh]+))?(?:-s(\d{1,2}))?(?:-f-([a-z0-9-]+))?$/.exec(location.hash);
     if (!m) return false;
     var y = parseInt(m[1], 10);
-    if (y >= FIRST && y <= LAST) state.end = y;
-    state.mode = m[2] ? "cumulative" : "window";
+    state.mode = m[2] === "-c" ? "cumulative" : m[2] === "-1" ? "year" : "window";
+    if (y >= lo() && y <= LAST) state.end = y;
+    else state.end = clampEnd(state.end);
     state.who = m[3] && NAMES[m[3].toUpperCase()] ? m[3].toUpperCase() : "ALL";
     state.target = m[4] && TARGETS[m[4].toUpperCase()] ? m[4].toUpperCase() : "";
     state.issue = ISSUES.filter(function (k) { return ISSUE_KEY[k] === m[5]; })[0] || "";
@@ -768,6 +798,8 @@
   }
   function render() {
     var wl = windowLabel(state.end);
+    slider.min = String(lo());
+    placeTick();
     whenEl.textContent = wl;
     label.value = wl;
     slider.value = String(state.end);
@@ -801,7 +833,7 @@
     state.lines = lineInputs.filter(function (x) { return x.checked; }).map(function (x) { return x.id.replace("amap-line-", ""); });
     render();
   }); });
-  modeInputs.forEach(function (i) { i.addEventListener("change", function () { if (i.checked) { state.mode = i.value; render(); } }); });
+  modeInputs.forEach(function (i) { i.addEventListener("change", function () { if (i.checked) { state.mode = i.value; state.end = clampEnd(state.end); render(); } }); });
   typeInputs.forEach(function (i) {
     i.addEventListener("change", function () {
       var on = typeInputs.filter(function (x) { return x.checked; }).map(function (x) { return x.value; });
@@ -816,7 +848,7 @@
   function stopPlay() { clearInterval(playTimer); playTimer = null; playBtn.setAttribute("aria-pressed", "false"); playBtn.textContent = "Play"; }
   playBtn.addEventListener("click", function () {
     if (playTimer) { stopPlay(); return; }
-    if (state.end >= LAST) setEnd(FIRST);
+    if (state.end >= LAST) setEnd(lo());
     playBtn.setAttribute("aria-pressed", "true"); playBtn.textContent = "Pause";
     playTimer = setInterval(function () {
       if (state.end >= LAST) { stopPlay(); return; }

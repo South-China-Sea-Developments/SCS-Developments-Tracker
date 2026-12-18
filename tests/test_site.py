@@ -625,14 +625,15 @@ def test_map_time_window_and_filters(browser, dist):
     events = read_csv(DATA_DIR / "events.csv")
     moves = {m["move_id"]: m for m in read_csv(DATA_DIR / "moves.csv")}
     shown = [e for e in events if e["status"] == "accepted" and moves.get(e["move_id"], {}).get("status") == "accepted"]
-    # the year window ending Dec 2014 holds the events that overlap 2014
+    # "the year" is a calendar year (2026-12-18): June 2014 on the slider shows the events that overlap 2014
     first = int(page.get_attribute("#month", "min") or 0)
     page.select_option("#window", "12")
-    page.fill("#month", str((2014 - 1970) * 12 + 11))
+    page.fill("#month", str((2014 - 1970) * 12 + 5))
     page.dispatch_event("#month", "input")
     page.wait_for_timeout(300)
     in_2014 = [e for e in shown if e["date_start"][:4] <= "2014" and (e["date_end"] or e["date_start"])[:4] >= "2014"]
-    assert page.evaluate("document.getElementById('map-count').textContent").startswith(f"{len(in_2014)} events January 2014 to December 2014")
+    assert page.evaluate("document.getElementById('map-count').textContent").startswith(f"{len(in_2014)} events in 2014")
+    assert page.evaluate("document.getElementById('time-label').value") == "2014"
     # unchecking a claimant removes its events; a type filter keeps only moves of that type
     page.uncheck('input[name="claimant"][value="VN"]', force=True)
     page.wait_for_timeout(300)
@@ -759,7 +760,18 @@ def test_a_view_of_the_map_has_its_own_address(browser, dist):
     page.check("input[name='amap-mode'][value='cumulative']")
     assert page.locator("#amap-when").inner_text() == "1970–2014" and page.locator(".amap-arrow").count() == 0
     assert page.evaluate("location.hash") == "#y2014-c-vn-s4"
+    # a single year (2026-12-18): the year alone, an arrow against the year before, the slider back to the first year
+    page.check("input[name='amap-mode'][value='year']")
+    assert page.locator("#amap-when").inner_text() == "2014" and page.evaluate("location.hash") == "#y2014-1-vn-s4"
+    assert page.get_attribute("#amap-year", "min") == "1970"
+    assert "2013" in page.locator("#amap-detail").inner_text()
+    page.fill("#amap-year", "1972")
+    page.dispatch_event("#amap-year", "input")
+    assert page.locator("#amap-when").inner_text() == "1972" and page.evaluate("location.hash") == "#y1972-1-vn-s4"
     page.check("input[name='amap-mode'][value='window']")
+    assert page.locator("#amap-when").inner_text() == "1970–1974", "back to windows, the end moves up to the first window"
+    page.fill("#amap-year", "2014")
+    page.dispatch_event("#amap-year", "input")
     page.select_option("#amap-claimant", "ALL")
     assert page.evaluate("location.hash") == "#y2014-s4"
     # the reference lines are off until asked for, and go into the address
@@ -767,6 +779,11 @@ def test_a_view_of_the_map_has_its_own_address(browser, dist):
     page.click("label:has(#amap-line-dashline)")
     assert page.evaluate("location.hash") == "#y2014-l-d-s4"
     assert "Andrew Chubb's coding (MATS)" not in page.locator("#amap-explore").inner_text()
+    # a single year is read from the address on load
+    page.goto((dist / "index.html").resolve().as_uri() + "#y1985-1")
+    page.reload()
+    page.wait_for_timeout(800)
+    assert page.locator("#amap-when").inner_text() == "1985" and page.is_checked("input[name='amap-mode'][value='year']")
     page.close()
 
 
@@ -1262,6 +1279,19 @@ def test_the_build_up_since_the_first_year_moves_with_the_slider_and_play(browse
     pair.fill("#bc-year", "1988")
     pair.dispatch_event("#bc-year", "input")
     assert pair.inner_text("#bc-label") == "1970–1988" and pair.evaluate("location.hash").startswith("#y1988-all")
+    # a single year (2026-12-18): the year alone, in the address, the slider back to the first year
+    pair.click("#bc-one")
+    assert pair.inner_text("#bc-label") == "1988" and pair.evaluate("location.hash").startswith("#y1988-1")
+    assert pair.get_attribute("#bc-year", "min") == "1970" and pair.locator("#bc-spark button").count() == int(pair.get_attribute("#bc-year", "max")) - 1970 + 1
+    pair.fill("#bc-year", "1971")
+    pair.dispatch_event("#bc-year", "input")
+    assert pair.inner_text("#bc-label") == "1971"
+    pair.click("#bc-window")
+    assert pair.inner_text("#bc-label") == "1970–1974"
+    pair.goto((dist / "between-claimants" / "china-vietnam.html").resolve().as_uri() + "#y1988-1")
+    pair.reload()
+    pair.wait_for_timeout(800)
+    assert pair.inner_text("#bc-label") == "1988" and pair.is_checked("#bc-one")
     assert not problems, problems
     pair.close()
 

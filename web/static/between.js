@@ -1,5 +1,5 @@
 /* Between claimants (ticket 44): how claimants direct their moves at one another, on the homepage's
-   measure. A five-year window (or the build-up: all years up to the one chosen); each move weighted by its highest type, declarative 1,
+   measure. A five-year window (or a single year, 2026-12-18, or the build-up: all years up to the one chosen); each move weighted by its highest type, declarative 1,
    demonstrative 2, coercive 3, force 4; scales fixed across every window, shown on a square-root ramp; an
    arrow for a change of a fifth or more against the five years before. A move counts for a pair when its
    dyads name the other claimant; moves aimed at all claimants are counted in the lists (in grey) but left
@@ -72,8 +72,12 @@
   var LAST_WITH = OWN.length ? Math.max.apply(null, OWN.map(function (m) { return m.y; })) : LAST;
   var START = Math.min(Math.max(LAST_WITH, FIRST), LAST);
 
-  var state = { end: START, all: false, who: "ALL", dir: "to", pdir: "both", coer: false, shared: true, tab: "time" };
-  function from(end) { return state.all ? FIRST_YEAR : end - SPAN + 1; }
+  var state = { end: START, all: false, one: false, who: "ALL", dir: "to", pdir: "both", coer: false, shared: true, tab: "time" };
+  // three modes: a five-year window, a single year (state.one), the build-up since the first year (state.all)
+  function from(end) { return state.all ? FIRST_YEAR : state.one ? end : end - SPAN + 1; }
+  function lo() { return state.one ? FIRST_YEAR : FIRST; }   // the slider's first end
+  function clampEnd(y) { return Math.max(lo(), Math.min(LAST, y)); }
+  function before() { return state.one ? "the year before" : "the five years before"; }
   function sumYears(o, lo, hi) {
     var s = { w: 0, n: 0, declarative: 0, demonstrative: 0, coercive: 0, force: 0 };
     for (var y = lo; y <= hi; y++) { var r = o[y]; if (r) { s.w += r.w; s.n += r.n; TYPES.forEach(function (t) { s[t] += r[t]; }); } }
@@ -95,14 +99,26 @@
     if (state.all || prev == null) return "";
     return now > prev * (1 + CHANGE) && now - prev >= 1 ? "▲" : now < prev * (1 - CHANGE) && prev - now >= 1 ? "▼" : "";
   }
-  function prevEnd() { return state.all || state.end - SPAN < FIRST ? null : state.end - SPAN; }
-  function windowText() { return state.all ? FIRST_YEAR + "–" + state.end : (state.end - SPAN + 1) + "–" + state.end; }
+  function prevEnd() {
+    if (state.all) return null;
+    var p = state.end - (state.one ? 1 : SPAN);
+    return p < lo() ? null : p;
+  }
+  function windowText() { return state.all ? FIRST_YEAR + "–" + state.end : state.one ? String(state.end) : (state.end - SPAN + 1) + "–" + state.end; }
   // fixed scales: the highest score over every window, and for the build-up (all years from the first to the
   // year chosen, as on the homepage) its highest, reached in the last year, so a build-up only darkens
-  var MAXP = 0, MAXD = 0, MAXALLP = 0, MAXALLD = 0;
+  var MAXP = 0, MAXD = 0, MAXALLP = 0, MAXALLD = 0, MAXONEP = 0, MAXONED = 0;
   (function () {
     var keep = state.all;
     state.all = false;
+    state.one = true;   // single years: their own, lower scale
+    CODES.forEach(function (a) {
+      CODES.forEach(function (b) {
+        if (a === b) return;
+        for (var e = FIRST_YEAR; e <= LAST; e++) { var d = dirWin(a, b, e).w; if (d > MAXONED) MAXONED = d; if (a < b) { var p = pairWin(a, b, e).w; if (p > MAXONEP) MAXONEP = p; } }
+      });
+    });
+    state.one = false;
     CODES.forEach(function (a) {
       CODES.forEach(function (b) {
         if (a === b) return;
@@ -210,7 +226,7 @@
     var lines = [], heads = [], prev = prevEnd();
     clearMarkers();
     var card = $("bc-card"); card.textContent = "";
-    var maxP = state.all ? MAXALLP : MAXP, maxD = state.all ? MAXALLD : MAXD;
+    var maxP = state.all ? MAXALLP : state.one ? MAXONEP : MAXP, maxD = state.all ? MAXALLD : state.one ? MAXONED : MAXD;
     var shown = state.who === "ALL" ? CODES : [state.who].concat(CODES.filter(function (c) { return c !== state.who; }));
     shown.forEach(function (c) {
       var p = D.anchors[c]; if (!p) return;
@@ -268,7 +284,7 @@
     }
     var intro = $("bc-intro");
     if (intro) intro.textContent = state.who === "ALL"
-      ? "Each line joins two claimants. Its width and shade show the pair’s score over the years chosen: the moves either has directed at the other, weighted by type as on the homepage. ▲ ▼ mark a change of a fifth or more since the five years before."
+      ? "Each line joins two claimants. Its width and shade show the pair’s score over the years chosen: the moves either has directed at the other, weighted by type as on the homepage. ▲ ▼ mark a change of a fifth or more since " + before() + "."
       : "Arrows show the moves " + (state.dir === "to" ? NAMES[state.who] + " has directed at each claimant" : "each claimant has directed at " + NAMES[state.who]) + ": wider and darker for a higher score. Choose a pair to open its own page.";
     var box = $("bc-table-box"); if (box && box.open) renderTable();
   }
@@ -326,10 +342,11 @@
   }
   var srMax = { key: null, v: 0 };
   function srScale() {
-    var k = [state.all, state.pdir, state.coer, state.shared].join("|");
+    var k = [state.all, state.one, state.pdir, state.coer, state.shared].join("|");
     if (srMax.key === k) return srMax.v;
     var v = 0;
     if (state.all) v = Math.max.apply(null, srScores(FIRST_YEAR, LAST).s);
+    else if (state.one) for (var y = FIRST_YEAR; y <= LAST; y++) v = Math.max(v, Math.max.apply(null, srScores(y, y).s));
     else ENDS.forEach(function (e) { v = Math.max(v, Math.max.apply(null, srScores(e - SPAN + 1, e).s)); });
     srMax = { key: k, v: v };
     return v;
@@ -343,14 +360,14 @@
       var n = el("div", "bc-node"), dot = el("i"); dot.style.background = COL[c]; n.appendChild(dot); n.appendChild(el("b", "", NAMES[c]));
       marker(p, n, "left", [-8, 0]);
     });
-    var now = srScores(lo, hi), before = pv == null ? null : srScores(pv - SPAN + 1, pv), top = srScale() || 1;
+    var now = srScores(lo, hi), prevS = pv == null ? null : srScores(from(pv), pv), top = srScale() || 1;
     var fc = { type: "FeatureCollection", features: D.subregions.features.map(function (f) {
       var i = f.properties.n - 1, v = now.s[i], t = Math.sqrt(v / top);
       var g = JSON.parse(JSON.stringify(f)); g.properties.col = v > 0 ? rampAt(t) : null; return g;
     }) };
     if (ready) map.getSource("bc-sr").setData(fc);
     D.subregions.features.forEach(function (f) {
-      var i = f.properties.n - 1, v = now.s[i], t = Math.sqrt(v / top), ar = before ? arrow(v, before.s[i]) : "";
+      var i = f.properties.n - 1, v = now.s[i], t = Math.sqrt(v / top), ar = prevS ? arrow(v, prevS.s[i]) : "";
       if (!now.n[i] && !ar) return;   // nothing to say about this sub-region in these years
       var lab = el("span", "bc-count" + (t > 0.6 ? " dark" : ""), now.n[i] + (ar ? " " + ar : ""));
       lab.title = D.subregion_names[String(i + 1)] + ": " + now.n[i] + " moves, score " + fmt(v);
@@ -360,11 +377,11 @@
     var sum = $("bc-summary"); sum.textContent = "";
     var keep = state.pdir; state.pdir = "both";
     var both = counts(pairMoves(lo, hi, false));
-    var prevBoth = pv == null ? null : counts(pairMoves(pv - SPAN + 1, pv, false));
+    var prevBoth = pv == null ? null : counts(pairMoves(from(pv), pv, false));
     state.pdir = keep;
     if (!OWN.length) { sum.appendChild(el("div", "bc-sub", "No moves by either claimant directed at the other are recorded yet. See About the data, below the map.")); renderTab(); return; }
     sum.appendChild(el("div", "bc-big", "Score " + fmt(both.w) + " · " + both.n + " move" + (both.n === 1 ? "" : "s")));
-    sum.appendChild(el("div", "bc-sub", windowText() + " · " + share(both) + (prevBoth ? " · " + fmt(prevBoth.w) + " in the five years before" : "")));
+    sum.appendChild(el("div", "bc-sub", windowText() + " · " + share(both) + (prevBoth ? " · " + fmt(prevBoth.w) + " in " + before() : "")));
     [[a, b], [b, a]].forEach(function (d) {
       var s = dirWin(d[0], d[1], hi), na = allWin(d[0], hi, d[1]).n;
       sum.appendChild(row(NAMES[d[0]] + " → " + NAMES[d[1]], s, na, 3));
@@ -406,7 +423,7 @@
       });
       var hit = svg("rect", { x: X0 + i * BW, y: 0, width: BW, height: H - 20, fill: "transparent", style: "cursor:pointer" });
       var tt = svg("title", {}); tt.textContent = yr; hit.appendChild(tt);
-      hit.addEventListener("click", function () { setEnd(Math.max(FIRST, Math.min(LAST, state.all ? yr : yr + 2))); });
+      hit.addEventListener("click", function () { setEnd(clampEnd(state.all || state.one ? yr : yr + 2)); });
       s.appendChild(hit);
     });
     yearAxis(s, X0, BW, H - 6, years);
@@ -414,7 +431,7 @@
     var lb = svg("text", { x: X0 + years.length * BW + 8, y: H - 30, "font-size": 12, fill: "#0c1a2a" }); lb.textContent = NAMES[b] + " → " + NAMES[a]; s.appendChild(lb);
     p.appendChild(s);
     if (!OWN.length) p.appendChild(el("p", "bc-note", "No moves between the two are recorded yet."));
-    p.appendChild(el("p", "bc-note", "Each block is a move, coloured by type from declarative (light) to force (dark); grey blocks are moves aimed at all claimants. Choose a year to move the five years there."));
+    p.appendChild(el("p", "bc-note", "Each block is a move, coloured by type from declarative (light) to force (dark); grey blocks are moves aimed at all claimants. Choose a year to move the " + (state.one ? "map" : state.all ? "build-up" : "five years") + " there."));
   }
   function longTab(p) {
     p.textContent = "";
@@ -507,36 +524,50 @@
   });
 
   // ---- time controls -----------------------------------------------------------------------------------
-  var slider = $("bc-year"), label = $("bc-label"), play = $("bc-play"), allBox = $("bc-all"), spark = $("bc-spark");
+  var slider = $("bc-year"), label = $("bc-label"), play = $("bc-play"), spark = $("bc-spark");
+  var modeInputs = Array.prototype.slice.call(document.querySelectorAll('input[name="bc-mode"]'));
   slider.min = String(FIRST); slider.max = String(LAST); slider.value = String(state.end);
-  function sparkScore(end) {
-    var keep = state.all; state.all = false; var v = 0;
+  function sparkScore(end, one) {
+    var keepA = state.all, keepO = state.one; state.all = false; state.one = one; var v = 0;
     if (PAIR) v = pairWin(PAIR.a, PAIR.b, end).w;
     else CODES.forEach(function (a, i) { CODES.slice(i + 1).forEach(function (b) { if (!APART[key(a, b)]) v += pairWin(a, b, end).w; }); });
-    state.all = keep; return v;
+    state.all = keepA; state.one = keepO; return v;
   }
-  var SPARK = ENDS.map(sparkScore), SPARK_MAX = Math.max.apply(null, SPARK.concat([1]));
-  ENDS.forEach(function (e, i) {
-    var b = el("button"); b.type = "button"; b.tabIndex = -1;   // the slider is the keyboard's way; these are for the mouse b.style.height = Math.max(2, Math.round(38 * SPARK[i] / SPARK_MAX)) + "px";
-    b.setAttribute("aria-label", "Five years to " + e + ": score " + fmt(SPARK[i])); b.title = (e - SPAN + 1) + "–" + e;
-    b.addEventListener("click", function () { setEnd(e); });
-    spark.appendChild(b);
-  });
+  // the bars over the slider: one per five-year window, or one per year in single years (2026-12-18)
+  var sparkFor = null, sparkEnds = [];
+  function buildSpark() {
+    if (sparkFor === state.one) return;
+    sparkFor = state.one; spark.textContent = "";
+    sparkEnds = state.one ? [] : ENDS.slice();
+    if (state.one) for (var y = FIRST_YEAR; y <= LAST; y++) sparkEnds.push(y);
+    var vals = sparkEnds.map(function (e) { return sparkScore(e, state.one); }), max = Math.max.apply(null, vals.concat([1]));
+    sparkEnds.forEach(function (e, i) {
+      var b = el("button"); b.type = "button"; b.tabIndex = -1;   // the slider is the keyboard's way; these are for the mouse
+      b.style.height = Math.max(2, Math.round(38 * vals[i] / max)) + "px";
+      b.setAttribute("aria-label", (state.one ? String(e) : "Five years to " + e) + ": score " + fmt(vals[i])); b.title = state.one ? String(e) : (e - SPAN + 1) + "–" + e;
+      b.addEventListener("click", function () { setEnd(e); });
+      spark.appendChild(b);
+    });
+  }
   function paintTime() {
+    buildSpark();
+    slider.min = String(lo());
     label.textContent = windowText();
-    var lg = $("bc-time-legend"); if (lg) lg.textContent = state.all ? "Build-up since " + FIRST_YEAR : "Five years to";
+    var lg = $("bc-time-legend"); if (lg) lg.textContent = state.all ? "Build-up since " + FIRST_YEAR : state.one ? "Single year" : "Five years to";
     slider.value = String(state.end);
-    // in the build-up every bar up to the year is lit; in a window, the window's own bar
-    Array.prototype.forEach.call(spark.children, function (b, i) { b.className = (state.all ? ENDS[i] <= state.end : ENDS[i] === state.end) ? "on" : ""; });
+    // in the build-up every bar up to the year is lit; in a window or a year, its own bar
+    Array.prototype.forEach.call(spark.children, function (b, i) { b.className = (state.all ? sparkEnds[i] <= state.end : sparkEnds[i] === state.end) ? "on" : ""; });
   }
-  function setEnd(e) { state.end = e; render(); }
+  function setEnd(e) { state.end = clampEnd(e); render(); }
   slider.addEventListener("input", function () { setEnd(parseInt(slider.value, 10)); });
-  allBox.addEventListener("change", function () { state.all = allBox.checked; render(); });
+  function setMode(v) { state.all = v === "all"; state.one = v === "one"; state.end = clampEnd(state.end); }
+  function modeValue() { return state.all ? "all" : state.one ? "one" : "window"; }
+  modeInputs.forEach(function (i) { i.addEventListener("change", function () { if (i.checked) { setMode(i.value); render(); } }); });
   var timer = null;
   function stopPlay() { if (timer) { clearInterval(timer); timer = null; } play.setAttribute("aria-pressed", "false"); play.textContent = "▶"; }
   play.addEventListener("click", function () {
     if (timer) { stopPlay(); return; }
-    if (state.end >= LAST) state.end = FIRST;
+    if (state.end >= LAST) state.end = lo();
     play.setAttribute("aria-pressed", "true"); play.textContent = "❚❚";
     timer = setInterval(function () { if (state.end >= LAST) { stopPlay(); return; } setEnd(state.end + 1); }, 700);
   });
@@ -572,17 +603,17 @@
 
   // ---- the view in the address: #y2026[-all][-c-cn][-from] on the page of all pairs, #y2026[-all][-d-ab][-co][-full][-tab-where] on a pair's
   function hashFor(timeOnly) {
-    var h = "#y" + state.end + (state.all ? "-all" : "");
+    var h = "#y" + state.end + (state.all ? "-all" : state.one ? "-1" : "");
     if (timeOnly) return h;
     if (!PAIR) { if (state.who !== "ALL") h += "-c-" + state.who.toLowerCase() + (state.dir === "from" ? "-from" : ""); }
     else { if (state.pdir !== "both") h += "-d-" + state.pdir; if (state.coer) h += "-co"; if (!state.shared) h += "-full"; if (state.tab !== "time") h += "-tab-" + state.tab; if (REV) h += "-rev"; }
     return h;
   }
   function readHash() {
-    var m = /^#y(\d{4})(-all)?(?:-c-([a-z]{2}))?(-from)?(?:-d-(ab|ba))?(-co)?(-full)?(?:-tab-(time|long|where|moves|episodes|about))?(-rev)?$/.exec(location.hash);
+    var m = /^#y(\d{4})(-all|-1)?(?:-c-([a-z]{2}))?(-from)?(?:-d-(ab|ba))?(-co)?(-full)?(?:-tab-(time|long|where|moves|episodes|about))?(-rev)?$/.exec(location.hash);
     if (!m) return;
-    var y = parseInt(m[1], 10); if (y >= FIRST && y <= LAST) state.end = y;
-    state.all = !!m[2];
+    setMode(m[2] === "-all" ? "all" : m[2] === "-1" ? "one" : "window");
+    var y = parseInt(m[1], 10); if (y >= lo() && y <= LAST) state.end = y;
     if (!PAIR && m[3] && NAMES[m[3].toUpperCase()]) { state.who = m[3].toUpperCase(); state.dir = m[4] ? "from" : "to"; }
     if (PAIR) { state.pdir = m[5] || "both"; state.coer = !!m[6]; state.shared = !m[7]; if (m[8] && $("bc-t-" + m[8])) state.tab = m[8]; }
   }
@@ -606,7 +637,7 @@
     remember();
   }
   function sync() {   // the controls, from the state
-    allBox.checked = state.all;
+    modeInputs.forEach(function (i) { i.checked = i.value === modeValue(); });
     paintPick();
     Array.prototype.forEach.call(document.querySelectorAll('input[name="bc-dir"]'), function (r) { r.checked = r.value === state.dir; });
     Array.prototype.forEach.call(document.querySelectorAll('input[name="bc-pdir"]'), function (r) { r.checked = r.value === state.pdir; });
@@ -615,7 +646,7 @@
   }
   window.addEventListener("hashchange", function () { readHash(); sync(); if (PAIR) setTab(state.tab); render(); });
   readHash();
-  allBox.checked = state.all;
+  modeInputs.forEach(function (i) { i.checked = i.value === modeValue(); });
   Array.prototype.forEach.call(document.querySelectorAll('input[name="bc-dir"]'), function (r) { r.checked = r.value === state.dir; });
   Array.prototype.forEach.call(document.querySelectorAll('input[name="bc-pdir"]'), function (r) { r.checked = r.value === state.pdir; });
   if (coer) coer.checked = state.coer;
