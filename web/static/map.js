@@ -1,5 +1,5 @@
 /* Event map: every dated event counted on its sub-region, those with coordinates drawn as points too, a time
-   window scrubbed by month, and the same filter semantics as the case browser. MapLibre draws the
+   window scrubbed by month ("the year" a calendar year), and the same filter semantics as the case browser. MapLibre draws the
    map; the data is inline (data/events.json has the same content for reuse). */
 (function () {
   "use strict";
@@ -152,9 +152,11 @@
     return selected.some(function (v) { return have.indexOf(v) >= 0; });
   }
   function readFilters() {
-    var w = parseInt(windowSel.value, 10), k = parseInt(slider.value, 10);
+    var w = parseInt(windowSel.value, 10), k = parseInt(slider.value, 10), from = w ? Math.max(0, k - w + 1) : 0;
+    // "the year" is the calendar year of the month chosen, January to December (2026-12-18)
+    if (w === 12) { from = k - k % 12; k = from + 11; }
     return { claimants: checked("claimant"), types: checked("t"), domains: checked("d"), issues: checked("i"),
-             target: targetSel ? targetSel.value : "", from: w ? Math.max(0, k - w + 1) : 0, to: k, w: w,
+             target: targetSel ? targetSel.value : "", from: from, to: k, w: w,
              q: searchEl ? searchEl.value.trim().toLowerCase() : "" };
   }
   function haystack(e) {   // what the search box looks through: summary, place, claimant, move id, sub-region names
@@ -245,14 +247,15 @@
       var inSr = hits.filter(function (e) { return e.sr.indexOf(s) >= 0; });
       addMarker(srCenters[s], el, title, function () { return popupFor(inSr); });
     });
-    var when = f.w ? (f.w === 1 ? monthName(f.to) : monthName(f.from) + " – " + monthName(f.to)) : "through " + monthName(f.to);
+    var year = String(FIRST + Math.floor(f.from / 12));
+    var when = f.w ? (f.w === 1 ? monthName(f.to) : f.w === 12 ? year : monthName(f.from) + " – " + monthName(f.to)) : "through " + monthName(f.to);
     timeLabel.value = when;
     slider.setAttribute("aria-valuetext", when);
     countEl.textContent = "";
     countEl.dataset.placed = String(placed);          // the counts the line no longer spells out (2026-11-24); the tests read them
     countEl.dataset.bySubregion = String(hits.length);
     el("span", "count-n", hits.length + (hits.length === 1 ? " event" : " events"), countEl);
-    var whenFull = f.w ? (f.w === 1 ? monthFull(f.to) : monthFull(f.from) + " to " + monthFull(f.to)) : "through " + monthFull(f.to);
+    var whenFull = f.w ? (f.w === 1 ? monthFull(f.to) : f.w === 12 ? "in " + year : monthFull(f.from) + " to " + monthFull(f.to)) : "through " + monthFull(f.to);
     el("span", "count-detail", " " + whenFull +
       (hits.length < EVENTS.length ? " (of " + EVENTS.length + " in all)" : ""), countEl);
     renderList(hits);

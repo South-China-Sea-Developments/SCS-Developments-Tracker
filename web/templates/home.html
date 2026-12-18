@@ -38,8 +38,9 @@
     <form class="amap-controls" id="amap-controls" aria-label="Explore the map" onsubmit="return false">
       <fieldset class="fgroup"><legend>Time</legend>
         <div class="amap-mode" role="radiogroup" aria-label="What the shading counts">
-          <label><input type="radio" name="amap-mode" value="window" checked><span>Five-year window</span></label>
-          <label><input type="radio" name="amap-mode" value="cumulative"><span>Build-up since {{ meta.first_year }}</span></label>
+          <label title="The five years up to the year chosen"><input type="radio" name="amap-mode" value="window" checked><span>Five years</span></label>
+          <label title="The year chosen alone"><input type="radio" name="amap-mode" value="year"><span>Single year</span></label>
+          <label title="Every year since {{ meta.first_year }}"><input type="radio" name="amap-mode" value="cumulative"><span>Build-up</span></label>
         </div>
         <div class="amap-timeline" id="amap-timeline"></div>
         <div class="time-row">

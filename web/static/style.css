@@ -635,6 +635,9 @@ pre.cite { white-space: pre-wrap; background: var(--surface-2); border: 1px soli
 .amap-mode span { display: block; padding: 4px 12px; border-radius: 999px; font-size: 0.82rem; color: var(--ink-2); }
 .amap-mode input:checked + span { background: var(--accent); color: #fff; }
 .amap-mode input:focus-visible + span { outline: 2px solid var(--focus); outline-offset: 1px; }
+.amap-mode span { white-space: nowrap; }
+.bc-mode { margin: 6px 0 0; border-color: rgba(255, 255, 255, 0.4); }
+.bc-mode span { color: var(--band-ink); }
 .amap-opt { display: flex; align-items: flex-start; gap: var(--s2); font-size: 0.85rem; }
 .amap-opt .check-label { line-height: 1.35; white-space: normal; overflow: visible; text-overflow: clip; }
 .amap-share { margin: 0; font-size: 0.85rem; }
@@ -1006,7 +1009,7 @@ html.printing .tracker .map-stage { width: 640px; height: 440px; }
   .bc-stage { display: block; height: auto; min-height: 0; max-height: none; }
   .bc-side { background: none; color: var(--ink); padding: 0 0 4mm; gap: 6px; overflow: visible; }
   .bc-side, .bc-side * { color: #2f3b44 !important; }
-  .bc-time .bc-check { display: none; }
+  .bc-time .bc-check, .bc-time .bc-mode { display: none; }
   .bc-head h1.sr-only { position: static; width: auto; height: auto; clip: auto; overflow: visible; white-space: normal; font: var(--heading-weight) 18pt/1.2 var(--font-display); margin: 0 0 2mm; color: var(--ink); }
   .bc-time legend { color: var(--ink-2); }
   .bc-map-wrap { width: 640px; height: 440px; break-inside: avoid; border: 1px solid #c9cfd4; }
