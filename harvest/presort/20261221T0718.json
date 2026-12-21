@@ -1,0 +1,87 @@
+{
+ "run_id": "20261221T0718",
+ "presorted_by": "claude-session/fable",
+ "date": "2026-12-21",
+ "items": [
+  {
+   "event_id": "ev-24debcdf52",
+   "disposition": "unclear",
+   "of": "",
+   "criterion": "",
+   "group": "",
+   "reason": "Doubtful assertive act — lean reject: the ceremony was onshore fabrication in Surabaya by PT PAL for a private operator (WNEL), with no other claimant or dispute mentioned, and no accepted Indonesian move of 2025 or ongoing into it covers gas development to continue. Only Antara (Indonesian) reports it, so the source rule is unmet (English 'first steel' reports of 1 Dec concern another structure, at Batam); check whether the Duyung block lies in contested waters."
+  },
+  {
+   "event_id": "ev-c60dac2296",
+   "disposition": "unclear",
+   "of": "",
+   "criterion": "",
+   "group": "",
+   "reason": "Not a December 2026 event — likely reject: the Yeni Safak item is a Reuters story of 15 September 2020 (https://en.yenisafak.com/news/indonesia-to-beef-up-patrols-after-china-coastguard-raises-suspicion-3549265) resurfaced by the news search. If anything it belongs to Indonesia's 2020 record, not to this run."
+  },
+  {
+   "event_id": "ev-a3bc22dfdc",
+   "disposition": "unclear",
+   "of": "",
+   "criterion": "",
+   "group": "",
+   "reason": "A reported plan, not yet an act: Defence Security Asia (17 Dec 2026) says the fourth Littoral Combat Ship, KD Mat Salleh, is to be based at Teluk Sepanggar, but it is the only outlet and names no source for the basing. No Malaysian move of 2025 or ongoing into it concerns warship basing in Sabah, so if confirmed and carried out it would be a new move (novelty) rather than a continuation; lean reject for now."
+  },
+  {
+   "event_id": "ev-f9c5349242",
+   "disposition": "continuation",
+   "of": "PH202307",
+   "criterion": "",
+   "group": "",
+   "reason": "Defense Secretary Teodoro's interview (GMA 15 Dec, PNA 16 Dec 2026) forecasting more aggressive Chinese actions and vowing to defend the West Philippine Sea is the same practice of top-level verbal assertion as PH202307 (ongoing through 2026), at the same level. The act date is 15 Dec; if the coder reads the interview as a forecast only, it asserts nothing and is a reject."
+  },
+  {
+   "event_id": "ev-a14bbb21f1",
+   "disposition": "unclear",
+   "of": "",
+   "criterion": "",
+   "group": "",
+   "reason": "No article found and the award's tenth anniversary was 12 July 2026, so the December date (publication only) is doubtful — probably a resurfaced July item. It fits only the 2026 move PH202601 (tenth-anniversary affirmations), which is not a valid continuation target: if the act is confirmed as July 2026, merge into PH202601; otherwise reject."
+  },
+  {
+   "event_id": "ev-a1a26e5de7",
+   "disposition": "continuation",
+   "of": "PH202307",
+   "criterion": "",
+   "group": "PH2026-paf-chief-speech",
+   "reason": "Same speech as ev-63ee8272ae (new PAF chief Hate's assumption speech, reported 18 Dec 2026); the pipeline's note 'possible duplicate of ev-f9c5349242' (Teodoro's interview) looks wrong. Routine restatement of the claim, as in PH202307 (ongoing through 2026), not an intensification; this month-dated copy is the redundant one of the pair."
+  },
+  {
+   "event_id": "ev-63ee8272ae",
+   "disposition": "continuation",
+   "of": "PH202307",
+   "criterion": "",
+   "group": "PH2026-paf-chief-speech",
+   "reason": "MGen. Hate's assumption speech of 18 Dec 2026 echoes President Marcos's 'not one square inch' line: the same verbal assertion by senior officials as PH202307 (ongoing through 2026), at the same level, with no new method, target or threat. Same speech as ev-a1a26e5de7; this is the fuller record (three outlets, day-precise)."
+  },
+  {
+   "event_id": "ev-507eb38ba7",
+   "disposition": "unclear",
+   "of": "",
+   "criterion": "",
+   "group": "",
+   "reason": "Doubtful assertive act — lean reject: the first Simbang Gabi on Pag-asa (the Mass was on 15 Dec 2026, per Palawan News) is a religious observance, and the headline names no state organiser or claim-related purpose. Check who organised it (Kalayaan municipality, AFP or PCG chaplaincy); only if state-sponsored would it bear on civilian presence on Thitu, where PH201701 and PH202305 are the ongoing moves."
+  },
+  {
+   "event_id": "ev-e8ba87ecd7",
+   "disposition": "unclear",
+   "of": "",
+   "criterion": "",
+   "group": "",
+   "reason": "The date is wrong: The Chronicle (20 Dec 2026) reports a speech Oban gave on 15 November 2026 at the Third Manila Dialogue, which the Inquirer reported on 16 November. A call for regional action to prevent conflict and uphold rules is of doubtful assertiveness (guide §D: appeals that assert nothing) — lean reject; if the text asserts Philippine rights, it is a continuation of PH202307."
+  },
+  {
+   "event_id": "ev-053244f945",
+   "disposition": "unclear",
+   "of": "",
+   "criterion": "",
+   "group": "",
+   "reason": "Date unverified — lean reject: the original Yeni Safak article was not found, and another Yeni Safak item in this run (ev-c60dac2296) proved to be from 2020, so this may not be a December 2026 act. Headline only, with no speaker, occasion or claim stated, and no accepted Chinese move of 2025 or ongoing into it covers accusations against the United States."
+  }
+ ]
+}
