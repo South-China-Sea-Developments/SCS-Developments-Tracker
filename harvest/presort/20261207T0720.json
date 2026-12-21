@@ -1,0 +1,159 @@
+{
+ "run_id": "20261207T0720",
+ "presorted_by": "claude-session/claude-fable-5-1",
+ "date": "2026-12-07",
+ "items": [
+  {
+   "event_id": "ev-0517b9c0ec",
+   "disposition": "continuation",
+   "of": "CN201905",
+   "criterion": "",
+   "group": "natuna-2020-01",
+   "reason": "Chinese coast guard and fishing vessels still in the Natuna EEZ in mid-January 2020 is the same flotilla and practice as CN201905 (from 19 December 2019, ongoing through 2020); an earlier January 2020 report of the same presence (ev-3252bb0728) was already rejected as a continuation, so this headline adds nothing new."
+  },
+  {
+   "event_id": "ev-e707b4b6f4",
+   "disposition": "duplicate",
+   "of": "ev-172c2ceb83",
+   "criterion": "",
+   "group": "natuna-2024-10-ccg5402",
+   "reason": "A Jakarta Post headline of 22 October 2024 on Bakamla driving a CCG ship out of North Natuna waters is another report of the 21 October 2024 expulsion of CCG 5402, accepted as ev-172c2ceb83 under ID202401. Coder note: ev-df9a43cbc2 (previous run, headline-only, now accepted as its own move ID202402) appears to be a further report of this same October 2024 expulsion series and may itself belong under ID202401."
+  },
+  {
+   "event_id": "ev-baed229a0e",
+   "disposition": "duplicate",
+   "of": "ev-38f224df40",
+   "criterion": "",
+   "group": "natuna-2024-10-ccg5402",
+   "reason": "The CCG vessel driven out of North Natuna waters on 21-22 October 2024 is CCG 5402 disrupting the Arwana seismic survey, accepted as ev-38f224df40 under CN202407 (21-24 October 2024); the headline is another report of that event."
+  },
+  {
+   "event_id": "ev-c45a16118d",
+   "disposition": "unclear",
+   "of": "",
+   "criterion": "",
+   "group": "natuna-2020-01",
+   "reason": "A 4 January 2020 CNBC Indonesia 'chronology' of Indonesia's strong protest over China's Natuna claim most likely recounts the 30 December 2019 summons and protest, accepted as ev-c750c4bf67 under ID201902 (ongoing through 2020), in which case it is a duplicate; if it reports a further protest in January 2020 it is a continuation of ID201902 at the same level (the 1 January 2020 statement ev-7326de379c was already rejected). Coder to check the article's dates; I lean duplicate of ev-c750c4bf67. The review-note target ev-29ff83c313 is a rejected event, so not a duplicate target."
+  },
+  {
+   "event_id": "ev-29567f8f5a",
+   "disposition": "unclear",
+   "of": "",
+   "criterion": "",
+   "group": "",
+   "reason": "Headline only: China's declaration that Scarborough's reefs are 'healthy and vigorous' after a survey, with the survey undated. The practice is not new in itself (the Ministry of Natural Resources published a Huangyan Dao coral-reef survey report in July 2024, and 2025 saw the nature reserve CN202505), and the 2026 management measures CN202606 (same year) set up supervision of the reserve, of which an official survey and report would be an implementation. Coder to check the article: lean merge into CN202606 as reserve administration, or reject as a routine publication; not a new move on this evidence."
+  },
+  {
+   "event_id": "ev-6eeee45abe",
+   "disposition": "continuation",
+   "of": "CN202504",
+   "criterion": "",
+   "group": "CN2026-dec-water-cannon",
+   "reason": "One of eight headline-only reports of a single CCG water-cannon use against a Philippine Coast Guard vessel in early December 2026 (place not given). Water cannon against Philippine government vessels was CCG practice throughout 2025 (CN202504 at Sandy Cay in May and near Thitu in October; also at Scarborough and Sabina, rejected as continuations), so on the headline this is the same practice at the same level. Coder to check the place: if Scarborough, the coder's own chain for 2026 water-cannon events there runs to CN202305 via ev-17012136bd; if Second Thomas Shoal, it belongs with CN202605 (same year); if the vessel was shielding a Chinese research vessel in the Philippine EEZ off Luzon (per the Global Times line on ev-a51f27a9ac), a scope or novelty call could be argued."
+  },
+  {
+   "event_id": "ev-c1dc7bae63",
+   "disposition": "continuation",
+   "of": "CN202504",
+   "criterion": "",
+   "group": "CN2026-dec-water-cannon",
+   "reason": "Same early-December 2026 water-cannon incident as ev-6eeee45abe (headline only, 7 December); CCG water cannon against Philippine government vessels continued through 2025 under CN202504, so a continuation on the headline. See ev-6eeee45abe for what the coder should check on place and context."
+  },
+  {
+   "event_id": "ev-2bd7878ec6",
+   "disposition": "continuation",
+   "of": "CN202504",
+   "criterion": "",
+   "group": "CN2026-dec-water-cannon",
+   "reason": "Same early-December 2026 water-cannon incident as ev-6eeee45abe (gCaptain, 5 December, headline only); same practice as CN202504 in 2025, hence continuation. See ev-6eeee45abe."
+  },
+  {
+   "event_id": "ev-a51f27a9ac",
+   "disposition": "continuation",
+   "of": "CN202504",
+   "criterion": "",
+   "group": "CN2026-dec-water-cannon",
+   "reason": "Same early-December 2026 water-cannon incident as ev-6eeee45abe; this is the fullest report in the set (Bloomberg headline plus the CCG line that it took 'necessary measures' against a PCG vessel threatening a Chinese research vessel's operations), so it is the best candidate to carry the group if the coder forms a move. On the headlines it is the 2025 practice of CN202504 continued; the research-vessel context is the point the coder should check, since water cannon used to shield a survey in the Philippine EEZ would be a different setting from the 2025 instances."
+  },
+  {
+   "event_id": "ev-39a8048318",
+   "disposition": "continuation",
+   "of": "CN202504",
+   "criterion": "",
+   "group": "CN2026-dec-water-cannon",
+   "reason": "China's statement defending the water-cannon clash and dismissing US criticism is the claimant's own account of the same early-December 2026 incident, not a separate act; it goes with the group as a continuation of CN202504. If the coder prefers to treat the statement alone, it is a routine justification of the kind rejected as 'Routine statement' in earlier sittings."
+  },
+  {
+   "event_id": "ev-8ec6bc0893",
+   "disposition": "continuation",
+   "of": "CN202504",
+   "criterion": "",
+   "group": "CN2026-dec-water-cannon",
+   "reason": "Same early-December 2026 water-cannon incident as ev-6eeee45abe (Arise News, 6 December, headline only); same practice as CN202504 in 2025, hence continuation. See ev-6eeee45abe."
+  },
+  {
+   "event_id": "ev-719923e008",
+   "disposition": "continuation",
+   "of": "CN202504",
+   "criterion": "",
+   "group": "CN2026-dec-water-cannon",
+   "reason": "Same early-December 2026 water-cannon incident as ev-6eeee45abe (UkrMedia, 6 December, headline only); same practice as CN202504 in 2025, hence continuation. See ev-6eeee45abe."
+  },
+  {
+   "event_id": "ev-9cbc112502",
+   "disposition": "unclear",
+   "of": "",
+   "criterion": "",
+   "group": "",
+   "reason": "Headline only ('Beijing builds another South China Sea war base', Yahoo, 19 November 2026), no feature named. It is most likely a report on the Antelope Reef reclamation (CN202507, ongoing through 2026) or its runway (CN202609, accepted for September 2026), in which case it is a continuation of CN202507 or a further report of CN202609 rather than anything new; a base at a different feature would need checking against CN202507 for scope. Coder to open the article and identify the feature."
+  },
+  {
+   "event_id": "ev-9019271b90",
+   "disposition": "continuation",
+   "of": "CN202504",
+   "criterion": "",
+   "group": "CN2026-dec-water-cannon",
+   "reason": "The Philippine accusation of a water-cannon attack (5 December) is another report of the same early-December 2026 incident as ev-6eeee45abe; same practice as CN202504 in 2025, hence continuation. See ev-6eeee45abe."
+  },
+  {
+   "event_id": "ev-a09d3f9fb0",
+   "disposition": "continuation",
+   "of": "CN202504",
+   "criterion": "",
+   "group": "CN2026-dec-water-cannon",
+   "reason": "The AP report of the US and Philippine condemnation describes the same early-December 2026 water-cannon use against a PCG ship as ev-6eeee45abe; same practice as CN202504 in 2025, hence continuation. See ev-6eeee45abe."
+  },
+  {
+   "event_id": "ev-a4ac780b59",
+   "disposition": "unclear",
+   "of": "",
+   "criterion": "",
+   "group": "CN2026-dec-water-cannon",
+   "reason": "A Philippine condemnation of a Chinese water-cannon use is a protest of the kind Manila issued after every such incident in 2025, so it is no intensification against the previous year; no PH move in the context covers protests, so there is no continuation target to name. Lean reject as a routine statement, as with earlier protest-only candidates; the joint framing with the United States does not by itself change the Philippine act."
+  },
+  {
+   "event_id": "ev-b0970ddccb",
+   "disposition": "continuation",
+   "of": "CN202504",
+   "criterion": "",
+   "group": "CN2026-dec-water-cannon",
+   "reason": "China's acknowledgement that it used water cannon against a Philippine vessel (SRN News, 5 December) is another report of the same early-December 2026 incident as ev-6eeee45abe; same practice as CN202504 in 2025, hence continuation. See ev-6eeee45abe."
+  },
+  {
+   "event_id": "ev-661b9793d8",
+   "disposition": "unclear",
+   "of": "",
+   "criterion": "",
+   "group": "CCG3101-pratas-2026-12-06",
+   "reason": "A well-dated CCG entry into the Dongsha restricted waters with a sovereignty broadcast, the 14th expulsion of 2026 per the CGA, against 33 such incursions in 2025 (TW202501) and the 2025 AMTI count rejected as 'Outside the SCS' (ev-ff965c459e): the practice is not more frequent and radio assertions are not a new method, so I see no move, but no accepted CN move covers Dongsha incursions, so there is no continuation target to name. Coder to decide consistently with ev-0d5d9e0be5 and ev-314e2d1cf4 (2026 Dongsha incursions rejected as continuations of the 2025 chain): lean reject as a continuation of that chain; the AIS-off 'dark ship' approach is the only element that might be argued as novelty."
+  },
+  {
+   "event_id": "ev-27cabcdf60",
+   "disposition": "continuation",
+   "of": "TW202501",
+   "criterion": "",
+   "group": "CCG3101-pratas-2026-12-06",
+   "reason": "The CGA ship Tainan shadowing CCG 3101 one-to-one, broadcasting in Chinese and English and ordering it out of the Dongsha restricted waters is exactly the response practice of TW202501 (from February 2025, 33 incursions handled that way in 2025, ongoing through 2026); the 14th such expulsion of 2026 is the same practice at or below the 2025 level."
+  }
+ ]
+}
