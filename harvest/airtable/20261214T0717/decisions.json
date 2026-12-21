@@ -1,0 +1,168 @@
+{
+ "decisions": [
+  {
+   "event_id": "ev-08a63f125b",
+   "action": "reject",
+   "note": "Continuation of CN202504"
+  },
+  {
+   "event_id": "ev-0cef04fafa",
+   "action": "duplicate",
+   "note": "",
+   "duplicate_of": "ev-172c2ceb83"
+  },
+  {
+   "event_id": "ev-104a3f35c3",
+   "action": "reject",
+   "note": "Yearly practice"
+  },
+  {
+   "event_id": "ev-20a76ff2c9",
+   "action": "reject",
+   "note": "continuation of PH202501"
+  },
+  {
+   "event_id": "ev-2cacb9d1c0",
+   "action": "duplicate",
+   "note": "",
+   "duplicate_of": "ev-70fba6e8e6"
+  },
+  {
+   "event_id": "ev-2eebd2b363",
+   "action": "duplicate",
+   "note": "",
+   "duplicate_of": "ev-70316b5919"
+  },
+  {
+   "event_id": "ev-2fc5913f63",
+   "action": "reject",
+   "note": "Routine statement"
+  },
+  {
+   "event_id": "ev-31ce9dd039",
+   "action": "duplicate",
+   "note": "",
+   "duplicate_of": "ev-21d0f5dbec"
+  },
+  {
+   "event_id": "ev-32e777508f",
+   "action": "reject",
+   "note": "continuation of PH202501 (pre-sort confirmed)"
+  },
+  {
+   "event_id": "ev-33548b680c",
+   "action": "reject",
+   "note": "Routine statement"
+  },
+  {
+   "event_id": "ev-3638ef2acd",
+   "action": "new_move",
+   "note": "' “This is the first time a Chinese maritime militia vessel has carried out such extremely dangerous maneuvers against a PCG vessel and its RHIB in the waters of Kota and Panata Islands, placing the lives of PCG personnel at risk inside Philippine sovereign waters,” Tarriela said. ' at: https://www.pna.gov.ph/article/pcg-ship-boat-evade-chinese-militias-dangerous-maneuvers-in-wps",
+   "new_move": {
+    "type": "coercive",
+    "intensification_criterion": "novelty",
+    "year": "",
+    "ongoing_through": "",
+    "dyads": [
+     "CP"
+    ],
+    "domains": [
+     "physical"
+    ],
+    "issues": [
+     "military"
+    ],
+    "subregions": [
+     "5"
+    ],
+    "description": ""
+   }
+  },
+  {
+   "event_id": "ev-376d16a751",
+   "action": "reject",
+   "note": "Routine visit"
+  },
+  {
+   "event_id": "ev-3d25ab638b",
+   "action": "reject",
+   "note": "continuation of CN202504"
+  },
+  {
+   "event_id": "ev-3e681cbac5",
+   "action": "reject",
+   "note": "Precedents - https://hqtime.huanqiu.com/article/4DOjQtI4Z80"
+  },
+  {
+   "event_id": "ev-53b1b44eca",
+   "action": "reject",
+   "note": "Several such cases were identified in this week's harvest and echo CN202603 (17/12/2026)"
+  },
+  {
+   "event_id": "ev-6f3dd88c08",
+   "action": "reject",
+   "note": "continuation of PH202307"
+  },
+  {
+   "event_id": "ev-80f134abb4",
+   "action": "reject",
+   "note": "continuation of ev-a4855f8769"
+  },
+  {
+   "event_id": "ev-8be44205e6",
+   "action": "reject",
+   "note": "Yearly practice"
+  },
+  {
+   "event_id": "ev-8c071b9191",
+   "action": "reject",
+   "note": "Poorly coded and harvested event only based on a headline"
+  },
+  {
+   "event_id": "ev-8f6a2c5a5c",
+   "action": "reject",
+   "note": "continuation of CN202501"
+  },
+  {
+   "event_id": "ev-9989e0b384",
+   "action": "reject",
+   "note": "Routine exchange"
+  },
+  {
+   "event_id": "ev-d5a9472262",
+   "action": "reject",
+   "note": "continuation of PH202307"
+  },
+  {
+   "event_id": "ev-de8730ef75",
+   "action": "reject",
+   "note": "Duplicate. Its first iteration was already rejected"
+  },
+  {
+   "event_id": "ev-e3259844c3",
+   "action": "reject",
+   "note": "continuation of CN201703"
+  },
+  {
+   "event_id": "ev-eaba16a569",
+   "action": "reject",
+   "note": "continuation of CN202504"
+  },
+  {
+   "event_id": "ev-f5d697755c",
+   "action": "reject",
+   "note": "Routine statement"
+  },
+  {
+   "event_id": "ev-f8fe90c778",
+   "action": "reject",
+   "note": "Routine statement"
+  },
+  {
+   "event_id": "ev-fa22a24948",
+   "action": "reject",
+   "note": "Routine practice"
+  }
+ ],
+ "reviewer": "Angelo"
+}

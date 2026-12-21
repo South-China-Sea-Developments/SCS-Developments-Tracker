@@ -1,0 +1,176 @@
+{
+ "run_id": "20261215-CN-TanSuo2",
+ "exported_on": "2026-12-21",
+ "records": [
+  {
+   "airtable_id": "rec1i3SrEuiJ0nOMS",
+   "archived_on": "2026-12-21",
+   "actors": "Chinese research vessels (Tan Suo Er Hao and others); China Coast Guard escorts",
+   "suggestion_reasoning": "Sustained presence of state research ships surveying another state's EEZ without consent: demonstrative. Probably a continuation of CN202603 (Chinese marine scientific research in the Philippine EEZ, 2026), extending it to the waters northwest of Luzon; the coder may instead read the concentration after May as a frequency intensification. [confidence: medium]",
+   "date_end": "2026-12-05",
+   "new_dyads": "CP",
+   "excerpt": "at least 10 Chinese research vessels were active in this area\n\npreviously spotted off Ilocos Norte in May 2025, off Cagayan in December 2025\n\nThree Chinese research and test vessels inside the Philippine exclusive economic zone",
+   "fldDaG8ZsjVVmdNQt": "2026-12-15T17:50:32.000Z",
+   "flags": [
+    "Date approximate"
+   ],
+   "merge_into_move": "CN202603",
+   "location_name": "Philippine EEZ northwest of Luzon (off Ilocos Norte, Cagayan and Batanes) and the Luzon Strait",
+   "run": [
+    "20261215-CN-TanSuo2"
+   ],
+   "reviewer": "Angelo",
+   "sources": "Historic, Right? Beijing's Surveys May be Clarifying its Claims — Asia Maritime Transparency Initiative (CSIS) 2026-12-11\nhttps://amti.csis.org/historic-right-beijings-surveys-may-be-clarifying-its-claims/\nPhilippine Coast Guard confronts Chinese ship over 'unauthorised survey' off Ilocos Norte — Philippine Daily Inquirer (via Asia News Network) 2026-11-30\nhttps://asianews.network/philippine-coast-guard-confronts-chinese-ship-over-unauthorised-survey-off-ilocos/\nChinese, Philippine Cutters Spar in Luzon Strait Dispute — USNI News 2026-12-08\nhttps://news.usni.org/2026/12/08/chinese-philippine-cutters-spar-in-luzon-strait-dispute",
+   "pull_request": 226,
+   "new_issues": [
+    "administrative"
+   ],
+   "suggested_type": "demonstrative",
+   "location_precision": "feature",
+   "subregion": "4 Central-East",
+   "fldWsFH4vyPE1xjxg": "2026-12-17T19:22:12.000Z",
+   "new_type": "demonstrative",
+   "event_id": "ev-55cd7b9224",
+   "run_id": "20261215-CN-TanSuo2",
+   "new_subregions": [
+    "4 Central-East"
+   ],
+   "note": "Expand on the earlier practice, which was already added as a new move. Add sub-region 4 to the event",
+   "same_year_moves": "CN202601 [demonstrative, through 2026]: AMTI found CCG vessels accumulated 933 ship-days around Scarborough Shoal from 1 January to 30 June 2026, close to the 1,099 for all of 2025, averaging 156 a…\nCN202602 [coercive, through 2026]: During a Philippine Coast Guard aerial patrol over Scarborough Shoal reported on 23 February 2026, three China Coast Guard vessels and a PLA Navy warship…\nCN202603 [demonstrative, through 2026]: The Chinese research vessel Xiang Yang Hong 33 was seen deploying a service boat toward Iroquois Reef in the Philippine EEZ, which the PCG called unauthorised…\nCN202604 [demonstrative, through 2026]: China placed a movable floating platform at Scarborough Shoal, first detected by satellite on 25 May 2026 near the southeast entrance and moved inside the…\nCN202605 [coercive, through 2026]: On 20 July 2026 a boat from China Coast Guard vessel 21560 tried to approach and possibly board the grounded BRP Sierra Madre at Second Thomas Shoal, and one…\nCN202606 [declarative, through 2026]: China issued 16-article management measures for the Huangyan Dao National Nature Reserve, jointly by the Ministry of Natural Resources, the National Forestry…\nCN202607 [coercive, through 2026]: China Coast Guard vessel CCG-21585 rammed the BFAR vessel BRP Datu Magat Salamat, which was delivering fuel subsidies to Filipino fishermen inside the…\nCN202609 [demonstrative, through 2026]: Planet Labs imagery taken in September 2026 showed what appeared to be a nearly 3-km runway on China's reclaimed Antelope Reef, which would be Beijing's second…",
+   "suggested_dyads": [
+    "CP"
+   ],
+   "summary": "Through 2026 China sent research vessels to survey the waters northwest of the Philippines without Philippine consent: AIS data analysed by AMTI show at least 10 Chinese research vessels active there from January to early December, most of their survey days after May, and the Philippine Coast Guard reported three Chinese research and test vessels inside the Philippine EEZ on 6 December.",
+   "dataset_status": "In review",
+   "date_precision": "month",
+   "date_start": "2026-01-01",
+   "presort": "unclear — Leans toward adding it as an event of CN202603 (Chinese research ships surveying the Philippine EEZ without consent, 2026, demonstrative): same practice, same year, here northwest of Luzon, with AMTI's count of at least 10 vessels. Check whether CN202603 should also take sub-region 4. [claude-session/claude-opus-5-5]",
+   "previous_year_moves": "CN202501 [demonstrative, through 2026]: AMTI's AIS analysis found CCG patrols at six key locations totalled 2,183 ship-days in 2025 (from 1,939); ship-days at Scarborough more than doubled to 1,099…\nCN202502 [demonstrative, through 2025]: The China Coast Guard's largest cutter, CCG 5901 ('The Monster'), was detected 54 nautical miles off Capones Island, Zambales on 4 January 2025 and, with…\nCN202503 [demonstrative, through 2025]: In mid-April 2025 China Coast Guard personnel landed on Sandy Cay (Tiexian Jiao) near Philippine-held Thitu Island to 'enforce maritime management and exercise…\nCN202504 [coercive, through 2025]: China Coast Guard vessel 21559 fired water cannon at and twice sideswiped the BFAR research vessel BRP Datu Sanday at Sandy Cay, damaging its port bow and…\nCN202505 [declarative, through 2026]: The State Council approved the Ministry of Natural Resources' request to establish a Huangyan Dao national nature reserve, instructing authorities to…\nCN202506 [coercive, through 2025]: A PLA Navy warship broadcast by radio that it would hold live-fire exercises in waters some 90 nautical miles off Zambales, forcing Philippine Coast Guard…\nCN202507 [demonstrative, through 2026]: China began major dredging and land reclamation at Antelope Reef in the Paracels in October 2025 (after mid-October, per satellite imagery); by March 2026 AMTI…\nCN202508 [demonstrative, through 2026]: Sansha City opened the first commercial centre on Yongxing (Woody) Island in the Paracels on 25 December 2025; Vietnam's Foreign Ministry objected on 9 January…\nCN202402 [declarative, through 2026]: The China Coast Guard issued on 15 May 2024 its Provisions on Administrative Law Enforcement Procedures (CCG Order No. 3), in force from 15 June, allowing it…\nCN202404 [coercive, through 2025]: Two People's Liberation Army Air Force aircraft dropped flares in the path of a Philippine Air Force NC-212i patrol aircraft over Scarborough Shoal; Manila…\nCN202405 [coercive, through 2025]: China Coast Guard ships extended ramming and water-cannon attacks on Philippine government vessels to Sabina (Escoda) Shoal in August 2024: on 19 August they…\nCN202407 [coercive, through 2025]: China Coast Guard ship 5402 entered Indonesia's EEZ in the North Natuna Sea three times and disrupted the Arwana 3D seismic survey being run by PT Pertamina…\nCN202408 [coercive, through 2026]: The Chinese government declared the baselines of the territorial sea adjacent to Huangyan Dao under its 1992 Territorial Sea Law, in response to the Philippine…\nCN202304 [demonstrative, through 2026]: Satellite images showed that China built a roughly 600-metre strip of raised land on Triton Island, its westernmost outpost in the Paracels, between 12 July…\nCN202305 [coercive, through 2026]: Philippine Coast Guard and fisheries personnel found on 22 September 2023 a floating barrier about 300 metres long across the entrance to Scarborough Shoal,…\nCN202101 [declarative, through 2026]: The National People's Congress Standing Committee passed the Coast Guard Law on 22 January 2021, in force from 1 February, authorising the China Coast Guard to…\nCN202105 [declarative, through 2026]: China's Maritime Safety Administration announced over the weekend of 28-29 August 2021 that, from 1 September, when the revised Maritime Traffic Safety Law…\nCN202003 [declarative, through 2026]: With State Council approval, Sansha city announced on 18 April 2020 the creation of Xisha District, seated on Woody Island, and Nansha District, seated on…\nCN201904 [declarative, through 2026]: On 12 December 2019 China's Permanent Mission to the United Nations circulated Note Verbale CML/14/2019 objecting to Malaysia's partial submission to the…\nCN201802 [demonstrative, through 2026]: According to US intelligence reported by CNBC on 2 May 2018, China moved YJ-12B anti-ship cruise missiles and HQ-9B long-range surface-to-air missiles onto…\nCN201805 [demonstrative, through 2026]: Satellite imagery published by CSIS AMTI on 20 November 2018 showed that since mid-2018 China had anchored a new platform topped by a radome and solar panels,…\nCN201703 [declarative, through 2026]: China's Ministry of Agriculture announced on 27 February 2017 that the annual summer fishing moratorium would run from 1 May to 16 August, starting two weeks…\nCN201705 [demonstrative, through 2026]: CSIS AMTI reported on 9 August 2017 that China had reclaimed new land at the southern end of North Island in the Paracels and begun building facilities on it,…\nCN201601 [demonstrative, through 2026]: China brought its three new Spratly runways into use in 2016: civil test flights to Fiery Cross Reef on 2 and 6 January, which the Foreign Ministry said fell…\nCN201609 [demonstrative, through 2026]: CSIS AMTI published imagery on 13 December 2016 showing China had installed large anti-aircraft guns and probable close-in weapons systems on all seven of its…",
+   "decision": "merge",
+   "fldxtFtzSLOFoALEB": "✓",
+   "suggested_issues": [
+    "administrative"
+   ],
+   "suggested_domains": [
+    "physical"
+   ],
+   "claimant": "CN",
+   "new_domains": [
+    "physical"
+   ]
+  },
+  {
+   "airtable_id": "recjQjD51z0e5Wrbv",
+   "archived_on": "2026-12-21",
+   "actors": "China Coast Guard (CCG 4304); research vessel Tan Suo Er Hao (Institute of Deep-Sea Science and Engineering, Chinese Academy of Sciences); CCG spokesperson Jiang Lue",
+   "suggestion_reasoning": "Water cannon used by a state agency against another state's coast guard vessel to shield a Chinese survey in the Philippine EEZ: coercive (not force: no damage or injury reported). Against China's own baseline it is a change: CN202603 (2026) coded research-vessel presence in the Philippine EEZ as demonstrative, and CN202504 (2025) used water cannon against a Philippine research vessel at Sandy Cay; this is the first use of water cannon to protect a Chinese marine survey, and the first coercion in the waters northwest of Luzon (scope). Outside the ten sub-regions; the nearest is 4 (the Pratas ruling). [confidence: high]",
+   "date_end": "2026-12-05",
+   "new_dyads": "CP",
+   "excerpt": "Chinese research vessel Tansuo-2 was conducting marine survey operations in waters east of Dongsha\n\nthe larger, 112-meter-long CCG vessel fired its water cannon at the BRP Teresa Magbanua\n\nused aggressive navigation tactics and water cannons to keep the Philippine cutter BRP Teresa Magbanua\n\nTensions erupted over the survey of Chinese research vessel Tan Suo 2 on December 5",
+   "fldDaG8ZsjVVmdNQt": "2026-12-15T17:50:05.000Z",
+   "location_name": "Philippine EEZ about 185 km northwest of Ilocos Norte, east of Pratas Islands",
+   "run": [
+    "20261215-CN-TanSuo2"
+   ],
+   "machine_note": "Source's wording for the place: “Philippine EEZ about 185 km northwest of Ilocos Norte, east of Dongsha (Pratas)”.",
+   "reviewer": "Angelo",
+   "sources": "CCG takes necessary measures against Philippine Coast Guard vessel for threatening safety of Chinese research vessel operations in South China Sea — Global Times 2026-12-05\nhttps://www.globaltimes.cn/page/202612/1375672.shtml\nPhilippines files protest over China's water cannon attacks, marine research — Philippine Daily Inquirer (via Asia News Network) 2026-12-07\nhttps://asianews.network/philippines-files-protest-over-chinas-water-cannon-attacks-marine-research/\nChina Coast Guard Water-Cannons a Philippine Cutter off Luzon — The Maritime Executive 2026-12-05\nhttps://maritime-executive.com/article/china-coast-guard-water-cannons-a-philippine-cutter-off-luzon\nHistoric, Right? Beijing's Surveys May be Clarifying its Claims — Asia Maritime Transparency Initiative (CSIS) 2026-12-11\nhttps://amti.csis.org/historic-right-beijings-surveys-may-be-clarifying-its-claims/",
+   "pull_request": 226,
+   "new_issues": [
+    "administrative"
+   ],
+   "suggested_type": "coercive",
+   "location_precision": "subregion",
+   "subregion": "4 Central-East",
+   "fldWsFH4vyPE1xjxg": "2026-12-17T20:12:33.000Z",
+   "new_type": "coercive",
+   "event_id": "ev-9bbd5f0164",
+   "run_id": "20261215-CN-TanSuo2",
+   "new_subregions": [
+    "4 Central-East"
+   ],
+   "same_year_moves": "CN202601 [demonstrative, through 2026]: AMTI found CCG vessels accumulated 933 ship-days around Scarborough Shoal from 1 January to 30 June 2026, close to the 1,099 for all of 2025, averaging 156 a…\nCN202602 [coercive, through 2026]: During a Philippine Coast Guard aerial patrol over Scarborough Shoal reported on 23 February 2026, three China Coast Guard vessels and a PLA Navy warship…\nCN202603 [demonstrative, through 2026]: The Chinese research vessel Xiang Yang Hong 33 was seen deploying a service boat toward Iroquois Reef in the Philippine EEZ, which the PCG called unauthorised…\nCN202604 [demonstrative, through 2026]: China placed a movable floating platform at Scarborough Shoal, first detected by satellite on 25 May 2026 near the southeast entrance and moved inside the…\nCN202605 [coercive, through 2026]: On 20 July 2026 a boat from China Coast Guard vessel 21560 tried to approach and possibly board the grounded BRP Sierra Madre at Second Thomas Shoal, and one…\nCN202606 [declarative, through 2026]: China issued 16-article management measures for the Huangyan Dao National Nature Reserve, jointly by the Ministry of Natural Resources, the National Forestry…\nCN202607 [coercive, through 2026]: China Coast Guard vessel CCG-21585 rammed the BFAR vessel BRP Datu Magat Salamat, which was delivering fuel subsidies to Filipino fishermen inside the…\nCN202609 [demonstrative, through 2026]: Planet Labs imagery taken in September 2026 showed what appeared to be a nearly 3-km runway on China's reclaimed Antelope Reef, which would be Beijing's second…",
+   "suggested_dyads": [
+    "CP"
+   ],
+   "summary": "China Coast Guard ship 4304 fired its water cannon twice at the Philippine Coast Guard's BRP Teresa Magbanua, which was challenging the Chinese research vessel Tan Suo Er Hao (Tansuo-2), after the survey ship had spent about nine days conducting marine scientific research in the Philippine EEZ off northern Luzon without Philippine consent; the CCG said it took the measures to protect a marine survey in waters east of Dongsha.",
+   "dataset_status": "In review",
+   "date_precision": "day",
+   "date_start": "2026-12-05",
+   "presort": "new move (scope) — China's 2026 research-ship move (CN202603) is demonstrative and its water-cannon and ramming moves (CN202405, CN202607) target Philippine government ships in the Spratlys; here the CCG uses water cannon to shield a Chinese survey in waters northwest of Luzon, east of Pratas, a wider area and a new purpose. Novelty is defensible too (first coercion to protect marine scientific research). (group CN2026-tansuo2-luzon) [claude-session/claude-opus-5-5]",
+   "previous_year_moves": "CN202501 [demonstrative, through 2026]: AMTI's AIS analysis found CCG patrols at six key locations totalled 2,183 ship-days in 2025 (from 1,939); ship-days at Scarborough more than doubled to 1,099…\nCN202502 [demonstrative, through 2025]: The China Coast Guard's largest cutter, CCG 5901 ('The Monster'), was detected 54 nautical miles off Capones Island, Zambales on 4 January 2025 and, with…\nCN202503 [demonstrative, through 2025]: In mid-April 2025 China Coast Guard personnel landed on Sandy Cay (Tiexian Jiao) near Philippine-held Thitu Island to 'enforce maritime management and exercise…\nCN202504 [coercive, through 2025]: China Coast Guard vessel 21559 fired water cannon at and twice sideswiped the BFAR research vessel BRP Datu Sanday at Sandy Cay, damaging its port bow and…\nCN202505 [declarative, through 2026]: The State Council approved the Ministry of Natural Resources' request to establish a Huangyan Dao national nature reserve, instructing authorities to…\nCN202506 [coercive, through 2025]: A PLA Navy warship broadcast by radio that it would hold live-fire exercises in waters some 90 nautical miles off Zambales, forcing Philippine Coast Guard…\nCN202507 [demonstrative, through 2026]: China began major dredging and land reclamation at Antelope Reef in the Paracels in October 2025 (after mid-October, per satellite imagery); by March 2026 AMTI…\nCN202508 [demonstrative, through 2026]: Sansha City opened the first commercial centre on Yongxing (Woody) Island in the Paracels on 25 December 2025; Vietnam's Foreign Ministry objected on 9 January…\nCN202402 [declarative, through 2026]: The China Coast Guard issued on 15 May 2024 its Provisions on Administrative Law Enforcement Procedures (CCG Order No. 3), in force from 15 June, allowing it…\nCN202404 [coercive, through 2025]: Two People's Liberation Army Air Force aircraft dropped flares in the path of a Philippine Air Force NC-212i patrol aircraft over Scarborough Shoal; Manila…\nCN202405 [coercive, through 2025]: China Coast Guard ships extended ramming and water-cannon attacks on Philippine government vessels to Sabina (Escoda) Shoal in August 2024: on 19 August they…\nCN202407 [coercive, through 2025]: China Coast Guard ship 5402 entered Indonesia's EEZ in the North Natuna Sea three times and disrupted the Arwana 3D seismic survey being run by PT Pertamina…\nCN202408 [coercive, through 2026]: The Chinese government declared the baselines of the territorial sea adjacent to Huangyan Dao under its 1992 Territorial Sea Law, in response to the Philippine…\nCN202304 [demonstrative, through 2026]: Satellite images showed that China built a roughly 600-metre strip of raised land on Triton Island, its westernmost outpost in the Paracels, between 12 July…\nCN202305 [coercive, through 2026]: Philippine Coast Guard and fisheries personnel found on 22 September 2023 a floating barrier about 300 metres long across the entrance to Scarborough Shoal,…\nCN202101 [declarative, through 2026]: The National People's Congress Standing Committee passed the Coast Guard Law on 22 January 2021, in force from 1 February, authorising the China Coast Guard to…\nCN202105 [declarative, through 2026]: China's Maritime Safety Administration announced over the weekend of 28-29 August 2021 that, from 1 September, when the revised Maritime Traffic Safety Law…\nCN202003 [declarative, through 2026]: With State Council approval, Sansha city announced on 18 April 2020 the creation of Xisha District, seated on Woody Island, and Nansha District, seated on…\nCN201904 [declarative, through 2026]: On 12 December 2019 China's Permanent Mission to the United Nations circulated Note Verbale CML/14/2019 objecting to Malaysia's partial submission to the…\nCN201802 [demonstrative, through 2026]: According to US intelligence reported by CNBC on 2 May 2018, China moved YJ-12B anti-ship cruise missiles and HQ-9B long-range surface-to-air missiles onto…\nCN201805 [demonstrative, through 2026]: Satellite imagery published by CSIS AMTI on 20 November 2018 showed that since mid-2018 China had anchored a new platform topped by a radome and solar panels,…\nCN201703 [declarative, through 2026]: China's Ministry of Agriculture announced on 27 February 2017 that the annual summer fishing moratorium would run from 1 May to 16 August, starting two weeks…\nCN201705 [demonstrative, through 2026]: CSIS AMTI reported on 9 August 2017 that China had reclaimed new land at the southern end of North Island in the Paracels and begun building facilities on it,…\nCN201601 [demonstrative, through 2026]: China brought its three new Spratly runways into use in 2016: civil test flights to Fiery Cross Reef on 2 and 6 January, which the Foreign Ministry said fell…\nCN201609 [demonstrative, through 2026]: CSIS AMTI published imagery on 13 December 2016 showing China had installed large anti-aircraft guns and probable close-in weapons systems on all seven of its…",
+   "decision": "new_move",
+   "new_criterion": "scope",
+   "fldxtFtzSLOFoALEB": "✓",
+   "suggested_issues": [
+    "administrative"
+   ],
+   "suggested_domains": [
+    "physical"
+   ],
+   "claimant": "CN",
+   "new_domains": [
+    "physical"
+   ]
+  },
+  {
+   "airtable_id": "reczoYGLkpJzeoWK3",
+   "archived_on": "2026-12-21",
+   "actors": "Chinese Embassy in the Philippines; Ministry of Foreign Affairs spokesperson Mao Ning",
+   "possible_duplicate_of": "ev-9bbd5f0164",
+   "suggestion_reasoning": "An official assertion that the waters northwest of Luzon, inside the Philippine EEZ, are under Chinese jurisdiction, and a stated intention to keep surveying there without consent; AMTI reads it as a claim of historic rights that now includes marine scientific research. Most likely part of the same move as the 5 December water cannon use (statements defending an act go with it), unless the coder reads the jurisdictional claim over these waters as new on its own. [confidence: medium]",
+   "date_end": "2026-12-08",
+   "new_dyads": "CP",
+   "excerpt": "continue to conduct marine scientific research and maritime rights protection and law enforcement activities\n\nThe response was justified, lawful, professional and standard\n\nnormal scientific research activities in waters under China's jurisdiction",
+   "fldDaG8ZsjVVmdNQt": "2026-12-15T17:50:05.000Z",
+   "flags": [
+    "Possible duplicate"
+   ],
+   "location_name": "Waters east of Pratas Islands, Philippine EEZ northwest of Luzon",
+   "run": [
+    "20261215-CN-TanSuo2"
+   ],
+   "machine_note": "Possible duplicate of ev-9bbd5f0164. Source's wording for the place: “Waters east of Dongsha (Pratas), Philippine EEZ northwest of Luzon”.",
+   "reviewer": "Angelo",
+   "sources": "Chinese embassy rebukes US over S.China Sea remarks; expert warns US backing could embolden Manila's risky actions — Global Times 2026-12-06\nhttps://www.globaltimes.cn/page/202612/1375723.shtml\nChina rejects Philippine protest, defends coast guard actions in sea encounter — Manila Bulletin 2026-12-09\nhttps://mb.com.ph/2026/12/09/china-rejects-philippine-protest-defends-coast-guard-actions-in-sea-encounter\nChinese, Philippine Cutters Spar in Luzon Strait Dispute — USNI News 2026-12-08\nhttps://news.usni.org/2026/12/08/chinese-philippine-cutters-spar-in-luzon-strait-dispute",
+   "pull_request": 226,
+   "new_issues": [
+    "administrative"
+   ],
+   "suggested_type": "declarative",
+   "location_precision": "subregion",
+   "subregion": "4 Central-East",
+   "fldWsFH4vyPE1xjxg": "2026-12-17T20:20:53.000Z",
+   "new_type": "declarative",
+   "event_id": "ev-fa52c9c2a8",
+   "run_id": "20261215-CN-TanSuo2",
+   "new_subregions": [
+    "4 Central-East"
+   ],
+   "same_year_moves": "CN202601 [demonstrative, through 2026]: AMTI found CCG vessels accumulated 933 ship-days around Scarborough Shoal from 1 January to 30 June 2026, close to the 1,099 for all of 2025, averaging 156 a…\nCN202602 [coercive, through 2026]: During a Philippine Coast Guard aerial patrol over Scarborough Shoal reported on 23 February 2026, three China Coast Guard vessels and a PLA Navy warship…\nCN202603 [demonstrative, through 2026]: The Chinese research vessel Xiang Yang Hong 33 was seen deploying a service boat toward Iroquois Reef in the Philippine EEZ, which the PCG called unauthorised…\nCN202604 [demonstrative, through 2026]: China placed a movable floating platform at Scarborough Shoal, first detected by satellite on 25 May 2026 near the southeast entrance and moved inside the…\nCN202605 [coercive, through 2026]: On 20 July 2026 a boat from China Coast Guard vessel 21560 tried to approach and possibly board the grounded BRP Sierra Madre at Second Thomas Shoal, and one…\nCN202606 [declarative, through 2026]: China issued 16-article management measures for the Huangyan Dao National Nature Reserve, jointly by the Ministry of Natural Resources, the National Forestry…\nCN202607 [coercive, through 2026]: China Coast Guard vessel CCG-21585 rammed the BFAR vessel BRP Datu Magat Salamat, which was delivering fuel subsidies to Filipino fishermen inside the…\nCN202609 [demonstrative, through 2026]: Planet Labs imagery taken in September 2026 showed what appeared to be a nearly 3-km runway on China's reclaimed Antelope Reef, which would be Beijing's second…",
+   "suggested_dyads": [
+    "CP"
+   ],
+   "duplicate_of": "ev-9bbd5f0164",
+   "summary": "China's embassy in Manila and foreign ministry spokesperson Mao Ning defended the Tansuo-2 survey and the coast guard's water cannon use, saying the ship was conducting normal scientific research in waters under China's jurisdiction and that China would continue marine scientific research and law enforcement there; China rejected the Philippine diplomatic protest.",
+   "dataset_status": "In review",
+   "date_precision": "day",
+   "date_start": "2026-12-06",
+   "merge_into_candidate": "ev-9bbd5f0164",
+   "presort": "same move as ev-9bbd5f0164 — The embassy's and foreign ministry's defence of the 5 December survey and water cannon use, claiming the waters as under Chinese jurisdiction; statements defending an act go with that act's move. (group CN2026-tansuo2-luzon) [claude-session/claude-opus-5-5]",
+   "previous_year_moves": "CN202501 [demonstrative, through 2026]: AMTI's AIS analysis found CCG patrols at six key locations totalled 2,183 ship-days in 2025 (from 1,939); ship-days at Scarborough more than doubled to 1,099…\nCN202502 [demonstrative, through 2025]: The China Coast Guard's largest cutter, CCG 5901 ('The Monster'), was detected 54 nautical miles off Capones Island, Zambales on 4 January 2025 and, with…\nCN202503 [demonstrative, through 2025]: In mid-April 2025 China Coast Guard personnel landed on Sandy Cay (Tiexian Jiao) near Philippine-held Thitu Island to 'enforce maritime management and exercise…\nCN202504 [coercive, through 2025]: China Coast Guard vessel 21559 fired water cannon at and twice sideswiped the BFAR research vessel BRP Datu Sanday at Sandy Cay, damaging its port bow and…\nCN202505 [declarative, through 2026]: The State Council approved the Ministry of Natural Resources' request to establish a Huangyan Dao national nature reserve, instructing authorities to…\nCN202506 [coercive, through 2025]: A PLA Navy warship broadcast by radio that it would hold live-fire exercises in waters some 90 nautical miles off Zambales, forcing Philippine Coast Guard…\nCN202507 [demonstrative, through 2026]: China began major dredging and land reclamation at Antelope Reef in the Paracels in October 2025 (after mid-October, per satellite imagery); by March 2026 AMTI…\nCN202508 [demonstrative, through 2026]: Sansha City opened the first commercial centre on Yongxing (Woody) Island in the Paracels on 25 December 2025; Vietnam's Foreign Ministry objected on 9 January…\nCN202402 [declarative, through 2026]: The China Coast Guard issued on 15 May 2024 its Provisions on Administrative Law Enforcement Procedures (CCG Order No. 3), in force from 15 June, allowing it…\nCN202404 [coercive, through 2025]: Two People's Liberation Army Air Force aircraft dropped flares in the path of a Philippine Air Force NC-212i patrol aircraft over Scarborough Shoal; Manila…\nCN202405 [coercive, through 2025]: China Coast Guard ships extended ramming and water-cannon attacks on Philippine government vessels to Sabina (Escoda) Shoal in August 2024: on 19 August they…\nCN202407 [coercive, through 2025]: China Coast Guard ship 5402 entered Indonesia's EEZ in the North Natuna Sea three times and disrupted the Arwana 3D seismic survey being run by PT Pertamina…\nCN202408 [coercive, through 2026]: The Chinese government declared the baselines of the territorial sea adjacent to Huangyan Dao under its 1992 Territorial Sea Law, in response to the Philippine…\nCN202304 [demonstrative, through 2026]: Satellite images showed that China built a roughly 600-metre strip of raised land on Triton Island, its westernmost outpost in the Paracels, between 12 July…\nCN202305 [coercive, through 2026]: Philippine Coast Guard and fisheries personnel found on 22 September 2023 a floating barrier about 300 metres long across the entrance to Scarborough Shoal,…\nCN202101 [declarative, through 2026]: The National People's Congress Standing Committee passed the Coast Guard Law on 22 January 2021, in force from 1 February, authorising the China Coast Guard to…\nCN202105 [declarative, through 2026]: China's Maritime Safety Administration announced over the weekend of 28-29 August 2021 that, from 1 September, when the revised Maritime Traffic Safety Law…\nCN202003 [declarative, through 2026]: With State Council approval, Sansha city announced on 18 April 2020 the creation of Xisha District, seated on Woody Island, and Nansha District, seated on…\nCN201904 [declarative, through 2026]: On 12 December 2019 China's Permanent Mission to the United Nations circulated Note Verbale CML/14/2019 objecting to Malaysia's partial submission to the…\nCN201802 [demonstrative, through 2026]: According to US intelligence reported by CNBC on 2 May 2018, China moved YJ-12B anti-ship cruise missiles and HQ-9B long-range surface-to-air missiles onto…\nCN201805 [demonstrative, through 2026]: Satellite imagery published by CSIS AMTI on 20 November 2018 showed that since mid-2018 China had anchored a new platform topped by a radome and solar panels,…\nCN201703 [declarative, through 2026]: China's Ministry of Agriculture announced on 27 February 2017 that the annual summer fishing moratorium would run from 1 May to 16 August, starting two weeks…\nCN201705 [demonstrative, through 2026]: CSIS AMTI reported on 9 August 2017 that China had reclaimed new land at the southern end of North Island in the Paracels and begun building facilities on it,…\nCN201601 [demonstrative, through 2026]: China brought its three new Spratly runways into use in 2016: civil test flights to Fiery Cross Reef on 2 and 6 January, which the Foreign Ministry said fell…\nCN201609 [demonstrative, through 2026]: CSIS AMTI published imagery on 13 December 2016 showing China had installed large anti-aircraft guns and probable close-in weapons systems on all seven of its…",
+   "decision": "merge",
+   "fldxtFtzSLOFoALEB": "✓",
+   "suggested_issues": [
+    "administrative"
+   ],
+   "suggested_domains": [
+    "diplomatic"
+   ],
+   "claimant": "CN",
+   "new_domains": [
+    "diplomatic"
+   ]
+  }
+ ]
+}
