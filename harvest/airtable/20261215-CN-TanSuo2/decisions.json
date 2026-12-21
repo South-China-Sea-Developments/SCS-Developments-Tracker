@@ -1,0 +1,41 @@
+{
+ "decisions": [
+  {
+   "event_id": "ev-55cd7b9224",
+   "action": "merge",
+   "note": "Expand on the earlier practice, which was already added as a new move. Add sub-region 4 to the event",
+   "move_id": "CN202603"
+  },
+  {
+   "event_id": "ev-9bbd5f0164",
+   "action": "new_move",
+   "note": "",
+   "new_move": {
+    "type": "coercive",
+    "intensification_criterion": "scope",
+    "year": "",
+    "ongoing_through": "",
+    "dyads": [
+     "CP"
+    ],
+    "domains": [
+     "physical"
+    ],
+    "issues": [
+     "administrative"
+    ],
+    "subregions": [
+     "4"
+    ],
+    "description": ""
+   }
+  },
+  {
+   "event_id": "ev-fa52c9c2a8",
+   "action": "merge",
+   "note": "",
+   "move_of_event": "ev-9bbd5f0164"
+  }
+ ],
+ "reviewer": "Angelo"
+}
