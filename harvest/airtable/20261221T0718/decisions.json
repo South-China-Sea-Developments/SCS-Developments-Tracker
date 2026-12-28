@@ -1,0 +1,55 @@
+{
+ "decisions": [
+  {
+   "event_id": "ev-053244f945",
+   "action": "reject",
+   "note": "Routine statement if verified"
+  },
+  {
+   "event_id": "ev-24debcdf52",
+   "action": "reject",
+   "note": "Onshore fabrication"
+  },
+  {
+   "event_id": "ev-507eb38ba7",
+   "action": "reject",
+   "note": "Not an assertive measure"
+  },
+  {
+   "event_id": "ev-63ee8272ae",
+   "action": "reject",
+   "note": "continuation of PH202307"
+  },
+  {
+   "event_id": "ev-a14bbb21f1",
+   "action": "reject",
+   "note": "Routine statement"
+  },
+  {
+   "event_id": "ev-a1a26e5de7",
+   "action": "reject",
+   "note": "continuation of PH202307"
+  },
+  {
+   "event_id": "ev-a3bc22dfdc",
+   "action": "reject",
+   "note": "Preparation but no actions"
+  },
+  {
+   "event_id": "ev-c60dac2296",
+   "action": "reject",
+   "note": "Reported planning and no reported action"
+  },
+  {
+   "event_id": "ev-e8ba87ecd7",
+   "action": "reject",
+   "note": "Routine statement, and the harvester is unclear about it being a different event"
+  },
+  {
+   "event_id": "ev-f9c5349242",
+   "action": "reject",
+   "note": "continuation of PH202307"
+  }
+ ],
+ "reviewer": "Angelo"
+}
