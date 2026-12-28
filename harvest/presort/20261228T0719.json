@@ -1,0 +1,95 @@
+{
+  "run_id": "20261228T0719",
+  "presorted_by": "claude-session/fable",
+  "date": "2026-12-28",
+  "items": [
+    {
+      "event_id": "ev-068543f504",
+      "disposition": "continuation",
+      "of": "CN202501",
+      "criterion": "",
+      "group": "CN2026-scarborough-wanshan",
+      "reason": "A CCG law-enforcement patrol at Scarborough Shoal on 24 December, mentioned in passing in a rescue story, is the near-daily patrol presence of CN202501 (1,099 ship-days at Scarborough in 2025, ongoing through 2026; its 2026 rise is already move CN202601). The rescue itself is cooperative and not an event; same incident as ev-56918c854b."
+    },
+    {
+      "event_id": "ev-56918c854b",
+      "disposition": "continuation",
+      "of": "CN202501",
+      "criterion": "",
+      "group": "CN2026-scarborough-wanshan",
+      "reason": "Second report of the same 24 December Wanshan patrol as ev-068543f504 (decide the two alike): routine CCG presence at Scarborough at the level of CN202501, whose 2026 increase is already coded as CN202601. The rescue is cooperative and not an event."
+    },
+    {
+      "event_id": "ev-9c232bea97",
+      "disposition": "continuation",
+      "of": "CN202501",
+      "criterion": "",
+      "group": "CN2026-sabina-patrols",
+      "reason": "CCG patrols at Sabina Shoal continue CN202501, which already records Sabina ship-days nearly tripling to 405 in 2025 and runs through 2026. The source is a headline with no patrol date or count: check the SCMP article for a number or a newly announced regular patrol regime, which alone would make it a frequency or novelty move; same report as ev-2cd2dfa307."
+    },
+    {
+      "event_id": "ev-2cd2dfa307",
+      "disposition": "continuation",
+      "of": "CN202501",
+      "criterion": "",
+      "group": "CN2026-sabina-patrols",
+      "reason": "Same SCMP report as ev-9c232bea97 (decide the two alike): Chinese patrols near Sabina Shoal continue the CCG presence there recorded in CN202501 (405 ship-days in 2025, ongoing 2026). Headline-only, no date or figure, so no stated comparison supports a frequency move."
+    },
+    {
+      "event_id": "ev-6006ccf4be",
+      "disposition": "unclear",
+      "of": "",
+      "criterion": "",
+      "group": "PH2026-afp-chief-christmas-visit",
+      "reason": "Leans reject: no accepted move covers troop visits, and the coder rejected the AFP chief's December 2026 visits to the Kalayaan detachments (ev-104a3f35c3, ev-8be44205e6, ev-376d16a751) as 'Yearly practice' / 'Routine visit'. Same Christmas Eve visit as ev-5e9419650d; the headline names no base, so check only whether a feature not visited in 2025 was reached."
+    },
+    {
+      "event_id": "ev-5e9419650d",
+      "disposition": "unclear",
+      "of": "",
+      "criterion": "",
+      "group": "PH2026-afp-chief-christmas-visit",
+      "reason": "Leans reject: the same Christmas Eve visit as ev-6006ccf4be, here naming Balabac (not disputed) and Rizal (Commodore) Reef, a long-held Philippine outpost; the coder rejected the AFP chief's other December 2026 visits (ev-104a3f35c3, ev-376d16a751) as a yearly practice. No accepted move to continue, so check only whether a chief's visit to Rizal Reef is new against 2025."
+    },
+    {
+      "event_id": "ev-d3650fce80",
+      "disposition": "unclear",
+      "of": "",
+      "criterion": "",
+      "group": "PH2026-teodoro-alarm",
+      "reason": "Headline-only: what Teodoro said, where and on which day are unknown, so it may assert no claim at all (a warning about Chinese moves is not by itself an assertion, §D). Leans reject as routine, as the coder ruled on his November statements (ev-06258f3fec); check the Yomiuri/ANN article for a new position or threat. Same report as ev-96cd4f0416."
+    },
+    {
+      "event_id": "ev-96cd4f0416",
+      "disposition": "unclear",
+      "of": "",
+      "criterion": "",
+      "group": "PH2026-teodoro-alarm",
+      "reason": "Same Yomiuri/ANN interview report as ev-d3650fce80 (decide the two alike): headline-only, content and date of the statement unknown. Leans reject as a routine statement like ev-06258f3fec unless the article shows a new position or threat."
+    },
+    {
+      "event_id": "ev-abf21f0c76",
+      "disposition": "unclear",
+      "of": "",
+      "criterion": "",
+      "group": "",
+      "reason": "Not an assertive act of the claimant — likely reject: a domestic film-censorship order over a nine-dash-line map, a practice the coder has rejected every time as irrelevant or 'Not directed at a state or other claimant' (ev-3b571300e7 in 2025, ev-256e4939ea in February 2026). Headline-only and undated; no accepted move covers it."
+    },
+    {
+      "event_id": "ev-dc77ea7ec3",
+      "disposition": "unclear",
+      "of": "",
+      "criterion": "",
+      "group": "",
+      "reason": "Headline-only: the organiser, venue and date of the exhibition for the 80th anniversary of the 1946 recovery of the islands are not given, so it cannot be told whether it is a state act (§D). No similar commemoration is among China's 2025 moves or events, so if a state body staged it, it could be a small declarative novelty; check the Lianhe Zaobao article first."
+    },
+    {
+      "event_id": "ev-e5ef6df1a9",
+      "disposition": "unclear",
+      "of": "",
+      "criterion": "",
+      "group": "",
+      "reason": "Leans reject as a continuation: a fifth report of the 28 August 2026 MFA statement on Antelope Reef and Ba Ba island, which the coder already rejected (ev-cfb8519228 and ev-7dc3b8cb21, ev-0b4811f8e6, ev-9fa40707b3, ev-f4e795ed57) as a continuation of Vietnam's routine protests. Not a duplicate, since none of those was accepted, and no Vietnamese move ongoing into 2025 covers the protests (the chain ends at VN200903, ongoing only to 2016), so there is no valid continuation target to name."
+    }
+  ]
+}
